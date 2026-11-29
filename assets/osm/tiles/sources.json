@@ -978,12 +978,6 @@
   "places": 281
  },
  {
-  "key": "ago-cebc501ffa",
-  "label": "Parking_Transportation · USF_CFRE_GIS",
-  "url": "https://gis.usf.edu/fmserver/rest/services/Campus_Transportation/Parking_Transportation/MapServer/18",
-  "places": 275
- },
- {
   "key": "ago-de406af214",
   "label": "MIT Bike Infrastructure · nrburns",
   "url": "https://services5.arcgis.com/FXrk7QY7CN707pF1/arcgis/rest/services/Bike_Infrastructure/FeatureServer/1",
@@ -2298,21 +2292,27 @@
   "places": 69
  },
  {
-  "key": "ago-75232939c4",
-  "label": "Bike Repair Data · srwisniewski@wisc.edu_UW_Mad",
-  "url": "https://services.arcgis.com/HRPe58bUyBqyyiCt/arcgis/rest/services/Bike_Repair_Data/FeatureServer/0",
-  "places": 69
- },
- {
   "key": "ago-4679ec41da",
   "label": "bike repair station layer · jjimenez23@wisc.edu_UW_Mad",
   "url": "https://services.arcgis.com/HRPe58bUyBqyyiCt/arcgis/rest/services/bike_repair_station_layer/FeatureServer/0",
   "places": 69
  },
  {
+  "key": "ago-75232939c4",
+  "label": "Bike Repair Data · srwisniewski@wisc.edu_UW_Mad",
+  "url": "https://services.arcgis.com/HRPe58bUyBqyyiCt/arcgis/rest/services/Bike_Repair_Data/FeatureServer/0",
+  "places": 69
+ },
+ {
   "key": "ago-4acb113c2b",
   "label": "Bike repair station Buna · abuna@wisc.edu_UW_Mad",
   "url": "https://services.arcgis.com/HRPe58bUyBqyyiCt/arcgis/rest/services/Bike_repair_station_Buna/FeatureServer/0",
+  "places": 69
+ },
+ {
+  "key": "ago-201747ae5d",
+  "label": "Bike Repair · rimoss@wisc.edu_UW_Mad",
+  "url": "https://services.arcgis.com/HRPe58bUyBqyyiCt/arcgis/rest/services/Bike_Repair/FeatureServer/0",
   "places": 69
  },
  {
@@ -2325,12 +2325,6 @@
   "key": "ago-519396d7ee",
   "label": "Bike Repair Station Abby B · behailu@wisc.edu_UW_Mad",
   "url": "https://services.arcgis.com/HRPe58bUyBqyyiCt/arcgis/rest/services/Bike_Repair_Station_Abby_B/FeatureServer/0",
-  "places": 69
- },
- {
-  "key": "ago-201747ae5d",
-  "label": "Bike Repair · rimoss@wisc.edu_UW_Mad",
-  "url": "https://services.arcgis.com/HRPe58bUyBqyyiCt/arcgis/rest/services/Bike_Repair/FeatureServer/0",
   "places": 69
  },
  {
@@ -2826,6 +2820,12 @@
   "places": 49
  },
  {
+  "key": "ago-cac7ff73cd",
+  "label": "Connectivity · GIS_Admin_TI",
+  "url": "https://services7.arcgis.com/HZJeRdkWfUYMPJ0A/arcgis/rest/services/Connectivity/FeatureServer/0",
+  "places": 49
+ },
+ {
   "key": "ago-c39e47fd7e",
   "label": "Sustainability - All Assets  · gis_facilities_WSU",
   "url": "https://services1.arcgis.com/wmQz6y3UQDFVJyfF/arcgis/rest/services/Sustainability_Feature_Map/FeatureServer/4",
@@ -3250,12 +3250,6 @@
   "label": "Bicycle Racks view · sbuzaleski_elgis",
   "url": "https://services7.arcgis.com/833h6XYEsfI2T0wc/arcgis/rest/services/Bicycle_Racks_view/FeatureServer/0",
   "places": 32
- },
- {
-  "key": "ago-9165ce2acc",
-  "label": "Parking_Transportation · USF_CFRE_GIS",
-  "url": "https://gis.usf.edu/fmserver/rest/services/Campus_Transportation/Parking_Transportation/MapServer/5",
-  "places": 31
  },
  {
   "key": "ago-235f31ddb7",
@@ -5067,6 +5061,12 @@
   "key": "ago-57b4c0b383",
   "label": "bike_fixit_stations · ecurrier_LCOG",
   "url": "https://services5.arcgis.com/9s1YtFmLS0YTl10F/arcgis/rest/services/bike_fixit_stations/FeatureServer/0",
+  "places": 5
+ },
+ {
+  "key": "ago-583a26cd29",
+  "label": "MPO_BIKE_MAP_WFL1 · alexandra.peacock_mcwalis",
+  "url": "https://services6.arcgis.com/PNbDaOzMYanwjPQC/arcgis/rest/services/MPO_BIKE_MAP_WFL1/FeatureServer/12",
   "places": 5
  },
  {
