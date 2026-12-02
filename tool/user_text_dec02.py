@@ -57,6 +57,22 @@ ROWS = [
     ('Howard', 'KS', '541 South Pennsylvania Avenue, Howard, Kansas', 'City swimming pool bike rack', 'bicycle_parking', {}),
     ('Searsmont', 'ME', 'Searsmont Town Office, Searsmont, Maine', 'Town office bike rack', 'bicycle_parking', {}),
     ('Westford', 'MA', 'Westford Town Common, Westford, Massachusetts', 'Town Common bike rack', 'bicycle_parking', {}),
+    ('Haysi', 'VA', '215 Main Street, Haysi, Virginia', 'Haysi bike rack', 'bicycle_parking', {}),
+    ('Haysi', 'VA', '215 Main Street, Haysi, Virginia', 'Haysi bike charging and repair station', 'bicycle_repair_station', {'charging': 'yes'}),
+    ('Churchville', 'NY', '23 East Buffalo Street, Churchville, New York', 'Village Office bike rack', 'bicycle_parking', {}),
+    ('Hammond', 'WI', 'Hammond Community Library, Hammond, Wisconsin', 'Public library bike rack', 'bicycle_parking', {}),
+    ('Chariton', 'IA', 'Courthouse Square, Chariton, Iowa', 'Downtown square bike racks (corners)', 'bicycle_parking', {}),
+    ('Truth or Consequences', 'NM', 'Ralph Edwards Park, Truth or Consequences, New Mexico', 'Ralph Edwards Park skate park bike rack', 'bicycle_parking', {}),
+    ('Truth or Consequences', 'NM', 'Healing Waters Plaza, Truth or Consequences, New Mexico', 'Healing Waters Plaza bike rack', 'bicycle_parking', {}),
+    ('Truth or Consequences', 'NM', 'Civic Center, Truth or Consequences, New Mexico', 'Civic Center bike rack', 'bicycle_parking', {}),
+    ('Grand Junction', 'IA', 'Grand Junction Public Library, Grand Junction, Iowa', 'Library bike rack', 'bicycle_parking', {}),
+    ('Grand Junction', 'IA', 'Grand Junction Pool, Grand Junction, Iowa', 'Pool bike rack', 'bicycle_parking', {}),
+    ('Walton', 'NY', 'Walton Theatre, Gardiner Place, Walton, New York', 'Walton Theatre bike rack', 'bicycle_parking', {}),
+    ('Osceola', 'NE', 'Osceola Public Library, Osceola, Nebraska', 'Library bike rack and scooter parking', 'bicycle_parking', {}),
+    ('Osceola', 'NE', 'Ball Park, Osceola, Nebraska', 'Ball park bike rack and scooter parking', 'bicycle_parking', {}),
+    ('Scottsville', 'NY', 'Johnson Park, Scottsville, New York', 'Johnson Park bike rack', 'bicycle_parking', {}),
+    ('Scottsville', 'NY', 'Canawaugus Park, Scottsville, New York', 'Canawaugus Park bike rack', 'bicycle_parking', {}),
+    ('Scottsville', 'NY', 'Canawaugus Park, Scottsville, New York', 'Canawaugus Park bike repair station', 'bicycle_repair_station', {}),
 ]
 pts, miss = [], []
 for city, st, q, nm, amen, extra in ROWS:
@@ -66,6 +82,7 @@ for city, st, q, nm, amen, extra in ROWS:
         miss.append(f'{city} {st}: {nm}'); continue
     t = {'amenity': amen, 'name': nm, **extra, 'source': f'City data: {city} {st} (public records reply, Dec 2026)'}
     pts.append(['usr/' + hashlib.sha1(f'{city}|{q}|{amen}'.encode()).hexdigest()[:10], round(g[0], 6), round(g[1], 6), t])
+pts.append(['usr/' + hashlib.sha1(b'churchville-24smain').hexdigest()[:10], 43.103514, -77.884552, {'amenity': 'bicycle_parking', 'name': 'Bike rack (parking lot south of 24 S Main St)', 'source': 'City data: Churchville NY (public records reply, Dec 2026)'}])
 # Manchester MO gave coordinates
 pts.append(['usr/' + hashlib.sha1(b'manchester-mo-aquatic').hexdigest()[:10], 38.587781, -90.513054, {'amenity': 'bicycle_parking', 'name': 'Aquatic Center bike rack', 'source': 'City data: Manchester MO (public records reply, Dec 2026)'}])
 pts.append(['usr/' + hashlib.sha1(b'manchester-mo-aquatic-rep').hexdigest()[:10], 38.587781, -90.513054, {'amenity': 'bicycle_repair_station', 'name': 'Aquatic Center repair stand', 'source': 'City data: Manchester MO (public records reply, Dec 2026)'}])
