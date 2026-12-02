@@ -2088,12 +2088,6 @@
   "places": 72
  },
  {
-  "key": "ago-8c2b95701d",
-  "label": "ActiveTransportation_public · CityofAspenGIS",
-  "url": "https://services3.arcgis.com/5FkYBrhNzpVtlA6F/arcgis/rest/services/ActiveTransportation_public_ed96aa5844de42a8b48540589e0c6199/FeatureServer/2",
-  "places": 72
- },
- {
   "key": "ago-573c4eebbe",
   "label": "ActiveTransportation · CityofAspenGIS",
   "url": "https://services3.arcgis.com/5FkYBrhNzpVtlA6F/arcgis/rest/services/ActiveTransportation_ed96aa5844de42a8b48540589e0c6199/FeatureServer/2",
@@ -5542,6 +5536,12 @@
   "label": "BikeResources · rueding4_UWM",
   "url": "https://services1.arcgis.com/O7h3OCRVxKceyg19/arcgis/rest/services/BikeResources/FeatureServer/3",
   "places": 2
+ },
+ {
+  "key": "ago-3f87a40aac",
+  "label": "Bike Racks · gcoutu",
+  "url": "https://services1.arcgis.com/xnOV358bj0tLwxji/arcgis/rest/services/Sustainability_WFL1/FeatureServer/2",
+  "places": 1
  },
  {
   "key": "ago-946329edd6",
