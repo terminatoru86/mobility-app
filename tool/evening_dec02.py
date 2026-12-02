@@ -97,3 +97,16 @@ for city, st, a, addrs, src in T:
         if 'Perry' in city: tags['capacity_racks'] = 2
         pts.append(pt(f'txt|{ad}|{a}', g[0], g[1], tags))
 print('text points', len(pts), add_pts.add(pts, maxd=15))
+
+# Pima County AZ: The Loop (interactive map linked in the county's records reply)
+L = 'https://services2.arcgis.com/UTBp78iglGpbqp1B/arcgis/rest/services/Test___The_Loop_Web_Map_WFL1/FeatureServer/'
+SRC = 'Pima County The Loop map (records reply R009846, Dec 2026)'
+pts = []
+for lid, a in ((8, 'bicycle_parking'), (9, 'bicycle_repair_station')):
+    for f in q(L + str(lid)):
+        g = f.get('geometry')
+        if not g or g['type'] != 'Point': continue
+        c = g['coordinates']; pts.append(pt(f'pima-loop|{lid}|{c[0]:.6f}|{c[1]:.6f}', c[1], c[0], {'amenity': a, 'source': SRC}))
+print('Pima Loop racks/repair', len(pts), add_pts.add(pts, maxd=12))
+items = [('The Loop', 'Shared use path', 'bicycle', f['geometry']) for f in q(L + '16')]
+build('pima_the_loop_az', 'Pima County', 'The Loop map linked in records reply', items)
