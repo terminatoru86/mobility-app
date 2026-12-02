@@ -1,9 +1,9 @@
-# Bike routes found (103011 routes, 599,553 km, file 26.8 MB)
+# Bike routes found (103009 routes, 599,483 km, file 26.8 MB)
 
-By source: {'Official layers': 93147, 'OpenStreetMap': 9864}
-By kind: {'motorcycle': 34808, 'bicycle': 65774, 'hiking': 475, 'mtb': 1954}
-OpenStreetMap network (ncn national, rcn regional, lcn local): {'-': 94543, 'lcn': 6816, 'rcn': 1260, 'ncn': 78, 'US:CA:Scenic': 17, 'US:US:Historic': 16, 'US:IA:Scenic': 15, 'lwn': 14}
-Longer than 10 km: 15544 · longer than 50 km: 9
+By source: {'Official layers': 93145, 'OpenStreetMap': 9864}
+By kind: {'motorcycle': 34806, 'bicycle': 65774, 'hiking': 475, 'mtb': 1954}
+OpenStreetMap network (ncn national, rcn regional, lcn local): {'-': 94541, 'lcn': 6816, 'rcn': 1260, 'ncn': 78, 'US:CA:Scenic': 17, 'US:US:Historic': 16, 'US:IA:Scenic': 15, 'lwn': 14}
+Longer than 10 km: 15542 · longer than 50 km: 9
 
 ## Operators with the most routes
 - NFGMobile_Publisher: 48846
