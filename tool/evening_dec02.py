@@ -110,3 +110,20 @@ for lid, a in ((8, 'bicycle_parking'), (9, 'bicycle_repair_station')):
 print('Pima Loop racks/repair', len(pts), add_pts.add(pts, maxd=12))
 items = [('The Loop', 'Shared use path', 'bicycle', f['geometry']) for f in q(L + '16')]
 build('pima_the_loop_az', 'Pima County', 'The Loop map linked in records reply', items)
+
+# files the user downloaded (2 Dec evening)
+pts = [pt('newberry-lynchs-woods', 34.273661, -81.585776, {'amenity': 'bicycle_repair_station', 'name': "Lynch's Woods Park bicycle repair station", 'source': 'Newberry County SC records reply (KML), Dec 2026'})]
+T2 = [
+    ('Goodfield', 'IL', 'bicycle_parking', ['Village Park, Goodfield, Illinois'], 'Village of Goodfield FOIA response (rack for ~16 bikes)', {'capacity': 16}),
+    ('Harpers Ferry', 'WV', 'bicycle_parking', ['1010 Washington Street, Harpers Ferry, WV', 'Potomac Street, Harpers Ferry, WV', 'Shenandoah Street, Harpers Ferry, WV'], 'Harpers Ferry FOIA response #2026-13', {}),
+    ('Harpers Ferry', 'WV', 'motorcycle_parking', ['Potomac Street, Harpers Ferry, WV'], 'Harpers Ferry FOIA response #2026-13 (7 marked motorcycle spaces)', {'capacity': 7}),
+    ('Los Alamos', 'NM', 'bicycle_parking', ['Rover Boulevard & State Road 4, White Rock, NM', 'Range Road & Aspen Drive, Los Alamos, NM', 'Central Avenue & 15th Street, Los Alamos, NM'], 'Los Alamos County transit bus stop inventory (IPRA response)', {}),
+]
+for city, st, a, addrs, src, extra in T2:
+    cc = geo(f'{city}, {st}')
+    for ad in addrs:
+        g = geo(ad)
+        if not g or not cc or abs(g[0] - cc[0]) > 0.15 or abs(g[1] - cc[1]) > 0.15:
+            print('  no geocode', ad, g); continue
+        pts.append(pt(f'txt2|{ad}|{a}', g[0], g[1], {'amenity': a, 'addr:full': ad, 'source': src + ', Dec 2026', **extra}))
+print('downloaded-file points', len(pts), add_pts.add(pts, maxd=15))
