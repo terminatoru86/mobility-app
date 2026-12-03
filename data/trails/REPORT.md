@@ -1,14 +1,15 @@
-# Bike routes found (100842 routes, 582,347 km, file 26.7 MB)
+# Bike routes found (102701 routes, 580,354 km, file 27.1 MB)
 
-By source: {'Official layers': 93287, 'OpenStreetMap': 7555}
-By kind: {'motorcycle': 34734, 'bicycle': 64040, 'hiking': 475, 'mtb': 1593}
-OpenStreetMap network (ncn national, rcn regional, lcn local): {'-': 94390, 'lcn': 5201, 'rcn': 952, 'ncn': 53, 'US:CA:Scenic': 17, 'US:IA:Scenic': 15, 'US:AZ:Scenic': 12, 'lwn': 11}
-Longer than 10 km: 14996 · longer than 50 km: 13
+By source: {'Official layers': 97645, 'OpenStreetMap': 5056}
+By kind: {'bicycle': 63801, 'motorcycle': 37458, 'hiking': 475, 'mtb': 967}
+OpenStreetMap network (ncn national, rcn regional, lcn local): {'-': 98268, 'lcn': 3526, 'rcn': 703, 'ncn': 42, 'US:IA:Scenic': 15, 'US:NY:Parkway:NYC': 11, 'lwn': 9, 'US:NY:Parkway:LI': 9}
+Longer than 10 km: 14765 · longer than 50 km: 13
 
 ## Operators with the most routes
-- NFGMobile_Publisher: 48846
+- NFGMobile_Publisher: 52240
 - vwgeiser: 40131
-- -: 6817
+- -: 4647
+- hhaper_biohabitats: 857
 - Florida DOT: 646
 - City of Kansas City MO: 564
 - Kansas DOT: 526
@@ -16,12 +17,11 @@ Longer than 10 km: 14996 · longer than 50 km: 13
 - City of Lawrence: 224
 - mart6306@esri.com_EPN: 214
 - City of Chandler: 169
-- City of Portland: 168
+- City of Portland: 165
 - City of Virginia Beach: 144
 - CoRR Public Works: 117
 - City of Bainbridge Island: 116
 - South Jordan City: 91
-- United States Forest Service: 90
 - Wausau Area MPO: 82
 - City of Topeka KS: 81
 - City of Winston-Salem: 73
@@ -43,18 +43,18 @@ Longer than 10 km: 14996 · longer than 50 km: 13
 - Santa Clarita shared use path · 66.4 km · City of Santa Clarita · a/fc444d165375
 - Forest Park · 62.2 km · Metro East Park and Recreation District · a/b14f1b64602d
 - Longleaf Trace · 61.9 km · City of Hattiesburg · a/8d0ca4ed71ae
-- Honker Divide Canoe Route · 50.0 km · NFGMobile_Publisher · a/56c6b0cbfd35
 - Emeralda Marsh Conservation Area Trail · 50.0 km · vwgeiser · a/92ee69581bd9
 - Emeralda Marsh Conservation Area Trail · 50.0 km · vwgeiser · a/b5af0b74b10d
+- Honker Divide Canoe Route · 50.0 km · NFGMobile_Publisher · a/f73010f2c42c
 - St. Joe Divide National Recreation Trail · 49.9 km · vwgeiser · a/b1555077e37c
+- Claiborne North · 49.9 km · NFGMobile_Publisher · a/ba3e5961b2d2
 - St. Joe Divide National Recreation Trail · 49.9 km · vwgeiser · a/d5d1231755ba
-- Bear Wallow · 49.8 km · NFGMobile_Publisher · a/2242e4a677e5
-- Claiborne North · 49.8 km · NFGMobile_Publisher · a/27ca8c6b8ac4
-- Claiborne North · 49.8 km · NFGMobile_Publisher · a/67130f953297
-- Bear Wallow · 49.8 km · NFGMobile_Publisher · a/7a11e4107d21
-- Divide Nrt · 49.8 km · NFGMobile_Publisher · a/8c29c6ca64b8
-- Divide Nrt · 49.8 km · NFGMobile_Publisher · a/a6db059c5acd
+- Claiborne North · 49.9 km · NFGMobile_Publisher · a/fbc42a015722
+- Divide Nrt · 49.8 km · NFGMobile_Publisher · a/865f4e33eb82
 - Commissary Ridge · 49.8 km · vwgeiser · a/e434f179d94c
+- Divide Nrt · 49.8 km · NFGMobile_Publisher · a/e5d34fcd457a
 - Shooting Star Scenic Byway · 49.8 km · OpenStreetMap · r/21950663
 - McLean County Historic Route 66 Trail · 49.8 km · OpenStreetMap · r/9773348
-- Loon Creek · 49.7 km · NFGMobile_Publisher · a/1ccb975c06ef
+- Sisquoc · 49.7 km · NFGMobile_Publisher · a/701b07edfed1
+- Two-heart Trail · 49.7 km · vwgeiser · a/75072b0b89fa
+- Loon Creek · 49.7 km · NFGMobile_Publisher · a/8f9a6ae76dbb
