@@ -44,6 +44,11 @@ OFFICE_MAIL = re.compile(r'^(info|admin|office|cityhall|townhall|townoffice|vill
                          r'village|town|city|borough|township|twp|contact|contactus|general|manager|citymanager|'
                          r'townmanager|administrator|secretary|treasurer|clerktreas|clerk-treas)[\w.-]*$', re.I)
 PATHS = ['/contact', '/contact-us', '/contactus', '/government', '/town-office', '/administration'] if WIDE else []
+DEEP = _os.environ.get('DEEP') == '1'
+if DEEP:
+    PATHS = ['/contact', '/contact-us', '/contactus', '/contact-us.html', '/directory', '/staff-directory', '/departments',
+             '/city-hall', '/town-hall', '/village-hall', '/city-clerk', '/town-clerk', '/village-clerk', '/clerks-office',
+             '/clerk-treasurer', '/administration', '/government', '/town-office', '/city-offices', '/index.php/contact-us']
 PATHS += ['/public-records', '/publicrecords', '/open-records', '/foia', '/records', '/public-records-request',
          '/departments/city-clerk', '/clerk', '/government/public-records', '/cityclerk']
 
@@ -65,12 +70,30 @@ def links(html, base):
         yield urllib.parse.urljoin(base, m.group(1).strip()), ' '.join(text.split())[:120]
 
 
+DEEPW = re.compile(r'clerk|contact|directory|staff|administrat|city hall|town hall|village hall|town office|city office|departments?', re.I)
+
+
+def unobf(html):
+    out = []
+    for m in re.finditer(r'data-cfemail=["\']([0-9a-fA-F]+)["\']', html):
+        h = m.group(1); k = int(h[:2], 16)
+        try:
+            out.append(''.join(chr(int(h[i:i + 2], 16) ^ k) for i in range(2, len(h), 2)))
+        except Exception:
+            pass
+    t = re.sub(r'&#0*64;|&#x0*40;|\[at\]|\(at\)| at ', '@', html)
+    t = re.sub(r'&#0*46;|&#x0*2e;|\[dot\]|\(dot\)', '.', t)
+    return html + ' ' + ' '.join(out) + ' ' + (t if t != html else '')
+
+
 def city(name, domain):
     seen, pages, portals, mails = set(), [], {}, {}
     queue = [f'https://www.{domain}/' if not domain.startswith('my.') else f'https://{domain}/']
     queue += [f'https://www.{domain}{p}' for p in PATHS]
+    if DEEP:
+        queue.insert(1, f'https://{domain}/')
     depth = {u: 0 for u in queue}
-    while queue and len(seen) < 40:
+    while queue and len(seen) < (60 if DEEP else 40):
         url = queue.pop(0)
         if url in seen:
             continue
@@ -87,19 +110,21 @@ def city(name, domain):
             if re.search(r'\.(css|js|png|jpg|svg|pdf)(\?|$)', u, re.I):
                 continue
             portals[u] = portals.get(u, 0) + 1
+        if DEEP:
+            html = unobf(html)
         for m in MAIL.finditer(html):
             e = m.group(0).lower().rstrip('.')
             if re.search(r'\.(png|jpg|gif)$', e):
                 continue
             if GOOD_MAIL.search(e.split('@')[0]):
                 mails[e] = mails.get(e, 0) + (2 if depth[url] else 1) + (10 if WIDE else 0)
-            elif WIDE and OFFICE_MAIL.match(e.split('@')[0]) and domain.split('.')[-2] in e.split('@')[1]:
+            elif (WIDE or DEEP) and OFFICE_MAIL.match(e.split('@')[0]) and domain.split('.')[-2] in e.split('@')[1]:
                 mails[e] = mails.get(e, 0) + 1
         if depth[url] >= 2:
             continue
         for u, text in links(html, final):
             host = urllib.parse.urlparse(u).netloc
-            if WORDS.search(text) or WORDS.search(u):
+            if WORDS.search(text) or WORDS.search(u) or (DEEP and depth[url] == 0 and DEEPW.search(text)):
                 if PORTAL.match(u):
                     portals[u] = portals.get(u, 0) + 3
                 if domain.split('.')[-2] in host and u not in depth:
