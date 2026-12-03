@@ -1,15 +1,14 @@
-# Bike routes found (147732 routes, 871,720 km, file 39.2 MB)
+# Bike routes found (100842 routes, 582,347 km, file 26.7 MB)
 
-By source: {'Official layers': 137868, 'OpenStreetMap': 9864}
-By kind: {'bicycle': 88716, 'motorcycle': 56573, 'hiking': 475, 'mtb': 1968}
-OpenStreetMap network (ncn national, rcn regional, lcn local): {'-': 139264, 'lcn': 6816, 'rcn': 1260, 'ncn': 78, 'US:CA:Scenic': 17, 'US:US:Historic': 16, 'US:IA:Scenic': 15, 'lwn': 14}
-Longer than 10 km: 22795 · longer than 50 km: 14
+By source: {'Official layers': 93287, 'OpenStreetMap': 7555}
+By kind: {'motorcycle': 34734, 'bicycle': 64040, 'hiking': 475, 'mtb': 1593}
+OpenStreetMap network (ncn national, rcn regional, lcn local): {'-': 94390, 'lcn': 5201, 'rcn': 952, 'ncn': 53, 'US:CA:Scenic': 17, 'US:IA:Scenic': 15, 'US:AZ:Scenic': 12, 'lwn': 11}
+Longer than 10 km: 14996 · longer than 50 km: 13
 
 ## Operators with the most routes
-- NFGMobile_Publisher: 92478
+- NFGMobile_Publisher: 48846
 - vwgeiser: 40131
-- -: 8770
-- hhaper_biohabitats: 857
+- -: 6817
 - Florida DOT: 646
 - City of Kansas City MO: 564
 - Kansas DOT: 526
@@ -21,8 +20,8 @@ Longer than 10 km: 22795 · longer than 50 km: 14
 - City of Virginia Beach: 144
 - CoRR Public Works: 117
 - City of Bainbridge Island: 116
-- United States Forest Service: 95
 - South Jordan City: 91
+- United States Forest Service: 90
 - Wausau Area MPO: 82
 - City of Topeka KS: 81
 - City of Winston-Salem: 73
@@ -31,6 +30,7 @@ Longer than 10 km: 22795 · longer than 50 km: 14
 - OSMP_Boulder: 62
 - City of Billings: 49
 - City of Paso Robles: 44
+- City of Chino: 41
 
 ## Longest routes
 - The Loop (shared use path) · 272.7 km · Pima County · a/83e65e24144b
@@ -46,15 +46,15 @@ Longer than 10 km: 22795 · longer than 50 km: 14
 - Honker Divide Canoe Route · 50.0 km · NFGMobile_Publisher · a/56c6b0cbfd35
 - Emeralda Marsh Conservation Area Trail · 50.0 km · vwgeiser · a/92ee69581bd9
 - Emeralda Marsh Conservation Area Trail · 50.0 km · vwgeiser · a/b5af0b74b10d
-- Honker Divide Canoe Route · 50.0 km · NFGMobile_Publisher · a/f73010f2c42c
 - St. Joe Divide National Recreation Trail · 49.9 km · vwgeiser · a/b1555077e37c
-- Claiborne North · 49.9 km · NFGMobile_Publisher · a/ba3e5961b2d2
 - St. Joe Divide National Recreation Trail · 49.9 km · vwgeiser · a/d5d1231755ba
-- Claiborne North · 49.9 km · NFGMobile_Publisher · a/fbc42a015722
 - Bear Wallow · 49.8 km · NFGMobile_Publisher · a/2242e4a677e5
 - Claiborne North · 49.8 km · NFGMobile_Publisher · a/27ca8c6b8ac4
 - Claiborne North · 49.8 km · NFGMobile_Publisher · a/67130f953297
 - Bear Wallow · 49.8 km · NFGMobile_Publisher · a/7a11e4107d21
-- Divide Nrt · 49.8 km · NFGMobile_Publisher · a/865f4e33eb82
 - Divide Nrt · 49.8 km · NFGMobile_Publisher · a/8c29c6ca64b8
 - Divide Nrt · 49.8 km · NFGMobile_Publisher · a/a6db059c5acd
+- Commissary Ridge · 49.8 km · vwgeiser · a/e434f179d94c
+- Shooting Star Scenic Byway · 49.8 km · OpenStreetMap · r/21950663
+- McLean County Historic Route 66 Trail · 49.8 km · OpenStreetMap · r/9773348
+- Loon Creek · 49.7 km · NFGMobile_Publisher · a/1ccb975c06ef
