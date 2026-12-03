@@ -273633,6 +273633,20 @@
 },
 {
 "name": "Atlantic City",
+"site": "acnj.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "New Jersey",
+"email": [],
+"portal": [],
+"pages": [
+"https://www.acnj.gov/Errors/e500?aspxerrorpath=/government/public-records"
+]
+},
+{
+"name": "Atlantic City",
 "site": "acnjpolice.gov",
 "lat": null,
 "lon": null,
@@ -274154,6 +274168,18 @@
 "kind": "Org",
 "pop": 0,
 "state": "Nebraska",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "Adams County Commissioners",
+"site": "adamscountyoh.gov",
+"lat": null,
+"lon": null,
+"kind": "Org",
+"pop": 0,
+"state": "Ohio",
 "email": [],
 "portal": [],
 "pages": []
@@ -274697,6 +274723,20 @@
 "kind": "City",
 "pop": 0,
 "state": "Ohio",
+"email": [
+"emprecords@akronohio.gov"
+],
+"portal": [],
+"pages": []
+},
+{
+"name": "Akron, Ohio",
+"site": "akronohio.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Ohio",
 "email": [],
 "portal": [],
 "pages": []
@@ -275219,6 +275259,18 @@
 "pages": []
 },
 {
+"name": "Albany, Ohio",
+"site": "albanyoh.gov",
+"lat": null,
+"lon": null,
+"kind": "Town",
+"pop": 0,
+"state": "Ohio",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
 "name": "Albany, Oregon",
 "site": "albanyoregon.gov",
 "lat": null,
@@ -275724,6 +275776,18 @@
 "kind": "Org",
 "pop": 0,
 "state": "North Carolina",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "Alexander County Sheriff's Office",
+"site": "alexandercountyilsheriff.gov",
+"lat": null,
+"lon": null,
+"kind": "Org",
+"pop": 0,
+"state": "Illinois",
 "email": [],
 "portal": [],
 "pages": []
@@ -276278,6 +276342,20 @@
 "kind": "City",
 "pop": 0,
 "state": "New York",
+"email": [
+"townclerk@townofallegany.com"
+],
+"portal": [],
+"pages": []
+},
+{
+"name": "Town and Village of Allegany",
+"site": "allegany.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "New York",
 "email": [],
 "portal": [],
 "pages": []
@@ -276750,6 +276828,25 @@
 "state": "Michigan",
 "email": [],
 "portal": [],
+"pages": []
+},
+{
+"name": "Almira Township",
+"site": "almiratownshipmi.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Michigan",
+"email": [
+"clerk@almiratownshipmi.gov",
+"treasurer@almiratownshipmi.gov"
+],
+"portal": [
+"https://almiratownshipmi.gov/wp-content/uploads/2025/12/FOIA-Written-Public-Summary-2025.pdf",
+"https://almiratownshipmi.gov/wp-content/uploads/2025/04/FOIA-Section-10.pdf",
+"https://almiratownshipmi.gov/wp-content/uploads/2025/12/FOIA-Request-Form.pdf"
+],
 "pages": []
 },
 {
@@ -277295,6 +277392,27 @@
 "email": [],
 "portal": [],
 "pages": []
+},
+{
+"name": "Amber Township",
+"site": "ambertwpmi.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Michigan",
+"email": [
+"clerk@ambertwpmi.gov"
+],
+"portal": [
+"https://ambertwpmi.gov/foia/",
+"https://ambertwpmi.gov/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fambertwpmi.gov%2Ffoia%2F",
+"https://ambertwpmi.gov/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fambertwpmi.gov%2Ffoia%2F&#038;format=xml"
+],
+"pages": [
+"https://ambertwpmi.gov/foia/",
+"https://ambertwpmi.gov/foia/"
+]
 },
 {
 "name": "Amber Township",
@@ -277873,6 +277991,18 @@
 "pages": []
 },
 {
+"name": "Anderson County",
+"site": "andersoncountytx.gov",
+"lat": null,
+"lon": null,
+"kind": "Org",
+"pop": 0,
+"state": "Texas",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
 "name": "Anderson Township",
 "site": "andersontownshipoh.gov",
 "lat": null,
@@ -278355,6 +278485,18 @@
 {
 "name": "Anoka County",
 "site": "anokacountymn.gov",
+"lat": null,
+"lon": null,
+"kind": "Org",
+"pop": 0,
+"state": "Minnesota",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "Anoka County",
+"site": "anokacountymnservices.gov",
 "lat": null,
 "lon": null,
 "kind": "Org",
@@ -278886,6 +279028,18 @@
 "pages": [
 "https://appletonmn.gov/index.asp?SEC=990A668F-C0A0-4371-9946-EFC80CC632D2&amp;Type=B_BASIC"
 ]
+},
+{
+"name": "Apple Valley",
+"site": "applevalleyca.gov",
+"lat": null,
+"lon": null,
+"kind": "Town",
+"pop": 0,
+"state": "California",
+"email": [],
+"portal": [],
+"pages": []
 },
 {
 "name": "Apple Valley",
@@ -279441,6 +279595,18 @@
 "kind": "City",
 "pop": 0,
 "state": "Idaho",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "Arcola Police Department",
+"site": "arcolapdtx.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Texas",
 "email": [],
 "portal": [],
 "pages": []
@@ -280064,6 +280230,18 @@
 "pages": []
 },
 {
+"name": "Arpin",
+"site": "arpinvillagewi.gov",
+"lat": null,
+"lon": null,
+"kind": "Town",
+"pop": 0,
+"state": "Wisconsin",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
 "name": "Arrowsmith",
 "site": "arrowsmithil.gov",
 "lat": null,
@@ -280551,6 +280729,18 @@
 "kind": "Org",
 "pop": 0,
 "state": "Wisconsin",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "The City of Ashland, KY",
+"site": "ashlandky.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Kentucky",
 "email": [],
 "portal": [],
 "pages": []
@@ -281139,6 +281329,20 @@
 "kind": "City",
 "pop": 0,
 "state": "Tennessee",
+"email": [
+"admin@athenstn.gov"
+],
+"portal": [],
+"pages": []
+},
+{
+"name": "Athens",
+"site": "athenstn.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Tennessee",
 "email": [],
 "portal": [],
 "pages": []
@@ -281675,6 +281879,25 @@
 "kind": "Town",
 "pop": 0,
 "state": "New Hampshire",
+"email": [
+"townclerk@auburnnh.gov",
+"treasurer@auburnnh.gov",
+"townhall@auburnnh.gov"
+],
+"portal": [],
+"pages": [
+"https://www.auburnnh.gov/420/Records-Request-Forms",
+"https://auburnnh.gov/420/Records-Request-Forms"
+]
+},
+{
+"name": "Auburn NH",
+"site": "auburnnh.gov",
+"lat": null,
+"lon": null,
+"kind": "Town",
+"pop": 0,
+"state": "New Hampshire",
 "email": [],
 "portal": [],
 "pages": []
@@ -282154,6 +282377,20 @@
 "kind": "Town",
 "pop": 0,
 "state": "North Carolina",
+"email": [
+"townofaurora@auroranc.org"
+],
+"portal": [],
+"pages": []
+},
+{
+"name": "Aurora",
+"site": "auroranc.gov",
+"lat": null,
+"lon": null,
+"kind": "Town",
+"pop": 0,
+"state": "North Carolina",
 "email": [],
 "portal": [],
 "pages": []
@@ -282590,6 +282827,20 @@
 "pop": 0,
 "state": "Texas",
 "email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "Avoca",
+"site": "avocaarkansas.gov",
+"lat": null,
+"lon": null,
+"kind": "Town",
+"pop": 0,
+"state": "Arkansas",
+"email": [
+"info@avocaarkansas.gov"
+],
 "portal": [],
 "pages": []
 },
@@ -283125,6 +283376,18 @@
 {
 "name": "Baker County",
 "site": "bakercounty911or.gov",
+"lat": null,
+"lon": null,
+"kind": "Org",
+"pop": 0,
+"state": "Oregon",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "Baker County",
+"site": "bakercountyor.gov",
 "lat": null,
 "lon": null,
 "kind": "Org",
@@ -283693,6 +283956,20 @@
 "kind": "Org",
 "pop": 0,
 "state": "Maryland",
+"email": [
+"administrativehearings@baltimorecountymd.gov"
+],
+"portal": [],
+"pages": []
+},
+{
+"name": "Baltimore County, Maryland",
+"site": "baltimorecountymd.gov",
+"lat": null,
+"lon": null,
+"kind": "Org",
+"pop": 0,
+"state": "Maryland",
 "email": [],
 "portal": [],
 "pages": []
@@ -284211,6 +284488,18 @@
 "https://www.barnstable.gov/Departments/TownClerk/pageview.asp?file=Office_Information\\Public-Records-Request.html&title=Public%20Records%20Request&exp=Office_Information",
 "https://www.barnstable.gov/public-records"
 ]
+},
+{
+"name": "Barnstable County",
+"site": "barnstablecounty-ma.gov",
+"lat": null,
+"lon": null,
+"kind": "Org",
+"pop": 0,
+"state": "Massachusetts",
+"email": [],
+"portal": [],
+"pages": []
 },
 {
 "name": "Barnstable County",
@@ -284778,6 +285067,18 @@
 "pages": []
 },
 {
+"name": "Batavia Township",
+"site": "bataviami.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Michigan",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
 "name": "Batavia",
 "site": "bataviaoh.gov",
 "lat": null,
@@ -285301,6 +285602,20 @@
 "pages": [
 "https://www.baycitytx.gov/402/Open-Records"
 ]
+},
+{
+"name": "Bay City, Wisconsin",
+"site": "baycitywi.gov",
+"lat": null,
+"lon": null,
+"kind": "Town",
+"pop": 0,
+"state": "Wisconsin",
+"email": [
+"info@baycitywi.gov"
+],
+"portal": [],
+"pages": []
 },
 {
 "name": "Bay City, Wisconsin",
@@ -285863,6 +286178,22 @@
 ]
 },
 {
+"name": "Belknap County",
+"site": "bcnhsheriff.gov",
+"lat": null,
+"lon": null,
+"kind": "Org",
+"pop": 0,
+"state": "New Hampshire",
+"email": [],
+"portal": [],
+"pages": [
+"https://www.bcnhsheriff.gov/public-records",
+"https://www.bcnhsheriff.gov/publicrecords",
+"https://www.bcnhsheriff.gov/open-records"
+]
+},
+{
 "name": "Butler County",
 "site": "bcohio.gov",
 "lat": null,
@@ -286404,6 +286735,21 @@
 "state": "Ohio",
 "email": [],
 "portal": [],
+"pages": [
+"https://www.beavercreektwpohio.gov/194/Public-Records-Requests",
+"https://beavercreektwpohio.gov/194/Public-Records-Requests"
+]
+},
+{
+"name": "Beavercreek Township",
+"site": "beavercreektwpohio.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Ohio",
+"email": [],
+"portal": [],
 "pages": []
 },
 {
@@ -286923,6 +287269,23 @@
 "https://www.bedfordma.gov/1048/Request-Public-Records",
 "https://www.bedfordma.gov/1046/Public-Record-Requests",
 "https://www.bedfordma.gov/FormCenter/Police-5/Public-Records-Request-for-a-Police-Repo-54"
+]
+},
+{
+"name": "Bedford NH",
+"site": "bedfordnh.gov",
+"lat": null,
+"lon": null,
+"kind": "Town",
+"pop": 0,
+"state": "New Hampshire",
+"email": [
+"townclerk@bedfordnh.gov"
+],
+"portal": [],
+"pages": [
+"https://www.bedfordnh.gov/604/Public-Information-Media-Relations",
+"https://bedfordnh.gov/604/Public-Information-Media-Relations"
 ]
 },
 {
@@ -287457,6 +287820,22 @@
 "state": "Minnesota",
 "email": [],
 "portal": [],
+"pages": [
+"https://www.belgradetownshipmn.gov/public-records",
+"https://www.belgradetownshipmn.gov/publicrecords",
+"https://www.belgradetownshipmn.gov/open-records"
+]
+},
+{
+"name": "Belgrade",
+"site": "belgradetownshipmn.gov",
+"lat": null,
+"lon": null,
+"kind": "Town",
+"pop": 0,
+"state": "Minnesota",
+"email": [],
+"portal": [],
 "pages": []
 },
 {
@@ -287929,6 +288308,18 @@
 "https://www.bellevueohio.gov/publicrecords",
 "https://www.bellevueohio.gov/open-records"
 ]
+},
+{
+"name": "Bell Gardens",
+"site": "bellgardens.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "California",
+"email": [],
+"portal": [],
+"pages": []
 },
 {
 "name": "Bellingham",
@@ -288431,6 +288822,18 @@
 "pages": []
 },
 {
+"name": "Bend",
+"site": "bendoregon.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Oregon",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
 "name": "Benewah County",
 "site": "benewahcountyid.gov",
 "lat": null,
@@ -288904,6 +289307,20 @@
 "pop": 0,
 "state": "Iowa",
 "email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "Benton County",
+"site": "bentoncountymn.gov",
+"lat": null,
+"lon": null,
+"kind": "Org",
+"pop": 0,
+"state": "Minnesota",
+"email": [
+"recorder@co.benton.mn.us"
+],
 "portal": [],
 "pages": []
 },
@@ -289528,6 +289945,18 @@
 },
 {
 "name": "Berlin",
+"site": "berlinct.gov",
+"lat": null,
+"lon": null,
+"kind": "Town",
+"pop": 0,
+"state": "Connecticut",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "Berlin",
 "site": "berlinmd.gov",
 "lat": null,
 "lon": null,
@@ -290114,6 +290543,18 @@
 "pages": []
 },
 {
+"name": "Berwick Fire Department",
+"site": "berwickmefd.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Maine",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
 "name": "Berwick",
 "site": "berwickpa.gov",
 "lat": null,
@@ -290651,6 +291092,21 @@
 "state": "Ohio",
 "email": [],
 "portal": [],
+"pages": [
+"https://www.bgohio.gov/688/Ambulance-Billing-and-Records-Requests",
+"https://bgohio.gov/688/Ambulance-Billing-and-Records-Requests"
+]
+},
+{
+"name": "Bowling Green",
+"site": "bgohio.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Ohio",
+"email": [],
+"portal": [],
 "pages": []
 },
 {
@@ -291092,6 +291548,18 @@
 "kind": "City",
 "pop": 0,
 "state": "Utah",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "Billings County, North Dakota",
+"site": "billingscountynd.gov",
+"lat": null,
+"lon": null,
+"kind": "Org",
+"pop": 0,
+"state": "North Dakota",
 "email": [],
 "portal": [],
 "pages": []
@@ -291649,6 +292117,18 @@
 "pages": []
 },
 {
+"name": "Blackstone",
+"site": "blackstonema.gov",
+"lat": null,
+"lon": null,
+"kind": "Town",
+"pop": 0,
+"state": "Massachusetts",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
 "name": "Blackstone Fire Department",
 "site": "blackstonemafire.gov",
 "lat": null,
@@ -292142,6 +292622,18 @@
 "kind": "Town",
 "pop": 0,
 "state": "New York",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "Bloomfield CT",
+"site": "bloomfield-ct.gov",
+"lat": null,
+"lon": null,
+"kind": "Town",
+"pop": 0,
+"state": "Connecticut",
 "email": [],
 "portal": [],
 "pages": []
@@ -292708,6 +293200,18 @@
 "pages": []
 },
 {
+"name": "Blowing Rock",
+"site": "blowingrock.gov",
+"lat": null,
+"lon": null,
+"kind": "Town",
+"pop": 0,
+"state": "North Carolina",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
 "name": "Blue Earth County",
 "site": "blueearthcountymn.gov",
 "lat": null,
@@ -293205,6 +293709,18 @@
 "kind": "City",
 "pop": 0,
 "state": "New Jersey",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "Boiling Springs",
+"site": "boilingspringsnc.gov",
+"lat": null,
+"lon": null,
+"kind": "Town",
+"pop": 0,
+"state": "North Carolina",
 "email": [],
 "portal": [],
 "pages": []
@@ -293788,6 +294304,18 @@
 "pages": []
 },
 {
+"name": "Boone County Fire Protection District",
+"site": "boonecountyfpdmo.gov",
+"lat": null,
+"lon": null,
+"kind": "Org",
+"pop": 0,
+"state": "Missouri",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
 "name": "Boone County Government",
 "site": "boonecountyil.gov",
 "lat": null,
@@ -294351,6 +294879,18 @@
 "https://bouldercountyco.govqa.us/WEBAPP/_rs/(S(2wyqsekdbwzips4vqss2pt2o))/OpenRecordsSummary.aspx",
 "https://bouldercountyco.govqa.us/WEBAPP/_rs/(S(xlu1x2n5gnivirkuyql3lzni))/supporthome.aspx"
 ]
+},
+{
+"name": "Boulder County",
+"site": "bouldercountyassessor.gov",
+"lat": null,
+"lon": null,
+"kind": "Org",
+"pop": 0,
+"state": "Colorado",
+"email": [],
+"portal": [],
+"pages": []
 },
 {
 "name": "Boulder County",
@@ -295012,6 +295552,27 @@
 "kind": "City",
 "pop": 0,
 "state": "Michigan",
+"email": [
+"clerk@charlevoixcounty.org",
+"info@boynecity.gov"
+],
+"portal": [
+"https://www.boynecity.gov/services/clerk/freedom_of_information_act_foia.php",
+"https://cms3.revize.com/revize/security/index.jsp?webspace=boynemi&filename=/services/clerk/freedom_of_information_act_foia.php",
+"https://www.linkedin.com/sharing/share-offsite/?url=http://www.boynecity.gov/services/clerk/freedom_of_information_act_foia.php"
+],
+"pages": [
+"https://www.boynecity.gov/services/clerk/freedom_of_information_act_foia.php"
+]
+},
+{
+"name": "Boyne City",
+"site": "boynecity.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Michigan",
 "email": [],
 "portal": [
 "https://www.boynecity.gov/services/clerk/freedom_of_information_act_foia.php",
@@ -295497,6 +296058,22 @@
 "state": "Vermont",
 "email": [],
 "portal": [],
+"pages": [
+"https://www.braintreevt.gov/public-records",
+"https://www.braintreevt.gov/publicrecords",
+"https://www.braintreevt.gov/open-records"
+]
+},
+{
+"name": "Braintree",
+"site": "braintreevt.gov",
+"lat": null,
+"lon": null,
+"kind": "Town",
+"pop": 0,
+"state": "Vermont",
+"email": [],
+"portal": [],
 "pages": []
 },
 {
@@ -295947,6 +296524,18 @@
 "kind": "Org",
 "pop": 0,
 "state": "Kentucky",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "Breckenridge",
+"site": "breckmnpd.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Minnesota",
 "email": [],
 "portal": [],
 "pages": []
@@ -296482,6 +297071,22 @@
 "state": "New York",
 "email": [],
 "portal": [],
+"pages": [
+"https://www.bridgewaterny.gov/public-records",
+"https://www.bridgewaterny.gov/publicrecords",
+"https://www.bridgewaterny.gov/open-records"
+]
+},
+{
+"name": "Bridgewater",
+"site": "bridgewaterny.gov",
+"lat": null,
+"lon": null,
+"kind": "Town",
+"pop": 0,
+"state": "New York",
+"email": [],
+"portal": [],
 "pages": []
 },
 {
@@ -296953,6 +297558,20 @@
 "email": [],
 "portal": [],
 "pages": []
+},
+{
+"name": "Bristol Township",
+"site": "bristoltwppa.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Pennsylvania",
+"email": [],
+"portal": [],
+"pages": [
+"https://www.bristoltwppa.gov/527/Right-To-Know"
+]
 },
 {
 "name": "Bristol Township",
@@ -297466,6 +298085,20 @@
 "state": "Illinois",
 "email": [],
 "portal": [],
+"pages": [
+"https://www.brookfieldil.gov/departments/fire/record_request_.php"
+]
+},
+{
+"name": "Brookfield",
+"site": "brookfieldil.gov",
+"lat": null,
+"lon": null,
+"kind": "Town",
+"pop": 0,
+"state": "Illinois",
+"email": [],
+"portal": [],
 "pages": []
 },
 {
@@ -297956,6 +298589,18 @@
 {
 "name": "Broward County Clerk of Courts",
 "site": "browardclerk.gov",
+"lat": null,
+"lon": null,
+"kind": "Org",
+"pop": 0,
+"state": "Florida",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "Broward County Tax Collector",
+"site": "browardtax.gov",
 "lat": null,
 "lon": null,
 "kind": "Org",
@@ -298485,6 +299130,18 @@
 "pages": []
 },
 {
+"name": "Brownsville",
+"site": "brownsvillewi.gov",
+"lat": null,
+"lon": null,
+"kind": "Town",
+"pop": 0,
+"state": "Wisconsin",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
 "name": "Brownton",
 "site": "browntonmn.gov",
 "lat": null,
@@ -298991,6 +299648,23 @@
 "email": [],
 "portal": [],
 "pages": []
+},
+{
+"name": "Buchanan",
+"site": "buchanan-va.gov",
+"lat": null,
+"lon": null,
+"kind": "Town",
+"pop": 0,
+"state": "Virginia",
+"email": [],
+"portal": [
+"https://www.buchanan-va.gov/304/FOIA-Policy",
+"https://foiacouncil.dls.virginia.gov/foiacouncil.htm"
+],
+"pages": [
+"https://www.buchanan-va.gov/304/FOIA-Policy"
+]
 },
 {
 "name": "Buchanan",
@@ -299587,6 +300261,18 @@
 "pages": []
 },
 {
+"name": "Swansea",
+"site": "buildingprojectsswanseama.gov",
+"lat": null,
+"lon": null,
+"kind": "Town",
+"pop": 0,
+"state": "Massachusetts",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
 "name": "Bullhead City",
 "site": "bullheadcityaz.gov",
 "lat": null,
@@ -300086,6 +300772,20 @@
 "pop": 0,
 "state": "Connecticut",
 "email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "Burlington Township",
+"site": "burlingtonmn.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Minnesota",
+"email": [
+"clerk@burlingtonmn.gov"
+],
 "portal": [],
 "pages": []
 },
@@ -300676,6 +301376,18 @@
 "pages": []
 },
 {
+"name": "Butte County Sheriff's Office",
+"site": "buttesheriffca.gov",
+"lat": null,
+"lon": null,
+"kind": "Org",
+"pop": 0,
+"state": "California",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
 "name": "Buxton Police Department",
 "site": "buxtonmepd.gov",
 "lat": null,
@@ -301167,6 +301879,20 @@
 "email": [],
 "portal": [],
 "pages": []
+},
+{
+"name": "Caldwell County Sheriff Department",
+"site": "caldwellcosdmo.gov",
+"lat": null,
+"lon": null,
+"kind": "Org",
+"pop": 0,
+"state": "Missouri",
+"email": [],
+"portal": [],
+"pages": [
+"https://www.caldwellcosdmo.gov/record-requests"
+]
 },
 {
 "name": "Caldwell County Sheriff Department",
@@ -301735,6 +302461,18 @@
 "pages": []
 },
 {
+"name": "California City",
+"site": "californiacity-ca.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "California",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
 "name": "California",
 "site": "californiapa.gov",
 "lat": null,
@@ -302252,6 +302990,20 @@
 "pop": 0,
 "state": "Wisconsin",
 "email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "Camden Municipal Airport",
+"site": "camdenairportar.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Arkansas",
+"email": [
+"admin@camdenairportar.com"
+],
 "portal": [],
 "pages": []
 },
@@ -302866,6 +303618,18 @@
 "pages": []
 },
 {
+"name": "Canaan Police Department",
+"site": "canaanpolicenh.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "New Hampshire",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
 "name": "Canadice",
 "site": "canadiceny.gov",
 "lat": null,
@@ -303425,6 +304189,18 @@
 "kind": "City",
 "pop": 0,
 "state": "Missouri",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "Canton, MS",
+"site": "cantonms.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Mississippi",
 "email": [],
 "portal": [],
 "pages": []
@@ -304010,6 +304786,18 @@
 "pages": []
 },
 {
+"name": "Cardington Township",
+"site": "cardingtontownshipohio.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Ohio",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
 "name": "Carey",
 "site": "careyohio.gov",
 "lat": null,
@@ -304513,6 +305301,24 @@
 "email": [],
 "portal": [],
 "pages": []
+},
+{
+"name": "Carrabassett Valley",
+"site": "carrabassettvalley.gov",
+"lat": null,
+"lon": null,
+"kind": "Town",
+"pop": 0,
+"state": "Maine",
+"email": [
+"townclerk@carrabassettvalley.gov",
+"manager@carrabassettvalley.gov",
+"treasurer@carrabassettvalley.gov"
+],
+"portal": [],
+"pages": [
+"https://carrabassettvalley.gov/cal/notice-public-informational-meeting-july-10th-u-s-fish-and-wildlife-service-proposal-for-the-high-peaks-region/"
+]
 },
 {
 "name": "Carrabassett Valley",
@@ -305069,6 +305875,18 @@
 "kind": "City",
 "pop": 0,
 "state": "Nevada",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "Carter County",
+"site": "cartercountymo.gov",
+"lat": null,
+"lon": null,
+"kind": "Org",
+"pop": 0,
+"state": "Missouri",
 "email": [],
 "portal": [],
 "pages": []
@@ -305701,6 +306519,18 @@
 "state": "Nebraska",
 "email": [],
 "portal": [],
+"pages": []
+},
+{
+"name": "Cass County Sheriff's Office",
+"site": "casscountysheriffne.gov",
+"lat": null,
+"lon": null,
+"kind": "Org",
+"pop": 0,
+"state": "Nebraska",
+"email": [],
+"portal": [],
 "pages": [
 "https://www.casscountysheriffne.gov/pay-for-records-requests"
 ]
@@ -306239,6 +307069,18 @@
 "pages": []
 },
 {
+"name": "Cavalier",
+"site": "cavaliernd.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "North Dakota",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
 "name": "Cave City",
 "site": "cavecityarkansas.gov",
 "lat": null,
@@ -306744,6 +307586,18 @@
 "pages": []
 },
 {
+"name": "Cedaredge",
+"site": "cedaredgeco.gov",
+"lat": null,
+"lon": null,
+"kind": "Town",
+"pop": 0,
+"state": "Colorado",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
 "name": "Cedar Fort",
 "site": "cedarfort.gov",
 "lat": null,
@@ -307205,6 +308059,18 @@
 "kind": "City",
 "pop": 0,
 "state": "Arkansas",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "Marshall County Center Township",
+"site": "centertwp-marshallcoin.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Indiana",
 "email": [],
 "portal": [],
 "pages": []
@@ -307700,6 +308566,28 @@
 "email": [],
 "portal": [],
 "pages": []
+},
+{
+"name": "Ceredo",
+"site": "ceredowv.gov",
+"lat": null,
+"lon": null,
+"kind": "Town",
+"pop": 0,
+"state": "West Virginia",
+"email": [
+"courtclerk@ceredowv.gov",
+"info@ceredowv.gov"
+],
+"portal": [
+"https://ceredowv.gov/business/foia-request/",
+"https://ceredowv.gov/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fceredowv.gov%2Fbusiness%2Ffoia-request%2F",
+"https://ceredowv.gov/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fceredowv.gov%2Fbusiness%2Ffoia-request%2F&#038;format=xml"
+],
+"pages": [
+"https://ceredowv.gov/business/foia-request/",
+"https://ceredowv.gov/business/foia-request/"
+]
 },
 {
 "name": "Ceredo",
@@ -308741,6 +309629,18 @@
 "pages": []
 },
 {
+"name": "Chase County",
+"site": "chasecountyne.gov",
+"lat": null,
+"lon": null,
+"kind": "Org",
+"pop": 0,
+"state": "Nebraska",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
 "name": "Chataignier Police Department",
 "site": "chataignierpolice.gov",
 "lat": null,
@@ -309193,6 +310093,18 @@
 "email": [
 "ipra@chavescounty.gov"
 ],
+"portal": [],
+"pages": []
+},
+{
+"name": "Cheatham County Clerk",
+"site": "cheathamcountyclerk.gov",
+"lat": null,
+"lon": null,
+"kind": "Org",
+"pop": 0,
+"state": "Tennessee",
+"email": [],
 "portal": [],
 "pages": []
 },
@@ -309694,6 +310606,18 @@
 "https://www.cherokeecountyga.gov/publicrecords",
 "https://www.cherokeecountyga.gov/open-records"
 ]
+},
+{
+"name": "Cherokee County",
+"site": "cherokeecountyks.gov",
+"lat": null,
+"lon": null,
+"kind": "Org",
+"pop": 0,
+"state": "Kansas",
+"email": [],
+"portal": [],
+"pages": []
 },
 {
 "name": "Cherokee County",
@@ -310234,6 +311158,28 @@
 "kind": "City",
 "pop": 0,
 "state": "Michigan",
+"email": [
+"clerk@chesterottawami.gov",
+"deputyclerk@chesterottawami.gov"
+],
+"portal": [
+"https://chesterottawami.gov/foia-requests/",
+"https://chesterottawami.gov/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fchesterottawami.gov%2Ffoia-requests%2F",
+"https://chesterottawami.gov/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fchesterottawami.gov%2Ffoia-requests%2F&#038;format=xml"
+],
+"pages": [
+"https://chesterottawami.gov/foia-requests/",
+"https://chesterottawami.gov/foia-requests/"
+]
+},
+{
+"name": "Chester Township",
+"site": "chesterottawami.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Michigan",
 "email": [],
 "portal": [
 "https://chesterottawami.gov/foia-requests/",
@@ -310726,6 +311672,18 @@
 "pages": [
 "https://www.chilmarkma.gov/1447/Public-Records"
 ]
+},
+{
+"name": "Chilton County Sheriff's Office",
+"site": "chiltoncountyso.gov",
+"lat": null,
+"lon": null,
+"kind": "Org",
+"pop": 0,
+"state": "Alabama",
+"email": [],
+"portal": [],
+"pages": []
 },
 {
 "name": "Chilton County Sheriff's Office",
@@ -311273,6 +312231,18 @@
 "pages": [
 "https://www.chowancounty-nc.gov/government/public-records"
 ]
+},
+{
+"name": "Cherry Hill Police Deparment",
+"site": "chpdnj.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "New Jersey",
+"email": [],
+"portal": [],
+"pages": []
 },
 {
 "name": "Cherry Hill Police Deparment",
@@ -311864,6 +312834,26 @@
 },
 {
 "name": "Citrus County Board of County Commissioners",
+"site": "citrusbocc.gov",
+"lat": null,
+"lon": null,
+"kind": "Org",
+"pop": 0,
+"state": "Florida",
+"email": [],
+"portal": [
+"https://www.linkedin.com/sharing/share-offsite/?url=http://www.citruscounty.gov/publicrecords",
+"https://www.facebook.com/sharer/sharer.php?u=http://www.citruscounty.gov/publicrecords",
+"https://www.twitter.com/intent/tweet?url=http://www.citruscounty.gov/publicrecords"
+],
+"pages": [
+"https://www.citruscounty.gov/public-records",
+"https://www.citruscounty.gov/publicrecords",
+"https://www.citruscounty.gov/open-records"
+]
+},
+{
+"name": "Citrus County Board of County Commissioners",
 "site": "citruscounty.gov",
 "lat": null,
 "lon": null,
@@ -312413,6 +313403,20 @@
 "kind": "City",
 "pop": 0,
 "state": "Wisconsin",
+"email": [
+"cityclerk@cityofarcadiawi.gov"
+],
+"portal": [],
+"pages": []
+},
+{
+"name": "Arcadia",
+"site": "cityofarcadiawi.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Wisconsin",
 "email": [],
 "portal": [],
 "pages": []
@@ -312897,6 +313901,18 @@
 "kind": "City",
 "pop": 0,
 "state": "Ohio",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "Bedias",
+"site": "cityofbedias.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Texas",
 "email": [],
 "portal": [],
 "pages": []
@@ -313423,6 +314439,18 @@
 "pages": []
 },
 {
+"name": "Bonanza",
+"site": "cityofbonanzaar.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Arkansas",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
 "name": "Bono",
 "site": "cityofbono.gov",
 "lat": null,
@@ -313862,6 +314890,18 @@
 "kind": "City",
 "pop": 0,
 "state": "South Dakota",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "Brunswick",
+"site": "cityofbrunswick-ga.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Georgia",
 "email": [],
 "portal": [],
 "pages": []
@@ -314913,6 +315953,18 @@
 "pages": []
 },
 {
+"name": "Coahoma",
+"site": "cityofcoahomams.gov",
+"lat": null,
+"lon": null,
+"kind": "Town",
+"pop": 0,
+"state": "Mississippi",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
 "name": "Coalgate",
 "site": "cityofcoalgate.gov",
 "lat": null,
@@ -315377,6 +316429,18 @@
 "kind": "City",
 "pop": 0,
 "state": "Arkansas",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "Crosslake",
+"site": "cityofcrosslake.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Minnesota",
 "email": [],
 "portal": [],
 "pages": []
@@ -315908,6 +316972,18 @@
 "email": [
 "openrecords@cityofdouglasga.gov"
 ],
+"portal": [],
+"pages": []
+},
+{
+"name": "DOUGLASS HILLS",
+"site": "cityofdouglasshills.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Kentucky",
+"email": [],
 "portal": [],
 "pages": []
 },
@@ -316894,6 +317970,28 @@
 "kind": "City",
 "pop": 0,
 "state": "Arkansas",
+"email": [
+"clerktreasurer@cityoffordycear.gov"
+],
+"portal": [
+"https://www.cityoffordycear.gov/publicrecords",
+"https://www.cityoffordycear.gov/publicrecords\\",
+"https://www.cityoffordycear.gov/foia"
+],
+"pages": [
+"https://www.cityoffordycear.gov/public-records",
+"https://www.cityoffordycear.gov/publicrecords",
+"https://www.cityoffordycear.gov/open-records"
+]
+},
+{
+"name": "Fordyce",
+"site": "cityoffordycear.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Arkansas",
 "email": [],
 "portal": [
 "https://www.cityoffordycear.gov/publicrecords",
@@ -317436,6 +318534,21 @@
 "kind": "City",
 "pop": 0,
 "state": "New York",
+"email": [
+"cityclerk@cityofgloversvilleny.gov",
+"depclerk@cityofgloversvilleny.gov"
+],
+"portal": [],
+"pages": []
+},
+{
+"name": "Gloversville",
+"site": "cityofgloversvilleny.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "New York",
 "email": [],
 "portal": [],
 "pages": []
@@ -317938,6 +319051,23 @@
 "state": "Minnesota",
 "email": [],
 "portal": [],
+"pages": []
+},
+{
+"name": "Harrison",
+"site": "cityofharrison-mi.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Michigan",
+"email": [
+"clerk@cityofharrison-mi.gov"
+],
+"portal": [
+"https://cityofharrison-mi.gov/wp-content/uploads/sites/125/2022/02/newfoia19.pdf",
+"https://cityofharrison-mi.gov/wp-content/uploads/sites/125/2022/02/FOIA-Forms-Harrison-.pdf"
+],
 "pages": []
 },
 {
@@ -318516,6 +319646,18 @@
 "pages": []
 },
 {
+"name": "Horatio Arkansas",
+"site": "cityofhoratioar.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Arkansas",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
 "name": "The City of Hornell",
 "site": "cityofhornell.gov",
 "lat": null,
@@ -318958,6 +320100,18 @@
 "pages": [
 "https://www.cityofithacany.gov/182/Freedom-of-Information-Law-Requests"
 ]
+},
+{
+"name": "Itta Bena",
+"site": "cityofittabena.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Mississippi",
+"email": [],
+"portal": [],
+"pages": []
 },
 {
 "name": "Itta Bena",
@@ -319472,6 +320626,18 @@
 "pages": []
 },
 {
+"name": "Kittitas",
+"site": "cityofkittitas.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Washington",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
 "name": "Lake City",
 "site": "cityoflakecityfl.gov",
 "lat": null,
@@ -319918,6 +321084,18 @@
 "pages": []
 },
 {
+"name": "Leachville",
+"site": "cityofleachvilleark.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Arkansas",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
 "name": "Leonard",
 "site": "cityofleonardnd.gov",
 "lat": null,
@@ -320316,6 +321494,24 @@
 "email": [],
 "portal": [],
 "pages": []
+},
+{
+"name": "Lynn Haven",
+"site": "cityoflynnhaven.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Florida",
+"email": [
+"publicrecordsrequest@cityoflynnhaven.com",
+"cityhall@cityoflynnhaven.com"
+],
+"portal": [],
+"pages": [
+"https://www.cityoflynnhaven.gov/m/directory/department?did=35",
+"https://cityoflynnhaven.gov/m/directory/department?did=35"
+]
 },
 {
 "name": "Lynn Haven",
@@ -320853,6 +322049,18 @@
 "pages": []
 },
 {
+"name": "Melbourne",
+"site": "cityofmelbournear.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Arkansas",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
 "name": "Melissa",
 "site": "cityofmelissa.gov",
 "lat": null,
@@ -321369,6 +322577,18 @@
 "pages": []
 },
 {
+"name": "Monroe",
+"site": "cityofmonroewi.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Wisconsin",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
 "name": "Montague",
 "site": "cityofmontagueca.gov",
 "lat": null,
@@ -321852,6 +323072,18 @@
 "pages": []
 },
 {
+"name": "Newkirk",
+"site": "cityofnewkirkok.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Oklahoma",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
 "name": "New London",
 "site": "cityofnewlondonmn.gov",
 "lat": null,
@@ -322295,6 +323527,20 @@
 "pop": 0,
 "state": "Arkansas",
 "email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "Oakley",
+"site": "cityofoakleyks.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Kansas",
+"email": [
+"lg_county_clerk@wan.kdor.state.ks.us"
+],
 "portal": [],
 "pages": []
 },
@@ -322773,6 +324019,18 @@
 "https://www.cityofowenwi.gov/public-information-request",
 "https://www.cityofowenwi.gov/open-records"
 ]
+},
+{
+"name": "Owosso",
+"site": "cityofowosso.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Michigan",
+"email": [],
+"portal": [],
+"pages": []
 },
 {
 "name": "Owosso",
@@ -323278,6 +324536,18 @@
 "pages": []
 },
 {
+"name": "Phillips",
+"site": "cityofphillips.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Wisconsin",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
 "name": "Phoenix",
 "site": "cityofphoenix.gov",
 "lat": null,
@@ -323743,6 +325013,18 @@
 "pages": []
 },
 {
+"name": "Prescott",
+"site": "cityofprescottark.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Arkansas",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
 "name": "Protection",
 "site": "cityofprotectionks.gov",
 "lat": null,
@@ -324144,6 +325426,20 @@
 "pop": 0,
 "state": "West Virginia",
 "email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "Royalton",
+"site": "cityofroyaltonmn.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Minnesota",
+"email": [
+"cityhall@cityofroyaltonmn.gov"
+],
 "portal": [],
 "pages": []
 },
@@ -324630,6 +325926,23 @@
 "email": [],
 "portal": [],
 "pages": []
+},
+{
+"name": "Shaniko",
+"site": "cityofshaniko.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Oregon",
+"email": [
+"shanikorecorder@gmail.com"
+],
+"portal": [],
+"pages": [
+"https://cityofshaniko.gov/public-records/",
+"https://www.cityofshaniko.gov/public-records/"
+]
 },
 {
 "name": "Shaniko",
@@ -325222,6 +326535,18 @@
 "pages": []
 },
 {
+"name": "Stonewood Police Department",
+"site": "cityofstonewoodwv.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "West Virginia",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
 "name": "STOVER",
 "site": "cityofstover.gov",
 "lat": null,
@@ -325690,6 +327015,18 @@
 "kind": "City",
 "pop": 0,
 "state": "North Dakota",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "Twin Oaks",
+"site": "cityoftwinoaks.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Missouri",
 "email": [],
 "portal": [],
 "pages": []
@@ -326197,6 +327534,18 @@
 "kind": "City",
 "pop": 0,
 "state": "South Dakota",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "Wallowa",
+"site": "cityofwallowa.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Oregon",
 "email": [],
 "portal": [],
 "pages": []
@@ -326733,6 +328082,18 @@
 "pages": []
 },
 {
+"name": "Wheeler",
+"site": "cityofwheeleror.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Oregon",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
 "name": "White Earth",
 "site": "cityofwhiteearthnd.gov",
 "lat": null,
@@ -327200,6 +328561,18 @@
 "kind": "City",
 "pop": 0,
 "state": "North Carolina",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "Wykoff",
+"site": "cityofwykoff.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Minnesota",
 "email": [],
 "portal": [],
 "pages": []
@@ -327774,6 +329147,18 @@
 "pages": []
 },
 {
+"name": "Clarion Borough",
+"site": "clarionpolicepa.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Pennsylvania",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
 "name": "Clark County Kentucky",
 "site": "clarkcoky.gov",
 "lat": null,
@@ -328279,6 +329664,18 @@
 },
 {
 "name": "Clarksville",
+"site": "clarksvillear.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Arkansas",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "Clarksville",
 "site": "clarksvilleiowa.gov",
 "lat": null,
 "lon": null,
@@ -328736,6 +330133,18 @@
 "kind": "City",
 "pop": 0,
 "state": "Alabama",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "Clayton",
+"site": "claytonca.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "California",
 "email": [],
 "portal": [],
 "pages": []
@@ -329225,6 +330634,18 @@
 "pages": [
 "https://clearwaterfl.justfoia.com/publicportal/home/track"
 ]
+},
+{
+"name": "Cleburne County Sheriff's Office",
+"site": "cleburnearso.gov",
+"lat": null,
+"lon": null,
+"kind": "Org",
+"pop": 0,
+"state": "Arkansas",
+"email": [],
+"portal": [],
+"pages": []
 },
 {
 "name": "Cleburne County Sheriff's Office",
@@ -329792,6 +331213,20 @@
 "state": "Pennsylvania",
 "email": [],
 "portal": [],
+"pages": [
+"https://www.cliftonheightspa.gov/borough-manager/"
+]
+},
+{
+"name": "Clifton Heights",
+"site": "cliftonheightspa.gov",
+"lat": null,
+"lon": null,
+"kind": "Town",
+"pop": 0,
+"state": "Pennsylvania",
+"email": [],
+"portal": [],
 "pages": []
 },
 {
@@ -330327,6 +331762,18 @@
 },
 {
 "name": "Clinton Township",
+"site": "clintontownshipslcmn.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Minnesota",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "Clinton Township",
 "site": "clintontwpnj.gov",
 "lat": null,
 "lon": null,
@@ -330801,6 +332248,30 @@
 "email": [],
 "portal": [],
 "pages": []
+},
+{
+"name": "Cobb County Government",
+"site": "cobbcounty.gov",
+"lat": null,
+"lon": null,
+"kind": "Org",
+"pop": 0,
+"state": "Georgia",
+"email": [
+"information@cobbcounty.gov",
+"clerkinfo@cobbcounty.gov",
+"911openrecords@cobbcounty.gov"
+],
+"portal": [
+"https://cobbcountyga.govqa.us/WEBAPP/_rs/(S(w0ldcy303dla5t5o50ssndko))/SupportHome.aspx",
+"https://cobbcountyga.govqa.us/WEBAPP/_rs/(S(oa43mtgdag0dyfdrrpuw5bjw))/SupportHome.aspx",
+"https://police-cobbcountyga.govqa.us/WEBAPP/_rs/SupportHome.aspx?lp=2"
+],
+"pages": [
+"https://www.cobbcounty.gov/board/county-attorney/open-records-requests",
+"https://cobbcountyga.govqa.us/WEBAPP/_rs/(S(uvabqqynqcb4lhc0ehca0pgf))/SupportHome.aspx",
+"https://cobbcountyga.govqa.us/WEBAPP/_rs/(S(h5dezdhypb4fifiybnwo2nhb))/SupportHome.aspx"
+]
 },
 {
 "name": "Cobb County Government",
@@ -331325,6 +332796,18 @@
 "pages": []
 },
 {
+"name": "Cohasset",
+"site": "cohassetpolicema.gov",
+"lat": null,
+"lon": null,
+"kind": "Town",
+"pop": 0,
+"state": "Massachusetts",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
 "name": "Cohoctah Township",
 "site": "cohoctahtownship.gov",
 "lat": null,
@@ -331816,6 +333299,22 @@
 "kind": "City",
 "pop": 0,
 "state": "Iowa",
+"email": [
+"cityclerk@colfaxia.gov",
+"deputyclerk@colfaxia.gov",
+"bodedeputyclerk@colfaxia.gov"
+],
+"portal": [],
+"pages": []
+},
+{
+"name": "Colfax",
+"site": "colfaxia.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Iowa",
 "email": [],
 "portal": [],
 "pages": []
@@ -332298,6 +333797,18 @@
 "kind": "City",
 "pop": 0,
 "state": "Georgia",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "Columbia County Circuit Clerk",
+"site": "columbiacircuitclerkar.gov",
+"lat": null,
+"lon": null,
+"kind": "Org",
+"pop": 0,
+"state": "Arkansas",
 "email": [],
 "portal": [],
 "pages": []
@@ -332918,6 +334429,18 @@
 "pages": []
 },
 {
+"name": "Yolo County",
+"site": "colusasutteryolochildsupport.gov",
+"lat": null,
+"lon": null,
+"kind": "Org",
+"pop": 0,
+"state": "California",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
 "name": "Colwich",
 "site": "colwichks.gov",
 "lat": null,
@@ -333423,6 +334946,18 @@
 "kind": "Town",
 "pop": 0,
 "state": "New York",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "Conneaut Lake Borough",
+"site": "conneautlakeboro.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Pennsylvania",
 "email": [],
 "portal": [],
 "pages": []
@@ -334044,6 +335579,26 @@
 "https://cookcountypresident.govqa.us/WEBAPP/_rs/(S(rlgz0atfezep3dytydv0k03v))/SupportHome.aspx"
 ],
 "pages": [
+"https://www.cookcountyil.gov/service-groups/foia-requests-and-information",
+"https://www.cookcountyil.gov/service/freedom-information-act-offices-under-president",
+"https://www.cookcountyil.gov/service/freedom-information-act-county-clerk"
+]
+},
+{
+"name": "Cook County Government - Bureau of Technology",
+"site": "cookcountyil.gov",
+"lat": null,
+"lon": null,
+"kind": "Org",
+"pop": 0,
+"state": "Illinois",
+"email": [],
+"portal": [
+"https://www.cookcountyil.gov/service-groups/foia-requests-and-information",
+"https://www.cookcountyil.gov/sites/g/files/ywwepo161/files/service/foia-form-3-2020.pdf",
+"https://cookcountypresident.govqa.us/WEBAPP/_rs/(S(rlgz0atfezep3dytydv0k03v))/SupportHome.aspx"
+],
+"pages": [
 "https://www.cookcountyil.gov/service/freedom-information-act-offices-under-president",
 "https://www.cookcountyil.gov/service-groups/foia-requests-and-information"
 ]
@@ -334491,6 +336046,18 @@
 "kind": "City",
 "pop": 0,
 "state": "Texas",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "Coral Gables",
+"site": "coralgables-fl.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Florida",
 "email": [],
 "portal": [],
 "pages": []
@@ -335021,6 +336588,18 @@
 "kind": "City",
 "pop": 0,
 "state": "California",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "Fort Bend County",
+"site": "coronavirusfortbend.gov",
+"lat": null,
+"lon": null,
+"kind": "Org",
+"pop": 0,
+"state": "Texas",
 "email": [],
 "portal": [],
 "pages": []
@@ -336088,6 +337667,18 @@
 "pages": []
 },
 {
+"name": "Covington",
+"site": "covington-oh.gov",
+"lat": null,
+"lon": null,
+"kind": "Town",
+"pop": 0,
+"state": "Ohio",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
 "name": "Covington County Commission",
 "site": "covingtoncountyal.gov",
 "lat": null,
@@ -336647,6 +338238,18 @@
 "pages": []
 },
 {
+"name": "Crawford County Government",
+"site": "crawfordcountyin.gov",
+"lat": null,
+"lon": null,
+"kind": "Org",
+"pop": 0,
+"state": "Indiana",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
 "name": "Crawford County Kansas",
 "site": "crawfordcountykansas.gov",
 "lat": null,
@@ -337137,6 +338740,18 @@
 "kind": "Org",
 "pop": 0,
 "state": "Arkansas",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "Crivitz",
+"site": "crivitz.gov",
+"lat": null,
+"lon": null,
+"kind": "Town",
+"pop": 0,
+"state": "Wisconsin",
 "email": [],
 "portal": [],
 "pages": []
@@ -337662,6 +339277,18 @@
 "kind": "City",
 "pop": 0,
 "state": "Mississippi",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "Cuba Township",
+"site": "cubaassessoril.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Illinois",
 "email": [],
 "portal": [],
 "pages": []
@@ -338318,6 +339945,27 @@
 "kind": "Org",
 "pop": 0,
 "state": "Oregon",
+"email": [
+"clerk@co.curry.or.us",
+"clerk@currycountyor.gov"
+],
+"portal": [
+"https://www.currycountyor.gov/publicrecordsrequests.php",
+"https://cms6.revize.com/revize/security/index.jsp?webspace=currycounty&filename=/publicrecordsrequests.php",
+"https://www.facebook.com/sharer/sharer.php?u=http://www.currycountyor.gov/publicrecordsrequests.php"
+],
+"pages": [
+"https://www.currycountyor.gov/publicrecordsrequests.php"
+]
+},
+{
+"name": "Curry County",
+"site": "currycountyor.gov",
+"lat": null,
+"lon": null,
+"kind": "Org",
+"pop": 0,
+"state": "Oregon",
 "email": [],
 "portal": [
 "https://www.currycountyor.gov/publicrecordsrequests.php",
@@ -338871,6 +340519,18 @@
 "pages": []
 },
 {
+"name": "Dade County Emergency Services",
+"site": "dadecountymo911.gov",
+"lat": null,
+"lon": null,
+"kind": "Org",
+"pop": 0,
+"state": "Missouri",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
 "name": "Dade County Sheriff's Office",
 "site": "dadegasheriff.gov",
 "lat": null,
@@ -339374,6 +341034,22 @@
 "email": [],
 "portal": [],
 "pages": []
+},
+{
+"name": "DALTON",
+"site": "daltonboroughpa.gov",
+"lat": null,
+"lon": null,
+"kind": "Town",
+"pop": 0,
+"state": "Pennsylvania",
+"email": [
+"office@daltonboroughpa.gov"
+],
+"portal": [],
+"pages": [
+"https://www.daltonboroughpa.gov/government/transparency_portal/index.php"
+]
 },
 {
 "name": "DALTON",
@@ -339928,6 +341604,22 @@
 "state": "Arkansas",
 "email": [],
 "portal": [],
+"pages": [
+"https://www.dardanellepd.gov/public-records",
+"https://www.dardanellepd.gov/publicrecords",
+"https://www.dardanellepd.gov/open-records"
+]
+},
+{
+"name": "Dardanelle Police Department",
+"site": "dardanellepd.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Arkansas",
+"email": [],
+"portal": [],
 "pages": []
 },
 {
@@ -340462,6 +342154,18 @@
 "pages": []
 },
 {
+"name": "Daviess County Indiana",
+"site": "daviesscountyin.gov",
+"lat": null,
+"lon": null,
+"kind": "Org",
+"pop": 0,
+"state": "Indiana",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
 "name": "Daviess County Indiana Sheriff Office",
 "site": "daviesscountyinsheriff.gov",
 "lat": null,
@@ -340976,6 +342680,20 @@
 "kind": "City",
 "pop": 0,
 "state": "New Jersey",
+"email": [
+"records@dealpolicenj.gov"
+],
+"portal": [],
+"pages": []
+},
+{
+"name": "Deal Borough",
+"site": "dealpolicenj.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "New Jersey",
 "email": [],
 "portal": [],
 "pages": []
@@ -341350,6 +343068,18 @@
 "kind": "City",
 "pop": 0,
 "state": "Minnesota",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "Deerfield",
+"site": "deerfieldmichigan.gov",
+"lat": null,
+"lon": null,
+"kind": "Town",
+"pop": 0,
+"state": "Michigan",
 "email": [],
 "portal": [],
 "pages": []
@@ -341848,6 +343578,18 @@
 "kind": "Org",
 "pop": 0,
 "state": "Oklahoma",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "Delaware County",
+"site": "delawarecountyohio.gov",
+"lat": null,
+"lon": null,
+"kind": "Org",
+"pop": 0,
+"state": "Ohio",
 "email": [],
 "portal": [],
 "pages": []
@@ -342404,6 +344146,27 @@
 "kind": "City",
 "pop": 0,
 "state": "Texas",
+"email": [
+"pdopenrecords@denisontx.gov"
+],
+"portal": [
+"https://denisontx.justfoia.com/publicportal/home/newrequest",
+"https://denisontx.justfoia.com/publicportal"
+],
+"pages": [
+"https://www.denisontx.gov/m/newsflash/home/detail/165",
+"https://denisontx.justfoia.com/publicportal/home/newrequest",
+"https://denisontx.gov/m/newsflash/home/detail/165"
+]
+},
+{
+"name": "Denison",
+"site": "denisontx.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Texas",
 "email": [],
 "portal": [
 "https://denisontx.justfoia.com/publicportal/home/newrequest",
@@ -342930,6 +344693,24 @@
 "portal": [],
 "pages": [
 "https://www.deslogepd.gov/recordsrequest"
+]
+},
+{
+"name": "Desoto County",
+"site": "desotocountyms.gov",
+"lat": null,
+"lon": null,
+"kind": "Org",
+"pop": 0,
+"state": "Mississippi",
+"email": [
+"justicecourtclerk@desotocountyms.gov"
+],
+"portal": [],
+"pages": [
+"https://www.desotocountyms.gov/141/Record-Requests",
+"https://www.desotocountyms.gov/119/Public-Record-Inquiries",
+"https://www.desotocountyms.gov/381/Public-Records-Request-Policy"
 ]
 },
 {
@@ -343971,6 +345752,22 @@
 "email": [],
 "portal": [],
 "pages": [
+"https://dixievotes.gov/records-data-and-maps/public-records-requests/",
+"https://dixievotes.gov/records-data-and-maps/public-records-requests/",
+"https://dixievotes.gov/records-data-and-maps/public-records-requests/"
+]
+},
+{
+"name": "Dixie County Supervisor of Elections",
+"site": "dixievotes.gov",
+"lat": null,
+"lon": null,
+"kind": "Org",
+"pop": 0,
+"state": "Florida",
+"email": [],
+"portal": [],
+"pages": [
 "https://static.dixievotes.gov/public-records",
 "https://static.dixievotes.gov/publicrecords",
 "https://static.dixievotes.gov/open-records"
@@ -344492,6 +346289,18 @@
 "email": [
 "doraclerk@proton.me"
 ],
+"portal": [],
+"pages": []
+},
+{
+"name": "Dorchester County Government",
+"site": "dorchestercountysc.gov",
+"lat": null,
+"lon": null,
+"kind": "Org",
+"pop": 0,
+"state": "South Carolina",
+"email": [],
 "portal": [],
 "pages": []
 },
@@ -345076,6 +346885,22 @@
 "state": "Arkansas",
 "email": [],
 "portal": [],
+"pages": [
+"https://www.doverar.gov/public-records",
+"https://www.doverar.gov/publicrecords",
+"https://www.doverar.gov/open-records"
+]
+},
+{
+"name": "Dover",
+"site": "doverar.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Arkansas",
+"email": [],
+"portal": [],
 "pages": []
 },
 {
@@ -345503,6 +347328,20 @@
 "state": "California",
 "email": [],
 "portal": [],
+"pages": []
+},
+{
+"name": "Dublin, Ohio",
+"site": "dublinohiousa.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Ohio",
+"email": [],
+"portal": [
+"https://dublinoh.justfoia.com/publicportal/home/newrequest"
+],
 "pages": []
 },
 {
@@ -346039,6 +347878,18 @@
 "clerk@dundeevillageny.com",
 "dclerk@dundeevillageny.com"
 ],
+"portal": [],
+"pages": []
+},
+{
+"name": "Dundy County Courthouse",
+"site": "dundycountyne.gov",
+"lat": null,
+"lon": null,
+"kind": "Org",
+"pop": 0,
+"state": "Nebraska",
+"email": [],
 "portal": [],
 "pages": []
 },
@@ -346628,6 +348479,18 @@
 "pages": []
 },
 {
+"name": "Durham County",
+"site": "durhamcountync.gov",
+"lat": null,
+"lon": null,
+"kind": "Org",
+"pop": 0,
+"state": "North Carolina",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
 "name": "Durham",
 "site": "durhammaine.gov",
 "lat": null,
@@ -347122,6 +348985,18 @@
 "https://www.eaglene.gov/public-records",
 "https://www.eaglene.gov/public-records-request"
 ]
+},
+{
+"name": "Eagle, CO",
+"site": "eaglepd-co.gov",
+"lat": null,
+"lon": null,
+"kind": "Town",
+"pop": 0,
+"state": "Colorado",
+"email": [],
+"portal": [],
+"pages": []
 },
 {
 "name": "Eagle, CO",
@@ -347659,6 +349534,18 @@
 "pages": []
 },
 {
+"name": "Custer County Montana",
+"site": "easternmontanafair.gov",
+"lat": null,
+"lon": null,
+"kind": "Org",
+"pop": 0,
+"state": "Montana",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
 "name": "Eastern Township",
 "site": "easterntownshipmn.gov",
 "lat": null,
@@ -348132,6 +350019,20 @@
 "pop": 0,
 "state": "Texas",
 "email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "Eastland",
+"site": "eastlandtexas.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Texas",
+"email": [
+"citysec@eastlandtexas.gov"
+],
 "portal": [],
 "pages": []
 },
@@ -348744,6 +350645,21 @@
 "kind": "City",
 "pop": 0,
 "state": "New York",
+"email": [
+"villageoffice@eastwilliston.org",
+"villageoffice@eastwilliston.gov"
+],
+"portal": [],
+"pages": []
+},
+{
+"name": "Inc. Village of East Williston",
+"site": "eastwilliston.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "New York",
 "email": [],
 "portal": [],
 "pages": []
@@ -349246,6 +351162,23 @@
 "state": "Minnesota",
 "email": [],
 "portal": [],
+"pages": []
+},
+{
+"name": "Edenville Township",
+"site": "edenvilletwpmi.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Michigan",
+"email": [
+"clerk@edenvilletwpmi.gov",
+"info@edenvilletwpmi.gov"
+],
+"portal": [
+"https://edenvilletwpmi.gov/foia-requests"
+],
 "pages": []
 },
 {
@@ -349797,6 +351730,18 @@
 "pages": [
 "https://www.ehtnj.gov/how_do_i/find_learn_about/open_public_records_act_(opra).php"
 ]
+},
+{
+"name": "Ekalaka",
+"site": "ekalaka.gov",
+"lat": null,
+"lon": null,
+"kind": "Town",
+"pop": 0,
+"state": "Montana",
+"email": [],
+"portal": [],
+"pages": []
 },
 {
 "name": "Ekalaka",
@@ -350365,6 +352310,18 @@
 "pages": []
 },
 {
+"name": "Elkhart County",
+"site": "elkhartcounty.gov",
+"lat": null,
+"lon": null,
+"kind": "Org",
+"pop": 0,
+"state": "Indiana",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
 "name": "Elkhart Lake",
 "site": "elkhartlakewi.gov",
 "lat": null,
@@ -350867,6 +352824,18 @@
 "pages": []
 },
 {
+"name": "Elmendorf",
+"site": "elmendorftx.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Texas",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
 "name": "Elmer",
 "site": "elmerboroughnj.gov",
 "lat": null,
@@ -351322,6 +353291,18 @@
 {
 "name": "El Segundo",
 "site": "elsegundolibrary.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "California",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "El Segundo",
+"site": "elsegundopd.gov",
 "lat": null,
 "lon": null,
 "kind": "City",
@@ -351854,6 +353835,18 @@
 "pages": []
 },
 {
+"name": "Englewood",
+"site": "englewoodohio.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Ohio",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
 "name": "Ennis Texas",
 "site": "ennistx.gov",
 "lat": null,
@@ -352346,6 +354339,20 @@
 "pages": [
 "https://www4.erie.gov/freedom-information-law"
 ]
+},
+{
+"name": "Erie",
+"site": "eriecountycouncilpa.gov",
+"lat": null,
+"lon": null,
+"kind": "County",
+"pop": 0,
+"state": "Pennsylvania",
+"email": [],
+"portal": [
+"https://eriecountypa.nextrequest.com/"
+],
+"pages": []
 },
 {
 "name": "Erie",
@@ -352903,6 +354910,18 @@
 },
 {
 "name": "Essex County",
+"site": "essexcountyny.gov",
+"lat": null,
+"lon": null,
+"kind": "Org",
+"pop": 0,
+"state": "New York",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "Essex County",
 "site": "essexcountyvermont.gov",
 "lat": null,
 "lon": null,
@@ -353427,6 +355446,20 @@
 "kind": "Town",
 "pop": 0,
 "state": "New York",
+"email": [
+"contact@evanspoliceny.gov"
+],
+"portal": [],
+"pages": []
+},
+{
+"name": "Evans Police Department",
+"site": "evanspoliceny.gov",
+"lat": null,
+"lon": null,
+"kind": "Town",
+"pop": 0,
+"state": "New York",
 "email": [],
 "portal": [],
 "pages": []
@@ -353885,6 +355918,22 @@
 "pop": 0,
 "state": "Minnesota",
 "email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "Fairfax",
+"site": "fairfax-vt.gov",
+"lat": null,
+"lon": null,
+"kind": "Town",
+"pop": 0,
+"state": "Vermont",
+"email": [
+"clerk@fairfax-vt.gov",
+"office@fairfax-vt.gov",
+"townmanager@fairfax-vt.gov"
+],
 "portal": [],
 "pages": []
 },
@@ -354401,6 +356450,18 @@
 "portal": [
 "https://townshipoffairfieldnj.nextrequest.com/"
 ],
+"pages": []
+},
+{
+"name": "Fairfield Township Columbiana County Ohio",
+"site": "fairfieldtwpccoh.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Ohio",
+"email": [],
+"portal": [],
 "pages": []
 },
 {
@@ -354934,6 +356995,18 @@
 "kind": "City",
 "pop": 0,
 "state": "Minnesota",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "Fall Creek",
+"site": "fallcreekwi.gov",
+"lat": null,
+"lon": null,
+"kind": "Town",
+"pop": 0,
+"state": "Wisconsin",
 "email": [],
 "portal": [],
 "pages": []
@@ -355505,6 +357578,21 @@
 ]
 },
 {
+"name": "Farmersville",
+"site": "farmersvilletx.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Texas",
+"email": [],
+"portal": [],
+"pages": [
+"https://www.farmersvilletx.com/city-secretary/page/public-information-requests-frequently-asked-questions",
+"https://www.farmersvilletx.com/city-secretary/page/public-information-requests-frequently-asked-questions"
+]
+},
+{
 "name": "FARMINGDALE",
 "site": "farmingdalevillage.gov",
 "lat": null,
@@ -356043,6 +358131,18 @@
 "pages": []
 },
 {
+"name": "Fayette County Commissioners",
+"site": "fayettecountyoh.gov",
+"lat": null,
+"lon": null,
+"kind": "Org",
+"pop": 0,
+"state": "Ohio",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
 "name": "Fayette County Sheriffs Office",
 "site": "fayettecountysoia.gov",
 "lat": null,
@@ -356554,6 +358654,18 @@
 "kind": "County",
 "pop": 0,
 "state": "Montana",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "Ferguson",
+"site": "fergusonmo.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Missouri",
 "email": [],
 "portal": [],
 "pages": []
@@ -357129,6 +359241,20 @@
 "pop": 0,
 "state": "New York",
 "email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "Fish Lake Township",
+"site": "fishlaketownshipmn.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Minnesota",
+"email": [
+"clerk@fishlaketownship.com"
+],
 "portal": [],
 "pages": []
 },
@@ -357749,6 +359875,22 @@
 "pop": 0,
 "state": "Wisconsin",
 "email": [],
+"portal": [],
+"pages": [
+"https://www.florencewi.gov/public-records",
+"https://www.florencewi.gov/publicrecords",
+"https://www.florencewi.gov/public-records-request"
+]
+},
+{
+"name": "Florence",
+"site": "florencewi.gov",
+"lat": null,
+"lon": null,
+"kind": "Town",
+"pop": 0,
+"state": "Wisconsin",
+"email": [],
 "portal": [
 "https://florencewi.gov/publicrecords",
 "https://florencewi.gov/foia",
@@ -358219,6 +360361,18 @@
 "kind": "City",
 "pop": 0,
 "state": "Alabama",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "Follansbee",
+"site": "follansbeewv.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "West Virginia",
 "email": [],
 "portal": [],
 "pages": []
@@ -358754,6 +360908,28 @@
 "kind": "City",
 "pop": 0,
 "state": "Texas",
+"email": [
+"citysecretary@forneytx.gov"
+],
+"portal": [
+"https://forneytx.justfoia.com/publicportal/home/newrequest",
+"https://forneytx.justfoia.com/publicportal",
+"https://forneytx.mycusthelp.com/WEBAPP/_rs/(S(q5md5dxtqy1ph5rukesfsm33))/SupportHome.aspx"
+],
+"pages": [
+"https://forneytx.justfoia.com/publicportal/home/newrequest",
+"https://www.forneytx.gov/1184/Records-Request",
+"https://www.forneytx.gov/854/Public-Information-Requests"
+]
+},
+{
+"name": "Forney",
+"site": "forneytx.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Texas",
 "email": [],
 "portal": [
 "https://forneytx.justfoia.com/publicportal/home/newrequest",
@@ -359248,6 +361424,18 @@
 "kind": "Town",
 "pop": 0,
 "state": "Ohio",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "Fort Ripley",
+"site": "fortripleycitymn.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Minnesota",
 "email": [],
 "portal": [],
 "pages": []
@@ -359763,6 +361951,18 @@
 "pages": []
 },
 {
+"name": "Foxborough Fire Department",
+"site": "foxboroughfire.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Massachusetts",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
 "name": "Foxborough Police Department",
 "site": "foxboroughpolice.gov",
 "lat": null,
@@ -360238,6 +362438,18 @@
 "https://www.franklincountyga.gov/1412/Open-Records",
 "https://www.franklincountyga.gov/1199/Public-Information"
 ]
+},
+{
+"name": "Franklin County Iowa",
+"site": "franklincountyia.gov",
+"lat": null,
+"lon": null,
+"kind": "Org",
+"pop": 0,
+"state": "Iowa",
+"email": [],
+"portal": [],
+"pages": []
 },
 {
 "name": "Franklin County Iowa",
@@ -360895,6 +363107,18 @@
 "pages": []
 },
 {
+"name": "Franklinton Police Department",
+"site": "franklintonpdla.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Louisiana",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
 "name": "Franklin Township",
 "site": "franklintownshipcarbonpa.gov",
 "lat": null,
@@ -361415,6 +363639,18 @@
 "pages": []
 },
 {
+"name": "Freeborn County",
+"site": "freeborncountymn.gov",
+"lat": null,
+"lon": null,
+"kind": "Org",
+"pop": 0,
+"state": "Minnesota",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
 "name": "Freedom",
 "site": "freedomny.gov",
 "lat": null,
@@ -361906,6 +364142,18 @@
 "kind": "Town",
 "pop": 0,
 "state": "Mississippi",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "French Creek Township, Mercer County",
+"site": "frenchcreektownshippa.gov",
+"lat": null,
+"lon": null,
+"kind": "Org",
+"pop": 0,
+"state": "Pennsylvania",
 "email": [],
 "portal": [],
 "pages": []
@@ -362455,6 +364703,18 @@
 "kind": "City",
 "pop": 0,
 "state": "Utah",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "Fruitland Iowa",
+"site": "fruitlandia.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Iowa",
 "email": [],
 "portal": [],
 "pages": []
@@ -363037,6 +365297,22 @@
 ]
 },
 {
+"name": "Fort Walton Beach Police Department",
+"site": "fwbpolice.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Florida",
+"email": [],
+"portal": [],
+"pages": [
+"https://www.fwbpolice.gov/public-records",
+"https://www.fwbpolice.gov/publicrecords",
+"https://www.fwbpolice.gov/open-records"
+]
+},
+{
 "name": "Gadsden",
 "site": "gadsden-tn.gov",
 "lat": null,
@@ -363538,6 +365814,22 @@
 "email": [],
 "portal": [],
 "pages": []
+},
+{
+"name": "Ganges Township",
+"site": "gangestownship.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Michigan",
+"email": [],
+"portal": [],
+"pages": [
+"https://www.gangestownship.gov/public-records",
+"https://www.gangestownship.gov/publicrecords",
+"https://www.gangestownship.gov/open-records"
+]
 },
 {
 "name": "Ganges Township",
@@ -364113,6 +366405,18 @@
 "pages": []
 },
 {
+"name": "Garland County",
+"site": "garlandcountyar.gov",
+"lat": null,
+"lon": null,
+"kind": "Org",
+"pop": 0,
+"state": "Arkansas",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
 "name": "Garland County Election Commission",
 "site": "garlandcountyarvote.gov",
 "lat": null,
@@ -364599,6 +366903,18 @@
 "kind": "Org",
 "pop": 0,
 "state": "Iowa",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "Geary County",
+"site": "gearycounty.gov",
+"lat": null,
+"lon": null,
+"kind": "Org",
+"pop": 0,
+"state": "Kansas",
 "email": [],
 "portal": [],
 "pages": []
@@ -365138,6 +367454,18 @@
 "kind": "Town",
 "pop": 0,
 "state": "Ohio",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "Georgetown",
+"site": "georgetownpolkcowi.gov",
+"lat": null,
+"lon": null,
+"kind": "Town",
+"pop": 0,
+"state": "Wisconsin",
 "email": [],
 "portal": [],
 "pages": []
@@ -365714,6 +368042,18 @@
 "pages": []
 },
 {
+"name": "Gifford Police Department",
+"site": "giffordpdsc.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "South Carolina",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
 "name": "Gig Harbor",
 "site": "gigharborwa.gov",
 "lat": null,
@@ -366230,6 +368570,18 @@
 "pages": []
 },
 {
+"name": "Glacier County",
+"site": "glaciercountymt.gov",
+"lat": null,
+"lon": null,
+"kind": "Org",
+"pop": 0,
+"state": "Montana",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
 "name": "Gladstone",
 "site": "gladstonemi.gov",
 "lat": null,
@@ -366705,6 +369057,22 @@
 ],
 "portal": [],
 "pages": []
+},
+{
+"name": "Glenn Heights",
+"site": "glennheightstx.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Texas",
+"email": [],
+"portal": [],
+"pages": [
+"https://www.glennheightstx.gov/FormCenter/Record-Requests-4/Police-Department-Public-Information-Req-46",
+"https://www.glennheightstx.gov/FormCenter/Record-Requests-4/Public-Information-Request-47",
+"https://glennheightstx.gov/FormCenter/Record-Requests-4/Public-Information-Request-47"
+]
 },
 {
 "name": "Glenn Heights",
@@ -367309,6 +369677,18 @@
 "pages": []
 },
 {
+"name": "Golden Valley County",
+"site": "goldenvalleymt.gov",
+"lat": null,
+"lon": null,
+"kind": "Org",
+"pop": 0,
+"state": "Montana",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
 "name": "Goldsby",
 "site": "goldsby.gov",
 "lat": null,
@@ -367773,6 +370153,18 @@
 {
 "name": "Gorham",
 "site": "gorhamnh.gov",
+"lat": null,
+"lon": null,
+"kind": "Town",
+"pop": 0,
+"state": "New Hampshire",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "Gorham Police Department",
+"site": "gorhamnhpd.gov",
 "lat": null,
 "lon": null,
 "kind": "Town",
@@ -368314,6 +370706,18 @@
 },
 {
 "name": "Granby",
+"site": "granbyny.gov",
+"lat": null,
+"lon": null,
+"kind": "Town",
+"pop": 0,
+"state": "New York",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "Granby",
 "site": "granbyvt.gov",
 "lat": null,
 "lon": null,
@@ -368802,6 +371206,18 @@
 "kind": "Town",
 "pop": 0,
 "state": "Arkansas",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "Grant County Health Department",
+"site": "grantcokshealth.gov",
+"lat": null,
+"lon": null,
+"kind": "Org",
+"pop": 0,
+"state": "Kansas",
 "email": [],
 "portal": [],
 "pages": []
@@ -369335,6 +371751,26 @@
 "kind": "City",
 "pop": 0,
 "state": "Michigan",
+"email": [
+"clerk@grattantownshipmi.gov",
+"deputyclerk@grattantownshipmi.gov",
+"clerk@grattantownship.org"
+],
+"portal": [
+"https://cms9files.revize.com/grattan/FOIA%20REQUEST%20FORM.pdf",
+"https://www.grattantownshipmi.gov/government/clerk_elections/FOIA REQUEST FORM.pdf",
+"https://grattantownshipmi.gov/government/clerk_elections/FOIA REQUEST FORM.pdf"
+],
+"pages": []
+},
+{
+"name": "Grattan Township",
+"site": "grattantownshipmi.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Michigan",
 "email": [],
 "portal": [
 "https://cms9files.revize.com/grattan/FOIA%20REQUEST%20FORM.pdf"
@@ -369806,6 +372242,18 @@
 "pages": [
 "https://www.greenbrierar.gov/government/public-records"
 ]
+},
+{
+"name": "Greenbrier County Commission",
+"site": "greenbrierwv.gov",
+"lat": null,
+"lon": null,
+"kind": "Org",
+"pop": 0,
+"state": "West Virginia",
+"email": [],
+"portal": [],
+"pages": []
 },
 {
 "name": "Greenbrier County Commission",
@@ -370378,6 +372826,29 @@
 "kind": "City",
 "pop": 0,
 "state": "Massachusetts",
+"email": [
+"cityclerk@greenfield-ma.gov",
+"police.records@greenfield-ma.gov",
+"contact@greenfield-ma.gov"
+],
+"portal": [
+"https://greenfield.nextrequest.com/",
+"http://greenfield.nextrequest.com/"
+],
+"pages": [
+"https://www.greenfield-ma.gov/departments/police/public_records_requests.php",
+"https://www.greenfield-ma.gov/government/open_government/index.php",
+"https://greenfield-ma.gov/departments/police/public_records_requests.php"
+]
+},
+{
+"name": "Greenfield",
+"site": "greenfield-ma.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Massachusetts",
 "email": [],
 "portal": [
 "https://greenfield.nextrequest.com/"
@@ -370885,6 +373356,18 @@
 "pages": []
 },
 {
+"name": "Green Springs",
+"site": "greenspringsoh.gov",
+"lat": null,
+"lon": null,
+"kind": "Town",
+"pop": 0,
+"state": "Ohio",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
 "name": "Greensville",
 "site": "greensvillecountyva.gov",
 "lat": null,
@@ -371319,6 +373802,18 @@
 "https://greenwoodoceanami.gov/foia-requests/?s=",
 "https://greenwoodoceanami.gov/foia-requests/"
 ]
+},
+{
+"name": "Greenwood Police Department",
+"site": "greenwoodpdar.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Arkansas",
+"email": [],
+"portal": [],
+"pages": []
 },
 {
 "name": "Greenwood Police Department",
@@ -371941,6 +374436,27 @@
 "kind": "City",
 "pop": 0,
 "state": "Michigan",
+"email": [
+"deputyclerk@grovelandtownship.net",
+"clerk@grovelandtownship.net"
+],
+"portal": [
+"https://grovelandmi.gov/wp-content/uploads/2021/06/FOIA-Request-Form.pdf",
+"https://grovelandmi.gov/wp-content/uploads/2021/06/FOIA_2015___Extension_Form.pdf",
+"https://grovelandmi.gov/wp-content/uploads/2021/06/FOIA_2015___Excerpt.pdf"
+],
+"pages": [
+"https://grovelandmi.gov/foia/"
+]
+},
+{
+"name": "Groveland Township",
+"site": "grovelandmi.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Michigan",
 "email": [],
 "portal": [
 "https://grovelandmi.gov/wp-content/uploads/2021/06/FOIA-Request-Form.pdf",
@@ -372554,6 +375070,18 @@
 "pages": []
 },
 {
+"name": "Guntersville",
+"site": "guntersvilleal.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Alabama",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
 "name": "Gunter",
 "site": "guntertx.gov",
 "lat": null,
@@ -373070,6 +375598,22 @@
 "kind": "Town",
 "pop": 0,
 "state": "New York",
+"email": [
+"townclerk@hagueny.gov",
+"administration@hagueny.gov",
+"secretary@hagueny.gov"
+],
+"portal": [],
+"pages": []
+},
+{
+"name": "Hague",
+"site": "hagueny.gov",
+"lat": null,
+"lon": null,
+"kind": "Town",
+"pop": 0,
+"state": "New York",
 "email": [],
 "portal": [],
 "pages": []
@@ -373542,6 +376086,24 @@
 "email": [],
 "portal": [],
 "pages": []
+},
+{
+"name": "Hallsville, Missouri",
+"site": "hallsvillemo.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Missouri",
+"email": [
+"cityhall@hallsvillemo.org"
+],
+"portal": [],
+"pages": [
+"https://www.hallsvillemo.gov/public-information-request",
+"https://hallsvillemo.gov/public-information-request",
+"https://hallsvillemo.gov/open-records"
+]
 },
 {
 "name": "Hallsville, Missouri",
@@ -374080,6 +376642,18 @@
 "kind": "Org",
 "pop": 0,
 "state": "Ohio",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "Hamilton County Sheriff's Office",
+"site": "hamiltonflsheriff.gov",
+"lat": null,
+"lon": null,
+"kind": "Org",
+"pop": 0,
+"state": "Florida",
 "email": [],
 "portal": [],
 "pages": []
@@ -374636,6 +377210,18 @@
 "pages": []
 },
 {
+"name": "Hampton",
+"site": "hamptonsc.gov",
+"lat": null,
+"lon": null,
+"kind": "Town",
+"pop": 0,
+"state": "South Carolina",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
 "name": "Charter Township of Hampton",
 "site": "hamptontownshipmi.gov",
 "lat": null,
@@ -375127,6 +377713,23 @@
 "email": [],
 "portal": [],
 "pages": []
+},
+{
+"name": "The Borough Of Hanover",
+"site": "hanoverboroughpa.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Pennsylvania",
+"email": [
+"info@hanoverboroughpa.gov"
+],
+"portal": [],
+"pages": [
+"https://www.hanoverboroughpa.gov/m/directory/department?did=11",
+"https://hanoverboroughpa.gov/m/directory/department?did=11"
+]
 },
 {
 "name": "The Borough Of Hanover",
@@ -375667,6 +378270,18 @@
 },
 {
 "name": "Hardin County",
+"site": "hardincountyohio.gov",
+"lat": null,
+"lon": null,
+"kind": "Org",
+"pop": 0,
+"state": "Ohio",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "Hardin County",
 "site": "hardincountytx.gov",
 "lat": null,
 "lon": null,
@@ -376180,6 +378795,22 @@
 "pop": 0,
 "state": "Alabama",
 "email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "Harrietstown",
+"site": "harrietstown.gov",
+"lat": null,
+"lon": null,
+"kind": "Town",
+"pop": 0,
+"state": "New York",
+"email": [
+"townclerk@harrietstown.gov",
+"deptownclerk@harrietstown.gov",
+"courtclerk@harrietstown.gov"
+],
 "portal": [],
 "pages": []
 },
@@ -376733,6 +379364,18 @@
 "pages": []
 },
 {
+"name": "Harrison Police Department",
+"site": "harrisonpdny.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "New York",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
 "name": "Charter Township of Harrison, Michigan",
 "site": "harrisontownshipmi.gov",
 "lat": null,
@@ -377256,6 +379899,18 @@
 "pages": []
 },
 {
+"name": "Harveysburg",
+"site": "harveysburg.gov",
+"lat": null,
+"lon": null,
+"kind": "Town",
+"pop": 0,
+"state": "Ohio",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
 "name": "Harwich, MA.",
 "site": "harwich-ma.gov",
 "lat": null,
@@ -377689,6 +380344,20 @@
 "pop": 0,
 "state": "Hawaii",
 "email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "Hawaii County Police Department",
+"site": "hawaiipolice.gov",
+"lat": null,
+"lon": null,
+"kind": "Org",
+"pop": 0,
+"state": "Hawaii",
+"email": [
+"info@hawaiipolice.gov"
+],
 "portal": [],
 "pages": []
 },
@@ -378241,6 +380910,20 @@
 ]
 },
 {
+"name": "Haysville",
+"site": "haysvilleks.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Kansas",
+"email": [],
+"portal": [],
+"pages": [
+"https://www.haysvilleks.gov/government/public-records"
+]
+},
+{
 "name": "Hayti MO",
 "site": "haytimo.gov",
 "lat": null,
@@ -378704,6 +381387,18 @@
 "kind": "Org",
 "pop": 0,
 "state": "Ohio",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "Heath Springs",
+"site": "heathsprings.gov",
+"lat": null,
+"lon": null,
+"kind": "Town",
+"pop": 0,
+"state": "South Carolina",
 "email": [],
 "portal": [],
 "pages": []
@@ -379186,6 +381881,18 @@
 "kind": "Org",
 "pop": 0,
 "state": "North Carolina",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "Henderson County Government",
+"site": "hendersoncountytn.gov",
+"lat": null,
+"lon": null,
+"kind": "Org",
+"pop": 0,
+"state": "Tennessee",
 "email": [],
 "portal": [],
 "pages": []
@@ -379701,6 +382408,18 @@
 "kind": "City",
 "pop": 0,
 "state": "Michigan",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "Henry County Clerk",
+"site": "henrycomo.gov",
+"lat": null,
+"lon": null,
+"kind": "Org",
+"pop": 0,
+"state": "Missouri",
 "email": [],
 "portal": [],
 "pages": []
@@ -380271,6 +382990,18 @@
 "pages": []
 },
 {
+"name": "Hernando County Supervisor of Elections",
+"site": "hernandovotes.gov",
+"lat": null,
+"lon": null,
+"kind": "Org",
+"pop": 0,
+"state": "Florida",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
 "name": "Herriman City",
 "site": "herrimanpd.gov",
 "lat": null,
@@ -380767,6 +383498,18 @@
 "kind": "Town",
 "pop": 0,
 "state": "Ohio",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "Hidden Hills",
+"site": "hiddenhills.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "California",
 "email": [],
 "portal": [],
 "pages": []
@@ -381299,6 +384042,18 @@
 "kind": "City",
 "pop": 0,
 "state": "Utah",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "High Shoals",
+"site": "highshoals.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "North Carolina",
 "email": [],
 "portal": [],
 "pages": []
@@ -381862,6 +384617,18 @@
 "pages": []
 },
 {
+"name": "Hillsborough County Property Appraiser's Office",
+"site": "hillspafl.gov",
+"lat": null,
+"lon": null,
+"kind": "Org",
+"pop": 0,
+"state": "Florida",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
 "name": "Hillsborough County Tax Collector",
 "site": "hillstaxfl.gov",
 "lat": null,
@@ -382386,6 +385153,20 @@
 "pop": 0,
 "state": "New Jersey",
 "email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "Hochatown Board of Trustees",
+"site": "hochatown.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Oklahoma",
+"email": [
+"info@hochatown.gov"
+],
 "portal": [],
 "pages": []
 },
@@ -382979,6 +385760,20 @@
 "kind": "Town",
 "pop": 0,
 "state": "New Hampshire",
+"email": [
+"townclerk@hollisnh.org"
+],
+"portal": [],
+"pages": []
+},
+{
+"name": "Hollis",
+"site": "hollisnh.gov",
+"lat": null,
+"lon": null,
+"kind": "Town",
+"pop": 0,
+"state": "New Hampshire",
 "email": [],
 "portal": [],
 "pages": []
@@ -383454,6 +386249,18 @@
 "kind": "City",
 "pop": 0,
 "state": "Michigan",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "Homewood",
+"site": "homewoodil.gov",
+"lat": null,
+"lon": null,
+"kind": "Town",
+"pop": 0,
+"state": "Illinois",
 "email": [],
 "portal": [],
 "pages": []
@@ -384449,6 +387256,18 @@
 "pages": []
 },
 {
+"name": "Houston County Commission",
+"site": "houstoncountyal.gov",
+"lat": null,
+"lon": null,
+"kind": "Org",
+"pop": 0,
+"state": "Alabama",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
 "name": "Houston County Board Of Commissioners",
 "site": "houstoncountyga.gov",
 "lat": null,
@@ -384980,6 +387799,18 @@
 "pages": [
 "https://www.hpca.gov/598/Public-Records-Requests"
 ]
+},
+{
+"name": "Hyde Park City",
+"site": "hpcutah.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Utah",
+"email": [],
+"portal": [],
+"pages": []
 },
 {
 "name": "Hyde Park City",
@@ -385543,6 +388374,18 @@
 "pages": []
 },
 {
+"name": "Humphreys County Sheriffs Office",
+"site": "humphreystnsheriff.gov",
+"lat": null,
+"lon": null,
+"kind": "Org",
+"pop": 0,
+"state": "Tennessee",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
 "name": "Huntingburg",
 "site": "huntingburg-in.gov",
 "lat": null,
@@ -385991,6 +388834,22 @@
 "email": [],
 "portal": [],
 "pages": []
+},
+{
+"name": "Huttig",
+"site": "huttigar.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Arkansas",
+"email": [],
+"portal": [],
+"pages": [
+"https://www.huttigar.gov/public-records",
+"https://www.huttigar.gov/publicrecords",
+"https://www.huttigar.gov/open-records"
+]
 },
 {
 "name": "Huttig",
@@ -386463,6 +389322,22 @@
 "pop": 0,
 "state": "Arkansas",
 "email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "Independence",
+"site": "independenceia.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Iowa",
+"email": [
+"cityclerk@independenceia.org",
+"deputyclerk@independenceia.org",
+"assocclerk@independenceia.org"
+],
 "portal": [],
 "pages": []
 },
@@ -386986,6 +389861,18 @@
 "kind": "City",
 "pop": 0,
 "state": "California",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "Charter Township of Independence",
+"site": "indtwpmi.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Michigan",
 "email": [],
 "portal": [],
 "pages": []
@@ -387529,6 +390416,23 @@
 "pop": 0,
 "state": "Texas",
 "email": [],
+"portal": [
+"https://iowacolonytx.justfoia.com/publicportal/home/newrequest"
+],
+"pages": [
+"https://www.iowacolonytx.gov/233/Public-Information",
+"https://www.iowacolonytx.gov/204/Public-Information-Request"
+]
+},
+{
+"name": "Iowa Colony",
+"site": "iowacolonytx.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Texas",
+"email": [],
 "portal": [],
 "pages": []
 },
@@ -388024,6 +390928,18 @@
 "https://www.keepandshare.com/doc5/12409/foia-public-summary-pdf-206k?da=y",
 "https://www.keepandshare.com/doc5/12407/foia-detailed-cost-summary-pdf-202k?da=y"
 ],
+"pages": []
+},
+{
+"name": "Iroquois County",
+"site": "iroquoiscountyil.gov",
+"lat": null,
+"lon": null,
+"kind": "Org",
+"pop": 0,
+"state": "Illinois",
+"email": [],
+"portal": [],
 "pages": []
 },
 {
@@ -388538,6 +391454,18 @@
 "email": [
 "italytownclerk@gmail.com"
 ],
+"portal": [],
+"pages": []
+},
+{
+"name": "Italy",
+"site": "italytx.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Texas",
+"email": [],
 "portal": [],
 "pages": []
 },
@@ -389096,6 +392024,18 @@
 "pages": []
 },
 {
+"name": "Jackson County Government",
+"site": "jacksoncountytn.gov",
+"lat": null,
+"lon": null,
+"kind": "Org",
+"pop": 0,
+"state": "Tennessee",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
 "name": "Jackson County",
 "site": "jacksoncountywi.gov",
 "lat": null,
@@ -389603,6 +392543,22 @@
 "state": "Georgia",
 "email": [],
 "portal": [],
+"pages": []
+},
+{
+"name": "Jacksonville",
+"site": "jacksonvilleil.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Illinois",
+"email": [
+"cityclerk@jacksonvilleil.gov"
+],
+"portal": [
+"https://cityofjacksonvillepdil.nextrequest.com/"
+],
 "pages": []
 },
 {
@@ -390130,6 +393086,20 @@
 "https://jaspercountyillinois.gov/foia/",
 "https://jaspercountyillinois.gov/foia/"
 ]
+},
+{
+"name": "Jasper County Government",
+"site": "jaspercountyin.gov",
+"lat": null,
+"lon": null,
+"kind": "Org",
+"pop": 0,
+"state": "Indiana",
+"email": [
+"recorder@co.jasper.in.us"
+],
+"portal": [],
+"pages": []
 },
 {
 "name": "Jasper County Government",
@@ -390692,6 +393662,18 @@
 "pages": []
 },
 {
+"name": "Jefferson County Clerk",
+"site": "jeffersoncoarclerk.gov",
+"lat": null,
+"lon": null,
+"kind": "Org",
+"pop": 0,
+"state": "Arkansas",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
 "name": "Jefferson County",
 "site": "jeffersoncounty-mt.gov",
 "lat": null,
@@ -391217,6 +394199,20 @@
 "kind": "Org",
 "pop": 0,
 "state": "Idaho",
+"email": [
+"clerk@co.jefferson.id.us"
+],
+"portal": [],
+"pages": []
+},
+{
+"name": "Jefferson County Idaho",
+"site": "jeffersonid.gov",
+"lat": null,
+"lon": null,
+"kind": "Org",
+"pop": 0,
+"state": "Idaho",
 "email": [],
 "portal": [],
 "pages": []
@@ -391727,6 +394723,20 @@
 "kind": "Org",
 "pop": 0,
 "state": "Indiana",
+"email": [
+"clerk@jenningscounty-in.gov"
+],
+"portal": [],
+"pages": []
+},
+{
+"name": "Jennings County Government",
+"site": "jenningscounty-in.gov",
+"lat": null,
+"lon": null,
+"kind": "Org",
+"pop": 0,
+"state": "Indiana",
 "email": [],
 "portal": [],
 "pages": []
@@ -392217,6 +395227,18 @@
 "lat": null,
 "lon": null,
 "kind": "County",
+"pop": 0,
+"state": "Missouri",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "Johnson County Missouri Emergency Managment Agency",
+"site": "jocomoema.gov",
+"lat": null,
+"lon": null,
+"kind": "Org",
 "pop": 0,
 "state": "Missouri",
 "email": [],
@@ -393336,6 +396358,18 @@
 "pages": []
 },
 {
+"name": "Juniata County Government",
+"site": "juniatacountypa.gov",
+"lat": null,
+"lon": null,
+"kind": "Org",
+"pop": 0,
+"state": "Pennsylvania",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
 "name": "Jupiter Inlet Colony",
 "site": "jupiterinletcolony.gov",
 "lat": null,
@@ -393772,6 +396806,18 @@
 "kind": "City",
 "pop": 0,
 "state": "Missouri",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "Kansas",
+"site": "kansasillinois.gov",
+"lat": null,
+"lon": null,
+"kind": "Town",
+"pop": 0,
+"state": "Illinois",
 "email": [],
 "portal": [],
 "pages": []
@@ -394305,6 +397351,20 @@
 "pop": 0,
 "state": "Oregon",
 "email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "Kekoskee",
+"site": "kekoskee.gov",
+"lat": null,
+"lon": null,
+"kind": "Town",
+"pop": 0,
+"state": "Wisconsin",
+"email": [
+"clerk@kekoskee.gov"
+],
 "portal": [],
 "pages": []
 },
@@ -394852,6 +397912,18 @@
 {
 "name": "Kensington",
 "site": "kensingtonnh.gov",
+"lat": null,
+"lon": null,
+"kind": "Town",
+"pop": 0,
+"state": "New Hampshire",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "Kensington Police Department",
+"site": "kensingtonpdnh.gov",
 "lat": null,
 "lon": null,
 "kind": "Town",
@@ -395427,6 +398499,21 @@
 "pop": 0,
 "state": "New York",
 "email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "Kiantone NY",
+"site": "kiantoneny.gov",
+"lat": null,
+"lon": null,
+"kind": "Town",
+"pop": 0,
+"state": "New York",
+"email": [
+"townclerk@kiantoneny.gov",
+"townboard@kiantoneny.gov"
+],
 "portal": [],
 "pages": []
 },
@@ -396034,6 +399121,18 @@
 "pages": []
 },
 {
+"name": "Kingwood Township",
+"site": "kingwoodtownship.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "New Jersey",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
 "name": "Kingwood",
 "site": "kingwoodwv.gov",
 "lat": null,
@@ -396606,6 +399705,22 @@
 "state": "Kentucky",
 "email": [],
 "portal": [],
+"pages": [
+"https://www.knottcountyky.gov/public-records",
+"https://www.knottcountyky.gov/publicrecords",
+"https://www.knottcountyky.gov/open-records"
+]
+},
+{
+"name": "Knott County Fiscal Court",
+"site": "knottcountyky.gov",
+"lat": null,
+"lon": null,
+"kind": "Org",
+"pop": 0,
+"state": "Kentucky",
+"email": [],
+"portal": [],
 "pages": []
 },
 {
@@ -397160,6 +400275,18 @@
 "kind": "Town",
 "pop": 0,
 "state": "Wisconsin",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "Kalamazoo Public Library",
+"site": "kpl.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Michigan",
 "email": [],
 "portal": [],
 "pages": []
@@ -397781,6 +400908,29 @@
 "kind": "City",
 "pop": 0,
 "state": "Louisiana",
+"email": [
+"info@lafayettela.gov",
+"publicrecords@lafayettela.gov"
+],
+"portal": [
+"https://lafayettela.justfoia.com/publicportal/home/newrequest",
+"https://media-002-us.cdn.govstack.com/lafayettela-us/media/w4vnwk3i/justfoia-faq.pdf",
+"https://lafayettela.justfoia.com/publicportal"
+],
+"pages": [
+"https://www.lafayettela.gov/your-government/public-records-request/",
+"https://www.lafayettela.gov/your-government/legal/public-records-request/",
+"https://lafayettela.justfoia.com/publicportal/home/newrequest"
+]
+},
+{
+"name": "Lafayette City-Parish Consolidated Government",
+"site": "lafayettela.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Louisiana",
 "email": [],
 "portal": [
 "https://lafayettela.justfoia.com/publicportal/home/newrequest",
@@ -398230,6 +401380,18 @@
 "kind": "Town",
 "pop": 0,
 "state": "Minnesota",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "Lake Arthur",
+"site": "lakearthurnm.gov",
+"lat": null,
+"lon": null,
+"kind": "Town",
+"pop": 0,
+"state": "New Mexico",
 "email": [],
 "portal": [],
 "pages": []
@@ -398831,6 +401993,18 @@
 "pages": []
 },
 {
+"name": "Lake Jackson Police Department",
+"site": "lakejacksonpd.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Texas",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
 "name": "Lake Lafayette, City of",
 "site": "lakelafayettemo.gov",
 "lat": null,
@@ -399307,6 +402481,18 @@
 "kind": "City",
 "pop": 0,
 "state": "Michigan",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "Laketown",
+"site": "laketownmn.gov",
+"lat": null,
+"lon": null,
+"kind": "Town",
+"pop": 0,
+"state": "Minnesota",
 "email": [],
 "portal": [],
 "pages": []
@@ -400369,6 +403555,20 @@
 "kind": "Town",
 "pop": 0,
 "state": "Oklahoma",
+"email": [
+"townoflangley@langleyok.gov"
+],
+"portal": [],
+"pages": []
+},
+{
+"name": "Langley",
+"site": "langleyok.gov",
+"lat": null,
+"lon": null,
+"kind": "Town",
+"pop": 0,
+"state": "Oklahoma",
 "email": [],
 "portal": [],
 "pages": []
@@ -400929,6 +404129,18 @@
 },
 {
 "name": "Laredo",
+"site": "laredo.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Texas",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "Laredo",
 "site": "laredotexas.gov",
 "lat": null,
 "lon": null,
@@ -401472,6 +404684,18 @@
 "pages": []
 },
 {
+"name": "Laurens County Sheriff's Office",
+"site": "laurenssheriffsc.gov",
+"lat": null,
+"lon": null,
+"kind": "Org",
+"pop": 0,
+"state": "South Carolina",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
 "name": "Laurie Missouri",
 "site": "lauriemo.gov",
 "lat": null,
@@ -401999,6 +405223,20 @@
 ]
 },
 {
+"name": "Lawson, MO",
+"site": "lawsonmo.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Missouri",
+"email": [],
+"portal": [],
+"pages": [
+"https://lawsonmo.gov/records-request/"
+]
+},
+{
 "name": "Lawson MO",
 "site": "lawsonmopd.gov",
 "lat": null,
@@ -402444,6 +405682,18 @@
 "kind": "City",
 "pop": 0,
 "state": "Utah",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "Learned",
+"site": "learnedms.gov",
+"lat": null,
+"lon": null,
+"kind": "Town",
+"pop": 0,
+"state": "Mississippi",
 "email": [],
 "portal": [],
 "pages": []
@@ -402966,6 +406216,18 @@
 "https://www.leecountyiowa.gov/pview.aspx?id=21058&catid=0",
 "https://www.leecountyiowa.gov/pview.aspx?id=21058&catid=25"
 ]
+},
+{
+"name": "Lee County MS",
+"site": "leecountyms.gov",
+"lat": null,
+"lon": null,
+"kind": "Org",
+"pop": 0,
+"state": "Mississippi",
+"email": [],
+"portal": [],
+"pages": []
 },
 {
 "name": "Lee County MS",
@@ -403537,6 +406799,18 @@
 "pages": []
 },
 {
+"name": "Lehigh",
+"site": "lehighcountypa.gov",
+"lat": null,
+"lon": null,
+"kind": "County",
+"pop": 0,
+"state": "Pennsylvania",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
 "name": "Leicester",
 "site": "leicestervt.gov",
 "lat": null,
@@ -404020,6 +407294,18 @@
 "https://leonvotes.formstack.com/forms/public_records_request",
 "https://www.leonvotes.gov/Records/Public-Records-Request"
 ]
+},
+{
+"name": "Le Roy, IL",
+"site": "leroyil.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Illinois",
+"email": [],
+"portal": [],
+"pages": []
 },
 {
 "name": "Le Roy, IL",
@@ -404593,6 +407879,18 @@
 "pages": []
 },
 {
+"name": "Lexington",
+"site": "lexingtonok.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Oklahoma",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
 "name": "Lexington, Va",
 "site": "lexingtonva.gov",
 "lat": null,
@@ -405103,6 +408401,18 @@
 {
 "name": "Liberty Township in Union County",
 "site": "libertytwpunioncooh.gov",
+"lat": null,
+"lon": null,
+"kind": "Org",
+"pop": 0,
+"state": "Ohio",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "Licking County",
+"site": "lickingcounty.gov",
 "lat": null,
 "lon": null,
 "kind": "Org",
@@ -405638,6 +408948,18 @@
 "kind": "Org",
 "pop": 0,
 "state": "Georgia",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "Lincoln County",
+"site": "lincolncountyid.gov",
+"lat": null,
+"lon": null,
+"kind": "Org",
+"pop": 0,
+"state": "Idaho",
 "email": [],
 "portal": [],
 "pages": []
@@ -406192,6 +409514,18 @@
 "pages": []
 },
 {
+"name": "Lincoln",
+"site": "lincolnny.gov",
+"lat": null,
+"lon": null,
+"kind": "Town",
+"pop": 0,
+"state": "New York",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
 "name": "Lincoln Parish Police Jury",
 "site": "lincolnparish.gov",
 "lat": null,
@@ -406709,6 +410043,18 @@
 "pages": []
 },
 {
+"name": "Linn County",
+"site": "linncountyor.gov",
+"lat": null,
+"lon": null,
+"kind": "Org",
+"pop": 0,
+"state": "Oregon",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
 "name": "Linndale",
 "site": "linndalevillage-oh.gov",
 "lat": null,
@@ -407203,6 +410549,24 @@
 "email": [],
 "portal": [],
 "pages": []
+},
+{
+"name": "Littlefork",
+"site": "littleforkmn.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Minnesota",
+"email": [
+"cityadministrator@littleforkmn.gov"
+],
+"portal": [],
+"pages": [
+"https://www.littleforkmn.gov/public-information-request",
+"https://littleforkmn.gov/public-information-request",
+"https://littleforkmn.gov/open-records"
+]
 },
 {
 "name": "Littlefork",
@@ -407732,6 +411096,18 @@
 "kind": "City",
 "pop": 0,
 "state": "Michigan",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "Livingston",
+"site": "livingstontx.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Texas",
 "email": [],
 "portal": [],
 "pages": []
@@ -408303,6 +411679,22 @@
 ],
 "portal": [],
 "pages": []
+},
+{
+"name": "London",
+"site": "londonar.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Arkansas",
+"email": [],
+"portal": [],
+"pages": [
+"https://www.londonar.gov/public-records",
+"https://www.londonar.gov/publicrecords",
+"https://www.londonar.gov/open-records"
+]
 },
 {
 "name": "London",
@@ -408900,6 +412292,20 @@
 ]
 },
 {
+"name": "Longport",
+"site": "longportnj.gov",
+"lat": null,
+"lon": null,
+"kind": "Town",
+"pop": 0,
+"state": "New Jersey",
+"email": [],
+"portal": [],
+"pages": [
+"https://www.longportnj.gov/Errors/e500?aspxerrorpath=/government/public-records"
+]
+},
+{
 "name": "Long View",
 "site": "longviewnc.gov",
 "lat": null,
@@ -409379,6 +412785,22 @@
 "email": [],
 "portal": [],
 "pages": []
+},
+{
+"name": "Los Banos",
+"site": "losbanos.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "California",
+"email": [],
+"portal": [],
+"pages": [
+"https://www.losbanos.gov/public-records",
+"https://www.losbanos.gov/publicrecords",
+"https://www.losbanos.gov/open-records"
+]
 },
 {
 "name": "Los Banos",
@@ -410014,6 +413436,18 @@
 "state": "Mississippi",
 "email": [],
 "portal": [],
+"pages": []
+},
+{
+"name": "Louisville Police Department",
+"site": "louisvillepolicems.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Mississippi",
+"email": [],
+"portal": [],
 "pages": [
 "https://www.louisvillepolicems.gov/public-records",
 "https://www.louisvillepolicems.gov/publicrecords",
@@ -410573,6 +414007,18 @@
 "pages": []
 },
 {
+"name": "Louisburg Kansas Police Department",
+"site": "lsbpdks.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Kansas",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
 "name": "Lubbock County",
 "site": "lubbockcounty.gov",
 "lat": null,
@@ -411114,6 +414560,22 @@
 "pop": 0,
 "state": "Pennsylvania",
 "email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "Lyman",
+"site": "lyman-me.gov",
+"lat": null,
+"lon": null,
+"kind": "Town",
+"pop": 0,
+"state": "Maine",
+"email": [
+"townclerk@lyman-me.gov",
+"adminclerk@lyman-me.gov",
+"townmanager@lyman-me.gov"
+],
 "portal": [],
 "pages": []
 },
@@ -411742,6 +415204,18 @@
 "pages": []
 },
 {
+"name": "Lyons Township",
+"site": "lyonstownshipmi.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Michigan",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
 "name": "Lyon Township",
 "site": "lyontwp-higginsmi.gov",
 "lat": null,
@@ -412258,6 +415732,18 @@
 "pages": []
 },
 {
+"name": "Macoupin County Board",
+"site": "macoupinvotes.gov",
+"lat": null,
+"lon": null,
+"kind": "Org",
+"pop": 0,
+"state": "Illinois",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
 "name": "Madbury",
 "site": "madbury.gov",
 "lat": null,
@@ -412741,6 +416227,18 @@
 "kind": "City",
 "pop": 0,
 "state": "Mississippi",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "Madison",
+"site": "madisonnj.gov",
+"lat": null,
+"lon": null,
+"kind": "Town",
+"pop": 0,
+"state": "New Jersey",
 "email": [],
 "portal": [],
 "pages": []
@@ -413268,6 +416766,18 @@
 "https://mahomettwp.gov/foia/",
 "https://mahomettwp.gov/foia/"
 ]
+},
+{
+"name": "Mahoning County Data Processing Dept.",
+"site": "mahoningcountyoh.gov",
+"lat": null,
+"lon": null,
+"kind": "Org",
+"pop": 0,
+"state": "Ohio",
+"email": [],
+"portal": [],
+"pages": []
 },
 {
 "name": "Mahoning County Data Processing Dept.",
@@ -413832,6 +417342,20 @@
 ]
 },
 {
+"name": "Manchester Borough",
+"site": "manchesterborough.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Pennsylvania",
+"email": [],
+"portal": [],
+"pages": [
+"https://manchesterborough.gov/right-to-know/"
+]
+},
+{
 "name": "Manchester",
 "site": "manchesterct.gov",
 "lat": null,
@@ -414289,6 +417813,22 @@
 "email": [],
 "portal": [],
 "pages": []
+},
+{
+"name": "Mansfield",
+"site": "mansfieldct.gov",
+"lat": null,
+"lon": null,
+"kind": "Town",
+"pop": 0,
+"state": "Connecticut",
+"email": [
+"townclerk@mansfieldct.org"
+],
+"portal": [],
+"pages": [
+"https://www.mansfieldct.gov/1743/Freedom-of-Information-FOI"
+]
 },
 {
 "name": "Mansfield",
@@ -414792,6 +418332,18 @@
 "townclerk@mapletonmaine.gov",
 "deputyclerk3@mapletonmaine.gov"
 ],
+"portal": [],
+"pages": []
+},
+{
+"name": "Mapleton",
+"site": "mapletonmn.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Minnesota",
+"email": [],
 "portal": [],
 "pages": []
 },
@@ -415374,6 +418926,18 @@
 "pages": []
 },
 {
+"name": "Maricopa County Stadium District",
+"site": "maricopastadiumdistrict.gov",
+"lat": null,
+"lon": null,
+"kind": "Org",
+"pop": 0,
+"state": "Arizona",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
 "name": "Maries County",
 "site": "mariescountymo.gov",
 "lat": null,
@@ -415836,6 +419400,18 @@
 "kind": "Org",
 "pop": 0,
 "state": "Kentucky",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "Marion County, Mississippi",
+"site": "marioncountyms.gov",
+"lat": null,
+"lon": null,
+"kind": "Org",
+"pop": 0,
+"state": "Mississippi",
 "email": [],
 "portal": [],
 "pages": []
@@ -416341,6 +419917,20 @@
 "pop": 0,
 "state": "Illinois",
 "email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "Marked Tree",
+"site": "markedtreear.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Arkansas",
+"email": [
+"adminmayor@markedtreear.gov"
+],
 "portal": [],
 "pages": []
 },
@@ -416905,6 +420495,18 @@
 "pages": []
 },
 {
+"name": "Marshall County, Iowa",
+"site": "marshallcountyia.gov",
+"lat": null,
+"lon": null,
+"kind": "Org",
+"pop": 0,
+"state": "Iowa",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
 "name": "Marshall",
 "site": "marshallcountyillinois.gov",
 "lat": null,
@@ -417382,6 +420984,18 @@
 "email": [
 "clerk@martinsburgny.gov"
 ],
+"portal": [],
+"pages": []
+},
+{
+"name": "Martins Ferry",
+"site": "martinsferryoh.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Ohio",
+"email": [],
 "portal": [],
 "pages": []
 },
@@ -417958,6 +421572,27 @@
 "kind": "Org",
 "pop": 0,
 "state": "Illinois",
+"email": [
+"treasurer@massaccountyil.gov"
+],
+"portal": [
+"https://massaccountyil.gov/wp-content/uploads/2026/06/FOIA-Notice-PDF.pdf",
+"https://massaccountyil.gov/foia-notice/",
+"https://www.massaccountyil.gov/foia-notice/"
+],
+"pages": [
+"https://massaccountyil.gov/foia-notice/",
+"https://massaccountyil.gov/foia-notice/"
+]
+},
+{
+"name": "Massac County",
+"site": "massaccountyil.gov",
+"lat": null,
+"lon": null,
+"kind": "Org",
+"pop": 0,
+"state": "Illinois",
 "email": [],
 "portal": [
 "https://massaccountyil.gov/wp-content/uploads/2026/06/FOIA-Notice-PDF.pdf",
@@ -418478,6 +422113,18 @@
 "kind": "Org",
 "pop": 0,
 "state": "Tennessee",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "Mayer",
+"site": "mayermn.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Minnesota",
 "email": [],
 "portal": [],
 "pages": []
@@ -419064,6 +422711,18 @@
 "pages": []
 },
 {
+"name": "McCreary County Fiscal Court",
+"site": "mccrearycountyky.gov",
+"lat": null,
+"lon": null,
+"kind": "Org",
+"pop": 0,
+"state": "Kentucky",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
 "name": "McCurtain County",
 "site": "mccurtaincountyok.gov",
 "lat": null,
@@ -419501,6 +423160,18 @@
 "kind": "City",
 "pop": 0,
 "state": "Pennsylvania",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "McKenzie County",
+"site": "mckenziecountynd.gov",
+"lat": null,
+"lon": null,
+"kind": "Org",
+"pop": 0,
+"state": "North Dakota",
 "email": [],
 "portal": [],
 "pages": []
@@ -419972,6 +423643,18 @@
 {
 "name": "Meadow Vale",
 "site": "meadowvaleky.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Kentucky",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "Meadowview Estates",
+"site": "meadowviewestatesky.gov",
 "lat": null,
 "lon": null,
 "kind": "City",
@@ -420537,6 +424220,18 @@
 "https://www.memphistexas.gov/public-information-request",
 "https://www.memphistexas.gov/open-records"
 ]
+},
+{
+"name": "Menands",
+"site": "menandsny.gov",
+"lat": null,
+"lon": null,
+"kind": "Town",
+"pop": 0,
+"state": "New York",
+"email": [],
+"portal": [],
+"pages": []
 },
 {
 "name": "Menands",
@@ -421129,6 +424824,21 @@
 ]
 },
 {
+"name": "Mercer",
+"site": "mercercountypa.gov",
+"lat": null,
+"lon": null,
+"kind": "County",
+"pop": 0,
+"state": "Pennsylvania",
+"email": [],
+"portal": [],
+"pages": [
+"https://www.mercercountypa.gov/OpenRecords/Default.htm",
+"https://www.mercercountypa.gov/OpenRecords/default.htm"
+]
+},
+{
 "name": "Mercer County Sheriff's Office",
 "site": "mercercountysheriffmo.gov",
 "lat": null,
@@ -421615,6 +425325,18 @@
 "https://www.mescalj6fd.gov/public-records-request-submission",
 "https://www.mescalj6fd.gov/public-records"
 ]
+},
+{
+"name": "Mesquite Texas",
+"site": "mesquitetx.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Texas",
+"email": [],
+"portal": [],
+"pages": []
 },
 {
 "name": "Mesquite Texas",
@@ -422204,6 +425926,18 @@
 "pages": []
 },
 {
+"name": "Miami Township Administration",
+"site": "miamitwpoh.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Ohio",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
 "name": "Michigamme Township",
 "site": "michigammetownship.gov",
 "lat": null,
@@ -422668,6 +426402,21 @@
 ],
 "pages": [
 "https://middletonma.nextrequest.com/"
+]
+},
+{
+"name": "Middletown Township",
+"site": "middletowndelcopa.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Pennsylvania",
+"email": [],
+"portal": [],
+"pages": [
+"https://middletowndelcopa.gov/index.asp?SEC=D28F216D-808E-4162-8F72-C1A0B7E23D90",
+"https://middletowndelcopa.gov/openrecords"
 ]
 },
 {
@@ -423186,6 +426935,20 @@
 "kind": "City",
 "pop": 0,
 "state": "Missouri",
+"email": [
+"cityadm@milanmo.gov"
+],
+"portal": [],
+"pages": []
+},
+{
+"name": "Milan",
+"site": "milanmo.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Missouri",
 "email": [],
 "portal": [],
 "pages": []
@@ -423686,6 +427449,22 @@
 "email": [],
 "portal": [],
 "pages": []
+},
+{
+"name": "Miller County",
+"site": "millercountyar.gov",
+"lat": null,
+"lon": null,
+"kind": "Org",
+"pop": 0,
+"state": "Arkansas",
+"email": [],
+"portal": [],
+"pages": [
+"https://www.millercountyar.gov/public-records",
+"https://www.millercountyar.gov/publicrecords",
+"https://www.millercountyar.gov/open-records"
+]
 },
 {
 "name": "Miller County",
@@ -424267,6 +428046,20 @@
 ]
 },
 {
+"name": "Millville City",
+"site": "millvilleut.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Utah",
+"email": [],
+"portal": [],
+"pages": [
+"https://millvilleut.gov/city-government/grama-records-request-form/"
+]
+},
+{
 "name": "Millwood",
 "site": "millwoodwa.gov",
 "lat": null,
@@ -424784,6 +428577,20 @@
 "kind": "City",
 "pop": 0,
 "state": "Minnesota",
+"email": [
+"admin@mindentownship-mn.gov"
+],
+"portal": [],
+"pages": []
+},
+{
+"name": "Minden Township",
+"site": "mindentownship-mn.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Minnesota",
 "email": [],
 "portal": [],
 "pages": []
@@ -425164,6 +428971,18 @@
 "kind": "Org",
 "pop": 0,
 "state": "Arkansas",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "Mission Creek Township",
+"site": "missioncreektownship.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Minnesota",
 "email": [],
 "portal": [],
 "pages": []
@@ -425677,6 +429496,22 @@
 "https://www.mobilecountyal.gov/public-records",
 "https://www.mobilecountyal.gov/publicrecords",
 "https://www.mobilecountyal.gov/open-records"
+]
+},
+{
+"name": "Mobile County Emergency Management Agency",
+"site": "mobilecountyema.gov",
+"lat": null,
+"lon": null,
+"kind": "Org",
+"pop": 0,
+"state": "Alabama",
+"email": [],
+"portal": [],
+"pages": [
+"https://www.mobilecountyema.gov/public-records",
+"https://www.mobilecountyema.gov/publicrecords",
+"https://www.mobilecountyema.gov/open-records"
 ]
 },
 {
@@ -426275,6 +430110,18 @@
 "pages": []
 },
 {
+"name": "Monongalia County Clerk's Office",
+"site": "monongaliacountyclerk.gov",
+"lat": null,
+"lon": null,
+"kind": "Org",
+"pop": 0,
+"state": "West Virginia",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
 "name": "Monongalia County Prosecutor's Office",
 "site": "monongaliaprosecutor.gov",
 "lat": null,
@@ -426829,6 +430676,20 @@
 "pop": 0,
 "state": "Ohio",
 "email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "Monroe",
+"site": "monroeoregon.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Oregon",
+"email": [
+"cityhall@monroeoregon.gov"
+],
 "portal": [],
 "pages": []
 },
@@ -427414,6 +431275,22 @@
 "kind": "Town",
 "pop": 0,
 "state": "New York",
+"email": [
+"info@montebellony.gov",
+"villageclerk@montebellony.gov",
+"deputyclerk@montebellony.gov"
+],
+"portal": [],
+"pages": []
+},
+{
+"name": "Montebello, NY",
+"site": "montebellony.gov",
+"lat": null,
+"lon": null,
+"kind": "Town",
+"pop": 0,
+"state": "New York",
 "email": [],
 "portal": [],
 "pages": []
@@ -427986,6 +431863,26 @@
 "kind": "City",
 "pop": 0,
 "state": "Ohio",
+"email": [
+"administration@montgomeryohio.gov"
+],
+"portal": [
+"https://montgomeryohio.nextrequest.com/",
+"https://assets.nextrequest.com/assets/favicon-7e83b1c8791f5f32b500edc9a0e13f16b100b99bb27021827bb86055930da8ff.ico",
+"https://assets.nextrequest.com/manifest.json"
+],
+"pages": [
+"https://montgomeryohio.nextrequest.com/"
+]
+},
+{
+"name": "Montgomery",
+"site": "montgomeryohio.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Ohio",
 "email": [],
 "portal": [
 "https://montgomeryohio.nextrequest.com/",
@@ -428507,6 +432404,18 @@
 "pages": []
 },
 {
+"name": "Montville Water Pollution Control Authority",
+"site": "montvillewpcact.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Connecticut",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
 "name": "Montville",
 "site": "montvilleyouthct.gov",
 "lat": null,
@@ -428956,6 +432865,21 @@
 "email": [],
 "portal": [],
 "pages": []
+},
+{
+"name": "Morgan County Engineer's Office",
+"site": "morgancoengineeroh.gov",
+"lat": null,
+"lon": null,
+"kind": "Org",
+"pop": 0,
+"state": "Ohio",
+"email": [],
+"portal": [],
+"pages": [
+"https://www.morgancoengineeroh.gov/publicrecords",
+"https://www.morgancoengineeroh.gov/public-records-request"
+]
 },
 {
 "name": "Morgan County Engineer's Office",
@@ -429439,6 +433363,20 @@
 "pop": 0,
 "state": "Utah",
 "email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "Morrill County Courthouse",
+"site": "morrillcountyne.gov",
+"lat": null,
+"lon": null,
+"kind": "Org",
+"pop": 0,
+"state": "Nebraska",
+"email": [
+"clerk@morrillcountyne.gov"
+],
 "portal": [],
 "pages": []
 },
@@ -430007,6 +433945,18 @@
 "pages": []
 },
 {
+"name": "Moulton",
+"site": "moultoncityal.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Alabama",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
 "name": "Moulton Police Department",
 "site": "moultonpdtx.gov",
 "lat": null,
@@ -430537,6 +434487,20 @@
 "pop": 0,
 "state": "Florida",
 "email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "Mount Holly",
+"site": "mounthollyvt.gov",
+"lat": null,
+"lon": null,
+"kind": "Town",
+"pop": 0,
+"state": "Vermont",
+"email": [
+"administrative.officer@mounthollyvt.org"
+],
 "portal": [],
 "pages": []
 },
@@ -431086,6 +435050,22 @@
 "state": "Pennsylvania",
 "email": [],
 "portal": [],
+"pages": [
+"https://www.mtpenn.gov/public-records",
+"https://www.mtpenn.gov/publicrecords",
+"https://www.mtpenn.gov/open-records"
+]
+},
+{
+"name": "Mount Penn",
+"site": "mtpenn.gov",
+"lat": null,
+"lon": null,
+"kind": "Town",
+"pop": 0,
+"state": "Pennsylvania",
+"email": [],
+"portal": [],
 "pages": []
 },
 {
@@ -431537,6 +435517,22 @@
 "email": [],
 "portal": [],
 "pages": []
+},
+{
+"name": "Mulberry",
+"site": "mulberryfirear.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Arkansas",
+"email": [],
+"portal": [],
+"pages": [
+"https://www.mulberryfirear.gov/public-records",
+"https://www.mulberryfirear.gov/publicrecords",
+"https://www.mulberryfirear.gov/open-records"
+]
 },
 {
 "name": "Mulberry",
@@ -432099,6 +436095,18 @@
 "https://www.murfreesboroar.gov/public-information-request",
 "https://www.murfreesboroar.gov/open-records"
 ]
+},
+{
+"name": "Murphysboro",
+"site": "murphysboro-il.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Illinois",
+"email": [],
+"portal": [],
+"pages": []
 },
 {
 "name": "Murphysboro",
@@ -432985,6 +436993,28 @@
 "kind": "Town",
 "pop": 0,
 "state": "Massachusetts",
+"email": [
+"townclerk@nantucket-ma.gov",
+"townmanager@nantucket-ma.gov"
+],
+"portal": [
+"https://nantucketma.justfoia.com/publicportal/home/newrequest",
+"https://nantucketma.justfoia.com/Forms/Launch/5ecd94c0-a61d-415f-959f-d0c500c5abd2"
+],
+"pages": [
+"https://nantucket-ma.gov/920/Public-Records-Request",
+"https://nantucket-ma.gov/1604/Public-Information",
+"https://nantucket-ma.gov/3376/Public-Records-Law"
+]
+},
+{
+"name": "Nantucket",
+"site": "nantucket-ma.gov",
+"lat": null,
+"lon": null,
+"kind": "Town",
+"pop": 0,
+"state": "Massachusetts",
 "email": [],
 "portal": [
 "https://nantucketma.justfoia.com/publicportal/home/newrequest",
@@ -433501,6 +437531,18 @@
 "pages": []
 },
 {
+"name": "Metropolitan Government of Nashville and Davidson County",
+"site": "nashvillevaccines.gov",
+"lat": null,
+"lon": null,
+"kind": "Org",
+"pop": 0,
+"state": "Tennessee",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
 "name": "Nashwauk",
 "site": "nashwaukmn.gov",
 "lat": null,
@@ -433972,6 +438014,18 @@
 "https://www.nederlandco.gov/1211/Public-Records-Request",
 "https://www.nederlandco.gov/1210/Public-Records-Request"
 ]
+},
+{
+"name": "Nehalem",
+"site": "nehalem.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Oregon",
+"email": [],
+"portal": [],
+"pages": []
 },
 {
 "name": "Nehalem",
@@ -434593,6 +438647,18 @@
 },
 {
 "name": "Newark",
+"site": "newarktexas.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Texas",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "Newark",
 "site": "newarkwi.gov",
 "lat": null,
 "lon": null,
@@ -435108,6 +439174,20 @@
 "pop": 0,
 "state": "Connecticut",
 "email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "New Carlisle",
+"site": "newcarlisleohio.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Ohio",
+"email": [
+"general@newcarlisleohio.gov"
+],
 "portal": [],
 "pages": []
 },
@@ -435665,6 +439745,18 @@
 },
 {
 "name": "New Hope",
+"site": "newhopemn.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Minnesota",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "New Hope",
 "site": "newhopetx.gov",
 "lat": null,
 "lon": null,
@@ -436122,6 +440214,18 @@
 "kind": "City",
 "pop": 0,
 "state": "Louisiana",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "New Paltz Police Department",
+"site": "newpaltzpolice.gov",
+"lat": null,
+"lon": null,
+"kind": "Town",
+"pop": 0,
+"state": "New York",
 "email": [],
 "portal": [],
 "pages": []
@@ -436682,6 +440786,18 @@
 "pages": []
 },
 {
+"name": "Newton County Board of Commissioners",
+"site": "newtoncountyga.gov",
+"lat": null,
+"lon": null,
+"kind": "Org",
+"pop": 0,
+"state": "Georgia",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
 "name": "Newton County",
 "site": "newtoncountymo.gov",
 "lat": null,
@@ -437209,6 +441325,23 @@
 "kind": "City",
 "pop": 0,
 "state": "Florida",
+"email": [
+"cityadmin@nicevillefl.gov",
+"citymanager@nicevillefl.gov"
+],
+"portal": [],
+"pages": [
+"https://www.nicevillefl.gov/m/directory/department?did=43"
+]
+},
+{
+"name": "Niceville",
+"site": "nicevillefl.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Florida",
 "email": [],
 "portal": [],
 "pages": []
@@ -437686,6 +441819,18 @@
 "https://www.noblecountyprosecutoroh.gov/publicrecords",
 "https://www.noblecountyprosecutoroh.gov/open-records"
 ]
+},
+{
+"name": "Noble Police Department",
+"site": "nobleokpd.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Oklahoma",
+"email": [],
+"portal": [],
+"pages": []
 },
 {
 "name": "Noble Police Department",
@@ -438214,6 +442359,18 @@
 "pages": []
 },
 {
+"name": "Norris",
+"site": "norristn.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Tennessee",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
 "name": "Norristown",
 "site": "norristown.gov",
 "lat": null,
@@ -438701,6 +442858,18 @@
 "pages": [
 "https://www.northdansville.gov/government/public-records"
 ]
+},
+{
+"name": "North Enid",
+"site": "northenid.gov",
+"lat": null,
+"lon": null,
+"kind": "Town",
+"pop": 0,
+"state": "Oklahoma",
+"email": [],
+"portal": [],
+"pages": []
 },
 {
 "name": "North Enid",
@@ -439265,6 +443434,18 @@
 "pages": []
 },
 {
+"name": "North Lauderdale (FL)",
+"site": "northlauderdale.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Florida",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
 "name": "North Lebanon Township",
 "site": "northlebanontwppa.gov",
 "lat": null,
@@ -439679,6 +443860,18 @@
 "lat": null,
 "lon": null,
 "kind": "City",
+"pop": 0,
+"state": "Wisconsin",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "North Prairie",
+"site": "northprairiewi.gov",
+"lat": null,
+"lon": null,
+"kind": "Town",
 "pop": 0,
 "state": "Wisconsin",
 "email": [],
@@ -440225,6 +444418,30 @@
 "kind": "City",
 "pop": 0,
 "state": "Michigan",
+"email": [
+"cityclerk@norwaymi.gov",
+"billingclerk@norwaymi.gov",
+"accountingclerk@norwaymi.gov"
+],
+"portal": [
+"https://www.facebook.com/sharer/sharer.php?u=http://www.norwaymi.gov/publicrecords",
+"https://www.twitter.com/home?status=http://www.norwaymi.gov/publicrecords",
+"https://www.plus.google.com/share?url=http://www.norwaymi.gov/publicrecords"
+],
+"pages": [
+"https://www.norwaymi.gov/public-records",
+"https://www.norwaymi.gov/publicrecords",
+"https://www.norwaymi.gov/open-records"
+]
+},
+{
+"name": "Norway",
+"site": "norwaymi.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Michigan",
 "email": [],
 "portal": [
 "https://www.facebook.com/sharer/sharer.php?u=http://www.norwaymi.gov/publicrecords",
@@ -440688,6 +444905,21 @@
 "https://www.nsmithfieldpdri.gov/public-records",
 "https://www.nsmithfieldpdri.gov/publicrecords",
 "https://www.nsmithfieldpdri.gov/open-records"
+]
+},
+{
+"name": "North Smithfield",
+"site": "nsmithfieldri.gov",
+"lat": null,
+"lon": null,
+"kind": "Town",
+"pop": 0,
+"state": "Rhode Island",
+"email": [],
+"portal": [],
+"pages": [
+"https://www.nsmithfieldri.gov/217/Make-a-Public-Records-Request",
+"https://nsmithfieldri.gov/217/Make-a-Public-Records-Request"
 ]
 },
 {
@@ -441229,6 +445461,18 @@
 "pages": [
 "https://www.oakhillfl.gov/informational-pages/public-record-requests"
 ]
+},
+{
+"name": "Oak Hill",
+"site": "oakhillwv.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "West Virginia",
+"email": [],
+"portal": [],
+"pages": []
 },
 {
 "name": "Oak Hill",
@@ -442282,6 +446526,18 @@
 "pages": []
 },
 {
+"name": "Oconomowoc Lake",
+"site": "oconlakewi.gov",
+"lat": null,
+"lon": null,
+"kind": "Town",
+"pop": 0,
+"state": "Wisconsin",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
 "name": "Oconomowoc",
 "site": "oconomowoc-wi.gov",
 "lat": null,
@@ -442765,6 +447021,18 @@
 "kind": "City",
 "pop": 0,
 "state": "New York",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "Ogden Valley City",
+"site": "ogdenvalley.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Utah",
 "email": [],
 "portal": [],
 "pages": []
@@ -443332,6 +447600,18 @@
 "pages": []
 },
 {
+"name": "Old Town Township",
+"site": "oldtowntownship-il.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Illinois",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
 "name": "Oliver Springs",
 "site": "oliversprings-tn.gov",
 "lat": null,
@@ -443872,6 +448152,18 @@
 "pages": []
 },
 {
+"name": "Onslow County Government",
+"site": "onslowcountync.gov",
+"lat": null,
+"lon": null,
+"kind": "Org",
+"pop": 0,
+"state": "North Carolina",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
 "name": "Onslow County Sheriff's Office",
 "site": "onslowsheriffnc.gov",
 "lat": null,
@@ -444324,6 +448616,18 @@
 "https://www.orangecountync.gov/1657/Public-Records-Policy",
 "https://www.orangecountync.gov/3843/Request-Public-Records"
 ]
+},
+{
+"name": "Orange County (NY)",
+"site": "orangecountyny.gov",
+"lat": null,
+"lon": null,
+"kind": "Org",
+"pop": 0,
+"state": "New York",
+"email": [],
+"portal": [],
+"pages": []
 },
 {
 "name": "Orange County (NY)",
@@ -444865,6 +449169,22 @@
 "pages": []
 },
 {
+"name": "Orlando",
+"site": "orlandofl.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Florida",
+"email": [],
+"portal": [
+"https://gxa.granicus.com/chatbot/app/a1d9a415-6314-3ee6-b1a3-b1940fe74632",
+"https://granicus.com/product/opencities",
+"https://granicus.com/solution/govaccess/opencities/"
+],
+"pages": []
+},
+{
 "name": "Orleans County",
 "site": "orleanscountyny.gov",
 "lat": null,
@@ -445375,6 +449695,25 @@
 "kind": "City",
 "pop": 0,
 "state": "Missouri",
+"email": [
+"cityclerk@osbornmo.gov",
+"clerk@cityofosborn.com"
+],
+"portal": [],
+"pages": [
+"https://www.osbornmo.gov/public-information-request",
+"https://osbornmo.gov/public-information-request",
+"https://osbornmo.gov/open-records"
+]
+},
+{
+"name": "Osborn",
+"site": "osbornmo.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Missouri",
 "email": [],
 "portal": [],
 "pages": [
@@ -445835,6 +450174,21 @@
 "pop": 0,
 "state": "Ohio",
 "email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "Oswego County Central Services",
+"site": "oswegocountyny.gov",
+"lat": null,
+"lon": null,
+"kind": "Org",
+"pop": 0,
+"state": "New York",
+"email": [
+"countyclerk@oswegocountyny.gov",
+"countyclerk@oswegocounty.com"
+],
 "portal": [],
 "pages": []
 },
@@ -446366,6 +450720,25 @@
 ],
 "pages": [
 "https://www.outagamie.gov/Our-County/Sheriffs-Office/Open-Records-Request",
+"https://www.outagamie.gov/Our-County/Sheriffs-Office/Open-Records-Request?lang_update=639318356474438007"
+]
+},
+{
+"name": "Outagamie County Wisconsin",
+"site": "outagamie.gov",
+"lat": null,
+"lon": null,
+"kind": "Org",
+"pop": 0,
+"state": "Wisconsin",
+"email": [],
+"portal": [
+"https://granicus.com/product/opencities",
+"https://gxa.granicus.com/chatbot/app/a81df2e7-e014-330a-974f-12bd82c0a41d",
+"https://granicus.com/solution/govaccess/opencities/"
+],
+"pages": [
+"https://www.outagamie.gov/Our-County/Sheriffs-Office/Open-Records-Request",
 "https://www.outagamie.gov/Our-County/Sheriffs-Office/Open-Records-Request?lang_update=639308759139828472"
 ]
 },
@@ -446731,6 +451104,18 @@
 "lat": null,
 "lon": null,
 "kind": "Town",
+"pop": 0,
+"state": "Michigan",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "Oxford Police",
+"site": "oxfordpdmi.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
 "pop": 0,
 "state": "Michigan",
 "email": [],
@@ -447222,6 +451607,18 @@
 "pages": []
 },
 {
+"name": "Palatka Police Department",
+"site": "palatkapd.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Florida",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
 "name": "Palisades Park",
 "site": "palisadesparknj.gov",
 "lat": null,
@@ -447664,6 +452061,20 @@
 "pop": 0,
 "state": "Washington",
 "email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "Martin County Property Appraiser Office",
+"site": "pamartinfl.gov",
+"lat": null,
+"lon": null,
+"kind": "Org",
+"pop": 0,
+"state": "Florida",
+"email": [
+"info@pamartinfl.gov"
+],
 "portal": [],
 "pages": []
 },
@@ -448200,6 +452611,18 @@
 "pages": []
 },
 {
+"name": "Paramus Police Departmnet",
+"site": "paramuspolice.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "New Jersey",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
 "name": "Parishville",
 "site": "parishvilleny.gov",
 "lat": null,
@@ -448663,6 +453086,21 @@
 "pop": 0,
 "state": "Missouri",
 "email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "Parkin",
+"site": "parkinar.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Arkansas",
+"email": [
+"waterclerk@parkinar.gov",
+"courtclerk@parkinar.gov"
+],
 "portal": [],
 "pages": []
 },
@@ -449171,6 +453609,22 @@
 "https://villageofpatchogueny.nextrequest.com/"
 ],
 "pages": []
+},
+{
+"name": "Paterson",
+"site": "patersonnj.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "New Jersey",
+"email": [],
+"portal": [
+"https://patersonnj.govqa.us/WEBAPP/_rs/"
+],
+"pages": [
+"https://www.patersonnj.gov/department/division.php?structureid=183"
+]
 },
 {
 "name": "Paterson",
@@ -449791,6 +454245,18 @@
 "pages": []
 },
 {
+"name": "Pembroke Park",
+"site": "pdtppfl.gov",
+"lat": null,
+"lon": null,
+"kind": "Town",
+"pop": 0,
+"state": "Florida",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
 "name": "Peabody",
 "site": "peabodyma.gov",
 "lat": null,
@@ -450242,6 +454708,23 @@
 "email": [],
 "portal": [],
 "pages": []
+},
+{
+"name": "Pell City",
+"site": "pellcity.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Alabama",
+"email": [
+"revenue-clerks@pellcity.gov",
+"revenue-clerks@cityofpellcity.net"
+],
+"portal": [],
+"pages": [
+"https://www.pellcity.gov/public-records"
+]
 },
 {
 "name": "Pell City",
@@ -450801,6 +455284,23 @@
 "kind": "City",
 "pop": 0,
 "state": "Michigan",
+"email": [
+"pentlandtwpclerk@gmail.com"
+],
+"portal": [
+"https://pentlandtownshipmi.gov/wp-content/uploads/2025/04/written-public-summary-of-foia-procedures-and-guidelines-06-09-2015.pdf",
+"https://pentlandtownshipmi.gov/wp-content/uploads/2025/04/foia-policy-06-09-2015.pdf"
+],
+"pages": []
+},
+{
+"name": "Pentland Township",
+"site": "pentlandtownshipmi.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Michigan",
 "email": [],
 "portal": [],
 "pages": []
@@ -451307,6 +455807,18 @@
 "pages": []
 },
 {
+"name": "Perry, MO",
+"site": "perrycountymo.gov",
+"lat": null,
+"lon": null,
+"kind": "County",
+"pop": 0,
+"state": "Missouri",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
 "name": "Perrry County Board of Supervisors",
 "site": "perrycountyms.gov",
 "lat": null,
@@ -451756,6 +456268,21 @@
 "pop": 0,
 "state": "North Carolina",
 "email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "Perth",
+"site": "perthny.gov",
+"lat": null,
+"lon": null,
+"kind": "Town",
+"pop": 0,
+"state": "New York",
+"email": [
+"info@perthny.com",
+"info@perthny.gov"
+],
 "portal": [],
 "pages": []
 },
@@ -452844,6 +457371,20 @@
 },
 {
 "name": "Pickens County Government",
+"site": "pickenscountyga.gov",
+"lat": null,
+"lon": null,
+"kind": "Org",
+"pop": 0,
+"state": "Georgia",
+"email": [],
+"portal": [],
+"pages": [
+"https://www.pickenscountyga.gov/164/Open-Records-Request"
+]
+},
+{
+"name": "Pickens County Government",
 "site": "pickenscountysc.gov",
 "lat": null,
 "lon": null,
@@ -453314,6 +457855,18 @@
 "kind": "Org",
 "pop": 0,
 "state": "Georgia",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "Pike",
+"site": "pikecountyil.gov",
+"lat": null,
+"lon": null,
+"kind": "County",
+"pop": 0,
+"state": "Illinois",
 "email": [],
 "portal": [],
 "pages": []
@@ -453889,6 +458442,18 @@
 },
 {
 "name": "Pine Island",
+"site": "pineislandmn.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Minnesota",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "Pine Island",
 "site": "pineislandtx.gov",
 "lat": null,
 "lon": null,
@@ -454412,6 +458977,18 @@
 "pages": [
 "https://www.pittcountync.gov/429/Public-Information-Office"
 ]
+},
+{
+"name": "Pittman Center",
+"site": "pittmancentertn.gov",
+"lat": null,
+"lon": null,
+"kind": "Town",
+"pop": 0,
+"state": "Tennessee",
+"email": [],
+"portal": [],
+"pages": []
 },
 {
 "name": "Pittman Center",
@@ -454969,6 +459546,18 @@
 "pages": []
 },
 {
+"name": "Plainsboro",
+"site": "plainsboronj.gov",
+"lat": null,
+"lon": null,
+"kind": "Town",
+"pop": 0,
+"state": "New Jersey",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
 "name": "Plains",
 "site": "plainsmt.gov",
 "lat": null,
@@ -455474,6 +460063,18 @@
 "kind": "City",
 "pop": 0,
 "state": "Missouri",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "Pleasant Fire Department in Clark County",
+"site": "pleasantfireclarkoh.gov",
+"lat": null,
+"lon": null,
+"kind": "Org",
+"pop": 0,
+"state": "Ohio",
 "email": [],
 "portal": [],
 "pages": []
@@ -456008,6 +460609,18 @@
 {
 "name": "Plymouth Fire Department",
 "site": "plymouthct-fd.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Connecticut",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "Plymouth Police Department",
+"site": "plymouthct-pd.gov",
 "lat": null,
 "lon": null,
 "kind": "City",
@@ -456608,6 +461221,18 @@
 "pages": []
 },
 {
+"name": "Poinsett County Sheriff's Office",
+"site": "poinsettsheriffar.gov",
+"lat": null,
+"lon": null,
+"kind": "Org",
+"pop": 0,
+"state": "Arkansas",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
 "name": "Point Pleasant Beach",
 "site": "pointpleasantbeach.gov",
 "lat": null,
@@ -457137,6 +461762,23 @@
 "kind": "Org",
 "pop": 0,
 "state": "North Carolina",
+"email": [
+"admin@polknc.org"
+],
+"portal": [],
+"pages": [
+"https://www.polknc.gov/public_information_officer.php",
+"https://www.polknc.gov/sunshine_list.php"
+]
+},
+{
+"name": "Polk County Local Government",
+"site": "polknc.gov",
+"lat": null,
+"lon": null,
+"kind": "Org",
+"pop": 0,
+"state": "North Carolina",
 "email": [],
 "portal": [],
 "pages": [
@@ -457625,6 +462267,20 @@
 "pages": []
 },
 {
+"name": "Poplar Grove",
+"site": "poplargrove-il.gov",
+"lat": null,
+"lon": null,
+"kind": "Town",
+"pop": 0,
+"state": "Illinois",
+"email": [],
+"portal": [
+"https://il-poplargrove.civicplus.com/DocumentCenter/View/117/FOIA-Request-Form"
+],
+"pages": []
+},
+{
 "name": "Poplarville Mississippi",
 "site": "poplarvillems.gov",
 "lat": null,
@@ -458049,6 +462705,21 @@
 "pop": 0,
 "state": "Wisconsin",
 "email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "Porter County Government",
+"site": "portercountyin.gov",
+"lat": null,
+"lon": null,
+"kind": "Org",
+"pop": 0,
+"state": "Indiana",
+"email": [
+"recorder@porterco.org",
+"spiazza@portercountyin.gov"
+],
 "portal": [],
 "pages": []
 },
@@ -458585,6 +463256,18 @@
 "pages": []
 },
 {
+"name": "Portsmouth Sheriff's Office",
+"site": "portsmouthsheriffsofficeva.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Virginia",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
 "name": "Portsmouth Township",
 "site": "portsmouthtownshipmi.gov",
 "lat": null,
@@ -459076,6 +463759,20 @@
 "pop": 0,
 "state": "Iowa",
 "email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "Potter County",
+"site": "pottercountypa.gov",
+"lat": null,
+"lon": null,
+"kind": "Org",
+"pop": 0,
+"state": "Pennsylvania",
+"email": [
+"contact@pottercountypa.net"
+],
 "portal": [],
 "pages": []
 },
@@ -459605,6 +464302,20 @@
 "kind": "Town",
 "pop": 0,
 "state": "Oregon",
+"email": [
+"admin@prairiecityor.gov"
+],
+"portal": [],
+"pages": []
+},
+{
+"name": "Prairie City",
+"site": "prairiecityor.gov",
+"lat": null,
+"lon": null,
+"kind": "Town",
+"pop": 0,
+"state": "Oregon",
 "email": [],
 "portal": [],
 "pages": []
@@ -460032,6 +464743,18 @@
 "email": [
 "clerk@prestonadamscountywi.gov"
 ],
+"portal": [],
+"pages": []
+},
+{
+"name": "Preston County Commission",
+"site": "prestoncountywv.gov",
+"lat": null,
+"lon": null,
+"kind": "Org",
+"pop": 0,
+"state": "West Virginia",
+"email": [],
 "portal": [],
 "pages": []
 },
@@ -460551,6 +465274,20 @@
 "kind": "Town",
 "pop": 0,
 "state": "North Carolina",
+"email": [
+"townofproctorville@proctorvillenc.com"
+],
+"portal": [],
+"pages": []
+},
+{
+"name": "Proctorville",
+"site": "proctorvillenc.gov",
+"lat": null,
+"lon": null,
+"kind": "Town",
+"pop": 0,
+"state": "North Carolina",
 "email": [],
 "portal": [],
 "pages": []
@@ -461058,6 +465795,18 @@
 "portal": [
 "https://pulaskicountysheriff.nextrequest.com/"
 ],
+"pages": []
+},
+{
+"name": "Punta Gorda",
+"site": "puntagordafl.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Florida",
+"email": [],
+"portal": [],
 "pages": []
 },
 {
@@ -461598,6 +466347,21 @@
 "state": "Maryland",
 "email": [],
 "portal": [],
+"pages": [
+"https://www.qac.org/m/directory/department?did=56",
+"https://www.qac.org/1170/Community-Affairs-Public-Information"
+]
+},
+{
+"name": "Queen Anne's County Government",
+"site": "qac.gov",
+"lat": null,
+"lon": null,
+"kind": "Org",
+"pop": 0,
+"state": "Maryland",
+"email": [],
+"portal": [],
 "pages": []
 },
 {
@@ -462018,6 +466782,18 @@
 "kind": "Town",
 "pop": 0,
 "state": "Mississippi",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "Raleigh NC",
+"site": "raleighnc.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "North Carolina",
 "email": [],
 "portal": [],
 "pages": []
@@ -462529,6 +467305,18 @@
 "kind": "Town",
 "pop": 0,
 "state": "New York",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "Randolph County Sheriffs Office",
+"site": "randolphsheriffwv.gov",
+"lat": null,
+"lon": null,
+"kind": "Org",
+"pop": 0,
+"state": "West Virginia",
 "email": [],
 "portal": [],
 "pages": []
@@ -463122,6 +467910,18 @@
 "pages": []
 },
 {
+"name": "Raymond",
+"site": "raymondmaine.gov",
+"lat": null,
+"lon": null,
+"kind": "Town",
+"pop": 0,
+"state": "Maine",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
 "name": "Raytown Mo",
 "site": "raytownmo.gov",
 "lat": null,
@@ -463562,6 +468362,18 @@
 "https://www.readysiskiyou.gov/publicrecords",
 "https://www.readysiskiyou.gov/open-records"
 ]
+},
+{
+"name": "San Antonio",
+"site": "readysouthtexas.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Texas",
+"email": [],
+"portal": [],
+"pages": []
 },
 {
 "name": "San Antonio",
@@ -464079,6 +468891,18 @@
 "https://cityofredlandsca.nextrequest.com/",
 "https://www.redlands.gov/open-government/"
 ]
+},
+{
+"name": "Redlands Police Department",
+"site": "redlandspd.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "California",
+"email": [],
+"portal": [],
+"pages": []
 },
 {
 "name": "Redlands Police Department",
@@ -464627,6 +469451,20 @@
 "kind": "Town",
 "pop": 0,
 "state": "New York",
+"email": [
+"town@remsenny.gov"
+],
+"portal": [],
+"pages": []
+},
+{
+"name": "Remsen",
+"site": "remsenny.gov",
+"lat": null,
+"lon": null,
+"kind": "Town",
+"pop": 0,
+"state": "New York",
 "email": [],
 "portal": [],
 "pages": []
@@ -465101,6 +469939,22 @@
 "pop": 0,
 "state": "Virginia",
 "email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "Rhinebeck",
+"site": "rhinebeckny.gov",
+"lat": null,
+"lon": null,
+"kind": "Town",
+"pop": 0,
+"state": "New York",
+"email": [
+"townclerk@rhinebeckny.gov",
+"zoningclerk@rhinebeckny.gov",
+"townboard@rhinebeckny.gov"
+],
 "portal": [],
 "pages": []
 },
@@ -465665,6 +470519,22 @@
 "kind": "Org",
 "pop": 0,
 "state": "Wisconsin",
+"email": [
+"clerk@townofhenriettawi.gov",
+"clerk@tn.richwood.wi.gov",
+"clerk@townofbloomwi.gov"
+],
+"portal": [],
+"pages": []
+},
+{
+"name": "Richland County",
+"site": "richlandcountywi.gov",
+"lat": null,
+"lon": null,
+"kind": "Org",
+"pop": 0,
+"state": "Wisconsin",
 "email": [],
 "portal": [],
 "pages": []
@@ -466178,6 +471048,24 @@
 "kind": "City",
 "pop": 0,
 "state": "Tennessee",
+"email": [
+"info@ridgesidetn.gov"
+],
+"portal": [],
+"pages": [
+"https://www.ridgesidetn.gov/government/public-records.php",
+"https://ridgesidetn.gov/government/public-records.php",
+"https://www.ridgesidetn.gov/public-records"
+]
+},
+{
+"name": "Ridgeside",
+"site": "ridgesidetn.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Tennessee",
 "email": [],
 "portal": [],
 "pages": [
@@ -466673,6 +471561,18 @@
 "https://www.ripon-wi.gov/publicrecords",
 "https://www.ripon-wi.gov/open-records"
 ]
+},
+{
+"name": "Ripon",
+"site": "riponca.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "California",
+"email": [],
+"portal": [],
+"pages": []
 },
 {
 "name": "Ripon",
@@ -467194,6 +472094,26 @@
 "email": [],
 "portal": [],
 "pages": []
+},
+{
+"name": "Riverton City",
+"site": "rivertonutah.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Utah",
+"email": [
+"recorder@rivertonutah.gov",
+"citymanager@rivertonutah.gov"
+],
+"portal": [
+"https://cityofrivertonut.nextrequest.com/",
+"https://cityofrivertonutpd.nextrequest.com/"
+],
+"pages": [
+"https://www.rivertonutah.gov/recorder/records-request.php"
+]
 },
 {
 "name": "Riverton City",
@@ -467755,6 +472675,20 @@
 "pop": 0,
 "state": "New Hampshire",
 "email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "Rochester Township",
+"site": "rochestertownshipmn.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Minnesota",
+"email": [
+"rochestertownshipclerk@gmail.com"
+],
 "portal": [],
 "pages": []
 },
@@ -468833,6 +473767,18 @@
 "pages": []
 },
 {
+"name": "Rocky Ford",
+"site": "rockyford-co.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Colorado",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
 "name": "Rocky Hill, NJ",
 "site": "rockyhill-nj.gov",
 "lat": null,
@@ -469339,6 +474285,24 @@
 "kind": "City",
 "pop": 0,
 "state": "Georgia",
+"email": [
+"openrecords@romepolice.com"
+],
+"portal": [],
+"pages": [
+"https://www.romega.gov/m/directory/department?did=37",
+"https://www.romega.gov/m/directory/department?did=15",
+"https://romega.gov/m/directory/department?did=37"
+]
+},
+{
+"name": "Rome, Georgia",
+"site": "romega.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Georgia",
 "email": [],
 "portal": [],
 "pages": []
@@ -469835,6 +474799,22 @@
 "kind": "City",
 "pop": 0,
 "state": "Oregon",
+"email": [
+"info@roseburgor.gov"
+],
+"portal": [],
+"pages": [
+"https://roseburgor.gov/departments/administration/public-records-request-form"
+]
+},
+{
+"name": "Roseburg",
+"site": "roseburgor.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Oregon",
 "email": [],
 "portal": [],
 "pages": [
@@ -470301,6 +475281,24 @@
 "email": [],
 "portal": [],
 "pages": []
+},
+{
+"name": "Rothsay",
+"site": "rothsay.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Minnesota",
+"email": [
+"city@rothsay.gov"
+],
+"portal": [],
+"pages": [
+"https://www.rothsay.gov/public-information-request",
+"https://rothsay.gov/public-information-request",
+"https://rothsay.gov/open-records"
+]
 },
 {
 "name": "Rothsay",
@@ -470830,6 +475828,18 @@
 "pages": [
 "https://www.ruidoso-nm.gov/inspection-of-public-records-request"
 ]
+},
+{
+"name": "Rule",
+"site": "ruletexas.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Texas",
+"email": [],
+"portal": [],
+"pages": []
 },
 {
 "name": "Rule",
@@ -471854,6 +476864,18 @@
 "pages": []
 },
 {
+"name": "Sacramento County Sheriff's Office",
+"site": "sacsheriff.gov",
+"lat": null,
+"lon": null,
+"kind": "Org",
+"pop": 0,
+"state": "California",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
 "name": "Saddle Brook Township",
 "site": "saddlebrooknj.gov",
 "lat": null,
@@ -472362,6 +477384,22 @@
 "pages": [
 "https://www.salemma.gov/m/newsflash/home/detail/38",
 "https://www.salemma.gov/m/newsflash/home/detail/333"
+]
+},
+{
+"name": "Salem New Hampshire",
+"site": "salemnh.gov",
+"lat": null,
+"lon": null,
+"kind": "Town",
+"pop": 0,
+"state": "New Hampshire",
+"email": [],
+"portal": [],
+"pages": [
+"https://www.salemnh.gov/476/Public-Records-Center",
+"https://www.salemnh.gov/1156/91-A-Right-to-Know-Log",
+"https://www.salemnh.gov/FormCenter/Town-Manager-11/Public-Records-Request-Form-52"
 ]
 },
 {
@@ -472966,6 +478004,18 @@
 "pages": []
 },
 {
+"name": "San Anselmo",
+"site": "sananselmolibrary.gov",
+"lat": null,
+"lon": null,
+"kind": "Town",
+"pop": 0,
+"state": "California",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
 "name": "San Benito County Clerk-Recorder-Elections",
 "site": "sanbenitocounty-ca-cre.gov",
 "lat": null,
@@ -473536,6 +478586,18 @@
 "kind": "City",
 "pop": 0,
 "state": "Oklahoma",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "Sandstone",
+"site": "sandstonemn.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Minnesota",
 "email": [],
 "portal": [],
 "pages": []
@@ -474152,6 +479214,18 @@
 "pages": []
 },
 {
+"name": "San Leandro",
+"site": "sanleandro.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "California",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
 "name": "San Marcos California",
 "site": "sanmarcosca.gov",
 "lat": null,
@@ -474707,6 +479781,28 @@
 "kind": "County",
 "pop": 0,
 "state": "California",
+"email": [
+"infodesk@santacruzcountyca.gov"
+],
+"portal": [
+"https://www.santacruzcountyca.gov/Government/PublicRecordsRequest.aspx",
+"https://santacruzcountyca.gov/Government/PublicRecordsRequest.aspx",
+"https://countyfire.santacruzcountyca.gov/FireResources/SantaCruzCountyFireMarshal/PublicRecordsActRequests.aspx"
+],
+"pages": [
+"https://www.santacruzcountyca.gov/Government/PublicRecordsRequest.aspx",
+"https://cdi.santacruzcountyca.gov/UPC/RecordsParcelResearch/RecordsRequestForm.aspx",
+"https://countyfire.santacruzcountyca.gov/FireResources/SantaCruzCountyFireMarshal/PublicRecordsActRequests.aspx"
+]
+},
+{
+"name": "Santa Cruz",
+"site": "santacruzcountyca.gov",
+"lat": null,
+"lon": null,
+"kind": "County",
+"pop": 0,
+"state": "California",
 "email": [],
 "portal": [
 "https://www.santacruzcountyca.gov/Government/PublicRecordsRequest.aspx"
@@ -475210,6 +480306,18 @@
 "https://www.saratogacountyny.gov/foil/",
 "https://saratogacountyny.justfoia.com/publicportal"
 ]
+},
+{
+"name": "Saratoga County Sheriffs Office",
+"site": "saratogacountysheriff.gov",
+"lat": null,
+"lon": null,
+"kind": "Org",
+"pop": 0,
+"state": "New York",
+"email": [],
+"portal": [],
+"pages": []
 },
 {
 "name": "Saratoga County Sheriffs Office",
@@ -475791,6 +480899,20 @@
 "state": "New York",
 "email": [],
 "portal": [],
+"pages": [
+"https://www.sbgny.gov/forms/freedom-of-information-law-request/"
+]
+},
+{
+"name": "South Blooming Grove",
+"site": "sbgny.gov",
+"lat": null,
+"lon": null,
+"kind": "Town",
+"pop": 0,
+"state": "New York",
+"email": [],
+"portal": [],
 "pages": []
 },
 {
@@ -476239,6 +481361,20 @@
 "pop": 0,
 "state": "Illinois",
 "email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "Schuyler County",
+"site": "schuylercountyny.gov",
+"lat": null,
+"lon": null,
+"kind": "Org",
+"pop": 0,
+"state": "New York",
+"email": [
+"clerk@nyvillageofodessa.com"
+],
 "portal": [],
 "pages": []
 },
@@ -476763,6 +481899,22 @@
 "pages": [
 "https://scottky.gov/open-records-request/",
 "https://scottky.gov/open-records-request/"
+]
+},
+{
+"name": "Scotts Bluff County",
+"site": "scottsbluffcountyne.gov",
+"lat": null,
+"lon": null,
+"kind": "Org",
+"pop": 0,
+"state": "Nebraska",
+"email": [],
+"portal": [],
+"pages": [
+"https://scottsbluffcountyne.gov/county-clerk/freedom-of-information-request/",
+"https://scottsbluffcountyne.gov/public-records/",
+"https://scottsbluffcountyne.gov/wp-login.php?redirect_to=https%3A%2F%2Fscottsbluffcountyne.gov%2Fpublic-records%2F"
 ]
 },
 {
@@ -477878,6 +483030,25 @@
 "kind": "Org",
 "pop": 0,
 "state": "Florida",
+"email": [
+"publicrecords@seminolecountyfl.gov",
+"ce_clerk@seminolecountyfl.gov",
+"clerk@seminoleclerk.org"
+],
+"portal": [],
+"pages": [
+"https://www.seminolecountyfl.gov/departments-services/county-managers-office/public-records-request",
+"https://www.seminolecountyfl.gov:443/departments-services/county-managers-office/public-records-request"
+]
+},
+{
+"name": "Seminole County Government",
+"site": "seminolecountyfl.gov",
+"lat": null,
+"lon": null,
+"kind": "Org",
+"pop": 0,
+"state": "Florida",
 "email": [],
 "portal": [],
 "pages": []
@@ -478340,6 +483511,18 @@
 "kind": "City",
 "pop": 0,
 "state": "Pennsylvania",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "Sevier County Arkansas",
+"site": "seviercountyar.gov",
+"lat": null,
+"lon": null,
+"kind": "Org",
+"pop": 0,
+"state": "Arkansas",
 "email": [],
 "portal": [],
 "pages": []
@@ -478827,6 +484010,18 @@
 "kind": "City",
 "pop": 0,
 "state": "Ohio",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "Shamrock Township",
+"site": "shamrocktwpmn.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Minnesota",
 "email": [],
 "portal": [],
 "pages": []
@@ -479367,6 +484562,18 @@
 "pages": []
 },
 {
+"name": "Shawnee Township",
+"site": "shawneetownshipohio.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Ohio",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
 "name": "Sheboygan County",
 "site": "sheboygancountywi.gov",
 "lat": null,
@@ -479872,6 +485079,22 @@
 "pop": 0,
 "state": "Montana",
 "email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "Sheridan County",
+"site": "sheridancountywy.gov",
+"lat": null,
+"lon": null,
+"kind": "Org",
+"pop": 0,
+"state": "Wyoming",
+"email": [
+"clerk@sheridancountywy.gov",
+"district-court-clerk@sheridancountywy.gov",
+"erecording@cscglobal.com"
+],
 "portal": [],
 "pages": []
 },
@@ -480402,6 +485625,20 @@
 "kind": "Org",
 "pop": 0,
 "state": "Michigan",
+"email": [
+"clerk.sherman.mason@gmail.com"
+],
+"portal": [],
+"pages": []
+},
+{
+"name": "Sherman Township, Mason County",
+"site": "shermantwpmasonmi.gov",
+"lat": null,
+"lon": null,
+"kind": "Org",
+"pop": 0,
+"state": "Michigan",
 "email": [],
 "portal": [],
 "pages": []
@@ -480897,6 +486134,18 @@
 "kind": "City",
 "pop": 0,
 "state": "Idaho",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "Show Low",
+"site": "showlowaz.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Arizona",
 "email": [],
 "portal": [],
 "pages": []
@@ -481483,6 +486732,18 @@
 "pages": []
 },
 {
+"name": "Silver Springs",
+"site": "silverspringsny.gov",
+"lat": null,
+"lon": null,
+"kind": "Town",
+"pop": 0,
+"state": "New York",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
 "name": "Silverstreet, SC",
 "site": "silverstreetsc.gov",
 "lat": null,
@@ -482028,6 +487289,18 @@
 "pages": []
 },
 {
+"name": "Skamania County",
+"site": "skamaniacounty.gov",
+"lat": null,
+"lon": null,
+"kind": "Org",
+"pop": 0,
+"state": "Washington",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
 "name": "Skaneateles",
 "site": "skanpoliceny.gov",
 "lat": null,
@@ -482549,6 +487822,18 @@
 "pages": []
 },
 {
+"name": "Smithers",
+"site": "smitherswv.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "West Virginia",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
 "name": "Smithfield Fire Department",
 "site": "smithfieldfireri.gov",
 "lat": null,
@@ -483028,6 +488313,18 @@
 "kind": "Town",
 "pop": 0,
 "state": "Colorado",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "Snowville Town Inc.",
+"site": "snowvilletown.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Utah",
 "email": [],
 "portal": [],
 "pages": []
@@ -483553,6 +488850,22 @@
 ]
 },
 {
+"name": "Somerset County Prosecutor's Office",
+"site": "somersetprosnj.gov",
+"lat": null,
+"lon": null,
+"kind": "Org",
+"pop": 0,
+"state": "New Jersey",
+"email": [],
+"portal": [],
+"pages": [
+"https://www.somersetprosnj.gov/public-records",
+"https://www.somersetprosnj.gov/publicrecords",
+"https://www.somersetprosnj.gov/open-records"
+]
+},
+{
 "name": "Somerset Township",
 "site": "somersettownshipmi.gov",
 "lat": null,
@@ -484005,6 +489318,20 @@
 "pages": [
 "https://www.southamboynj.gov/Errors/e500?aspxerrorpath=/government/public-records"
 ]
+},
+{
+"name": "Southampton Village Police Department",
+"site": "southamptonvillagepolice.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "New York",
+"email": [
+"info@southamptonvillagepolice.gov"
+],
+"portal": [],
+"pages": []
 },
 {
 "name": "Southampton Village Police Department",
@@ -484538,6 +489865,25 @@
 "kind": "City",
 "pop": 0,
 "state": "Michigan",
+"email": [
+"clerk@southfieldtownshipmi.gov",
+"deputyclerk@southfieldtownshipmi.gov",
+"info@southfieldtownshipmi.gov"
+],
+"portal": [
+"https://southfieldtownshipmi.gov/forms/#FOIA",
+"https://southfieldtownshipmi.gov/forms#FOIA"
+],
+"pages": []
+},
+{
+"name": "Southfield Township",
+"site": "southfieldtownshipmi.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Michigan",
 "email": [],
 "portal": [
 "https://southfieldtownshipmi.gov/forms/#FOIA",
@@ -485043,6 +490389,18 @@
 "pages": []
 },
 {
+"name": "South Pittsburg",
+"site": "southpittsburg-tn.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Tennessee",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
 "name": "South Roxana",
 "site": "southroxana.gov",
 "lat": null,
@@ -485484,6 +490842,18 @@
 "kind": "City",
 "pop": 0,
 "state": "Tennessee",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "Spavinaw",
+"site": "spavinaw.gov",
+"lat": null,
+"lon": null,
+"kind": "Town",
+"pop": 0,
+"state": "Oklahoma",
 "email": [],
 "portal": [],
 "pages": []
@@ -486004,6 +491374,23 @@
 "https://www.springdaleborough.gov/public-records",
 "https://www.springdaleborough.gov/publicrecords",
 "https://www.springdaleborough.gov/open-records"
+]
+},
+{
+"name": "Springdale",
+"site": "springdaleohio.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Ohio",
+"email": [],
+"portal": [
+"https://springdaleohio.justfoia.com/publicportal/home/newrequest",
+"https://springdaleohio.justfoia.com/publicportal"
+],
+"pages": [
+"https://springdaleohio.justfoia.com/publicportal/home/newrequest"
 ]
 },
 {
@@ -486589,6 +491976,22 @@
 "state": "New York",
 "email": [],
 "portal": [],
+"pages": [
+"https://www.springvalleyny.gov/public-records",
+"https://www.springvalleyny.gov/publicrecords",
+"https://www.springvalleyny.gov/open-records"
+]
+},
+{
+"name": "Spring Valley",
+"site": "springvalleyny.gov",
+"lat": null,
+"lon": null,
+"kind": "Town",
+"pop": 0,
+"state": "New York",
+"email": [],
+"portal": [],
 "pages": []
 },
 {
@@ -487152,6 +492555,18 @@
 "pages": []
 },
 {
+"name": "Stanislaus County Library",
+"site": "stancountylibrary.gov",
+"lat": null,
+"lon": null,
+"kind": "Org",
+"pop": 0,
+"state": "California",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
 "name": "Stanislaus County District Attorney's Office",
 "site": "standa.gov",
 "lat": null,
@@ -487666,6 +493081,18 @@
 "kind": "Town",
 "pop": 0,
 "state": "West Virginia",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "Stark County Job and Family Services",
+"site": "starkcountyjfs.gov",
+"lat": null,
+"lon": null,
+"kind": "Org",
+"pop": 0,
+"state": "Ohio",
 "email": [],
 "portal": [],
 "pages": []
@@ -488207,6 +493634,24 @@
 "email": [],
 "portal": [],
 "pages": []
+},
+{
+"name": "St. Clair Township",
+"site": "stclairtwpmi.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Michigan",
+"email": [],
+"portal": [
+"https://www.stclairtwp.org/wp-content/uploads/2025/01/FOIA-Form.pdf",
+"https://stclairtwpmi.gov/foia-form-2/",
+"https://stclairtwpmi.gov/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fstclairtwpmi.gov%2Ffoia-form-2%2F"
+],
+"pages": [
+"https://stclairtwpmi.gov/foia-form-2/"
+]
 },
 {
 "name": "St. Clair Township",
@@ -489234,6 +494679,21 @@
 "kind": "Org",
 "pop": 0,
 "state": "Montana",
+"email": [
+"clerkofcourt.stillwater@mt.gov",
+"treasurer@stillwatercountymt.gov"
+],
+"portal": [],
+"pages": []
+},
+{
+"name": "Stillwater County, Montana",
+"site": "stillwatercountymt.gov",
+"lat": null,
+"lon": null,
+"kind": "Org",
+"pop": 0,
+"state": "Montana",
 "email": [],
 "portal": [],
 "pages": []
@@ -489776,6 +495236,18 @@
 "lat": null,
 "lon": null,
 "kind": "Org",
+"pop": 0,
+"state": "Missouri",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "St Louis Collector of Revenue",
+"site": "stlouismocollector.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
 "pop": 0,
 "state": "Missouri",
 "email": [],
@@ -490356,6 +495828,22 @@
 "state": "Missouri",
 "email": [],
 "portal": [],
+"pages": [
+"https://www.stoddardcountyclerk.gov/public-records",
+"https://www.stoddardcountyclerk.gov/publicrecords",
+"https://www.stoddardcountyclerk.gov/open-records"
+]
+},
+{
+"name": "Stoddard County",
+"site": "stoddardcountyclerk.gov",
+"lat": null,
+"lon": null,
+"kind": "Org",
+"pop": 0,
+"state": "Missouri",
+"email": [],
+"portal": [],
 "pages": []
 },
 {
@@ -490842,6 +496330,18 @@
 "kind": "City",
 "pop": 0,
 "state": "Ohio",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "Saint Petersburg",
+"site": "stpetersburg.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Florida",
 "email": [],
 "portal": [],
 "pages": []
@@ -491366,6 +496866,18 @@
 "lat": null,
 "lon": null,
 "kind": "City",
+"pop": 0,
+"state": "Wisconsin",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "Sturtevant",
+"site": "sturtevant-wi.gov",
+"lat": null,
+"lon": null,
+"kind": "Town",
 "pop": 0,
 "state": "Wisconsin",
 "email": [],
@@ -491964,6 +497476,22 @@
 "pop": 0,
 "state": "Louisiana",
 "email": [],
+"portal": [
+"https://sulphurla.nextrequest.com/requests/new"
+],
+"pages": [
+"https://www.sulphurla.gov/176/Public-Records-Request"
+]
+},
+{
+"name": "Sulphur",
+"site": "sulphurla.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Louisiana",
+"email": [],
 "portal": [],
 "pages": []
 },
@@ -492485,6 +498013,22 @@
 ],
 "portal": [],
 "pages": []
+},
+{
+"name": "Sumner County Government",
+"site": "sumnercountytn.gov",
+"lat": null,
+"lon": null,
+"kind": "Org",
+"pop": 0,
+"state": "Tennessee",
+"email": [],
+"portal": [],
+"pages": [
+"https://www.sumnercountytn.gov/public-records",
+"https://www.sumnercountytn.gov/publicrecords",
+"https://www.sumnercountytn.gov/open-records"
+]
 },
 {
 "name": "Sumner County Government",
@@ -493023,6 +498567,18 @@
 "https://granicus.com/product/opencities",
 "https://granicus.com/solution/govaccess/opencities/"
 ],
+"pages": []
+},
+{
+"name": "Superior Township",
+"site": "superiortownshipoh.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Ohio",
+"email": [],
+"portal": [],
 "pages": []
 },
 {
@@ -493644,6 +499200,21 @@
 "kind": "Town",
 "pop": 0,
 "state": "Massachusetts",
+"email": [
+"parkingclerk@swampscottma.gov",
+"boardingclerk@yahoo.com"
+],
+"portal": [],
+"pages": []
+},
+{
+"name": "Swampscott",
+"site": "swampscottma.gov",
+"lat": null,
+"lon": null,
+"kind": "Town",
+"pop": 0,
+"state": "Massachusetts",
 "email": [],
 "portal": [],
 "pages": []
@@ -494165,6 +499736,22 @@
 "https://granicus.com/product/opencities",
 "https://granicus.com/solution/govaccess/opencities/"
 ],
+"pages": []
+},
+{
+"name": "Syracuse",
+"site": "syracusein.gov",
+"lat": null,
+"lon": null,
+"kind": "Town",
+"pop": 0,
+"state": "Indiana",
+"email": [
+"clerk@syracusein.org",
+"townmanager@syracusein.gov",
+"adminassist@syracusein.org"
+],
+"portal": [],
 "pages": []
 },
 {
@@ -494749,6 +500336,18 @@
 "pages": []
 },
 {
+"name": "Tampa",
+"site": "tampafl.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Florida",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
 "name": "Tamworth Police Department",
 "site": "tamworthnhpd.gov",
 "lat": null,
@@ -495243,6 +500842,18 @@
 "kind": "Org",
 "pop": 0,
 "state": "Mississippi",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "Tattnall County Board of Commissioners",
+"site": "tattnallcountyga.gov",
+"lat": null,
+"lon": null,
+"kind": "Org",
+"pop": 0,
+"state": "Georgia",
 "email": [],
 "portal": [],
 "pages": []
@@ -495832,6 +501443,27 @@
 "kind": "Town",
 "pop": 0,
 "state": "Colorado",
+"email": [
+"townclerk@telluride.gov",
+"townmanager@telluride.gov",
+"info@telluride.gov"
+],
+"portal": [
+"https://telluride.justfoia.com/publicportal/home/newrequest",
+"https://telluride.justfoia.com/publicportal"
+],
+"pages": [
+"https://telluride.justfoia.com/publicportal/home/newrequest"
+]
+},
+{
+"name": "Telluride",
+"site": "telluride.gov",
+"lat": null,
+"lon": null,
+"kind": "Town",
+"pop": 0,
+"state": "Colorado",
 "email": [],
 "portal": [],
 "pages": []
@@ -496280,6 +501912,18 @@
 "kind": "City",
 "pop": 0,
 "state": "Texas",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "Texas County Missouri",
+"site": "texascountymissouri.gov",
+"lat": null,
+"lon": null,
+"kind": "Org",
+"pop": 0,
+"state": "Missouri",
 "email": [],
 "portal": [],
 "pages": []
@@ -496819,6 +502463,18 @@
 "kind": "Town",
 "pop": 0,
 "state": "Illinois",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "Thomas County Board of Commissioners",
+"site": "thomascountyga.gov",
+"lat": null,
+"lon": null,
+"kind": "Org",
+"pop": 0,
+"state": "Georgia",
 "email": [],
 "portal": [],
 "pages": []
@@ -497399,6 +503055,18 @@
 "pages": []
 },
 {
+"name": "Tickfaw Police Department",
+"site": "tickfawpd.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Louisiana",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
 "name": "Tiffin",
 "site": "tiffinohio.gov",
 "lat": null,
@@ -497928,6 +503596,18 @@
 "pages": []
 },
 {
+"name": "Titusville",
+"site": "titusvillepapd.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Pennsylvania",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
 "name": "Sharon",
 "site": "tnsharonwcwi.gov",
 "lat": null,
@@ -498428,6 +504108,18 @@
 "pages": []
 },
 {
+"name": "Tonawanda",
+"site": "tonawandacity.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "New York",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
 "name": "Tonka Bay",
 "site": "tonkabay.gov",
 "lat": null,
@@ -498860,6 +504552,18 @@
 "kind": "City",
 "pop": 0,
 "state": "Pennsylvania",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "Tower Lakes",
+"site": "towerlakes-il.gov",
+"lat": null,
+"lon": null,
+"kind": "Town",
+"pop": 0,
+"state": "Illinois",
 "email": [],
 "portal": [],
 "pages": []
@@ -499401,6 +505105,18 @@
 "pages": []
 },
 {
+"name": "Alexander",
+"site": "townofalexanderny.gov",
+"lat": null,
+"lon": null,
+"kind": "Town",
+"pop": 0,
+"state": "New York",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
 "name": "Alexandria",
 "site": "townofalexandriany.gov",
 "lat": null,
@@ -499871,6 +505587,20 @@
 "pop": 0,
 "state": "Wisconsin",
 "email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "Baileyton",
+"site": "townofbaileytonal.gov",
+"lat": null,
+"lon": null,
+"kind": "Town",
+"pop": 0,
+"state": "Alabama",
+"email": [
+"clerk@townofbaileytonal.gov"
+],
 "portal": [],
 "pages": []
 },
@@ -500948,6 +506678,18 @@
 "state": "Wisconsin",
 "email": [],
 "portal": [],
+"pages": []
+},
+{
+"name": "Bone Lake",
+"site": "townofbonelakewi.gov",
+"lat": null,
+"lon": null,
+"kind": "Town",
+"pop": 0,
+"state": "Wisconsin",
+"email": [],
+"portal": [],
 "pages": [
 "https://www.townofbonelakewi.gov/public-records",
 "https://www.townofbonelakewi.gov/publicrecords",
@@ -501533,6 +507275,22 @@
 ]
 },
 {
+"name": "Butler",
+"site": "townofbutlerwi.gov",
+"lat": null,
+"lon": null,
+"kind": "Town",
+"pop": 0,
+"state": "Wisconsin",
+"email": [],
+"portal": [],
+"pages": [
+"https://www.townofbutlerwi.gov/public-records",
+"https://www.townofbutlerwi.gov/publicrecords",
+"https://www.townofbutlerwi.gov/open-records"
+]
+},
+{
 "name": "Byron",
 "site": "townofbyronny.gov",
 "lat": null,
@@ -502085,6 +507843,18 @@
 "pages": []
 },
 {
+"name": "Carrboro, NC",
+"site": "townofcarrboronc.gov",
+"lat": null,
+"lon": null,
+"kind": "Town",
+"pop": 0,
+"state": "North Carolina",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
 "name": "Carroll",
 "site": "townofcarrollnh.gov",
 "lat": null,
@@ -502589,6 +508359,20 @@
 "kind": "Town",
 "pop": 0,
 "state": "New York",
+"email": [
+"townclerk@townofchenangony.gov"
+],
+"portal": [],
+"pages": []
+},
+{
+"name": "Chenango - Binghamton, NY",
+"site": "townofchenangony.gov",
+"lat": null,
+"lon": null,
+"kind": "Town",
+"pop": 0,
+"state": "New York",
 "email": [],
 "portal": [],
 "pages": []
@@ -503072,6 +508856,18 @@
 {
 "name": "Coldspring",
 "site": "townofcoldspringny.gov",
+"lat": null,
+"lon": null,
+"kind": "Town",
+"pop": 0,
+"state": "New York",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "Collins",
+"site": "townofcollinsny.gov",
 "lat": null,
 "lon": null,
 "kind": "Town",
@@ -503697,6 +509493,20 @@
 "kind": "Town",
 "pop": 0,
 "state": "Wisconsin",
+"email": [
+"townofdaneclerk@gmail.com"
+],
+"portal": [],
+"pages": []
+},
+{
+"name": "Dane",
+"site": "townofdane.gov",
+"lat": null,
+"lon": null,
+"kind": "Town",
+"pop": 0,
+"state": "Wisconsin",
 "email": [],
 "portal": [],
 "pages": []
@@ -504261,6 +510071,20 @@
 "kind": "Town",
 "pop": 0,
 "state": "Wisconsin",
+"email": [
+"clerk@townofdexterwi.gov"
+],
+"portal": [],
+"pages": []
+},
+{
+"name": "Dexter",
+"site": "townofdexterwi.gov",
+"lat": null,
+"lon": null,
+"kind": "Town",
+"pop": 0,
+"state": "Wisconsin",
 "email": [],
 "portal": [],
 "pages": [
@@ -504777,6 +510601,18 @@
 "kind": "Town",
 "pop": 0,
 "state": "North Carolina",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "Eden",
+"site": "townofedenwi.gov",
+"lat": null,
+"lon": null,
+"kind": "Town",
+"pop": 0,
+"state": "Wisconsin",
 "email": [],
 "portal": [],
 "pages": []
@@ -505374,6 +511210,18 @@
 "pages": []
 },
 {
+"name": "FOREST",
+"site": "townofforestvernonwi.gov",
+"lat": null,
+"lon": null,
+"kind": "Town",
+"pop": 0,
+"state": "Wisconsin",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
 "name": "Fort Ann",
 "site": "townoffortannny.gov",
 "lat": null,
@@ -505917,6 +511765,18 @@
 "pages": []
 },
 {
+"name": "Great Barrington",
+"site": "townofgbma.gov",
+"lat": null,
+"lon": null,
+"kind": "Town",
+"pop": 0,
+"state": "Massachusetts",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
 "name": "Geddes",
 "site": "townofgeddes.gov",
 "lat": null,
@@ -506389,6 +512249,20 @@
 "pop": 0,
 "state": "Wisconsin",
 "email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "Grant",
+"site": "townofgrantshawanowi.gov",
+"lat": null,
+"lon": null,
+"kind": "Town",
+"pop": 0,
+"state": "Wisconsin",
+"email": [
+"clerk@townofgrantshawanowi.gov"
+],
 "portal": [],
 "pages": []
 },
@@ -506923,6 +512797,20 @@
 "pop": 0,
 "state": "New York",
 "email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "Harrison",
+"site": "townofharrisonmcwi.gov",
+"lat": null,
+"lon": null,
+"kind": "Town",
+"pop": 0,
+"state": "Wisconsin",
+"email": [
+"clerk@townofharrisonmcwi.gov"
+],
 "portal": [],
 "pages": []
 },
@@ -507502,6 +513390,18 @@
 "pages": []
 },
 {
+"name": "Hull in Portage County",
+"site": "townofhullportagecowi.gov",
+"lat": null,
+"lon": null,
+"kind": "Org",
+"pop": 0,
+"state": "Wisconsin",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
 "name": "Hume",
 "site": "townofhumeny.gov",
 "lat": null,
@@ -508007,6 +513907,21 @@
 "pop": 0,
 "state": "Connecticut",
 "email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "Kent",
+"site": "townofkentny.gov",
+"lat": null,
+"lon": null,
+"kind": "Town",
+"pop": 0,
+"state": "New York",
+"email": [
+"buildingclerk@townofkentny.gov",
+"lcpdclerk@townofkentny.gov"
+],
 "portal": [],
 "pages": []
 },
@@ -508540,6 +514455,22 @@
 "email": [],
 "portal": [],
 "pages": []
+},
+{
+"name": "Lebanon",
+"site": "townoflebanonny.gov",
+"lat": null,
+"lon": null,
+"kind": "Town",
+"pop": 0,
+"state": "New York",
+"email": [
+"lebanonclerk@centralny.twcbc.com"
+],
+"portal": [],
+"pages": [
+"https://www.townoflebanonny.gov/government/public-records"
+]
 },
 {
 "name": "Lebanon",
@@ -509092,6 +515023,20 @@
 "kind": "Town",
 "pop": 0,
 "state": "Connecticut",
+"email": [
+"townclerk@townoflitchfieldct.gov"
+],
+"portal": [],
+"pages": []
+},
+{
+"name": "Litchfield",
+"site": "townoflitchfieldct.gov",
+"lat": null,
+"lon": null,
+"kind": "Town",
+"pop": 0,
+"state": "Connecticut",
 "email": [],
 "portal": [],
 "pages": []
@@ -509585,6 +515530,20 @@
 "state": "New York",
 "email": [
 "clerks@townofmanchesterny.gov"
+],
+"portal": [],
+"pages": []
+},
+{
+"name": "Manheim",
+"site": "townofmanheim.gov",
+"lat": null,
+"lon": null,
+"kind": "Town",
+"pop": 0,
+"state": "New York",
+"email": [
+"mantownclerk@cnymail.com"
 ],
 "portal": [],
 "pages": []
@@ -510109,6 +516068,21 @@
 "state": "Wisconsin",
 "email": [
 "clerk@townofmiddleinletwi.gov"
+],
+"portal": [],
+"pages": []
+},
+{
+"name": "Middletown",
+"site": "townofmiddletowndelcony.gov",
+"lat": null,
+"lon": null,
+"kind": "Town",
+"pop": 0,
+"state": "New York",
+"email": [
+"middtwnclerk@catskill.net",
+"middtwnclerk@gmail.com"
 ],
 "portal": [],
 "pages": []
@@ -510691,6 +516665,21 @@
 "kind": "Town",
 "pop": 0,
 "state": "New York",
+"email": [
+"townclerk@townofmtmorrisny.gov",
+"deputytownclerk@townofmtmorrisny.gov"
+],
+"portal": [],
+"pages": []
+},
+{
+"name": "Mount Morris",
+"site": "townofmtmorrisny.gov",
+"lat": null,
+"lon": null,
+"kind": "Town",
+"pop": 0,
+"state": "New York",
 "email": [],
 "portal": [],
 "pages": []
@@ -511180,6 +517169,18 @@
 "kind": "Town",
 "pop": 0,
 "state": "New York",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "New Glarus",
+"site": "townofnewglaruswi.gov",
+"lat": null,
+"lon": null,
+"kind": "Town",
+"pop": 0,
+"state": "Wisconsin",
 "email": [],
 "portal": [],
 "pages": []
@@ -511754,6 +517755,18 @@
 "pages": []
 },
 {
+"name": "Oakfield",
+"site": "townofoakfieldny.gov",
+"lat": null,
+"lon": null,
+"kind": "Town",
+"pop": 0,
+"state": "New York",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
 "name": "Oasis",
 "site": "townofoasiswi.gov",
 "lat": null,
@@ -512231,6 +518244,18 @@
 {
 "name": "Owego",
 "site": "townofowegony.gov",
+"lat": null,
+"lon": null,
+"kind": "Town",
+"pop": 0,
+"state": "New York",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "Oxford NY",
+"site": "townofoxfordny.gov",
 "lat": null,
 "lon": null,
 "kind": "Town",
@@ -512736,6 +518761,20 @@
 "pop": 0,
 "state": "Tennessee",
 "email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "Plymouth NY",
+"site": "townofplymouthny.gov",
+"lat": null,
+"lon": null,
+"kind": "Town",
+"pop": 0,
+"state": "New York",
+"email": [
+"townclerkplymouth1@gmail.com"
+],
 "portal": [],
 "pages": []
 },
@@ -513293,6 +519332,18 @@
 "kind": "Town",
 "pop": 0,
 "state": "Wisconsin",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "Pyatt",
+"site": "townofpyatt.gov",
+"lat": null,
+"lon": null,
+"kind": "Town",
+"pop": 0,
+"state": "Arkansas",
 "email": [],
 "portal": [],
 "pages": []
@@ -513869,6 +519920,22 @@
 "kind": "Town",
 "pop": 0,
 "state": "New York",
+"email": [
+"townclerk@townofrosendaleny.gov",
+"highwayclerk@townofrosendaleny.gov",
+"watersewerclerk@townofrosendaleny.gov"
+],
+"portal": [],
+"pages": []
+},
+{
+"name": "Rosendale",
+"site": "townofrosendaleny.gov",
+"lat": null,
+"lon": null,
+"kind": "Town",
+"pop": 0,
+"state": "New York",
 "email": [],
 "portal": [],
 "pages": []
@@ -514373,6 +520440,20 @@
 "pop": 0,
 "state": "New York",
 "email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "Scipio",
+"site": "townofscipiony.gov",
+"lat": null,
+"lon": null,
+"kind": "Town",
+"pop": 0,
+"state": "New York",
+"email": [
+"clerk@townofscipiony.gov"
+],
 "portal": [],
 "pages": []
 },
@@ -515413,6 +521494,18 @@
 "pages": []
 },
 {
+"name": "Stillwater",
+"site": "townofstillwaterny.gov",
+"lat": null,
+"lon": null,
+"kind": "Town",
+"pop": 0,
+"state": "New York",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
 "name": "Stockbridge",
 "site": "townofstockbridge.gov",
 "lat": null,
@@ -515975,6 +522068,18 @@
 "kind": "Town",
 "pop": 0,
 "state": "Indiana",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "Trenton SC",
+"site": "townoftrentonsc.gov",
+"lat": null,
+"lon": null,
+"kind": "Town",
+"pop": 0,
+"state": "South Carolina",
 "email": [],
 "portal": [],
 "pages": []
@@ -516615,6 +522720,18 @@
 "pages": []
 },
 {
+"name": "wales",
+"site": "townofwalesny.gov",
+"lat": null,
+"lon": null,
+"kind": "Town",
+"pop": 0,
+"state": "New York",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
 "name": "Walton",
 "site": "townofwaltonny.gov",
 "lat": null,
@@ -517073,6 +523190,18 @@
 "kind": "Town",
 "pop": 0,
 "state": "North Carolina",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "Wellington",
+"site": "townofwellingtonwi.gov",
+"lat": null,
+"lon": null,
+"kind": "Town",
+"pop": 0,
+"state": "Wisconsin",
 "email": [],
 "portal": [],
 "pages": []
@@ -517666,6 +523795,22 @@
 "kind": "Town",
 "pop": 0,
 "state": "New York",
+"email": [
+"townclerk@wilsonnewyork.com",
+"infoclerk@wilsonnewyork.com",
+"wilson.townclerk@gmail.com"
+],
+"portal": [],
+"pages": []
+},
+{
+"name": "Wilson",
+"site": "townofwilsonny.gov",
+"lat": null,
+"lon": null,
+"kind": "Town",
+"pop": 0,
+"state": "New York",
 "email": [],
 "portal": [],
 "pages": []
@@ -518230,6 +524375,20 @@
 "kind": "Town",
 "pop": 0,
 "state": "Alabama",
+"email": [
+"clerk@traffordal.gov"
+],
+"portal": [],
+"pages": []
+},
+{
+"name": "Trafford",
+"site": "traffordal.gov",
+"lat": null,
+"lon": null,
+"kind": "Town",
+"pop": 0,
+"state": "Alabama",
 "email": [],
 "portal": [],
 "pages": []
@@ -518736,6 +524895,18 @@
 "https://trimblecountyky.gov/open-records-request/",
 "https://trimblecountyky.gov/open-records-request/"
 ]
+},
+{
+"name": "TRIMBLE",
+"site": "trimbletn.gov",
+"lat": null,
+"lon": null,
+"kind": "Town",
+"pop": 0,
+"state": "Tennessee",
+"email": [],
+"portal": [],
+"pages": []
 },
 {
 "name": "TRIMBLE",
@@ -519301,6 +525472,18 @@
 "pages": []
 },
 {
+"name": "Trumann Fire Department",
+"site": "trumannfd.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Arkansas",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
 "name": "Trumann Police Department",
 "site": "trumannpd.gov",
 "lat": null,
@@ -519770,6 +525953,18 @@
 {
 "name": "Turtle Lake Township",
 "site": "turtlelakebeltramimn.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Minnesota",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "Turtle Lake Township",
+"site": "turtlelaketwpcassco.gov",
 "lat": null,
 "lon": null,
 "kind": "City",
@@ -520266,6 +526461,18 @@
 "kind": "Org",
 "pop": 0,
 "state": "North Carolina",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "Ucon",
+"site": "uconidaho.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Idaho",
 "email": [],
 "portal": [],
 "pages": []
@@ -520786,6 +526993,20 @@
 "pop": 0,
 "state": "Florida",
 "email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "Union",
+"site": "unioncountyar.gov",
+"lat": null,
+"lon": null,
+"kind": "County",
+"pop": 0,
+"state": "Arkansas",
+"email": [
+"circuitclerk@unioncountyar.com"
+],
 "portal": [],
 "pages": []
 },
@@ -521347,6 +527568,20 @@
 "kind": "Town",
 "pop": 0,
 "state": "New Jersey",
+"email": [
+"clerk@uniontwp-hcnj.org"
+],
+"portal": [],
+"pages": []
+},
+{
+"name": "Union, Hunterdon County",
+"site": "uniontwp-hcnj.gov",
+"lat": null,
+"lon": null,
+"kind": "Town",
+"pop": 0,
+"state": "New Jersey",
 "email": [],
 "portal": [],
 "pages": []
@@ -521896,6 +528131,18 @@
 "kind": "Town",
 "pop": 0,
 "state": "Illinois",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "Utica",
+"site": "uticany.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "New York",
 "email": [],
 "portal": [],
 "pages": []
@@ -522482,6 +528729,22 @@
 ]
 },
 {
+"name": "Vandalia",
+"site": "vandaliami.gov",
+"lat": null,
+"lon": null,
+"kind": "Town",
+"pop": 0,
+"state": "Michigan",
+"email": [],
+"portal": [],
+"pages": [
+"https://vandaliami.gov/public-records",
+"https://vandaliami.gov/publicrecords",
+"https://vandaliami.gov/open-records"
+]
+},
+{
 "name": "VANDALIA",
 "site": "vandaliaohio.gov",
 "lat": null,
@@ -523033,6 +529296,20 @@
 "pop": 0,
 "state": "Minnesota",
 "email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "Vermontville MI",
+"site": "vermontville-mi.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Michigan",
+"email": [
+"clerk@vermontville-mi.gov"
+],
 "portal": [],
 "pages": []
 },
@@ -524162,6 +530439,18 @@
 "pages": []
 },
 {
+"name": "Alpha",
+"site": "villageofalphami.gov",
+"lat": null,
+"lon": null,
+"kind": "Town",
+"pop": 0,
+"state": "Michigan",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
 "name": "Angelica",
 "site": "villageofangelica.gov",
 "lat": null,
@@ -524648,6 +530937,20 @@
 "pop": 0,
 "state": "New York",
 "email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "Bolivar",
+"site": "villageofbolivarny.gov",
+"lat": null,
+"lon": null,
+"kind": "Town",
+"pop": 0,
+"state": "New York",
+"email": [
+"clerk@villageofbolivarny.gov"
+],
 "portal": [],
 "pages": []
 },
@@ -525164,6 +531467,20 @@
 "pop": 0,
 "state": "New York",
 "email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "Castorland",
+"site": "villageofcastorlandny.gov",
+"lat": null,
+"lon": null,
+"kind": "Town",
+"pop": 0,
+"state": "New York",
+"email": [
+"clerk@villageofcastorlandny.gov"
+],
 "portal": [],
 "pages": []
 },
@@ -525715,6 +532032,18 @@
 "pages": []
 },
 {
+"name": "Creola",
+"site": "villageofcreola.gov",
+"lat": null,
+"lon": null,
+"kind": "Town",
+"pop": 0,
+"state": "Louisiana",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
 "name": "Croghan",
 "site": "villageofcroghanny.gov",
 "lat": null,
@@ -526234,6 +532563,24 @@
 "email": [],
 "portal": [],
 "pages": []
+},
+{
+"name": "Endeavor",
+"site": "villageofendeavor.gov",
+"lat": null,
+"lon": null,
+"kind": "Town",
+"pop": 0,
+"state": "Wisconsin",
+"email": [
+"voeclerk53930@gmail.com"
+],
+"portal": [],
+"pages": [
+"https://www.villageofendeavor.gov/public-information-request",
+"https://villageofendeavor.gov/public-information-request",
+"https://villageofendeavor.gov/open-records"
+]
 },
 {
 "name": "Endeavor",
@@ -526770,6 +533117,18 @@
 "pages": []
 },
 {
+"name": "Greenport",
+"site": "villageofgreenport.gov",
+"lat": null,
+"lon": null,
+"kind": "Town",
+"pop": 0,
+"state": "New York",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
 "name": "Greenwich",
 "site": "villageofgreenwichny.gov",
 "lat": null,
@@ -527192,6 +533551,20 @@
 "pop": 0,
 "state": "Wisconsin",
 "email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "Kinderhook",
+"site": "villageofkinderhookny.gov",
+"lat": null,
+"lon": null,
+"kind": "Town",
+"pop": 0,
+"state": "New York",
+"email": [
+"deputyclerk@villageofkinderhookny.gov"
+],
 "portal": [],
 "pages": []
 },
@@ -527757,6 +534130,20 @@
 "kind": "Town",
 "pop": 0,
 "state": "Wisconsin",
+"email": [
+"lyndonstationclerk@outlook.com"
+],
+"portal": [],
+"pages": []
+},
+{
+"name": "Lyndon Station",
+"site": "villageoflyndonstation.gov",
+"lat": null,
+"lon": null,
+"kind": "Town",
+"pop": 0,
+"state": "Wisconsin",
 "email": [],
 "portal": [],
 "pages": []
@@ -528262,6 +534649,18 @@
 "kind": "Town",
 "pop": 0,
 "state": "Wisconsin",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "Minoa",
+"site": "villageofminoa.gov",
+"lat": null,
+"lon": null,
+"kind": "Town",
+"pop": 0,
+"state": "New York",
 "email": [],
 "portal": [],
 "pages": []
@@ -528793,6 +535192,20 @@
 "kind": "Town",
 "pop": 0,
 "state": "New York",
+"email": [
+"villagenh@villageofnewhartford.gov"
+],
+"portal": [],
+"pages": []
+},
+{
+"name": "New Hartford",
+"site": "villageofnewhartford.gov",
+"lat": null,
+"lon": null,
+"kind": "Town",
+"pop": 0,
+"state": "New York",
 "email": [],
 "portal": [],
 "pages": []
@@ -529307,6 +535720,18 @@
 {
 "name": "palmyra",
 "site": "villageofpalmyrailmacoupin.gov",
+"lat": null,
+"lon": null,
+"kind": "Town",
+"pop": 0,
+"state": "Illinois",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "Park Forest",
+"site": "villageofparkforest-il.gov",
 "lat": null,
 "lon": null,
 "kind": "Town",
@@ -529871,6 +536296,20 @@
 "pages": []
 },
 {
+"name": "Schoolcraft",
+"site": "villageofschoolcraftmi.gov",
+"lat": null,
+"lon": null,
+"kind": "Town",
+"pop": 0,
+"state": "Michigan",
+"email": [],
+"portal": [
+"https://villageofschoolcraft.com/wp-content/uploads/2022/02/FOIA-2015-Forms2.pdf"
+],
+"pages": []
+},
+{
 "name": "Scio",
 "site": "villageofsciooh.gov",
 "lat": null,
@@ -530355,6 +536794,22 @@
 "pop": 0,
 "state": "Wisconsin",
 "email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "Summit",
+"site": "villageofsummitwi.gov",
+"lat": null,
+"lon": null,
+"kind": "Town",
+"pop": 0,
+"state": "Wisconsin",
+"email": [
+"deputyclerk@villageofsummitwi.gov",
+"administrator@villageofsummitwi.gov",
+"adminassist@villageofsummitwi.gov"
+],
 "portal": [],
 "pages": []
 },
@@ -531465,6 +537920,20 @@
 "kind": "Town",
 "pop": 0,
 "state": "Illinois",
+"email": [
+"clerklaukant@invillapark.com"
+],
+"portal": [],
+"pages": []
+},
+{
+"name": "Villa Park",
+"site": "villaparkil.gov",
+"lat": null,
+"lon": null,
+"kind": "Town",
+"pop": 0,
+"state": "Illinois",
 "email": [],
 "portal": [],
 "pages": []
@@ -531958,6 +538427,18 @@
 "kind": "Town",
 "pop": 0,
 "state": "New York",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "Wittenberg",
+"site": "vofwittenbergwi.gov",
+"lat": null,
+"lon": null,
+"kind": "Town",
+"pop": 0,
+"state": "Wisconsin",
 "email": [],
 "portal": [],
 "pages": []
@@ -532529,6 +539010,20 @@
 "kind": "Org",
 "pop": 0,
 "state": "Florida",
+"email": [
+"info@votedesotofl.gov"
+],
+"portal": [],
+"pages": []
+},
+{
+"name": "DeSoto County Supervisor of Elections",
+"site": "votedesotofl.gov",
+"lat": null,
+"lon": null,
+"kind": "Org",
+"pop": 0,
+"state": "Florida",
 "email": [],
 "portal": [],
 "pages": []
@@ -533042,6 +539537,24 @@
 "email": [],
 "portal": [],
 "pages": []
+},
+{
+"name": "Monroe County Supervisor of Elections",
+"site": "votemonroeflkeys.gov",
+"lat": null,
+"lon": null,
+"kind": "Org",
+"pop": 0,
+"state": "Florida",
+"email": [
+"info@votemonroeflkeys.gov"
+],
+"portal": [],
+"pages": [
+"https://www.votemonroeflkeys.gov/Quick-Links/Public-Records-Request",
+"https://www.votemonroeflkeys.gov/Quick-Links/Public-Records-Request/Charge-and-Fee-Details",
+"https://www.votemonroeflkeys.gov/Quick-Links/Public-Records-Request/Policy"
+]
 },
 {
 "name": "Monroe County Supervisor of Elections",
@@ -533594,6 +540107,18 @@
 "pages": []
 },
 {
+"name": "Valencia Regional Emergency Communications Center (VRECC)",
+"site": "vrecc-nm.gov",
+"lat": null,
+"lon": null,
+"kind": "Org",
+"pop": 0,
+"state": "New Mexico",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
 "name": "Wabasha County",
 "site": "wabashacounty.gov",
 "lat": null,
@@ -534078,6 +540603,18 @@
 "https://static.wakullavotes.gov/publicrecords",
 "https://static.wakullavotes.gov/open-records"
 ]
+},
+{
+"name": "Walworth County",
+"site": "walcowi.gov",
+"lat": null,
+"lon": null,
+"kind": "Org",
+"pop": 0,
+"state": "Wisconsin",
+"email": [],
+"portal": [],
+"pages": []
 },
 {
 "name": "Walworth County",
@@ -535100,6 +541637,18 @@
 "pages": []
 },
 {
+"name": "Ware Shoals",
+"site": "wareshoalssc.gov",
+"lat": null,
+"lon": null,
+"kind": "Town",
+"pop": 0,
+"state": "South Carolina",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
 "name": "Warm Springs GA",
 "site": "warmspringsga.gov",
 "lat": null,
@@ -535612,6 +542161,30 @@
 "email": [],
 "portal": [],
 "pages": []
+},
+{
+"name": "Warren County VA",
+"site": "warrencountyva.gov",
+"lat": null,
+"lon": null,
+"kind": "Org",
+"pop": 0,
+"state": "Virginia",
+"email": [
+"foiacouncil@dls.virginia.gov",
+"customerrecords@dmv.virginia.gov",
+"info@warrencountyva.gov"
+],
+"portal": [
+"https://warrencountyva.gov/DocumentCenter/View/2813/FOIA_2023RightsandResponsibilities-UPDATED",
+"https://warrencountyva.nextrequest.com/",
+"https://www.warrencountyva.gov/703/Freedom-Of-Information-Act-FOIA"
+],
+"pages": [
+"https://www.warrencountyva.gov/340/Records-FOIA",
+"https://www.warrencountyva.gov/740/Public-Information-Office",
+"https://www.warrencountyva.gov/703/Freedom-Of-Information-Act-FOIA"
+]
 },
 {
 "name": "Warren County VA",
@@ -536141,6 +542714,24 @@
 "kind": "Org",
 "pop": 0,
 "state": "Wyoming",
+"email": [
+"clerk@washakiecountywy.gov",
+"clerkofcourt@washakiecountywy.gov",
+"clerk1@washakiecountywy.gov"
+],
+"portal": [],
+"pages": [
+"https://www.washakiecountywy.gov/214/Public-Records-Request"
+]
+},
+{
+"name": "Washakie County",
+"site": "washakiecountywy.gov",
+"lat": null,
+"lon": null,
+"kind": "Org",
+"pop": 0,
+"state": "Wyoming",
 "email": [],
 "portal": [],
 "pages": [
@@ -536631,6 +543222,22 @@
 "email": [],
 "portal": [],
 "pages": []
+},
+{
+"name": "Washington County Board of Elections",
+"site": "washingtoncountymdvotes.gov",
+"lat": null,
+"lon": null,
+"kind": "Org",
+"pop": 0,
+"state": "Maryland",
+"email": [],
+"portal": [],
+"pages": [
+"https://washingtoncountymdvotes.gov/public-records/",
+"https://washingtoncountymdvotes.gov/publicrecords/",
+"https://washingtoncountymdvotes.gov/open-records/"
+]
 },
 {
 "name": "Washington County Board of Elections",
@@ -537174,6 +543781,18 @@
 "pages": []
 },
 {
+"name": "WashingtonTownship Columbiana County Ohio",
+"site": "washingtontwpcoloh.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Ohio",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
 "name": "Washington Township, Gratiot County",
 "site": "washingtontwpgratiot.gov",
 "lat": null,
@@ -537666,6 +544285,18 @@
 "pages": [
 "https://www.waterfordmi.gov/149/Freedom-of-Information-Act-Requests"
 ]
+},
+{
+"name": "Waterford Township",
+"site": "waterfordtownshipmn.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Minnesota",
+"email": [],
+"portal": [],
+"pages": []
 },
 {
 "name": "Waterford Township",
@@ -538256,6 +544887,18 @@
 },
 {
 "name": "Watsonville",
+"site": "watsonvillepd.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "California",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "Watsonville",
 "site": "watsonvillerec.gov",
 "lat": null,
 "lon": null,
@@ -538701,6 +545344,18 @@
 "kind": "City",
 "pop": 0,
 "state": "Pennsylvania",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "Waverly",
+"site": "waverlytn.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Tennessee",
 "email": [],
 "portal": [],
 "pages": []
@@ -539242,6 +545897,18 @@
 "pages": []
 },
 {
+"name": "Waynesburg Borough",
+"site": "waynesburgpa.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Pennsylvania",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
 "name": "Waynesfield",
 "site": "waynesfield.gov",
 "lat": null,
@@ -539729,6 +546396,18 @@
 "kind": "Town",
 "pop": 0,
 "state": "Virginia",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "Weber County",
+"site": "webercountyem.gov",
+"lat": null,
+"lon": null,
+"kind": "Org",
+"pop": 0,
+"state": "Utah",
 "email": [],
 "portal": [],
 "pages": []
@@ -540311,6 +546990,22 @@
 "pages": []
 },
 {
+"name": "Weld County Govenrment",
+"site": "weldvotes.gov",
+"lat": null,
+"lon": null,
+"kind": "Org",
+"pop": 0,
+"state": "Colorado",
+"email": [],
+"portal": [
+"https://weld.justfoia.com/publicportal/home/newrequest",
+"https://granicus.com/product/opencities",
+"https://granicus.com/solution/govaccess/opencities/"
+],
+"pages": []
+},
+{
 "name": "Wellfleet",
 "site": "wellfleet-ma.gov",
 "lat": null,
@@ -540829,6 +547524,22 @@
 "email": [],
 "portal": [],
 "pages": []
+},
+{
+"name": "West Bridgewater",
+"site": "westbridgewater.gov",
+"lat": null,
+"lon": null,
+"kind": "Town",
+"pop": 0,
+"state": "Massachusetts",
+"email": [],
+"portal": [],
+"pages": [
+"https://www.westbridgewater.gov/public-records",
+"https://www.westbridgewater.gov/open-records",
+"https://www.westbridgewater.gov/public-records-request"
+]
 },
 {
 "name": "West Bridgewater",
@@ -541420,6 +548131,18 @@
 "pages": []
 },
 {
+"name": "West Haven",
+"site": "westhaven-ct.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Connecticut",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
 "name": "West Haven City",
 "site": "westhavenut.gov",
 "lat": null,
@@ -541945,6 +548668,20 @@
 "kind": "Town",
 "pop": 0,
 "state": "New York",
+"email": [
+"clerk@townofwestmonroe-ny.us"
+],
+"portal": [],
+"pages": []
+},
+{
+"name": "West Monroe",
+"site": "westmonroeny.gov",
+"lat": null,
+"lon": null,
+"kind": "Town",
+"pop": 0,
+"state": "New York",
 "email": [],
 "portal": [],
 "pages": []
@@ -542456,6 +549193,20 @@
 "pop": 0,
 "state": "California",
 "email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "West Salem",
+"site": "westsalemwi.gov",
+"lat": null,
+"lon": null,
+"kind": "Town",
+"pop": 0,
+"state": "Wisconsin",
+"email": [
+"info@westsalemwi.gov"
+],
 "portal": [],
 "pages": []
 },
@@ -543017,6 +549768,21 @@
 "kind": "City",
 "pop": 0,
 "state": "Georgia",
+"email": [
+"municipalclerk@wga.gov",
+"public.records@wga.gov"
+],
+"portal": [],
+"pages": []
+},
+{
+"name": "Washington",
+"site": "wga.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Georgia",
 "email": [],
 "portal": [],
 "pages": []
@@ -543556,6 +550322,18 @@
 "pages": [
 "https://www.whitecountyga.gov/252/White-County-Open-Records-Request"
 ]
+},
+{
+"name": "White County Tennessee",
+"site": "whitecountytn.gov",
+"lat": null,
+"lon": null,
+"kind": "Org",
+"pop": 0,
+"state": "Tennessee",
+"email": [],
+"portal": [],
+"pages": []
 },
 {
 "name": "White County Tennessee",
@@ -544147,6 +550925,25 @@
 ]
 },
 {
+"name": "Whiteside County",
+"site": "whitesidecountyil-elections.gov",
+"lat": null,
+"lon": null,
+"kind": "Org",
+"pop": 0,
+"state": "Illinois",
+"email": [],
+"portal": [
+"https://www.whitesidecountyil-elections.gov/publicrecords",
+"https://www.whitesidecountyil-elections.gov/foia"
+],
+"pages": [
+"https://www.whitesidecountyil-elections.gov/public-records",
+"https://www.whitesidecountyil-elections.gov/publicrecords",
+"https://www.whitesidecountyil-elections.gov/open-records"
+]
+},
+{
 "name": "Whiteside County IT",
 "site": "whitesidecountyil.gov",
 "lat": null,
@@ -544684,6 +551481,24 @@
 "kind": "Town",
 "pop": 0,
 "state": "Colorado",
+"email": [
+"info@wigginsco.gov"
+],
+"portal": [
+"https://www.wigginsco.gov/publicrecordsrequest"
+],
+"pages": [
+"https://www.wigginsco.gov/publicrecordsrequest"
+]
+},
+{
+"name": "Wiggins",
+"site": "wigginsco.gov",
+"lat": null,
+"lon": null,
+"kind": "Town",
+"pop": 0,
+"state": "Colorado",
 "email": [],
 "portal": [
 "https://www.wigginsco.gov/publicrecordsrequest"
@@ -545203,6 +552018,30 @@
 ],
 "portal": [],
 "pages": []
+},
+{
+"name": "Will",
+"site": "willcounty.gov",
+"lat": null,
+"lon": null,
+"kind": "County",
+"pop": 0,
+"state": "Illinois",
+"email": [
+"circuit_clerk@willcounty.gov",
+"foia@willcountyillinois.com",
+"foia@willcountyhealth.org"
+],
+"portal": [
+"https://willcounty.gov/County-Offices/Economic-Development/Division-of-Transportation/Freedom-of-Information-Act-FOIA",
+"https://willcounty.gov/County-Offices/Budget-Finance/Treasurer-Office/Tax-Related-FOIA-Request",
+"https://willcounty.gov/County-Offices/Economic-Development/Will-County-Land-Use-Department/FOIA-Information"
+],
+"pages": [
+"https://willcounty.gov/County-Offices/Judicial-Services/Coroner/Freedom-of-Information-Act-Information",
+"https://willcounty.gov/County-Offices/Economic-Development/Division-of-Transportation/Freedom-of-Information-Act-FOIA",
+"https://willcounty.gov/Login?returnurl=%2fCounty-Offices%2fEconomic-Development%2fDivision-of-Transportation%2fFreedom-of-Information-Act-FOIA"
+]
 },
 {
 "name": "Will",
@@ -545769,6 +552608,18 @@
 "kind": "Town",
 "pop": 0,
 "state": "New York",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "Willington",
+"site": "willingtonct.gov",
+"lat": null,
+"lon": null,
+"kind": "Town",
+"pop": 0,
+"state": "Connecticut",
 "email": [],
 "portal": [],
 "pages": []
@@ -546363,6 +553214,22 @@
 "kind": "Town",
 "pop": 0,
 "state": "Maine",
+"email": [
+"office@wiltonmaine.gov",
+"645-4961clerk@wiltonmaine.gov",
+"townmanager@wiltonmaine.gov"
+],
+"portal": [],
+"pages": []
+},
+{
+"name": "Wilton",
+"site": "wiltonmaine.gov",
+"lat": null,
+"lon": null,
+"kind": "Town",
+"pop": 0,
+"state": "Maine",
 "email": [],
 "portal": [],
 "pages": []
@@ -546868,6 +553735,18 @@
 "kind": "Town",
 "pop": 0,
 "state": "Connecticut",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "Windsor",
+"site": "windsornc.gov",
+"lat": null,
+"lon": null,
+"kind": "Town",
+"pop": 0,
+"state": "North Carolina",
 "email": [],
 "portal": [],
 "pages": []
@@ -547420,6 +554299,18 @@
 "pages": []
 },
 {
+"name": "Winstonville",
+"site": "winstonville.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Mississippi",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
 "name": "Winters Fire Dept",
 "site": "wintersfireca.gov",
 "lat": null,
@@ -547838,6 +554729,18 @@
 "kind": "City",
 "pop": 0,
 "state": "Montana",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "Womens Bay Fire Department",
+"site": "womensbayfireak.gov",
+"lat": null,
+"lon": null,
+"kind": "Org",
+"pop": 0,
+"state": "Alaska",
 "email": [],
 "portal": [],
 "pages": []
@@ -548343,6 +555246,18 @@
 "kind": "Town",
 "pop": 0,
 "state": "New York",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "Woodinville",
+"site": "woodinville.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Washington",
 "email": [],
 "portal": [],
 "pages": []
@@ -548891,6 +555806,26 @@
 "kind": "City",
 "pop": 0,
 "state": "Oregon",
+"email": [
+"city@woodvillageor.gov"
+],
+"portal": [
+"https://greshamoregon.justfoia.com/Forms/Launch/9a909dbd-f726-4e2b-9d42-9a32a445ca67"
+],
+"pages": [
+"https://www.woodvillageor.gov/services/public-records/",
+"https://www.woodvillageor.gov/services/public-records/public-records-request/",
+"https://www.woodvillageor.gov/services/public-records/"
+]
+},
+{
+"name": "Wood Village",
+"site": "woodvillageor.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Oregon",
 "email": [],
 "portal": [
 "https://greshamoregon.justfoia.com/Forms/Launch/9a909dbd-f726-4e2b-9d42-9a32a445ca67"
@@ -549397,6 +556332,18 @@
 "kind": "City",
 "pop": 0,
 "state": "Georgia",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "Wright",
+"site": "wrighttown-ny.gov",
+"lat": null,
+"lon": null,
+"kind": "Town",
+"pop": 0,
+"state": "New York",
 "email": [],
 "portal": [],
 "pages": []
@@ -550409,6 +557356,21 @@
 "email": [],
 "portal": [],
 "pages": [
+"https://www.yellowsprings.gov/government/public-records-request.php",
+"https://yellowsprings.gov/government/public-records-request.php"
+]
+},
+{
+"name": "The Village of Yellow Springs",
+"site": "yellowsprings.gov",
+"lat": null,
+"lon": null,
+"kind": "City",
+"pop": 0,
+"state": "Ohio",
+"email": [],
+"portal": [],
+"pages": [
 "https://www.yellowsprings.gov/government/public-records-request.php"
 ]
 },
@@ -550892,6 +557854,18 @@
 "kind": "City",
 "pop": 0,
 "state": "Texas",
+"email": [],
+"portal": [],
+"pages": []
+},
+{
+"name": "York Township in Fulton County",
+"site": "yorktwpfcoh.gov",
+"lat": null,
+"lon": null,
+"kind": "Org",
+"pop": 0,
+"state": "Ohio",
 "email": [],
 "portal": [],
 "pages": []

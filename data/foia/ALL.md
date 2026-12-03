@@ -1,6 +1,6 @@
-# All municipalities and counties not yet written to: 41866
+# All municipalities and counties not yet written to: 42375
 
-With e-mail: 5943 · portal only: 2527 · nothing found: 33396
+With e-mail: 6089 · portal only: 2543 · nothing found: 33743
 
 ## Portal only
 | Place | State | Pop. | Portal |
@@ -1385,6 +1385,7 @@ With e-mail: 5943 · portal only: 2527 · nothing found: 33396
 | Org of Bruce Township of Chippewa County | Michigan | 0 | https://www.brucetwpchippewami.gov/foia/ |
 | City of Bryant | Arkansas | 0 | https://www.bryantar.gov/foia/ |
 | Town of Buchanan | Virginia | 0 | https://www.buchanan-va.gov/304/FOIA-Policy |
+| Town of Buchanan | Virginia | 0 | https://www.buchanan-va.gov/304/FOIA-Policy |
 | Org of Buchanan County Board of Supervisors | Virginia | 0 | https://buchanancountyvirginia.gov/wp-content/uploads/2023/10/FOIA.pdf |
 | Org of Buchanan County Board of Supervisors | Virginia | 0 | https://buchanancountyvirginia.gov/wp-content/uploads/2023/10/FOIA.pdf |
 | Org of Butler County KS | Kansas | 0 | https://bucoks.granicus.com/ViewPublisher.php?view_id=1 |
@@ -1467,6 +1468,7 @@ With e-mail: 5943 · portal only: 2527 · nothing found: 33396
 | City of Charter Township of Chocolay | Michigan | 0 | https://chocolay.gov/foia-request/ |
 | City of Cincinnati | Ohio | 0 | https://city-cincinnatioh.govqa.us/WEBAPP/_rs/(S(03kr0yj4jizjwcvapbilh2ca))/supporthome.aspx?sSessionID=10422516942ENLWCGJOUHYVFACKVCP[KPECFYHUB |
 | City of Cincinnati | Ohio | 0 | https://city-cincinnatioh.govqa.us/WEBAPP/_rs/(S(03kr0yj4jizjwcvapbilh2ca))/supporthome.aspx?sSessionID=10422516942ENLWCGJOUHYVFACKVCP[KPECFYHUB |
+| Org of Citrus County Board of County Commissioners | Florida | 0 | https://www.linkedin.com/sharing/share-offsite/?url=http://www.citruscounty.gov/publicrecords |
 | Org of Citrus County Board of County Commissioners | Florida | 0 | https://www.linkedin.com/sharing/share-offsite/?url=http://www.citruscounty.gov/publicrecords |
 | City of Alachua | Florida | 0 | https://cityofalachuafl.nextrequest.com/ |
 | City of Albertville | Alabama | 0 | https://cityofalbertvilleal.gov/publicrecords |
@@ -1569,6 +1571,7 @@ With e-mail: 5943 · portal only: 2527 · nothing found: 33396
 | Org of Cook County Assessor | Illinois | 0 | https://www.cookcountyassessoril.gov/foia-freedom-information |
 | Org of Cook County Clerk | Illinois | 0 | https://foia.cookcountyclerkil.gov/ |
 | Org of Cook County Government - Bureau of Technology | Illinois | 0 | https://www.cookcountyil.gov/service-groups/foia-requests-and-information |
+| Org of Cook County Government - Bureau of Technology | Illinois | 0 | https://www.cookcountyil.gov/service-groups/foia-requests-and-information |
 | Org of Cook County Sheriff's Office | Illinois | 0 | https://cookcountysheriff.govqa.us/WEBAPP/_rs/(S(xrlrbuvrbwscorg4fhipekdx))/supporthome.aspx |
 | City of Cooper City | Florida | 0 | https://cityofcoopercityfl.nextrequest.com/\ |
 | City of Corinth | Texas | 0 | https://corinthtx.justfoia.com/publicportal/home/newrequest |
@@ -1630,6 +1633,7 @@ With e-mail: 5943 · portal only: 2527 · nothing found: 33396
 | City of Dripping Springs, Texas | Texas | 0 | https://drippingspringstx.govqa.us/WEBAPP/_rs/(S(b5432vw1r3dytsfdlug4qh0j))/supporthome.aspx |
 | City of Dripping Springs, Texas | Texas | 0 | https://drippingspringstx.govqa.us/WEBAPP/_rs/(S(n13uxxfuofsrxx2kzcmevos3))/OpenRecordsSummary.aspx |
 | City of Dublin, Ohio | Ohio | 0 | https://dublinoh.justfoia.com/publicportal/home/newrequest |
+| City of Dublin, Ohio | Ohio | 0 | https://dublinoh.justfoia.com/publicportal/home/newrequest |
 | Org of DuPage County | Illinois | 0 | https://dupagecounty.justfoia.com/publicportal/home/newrequest |
 | Org of DuPage County Sheriff's Office | Illinois | 0 | https://www.dupagesheriff.gov/foia |
 | City of East Grand Rapids | Michigan | 0 | https://www.eastgrmi.gov/DocumentCenter/View/578/FOIA-Request-Form-and-Cost-Worksheet?bidId= |
@@ -1649,6 +1653,7 @@ With e-mail: 5943 · portal only: 2527 · nothing found: 33396
 | Org of El Paso County | Texas | 0 | https://apps.epcountytx.gov/publicrecords/AssumedNames |
 | County of Erie, New York | New York | 0 | http://www.foia.gov/ |
 | County of Erie, New York | New York | 0 | http://www.foia.gov/ |
+| County of Erie | Pennsylvania | 0 | https://eriecountypa.nextrequest.com/ |
 | County of Erie | Pennsylvania | 0 | https://eriecountypa.nextrequest.com/ |
 | City of Erie Township | Michigan | 0 | https://erietownshipmi.gov/wp-content/uploads/2024/07/FOIA-Form.pdf |
 | City of Erie Township | Michigan | 0 | https://erietownshipmi.gov/wp-content/uploads/2024/07/FOIA-Form.pdf |
@@ -1816,6 +1821,7 @@ With e-mail: 5943 · portal only: 2527 · nothing found: 33396
 | Town of Inverness | Illinois | 0 | https://www.inverness-il.gov/FormCenter/General-Forms-4/Freedom-of-Information-Act-FOIA-Request--51 |
 | County of Inyo, CA | California | 0 | https://inyocountyca.nextrequest.com/requests |
 | City of Ionia Township | Michigan | 0 | https://ioniatownshipmi.gov/foia/ |
+| City of Iowa Colony | Texas | 0 | https://iowacolonytx.justfoia.com/publicportal/home/newrequest |
 | Org of Iredell County | North Carolina | 0 | https://iredellcountync.govqa.us/WEBAPP/_rs/(S(5n3352mqajpypp3fq411melg))/supporthome.aspx |
 | Org of Iredell County | North Carolina | 0 | https://iredellcountync.govqa.us/WEBAPP/_rs/(S(zftqkzeefm25ou3eghwdhch3))/OpenRecordsSummary.aspx |
 | City of Irving, TX | Texas | 0 | https://irvingtx.justfoia.com/publicportal/home/track |
@@ -2138,11 +2144,13 @@ With e-mail: 5943 · portal only: 2527 · nothing found: 33396
 | Org of Orleans Parish Communication District | Louisiana | 0 | http://nola.nextrequest.com/ |
 | Org of Orange County Government | North Carolina | 0 | https://orangecountync.nextrequest.com/ |
 | City of Orlando | Florida | 0 | https://gxa.granicus.com/chatbot/app/a1d9a415-6314-3ee6-b1a3-b1940fe74632 |
+| City of Orlando | Florida | 0 | https://gxa.granicus.com/chatbot/app/a1d9a415-6314-3ee6-b1a3-b1940fe74632 |
 | Town of Orleans | Massachusetts | 0 | https://orleansma.justfoia.com/publicportal/home/track |
 | Town of Orleans | Massachusetts | 0 | https://orleansma.justfoia.com/publicportal/home/track |
 | City of Orono | Minnesota | 0 | http://oronomn.granicus.com/ViewPublisher.php?view_id=1 |
 | City of Oroville | California | 0 | https://calfire.govqa.us/WEBAPP/_rs/(S(qbtk3rjesljmrsghyfmdq1ya))/SupportHome.aspx |
 | City of Ossineke Township | Michigan | 0 | https://ossineketwpmi.gov/foia-requests/ |
+| Org of Outagamie County Wisconsin | Wisconsin | 0 | https://granicus.com/product/opencities |
 | Org of Outagamie County Wisconsin | Wisconsin | 0 | https://granicus.com/product/opencities |
 | City of Charter Township of Oxford | Michigan | 0 | https://oxfordtwpmi.gov/document-center/#foia |
 | City of Charter Township of Oxford | Michigan | 0 | https://oxfordtwpmi.gov/document-center/#foia |
@@ -2156,6 +2164,7 @@ With e-mail: 5943 · portal only: 2527 · nothing found: 33396
 | Org of Pasco County Supervisor of Elections | Florida | 0 | https://www.pascovotes.gov/Documents/Supervisor%20Of%20Elections/PublicRecordsRequests.pdf |
 | Town of Patchogue | New York | 0 | https://villageofpatchogueny.nextrequest.com/ |
 | Town of Patchogue | New York | 0 | https://villageofpatchogueny.nextrequest.com/ |
+| City of Paterson | New Jersey | 0 | https://patersonnj.govqa.us/WEBAPP/_rs/ |
 | City of Paterson | New Jersey | 0 | https://patersonnj.govqa.us/WEBAPP/_rs/ |
 | Org of Payne County, Oklahoma | Oklahoma | 0 | https://www.paynecountyok.gov/publicrecords |
 | Org of Payne County, Oklahoma | Oklahoma | 0 | https://www.paynecountyok.gov/publicrecords |
@@ -2207,6 +2216,7 @@ With e-mail: 5943 · portal only: 2527 · nothing found: 33396
 | Org of Polk County | Iowa | 0 | https://polkcountyiowa.govqa.us/WEBAPP/_rs/(S(04pk0uzyet0442czjwuubicw))/supporthome.aspx |
 | Org of Polk County, a Political Subdivision of the State of Florida | Florida | 0 | https://polkcountyfl.govqa.us/WEBAPP/_rs/(S(xhji3usalkkq1pjumqvbienq))/SupportHome.aspx |
 | Org of Polk County, a Political Subdivision of the State of Florida | Florida | 0 | https://polkcountyfl.govqa.us/WEBAPP/_rs/(S(xhji3usalkkq1pjumqvbienq))/SupportHome.aspx |
+| Town of Poplar Grove | Illinois | 0 | https://il-poplargrove.civicplus.com/DocumentCenter/View/117/FOIA-Request-Form |
 | Town of Poplar Grove | Illinois | 0 | https://il-poplargrove.civicplus.com/DocumentCenter/View/117/FOIA-Request-Form |
 | Org of Portage County Veteran Services | Ohio | 0 | https://portageohvets.gov/foia |
 | Org of Portage County Veteran Services | Ohio | 0 | https://portageohvets.gov/foia |
@@ -2332,6 +2342,7 @@ With e-mail: 5943 · portal only: 2527 · nothing found: 33396
 | Town of South Hill | Virginia | 0 | https://www.southhillva.gov/Documents/Governments/0%20FOIA%20Rights%20&%20Responsibilities_September%202025.pdf |
 | City of Speaker Township | Michigan | 0 | https://speakertwpmi.gov/wp-content/uploads/2024/07/foia-policy-as-approved-feb-6-2024-1.pdf |
 | City of Springdale | Ohio | 0 | https://springdaleohio.justfoia.com/publicportal/home/newrequest |
+| City of Springdale | Ohio | 0 | https://springdaleohio.justfoia.com/publicportal/home/newrequest |
 | City of Spring Valley, Illinois | Illinois | 0 | https://springvalleyil.gov/wp-content/uploads/FREEDOM-OF-INFORMATION-ACT-FOIA_PFR.pdf |
 | City of Spring Valley, Illinois | Illinois | 0 | https://springvalleyil.gov/wp-content/uploads/FREEDOM-OF-INFORMATION-ACT-FOIA_PFR.pdf |
 | City of South San Francisco | California | 0 | https://granicus.com/product/opencities |
@@ -2340,6 +2351,7 @@ With e-mail: 5943 · portal only: 2527 · nothing found: 33396
 | City of Star Lake Township | Minnesota | 0 | https://starlaketownshipmn.gov/publicrecords |
 | City of St. Charles | Illinois | 0 | https://www.stcharlesil.gov/About/Transparency/FOIA-Requests |
 | Org of St Clair County Illinois | Illinois | 0 | https://www.stclaircountyil.gov/foia |
+| City of St. Clair Township | Michigan | 0 | https://www.stclairtwp.org/wp-content/uploads/2025/01/FOIA-Form.pdf |
 | City of St. Clair Township | Michigan | 0 | https://www.stclairtwp.org/wp-content/uploads/2025/01/FOIA-Form.pdf |
 | County of Stearns | Minnesota | 0 | https://stearnscountymn.govqa.us/WEBAPP/_rs/(S(fih1okxtg5pnnxmjjvjdzr3h))/SupportHome.aspx?sSessionID= |
 | Town of Stephens City | Virginia | 0 | https://www.stephenscity.org/s/FOIA-website-doc.pdf |
@@ -2366,6 +2378,7 @@ With e-mail: 5943 · portal only: 2527 · nothing found: 33396
 | Town of Suamico | Wisconsin | 0 | https://www.facebook.com/sharer/sharer.php?u=http://www.suamicowi.gov/publicrecords |
 | Town of Sudbury | Massachusetts | 0 | https://sudbury.ma.us/publicrecords |
 | City of Sullivan Township | Michigan | 0 | https://sullivantownshipmi.gov/foia-requests/ |
+| City of Sulphur | Louisiana | 0 | https://sulphurla.nextrequest.com/requests/new |
 | City of Summerfield Township | Michigan | 0 | https://summerfieldtwpclaremi.gov/foia-requests/ |
 | City of Summerfield Township | Michigan | 0 | https://summerfieldtwpclaremi.gov/foia-requests/ |
 | Org of Summit County Sheriff | Utah | 0 | https://summitcountyut.nextrequest.com/ |
@@ -2438,6 +2451,7 @@ With e-mail: 5943 · portal only: 2527 · nothing found: 33396
 | Town of Long Creek | Illinois | 0 | https://www.villageoflongcreekil.gov/documents/587/MASTER_VOLC_FOIA_PDF.pdf |
 | Town of Muir | Michigan | 0 | https://villageofmuirmi.gov/wp-content/uploads/2023/08/FOIA-REQUESTS-PROCESSING-8.8.17.pdf |
 | Town of Schoolcraft | Michigan | 0 | https://villageofschoolcraft.com/wp-content/uploads/2022/02/FOIA-2015-Forms2.pdf |
+| Town of Schoolcraft | Michigan | 0 | https://villageofschoolcraft.com/wp-content/uploads/2022/02/FOIA-2015-Forms2.pdf |
 | Town of Vesper | Wisconsin | 0 | https://villageofvesper.gov/publicrecords |
 | Town of Vesper | Wisconsin | 0 | https://villageofvesper.gov/publicrecords |
 | Town of Yates City | Illinois | 0 | https://villageofyatescity.gov/documents/293/FOIA_Request_Form.pdf |
@@ -2487,6 +2501,7 @@ With e-mail: 5943 · portal only: 2527 · nothing found: 33396
 | Org of Weld County Government | Colorado | 0 | https://weld.justfoia.com/publicportal/home/newrequest |
 | Org of Weld County Government | Colorado | 0 | https://weld.justfoia.com/publicportal/home/newrequest |
 | Org of Weld County Govenrment | Colorado | 0 | https://weld.justfoia.com/publicportal/home/newrequest |
+| Org of Weld County Govenrment | Colorado | 0 | https://weld.justfoia.com/publicportal/home/newrequest |
 | Town of Westchester | Illinois | 0 | https://www.westchester-il.gov/foia |
 | City of West Erie County Emergency Management Agency | Pennsylvania | 0 | https://westeriecountyema.gov/publicrecords |
 | City of West Erie County Emergency Management Agency | Pennsylvania | 0 | https://westeriecountyema.gov/publicrecords |
@@ -2502,6 +2517,7 @@ With e-mail: 5943 · portal only: 2527 · nothing found: 33396
 | City of Whitefish Township | Michigan | 0 | https://whitefishtownshipmi.gov/wp-content/uploads/2023/11/FOIA-Request-Form.pdf |
 | City of Whitehall Township | Pennsylvania | 0 | https://whitehalltwppa.gov/publicrecords |
 | City of Whitehall Township Police Department | Pennsylvania | 0 | https://whitehalltwppapd.gov/publicrecords |
+| Org of Whiteside County | Illinois | 0 | https://www.whitesidecountyil-elections.gov/publicrecords |
 | Org of Whiteside County | Illinois | 0 | https://www.whitesidecountyil-elections.gov/publicrecords |
 | City of Whiteville | North Carolina | 0 | https://www.cognitoforms.com/CityOfWhiteville1/PublicRecordsRequest |
 | Town of Wiggins | Colorado | 0 | https://www.wigginsco.gov/publicrecordsrequest |
