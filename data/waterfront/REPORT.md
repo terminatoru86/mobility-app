@@ -1,14 +1,14 @@
-# Theme parks, marinas and beaches: 63112 places
+# Theme parks, marinas and beaches: 63440 places
 
-By kind: {'marina': 17049, 'theme_park': 13786, 'beach': 28616, 'water_park': 3661}
+By kind: {'marina': 17168, 'theme_park': 13801, 'beach': 28703, 'water_park': 3768}
 
-Websites: 27262 · read: 17658
+Websites: 27356 · read: 17532
 
-Websites that mention parking: {'bike': 240, 'moto': 20, 'scooter': 1, 'rent': 437, 'pump': 23, 'repair': 16, 'charge': 1, 'wash': 2, 'mwash': 0}
+Websites that mention parking: {'bike': 239, 'moto': 19, 'scooter': 1, 'rent': 439, 'pump': 24, 'repair': 15, 'charge': 1, 'wash': 1, 'mwash': 0}
 
-Parking added (not on the map within 300 m): 580 · {'bicycle_parking': 175, 'bicycle_rental': 348, 'bicycle_repair_station': 15, 'compressed_air': 23, 'motorcycle_parking': 15, 'bicycle_wash': 2, 'charging_station': 1, 'small_electric_vehicle_parking': 1}
+Parking added (not on the map within 300 m): 573 · {'bicycle_parking': 170, 'bicycle_rental': 348, 'bicycle_repair_station': 14, 'compressed_air': 24, 'motorcycle_parking': 14, 'bicycle_wash': 1, 'charging_station': 1, 'small_electric_vehicle_parking': 1}
 
-Waterfront bike paths: 593 (3202 km)
+Waterfront bike paths: 919 (5078 km)
 
 ## Added around Chicago
 - Green Lake Family Aquatic Center · bike parking · fee=? · https://fpdcc.com/places/locations/crabtree-nature-center/

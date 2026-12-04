@@ -1,10 +1,10 @@
-# Paid / private parking for two-wheelers: 137
+# Paid / private parking for two-wheelers: 174
 
-By kind: {'motorcycle_parking (in a car park)': 78, 'motorcycle_parking': 13, 'bicycle_parking': 34, 'small_electric_vehicle_parking': 2, 'bicycle_parking (in a car park)': 10}
+By kind: {'motorcycle_parking': 14, 'motorcycle_parking (in a car park)': 107, 'bicycle_parking (in a car park)': 15, 'bicycle_parking': 36, 'small_electric_vehicle_parking': 2}
 
-By source: {'OpenStreetMap': 91, 'paid / private parking': 91, 'Foursquare OS Places': 36, 'Overture Maps': 12}
+By source: {'Foursquare OS Places': 36, 'OpenStreetMap': 128, 'paid / private parking': 128, 'Overture Maps': 12}
 
-Paid (fee=yes): 26 · with a phone: 17 · with hours: 17
+Paid (fee=yes): 35 · with a phone: 18 · with hours: 17
 
 ## Around Chicago
 - Bike Racks At The Train Station Outbound Side · bicycle_parking · fee=? · Foursquare OS Places

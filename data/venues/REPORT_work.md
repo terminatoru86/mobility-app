@@ -1,12 +1,12 @@
-# work: 7900 places
+# work: 9931 places
 
-By kind: {'industrial': 7511, 'business_park': 389}
+By kind: {'industrial': 9318, 'business_park': 613}
 
-Websites: 2107 · read: 1552/2107
+Websites: 2838 · read: 2094/2838
 
-Websites that mention: {'bike': 24, 'moto': 0, 'scooter': 0, 'rent': 1, 'pump': 1, 'repair': 3, 'charge': 0, 'wash': 0, 'mwash': 0}
+Websites that mention: {'bike': 36, 'moto': 2, 'scooter': 0, 'rent': 1, 'pump': 4, 'repair': 3, 'charge': 0, 'wash': 0, 'mwash': 0}
 
-Added (not on the map within 300 m): 23 · {'bicycle_parking': 18, 'bicycle_rental': 1, 'compressed_air': 1, 'bicycle_repair_station': 3}
+Added (not on the map within 300 m): 30 · {'bicycle_parking': 21, 'bicycle_rental': 1, 'compressed_air': 4, 'bicycle_repair_station': 3, 'motorcycle_parking': 1}
 
 ## Added around Chicago
 - Pace Bus North Shore Division Garage · bike parking · https://www.pacebus.com/bikesonbuses
