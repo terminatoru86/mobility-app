@@ -297,7 +297,7 @@
   "key": "ago-cd5a7c4525",
   "label": "Bike Rack Inventory view · jreyling_csu",
   "url": "https://services1.arcgis.com/KNdRU5cN6ENqCTjk/arcgis/rest/services/Bike_Rack_Inventory_view/FeatureServer/1",
-  "places": 1870
+  "places": 1845
  },
  {
   "key": "ago-6b988978f6",
@@ -358,12 +358,6 @@
   "label": "2022_06_23 Web Map_WFL1 · linyuliu89_UChicago",
   "url": "https://services.arcgis.com/ppFhFO7kjyIF441C/arcgis/rest/services/2022_06_23_Web_Map_WFL1/FeatureServer/998",
   "places": 1290
- },
- {
-  "key": "ago-6b6f4bbafd",
-  "label": "BikeParking · Jacob.Hill@longbeach.gov_LongBeachCA",
-  "url": "https://services6.arcgis.com/yCArG7wGXGyWLqav/arcgis/rest/services/BikeParking/FeatureServer/0",
-  "places": 1265
  },
  {
   "key": "ago-44b89c0020",
@@ -681,7 +675,7 @@
   "key": "ago-0ac4225746",
   "label": "Yale Bike Infrastructure Map · transportation_yalemaps",
   "url": "https://services1.arcgis.com/7uJv7I3kgh2y7Pe0/arcgis/rest/services/Yale_Bike_Infrastructure_Map/FeatureServer/0",
-  "places": 465
+  "places": 466
  },
  {
   "key": "ago-16ce56ec13",
@@ -700,12 +694,6 @@
   "label": "CKMS_domains.gdb · cleme399_UMN",
   "url": "https://services.arcgis.com/8df8p0NlLFEShl0r/arcgis/rest/services/CKMS_domains.gdb/FeatureServer/0",
   "places": 459
- },
- {
-  "key": "ago-b3a5fa089e",
-  "label": "2026 Bike Parking Audit (SAVE AS CSV FOR GIS)_xlsx _ Princeton University Bike Audit · 6QD",
-  "url": "https://services.arcgis.com/4Ko8f1mCWFLyY4NV/arcgis/rest/services/2026_Bike_Parking_Audit_(SAVE_AS_CSV_FOR_GIS)_xlsx___Princeton_University_Bike_Audit/FeatureServer/0",
-  "places": 453
  },
  {
   "key": "ago-149cb60fe5",
@@ -1486,12 +1474,6 @@
   "label": "2022_06_23 Web Map_WFL1 · linyuliu89_UChicago",
   "url": "https://services.arcgis.com/ppFhFO7kjyIF441C/arcgis/rest/services/2022_06_23_Web_Map_WFL1/FeatureServer/395",
   "places": 164
- },
- {
-  "key": "ago-798942e555",
-  "label": "Bike Racks · Salem_Massachusetts",
-  "url": "https://services9.arcgis.com/nPsFhwkdebYjxn1R/arcgis/rest/services/BikeRacks/FeatureServer/0",
-  "places": 163
  },
  {
   "key": "ago-1d9c347368",
@@ -2334,6 +2316,12 @@
   "places": 69
  },
  {
+  "key": "ago-201747ae5d",
+  "label": "Bike Repair · rimoss@wisc.edu_UW_Mad",
+  "url": "https://services.arcgis.com/HRPe58bUyBqyyiCt/arcgis/rest/services/Bike_Repair/FeatureServer/0",
+  "places": 69
+ },
+ {
   "key": "ago-0a6a9b5d96",
   "label": "Bike Repair Madison · eilundin@wisc.edu_UW_Mad",
   "url": "https://services.arcgis.com/HRPe58bUyBqyyiCt/arcgis/rest/services/Bike_Repair_Madison/FeatureServer/0",
@@ -2343,12 +2331,6 @@
   "key": "ago-519396d7ee",
   "label": "Bike Repair Station Abby B · behailu@wisc.edu_UW_Mad",
   "url": "https://services.arcgis.com/HRPe58bUyBqyyiCt/arcgis/rest/services/Bike_Repair_Station_Abby_B/FeatureServer/0",
-  "places": 69
- },
- {
-  "key": "ago-201747ae5d",
-  "label": "Bike Repair · rimoss@wisc.edu_UW_Mad",
-  "url": "https://services.arcgis.com/HRPe58bUyBqyyiCt/arcgis/rest/services/Bike_Repair/FeatureServer/0",
   "places": 69
  },
  {
@@ -2619,6 +2601,12 @@
   "key": "ago-87d6af0d73",
   "label": "Bike Racks · porttownsend",
   "url": "https://services2.arcgis.com/myRUAsa84ahaMBXL/arcgis/rest/services/BicycleParking_gdb/FeatureServer/0",
+  "places": 61
+ },
+ {
+  "key": "ago-987a3f687e",
+  "label": "Active Transportation System · porttownsend",
+  "url": "https://services2.arcgis.com/myRUAsa84ahaMBXL/arcgis/rest/services/Active_Transportation_System/FeatureServer/1",
   "places": 61
  },
  {
@@ -4206,12 +4194,6 @@
   "places": 12
  },
  {
-  "key": "ago-ccd15a0ecc",
-  "label": "Bike Parking in University of Oregon · mmoon2_UO_online",
-  "url": "https://services5.arcgis.com/W1uyphp8h2tna3qJ/arcgis/rest/services/Bike_Parking_in_University_of_Oregon/FeatureServer/0",
-  "places": 12
- },
- {
   "key": "ago-ac6a96dcf0",
   "label": "BikeRepairStations_WFL1 · erosenberry@butler.edu_ButlerU",
   "url": "https://services5.arcgis.com/Cu37bWw3PnkcZmcZ/arcgis/rest/services/BikeRepairStations_WFL1/FeatureServer/0",
@@ -4743,6 +4725,12 @@
   "key": "ago-f04da7254d",
   "label": "Freeport Bike Parking · ccswcd_gis_MaineACD",
   "url": "https://services8.arcgis.com/Y8fRXMvuVziiH7fD/arcgis/rest/services/Freeport_Bike_Parking/FeatureServer/0",
+  "places": 7
+ },
+ {
+  "key": "ago-4e6083edf7",
+  "label": "AccessibilityAudit_LDN_AC view · aclark2@fanshawec.ca_Fanshawe",
+  "url": "https://services1.arcgis.com/BcZYUdYklVTk714E/arcgis/rest/services/AccessibilityAudit_LDN_AC_view/FeatureServer/1",
   "places": 7
  },
  {
