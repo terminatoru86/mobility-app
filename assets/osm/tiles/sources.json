@@ -111,7 +111,7 @@
   "key": "ago-f638bb52d2",
   "label": "AllBikeRackInstallations_JAN_2026_Present · sshah_chicago",
   "url": "https://services7.arcgis.com/A03QrhyHnDaUmK0W/arcgis/rest/services/AllBikeRackInstallations_JAN_2026_Present/FeatureServer/0",
-  "places": 15287
+  "places": 15294
  },
  {
   "key": "ago-035ab963f3",
@@ -147,13 +147,13 @@
   "key": "ago-c0e5968e23",
   "label": "AllBikeRackInstallations_JAN_2026_Present 4 view · sshah_chicago",
   "url": "https://services7.arcgis.com/A03QrhyHnDaUmK0W/arcgis/rest/services/AllBikeRackInstallations_JAN_2026_Present_4_view/FeatureServer/0",
-  "places": 10280
+  "places": 10281
  },
  {
   "key": "ago-d8ef778643",
   "label": "AllBikeRackInstallations_JAN_2026_Present 5 view · sshah_chicago",
   "url": "https://services7.arcgis.com/A03QrhyHnDaUmK0W/arcgis/rest/services/AllBikeRackInstallations_JAN_2026_Present_5_view/FeatureServer/0",
-  "places": 9860
+  "places": 9859
  },
  {
   "key": "ago-b6fb7b7a85",
@@ -306,6 +306,12 @@
   "places": 1731
  },
  {
+  "key": "ago-8255f4a800",
+  "label": "Bicycle Parking (Bike Racks) · gregorsk_utoronto",
+  "url": "https://services1.arcgis.com/9NvE8jKNWWlDGsUJ/arcgis/rest/services/Bicycle_Parking_(Bike_Racks)/FeatureServer/0",
+  "places": 1731
+ },
+ {
   "key": "ago-3cb6820140",
   "label": "Verified Bike Racks Public Layer · Publisher_SacCity",
   "url": "https://services5.arcgis.com/54falWtcpty3V47Z/arcgis/rest/services/Verified_Bike_Racks_Public_Layer/FeatureServer/0",
@@ -358,6 +364,12 @@
   "label": "2022_06_23 Web Map_WFL1 · linyuliu89_UChicago",
   "url": "https://services.arcgis.com/ppFhFO7kjyIF441C/arcgis/rest/services/2022_06_23_Web_Map_WFL1/FeatureServer/998",
   "places": 1290
+ },
+ {
+  "key": "ago-6b6f4bbafd",
+  "label": "BikeParking · Jacob.Hill@longbeach.gov_LongBeachCA",
+  "url": "https://services6.arcgis.com/yCArG7wGXGyWLqav/arcgis/rest/services/BikeParking/FeatureServer/0",
+  "places": 1265
  },
  {
   "key": "ago-44b89c0020",
@@ -972,12 +984,6 @@
   "places": 281
  },
  {
-  "key": "ago-cebc501ffa",
-  "label": "Parking_Transportation · USF_CFRE_GIS",
-  "url": "https://gis.usf.edu/fmserver/rest/services/Campus_Transportation/Parking_Transportation/MapServer/18",
-  "places": 275
- },
- {
   "key": "ago-de406af214",
   "label": "MIT Bike Infrastructure · nrburns",
   "url": "https://services5.arcgis.com/FXrk7QY7CN707pF1/arcgis/rest/services/Bike_Infrastructure/FeatureServer/1",
@@ -1270,12 +1276,6 @@
   "label": "Bike Racks - Old · f000pcb_Dartmouth",
   "url": "https://services1.arcgis.com/ajkPMiuiqxF9xEgP/arcgis/rest/services/Bike_Racks/FeatureServer/255",
   "places": 211
- },
- {
-  "key": "ago-1ef753d333",
-  "label": "Bike Rack Repair Share Locations · michael.slee@oakville.ca_ExploreOakville",
-  "url": "https://maps.oakville.ca/oakgis/rest/services/NeoGIS/BikeRackShareRepair/FeatureServer/0",
-  "places": 206
  },
  {
   "key": "ago-220da7e7e1",
@@ -2298,15 +2298,15 @@
   "places": 69
  },
  {
-  "key": "ago-4679ec41da",
-  "label": "bike repair station layer · jjimenez23@wisc.edu_UW_Mad",
-  "url": "https://services.arcgis.com/HRPe58bUyBqyyiCt/arcgis/rest/services/bike_repair_station_layer/FeatureServer/0",
-  "places": 69
- },
- {
   "key": "ago-75232939c4",
   "label": "Bike Repair Data · srwisniewski@wisc.edu_UW_Mad",
   "url": "https://services.arcgis.com/HRPe58bUyBqyyiCt/arcgis/rest/services/Bike_Repair_Data/FeatureServer/0",
+  "places": 69
+ },
+ {
+  "key": "ago-4679ec41da",
+  "label": "bike repair station layer · jjimenez23@wisc.edu_UW_Mad",
+  "url": "https://services.arcgis.com/HRPe58bUyBqyyiCt/arcgis/rest/services/bike_repair_station_layer/FeatureServer/0",
   "places": 69
  },
  {
@@ -2832,6 +2832,12 @@
   "places": 49
  },
  {
+  "key": "ago-cac7ff73cd",
+  "label": "Connectivity · GIS_Admin_TI",
+  "url": "https://services7.arcgis.com/HZJeRdkWfUYMPJ0A/arcgis/rest/services/Connectivity/FeatureServer/0",
+  "places": 49
+ },
+ {
   "key": "ago-c39e47fd7e",
   "label": "Sustainability - All Assets  · gis_facilities_WSU",
   "url": "https://services1.arcgis.com/wmQz6y3UQDFVJyfF/arcgis/rest/services/Sustainability_Feature_Map/FeatureServer/4",
@@ -3256,12 +3262,6 @@
   "label": "Bicycle Racks view · sbuzaleski_elgis",
   "url": "https://services7.arcgis.com/833h6XYEsfI2T0wc/arcgis/rest/services/Bicycle_Racks_view/FeatureServer/0",
   "places": 32
- },
- {
-  "key": "ago-9165ce2acc",
-  "label": "Parking_Transportation · USF_CFRE_GIS",
-  "url": "https://gis.usf.edu/fmserver/rest/services/Campus_Transportation/Parking_Transportation/MapServer/5",
-  "places": 31
  },
  {
   "key": "ago-235f31ddb7",
@@ -5661,12 +5661,6 @@
   "key": "ago-fdcc9e2c6f",
   "label": "St_ Timothy_WFL1 · EducationalPlanning",
   "url": "https://services9.arcgis.com/PYP8banOFBPNSYo3/arcgis/rest/services/St__Timothy_WFL1/FeatureServer/11",
-  "places": 1
- },
- {
-  "key": "ago-020c15b389",
-  "label": "Bike Rack Repair Share Locations · michael.slee@oakville.ca_ExploreOakville",
-  "url": "https://maps.oakville.ca/oakgis/rest/services/NeoGIS/BikeRackShareRepair/FeatureServer/2",
   "places": 1
  },
  {
