@@ -234,7 +234,7 @@ L('lexington_ma', 'Lexington', 'Town of Lexington MA', rd(Y + 'BikeAccommodation
 L('webster_ny', 'Webster', 'Town of Webster NY', rd(Y + 'BikeTrails/BikeTrails/WebsterBikeTrails.shp'), 'Bike trail', RR('Town of Webster NY', ''), lambda r: s(r['Name']))
 g = rd(Y + 'CovinaBikeData.gdb/CovinaBikeData.gdb', 'Bike_Lanes')
 L('covina_ca', 'Covina', 'City of Covina CA', g, lambda r: cls({'1': 'I', '2': 'II', '3': 'III', '4': 'IV'}.get(str(r['Class']).strip(), 'III')), RR('City of Covina CA', 'PRR 26-686'), lambda r: s(r['Streetname']))
-g = rd(Y + '26RTK-026_Iulian_Albis/26RTK-026 Iulian Albis/HATSATP_RBB_Exiting_InDeveloment.shp'); g = g[g.Designatio == 'Existing']
+g = rd(Y + 'dauphin_26RTK-026/hats/HATSATP_RBB_Exiting_InDeveloment.shp'); g = g[g.Designatio == 'Existing']
 L('harrisburg_hats_pa', 'Harrisburg area', 'Dauphin County / HATS MPO', g, 'Bike route', RR('Dauphin County PA', 'RTK 26RTK-026'), lambda r: s(r['Name']))
 g = rd(Z + 'cityoflakestevenswa__bicycle_Infrastructure/bicycle_Infrastructure.shp'); g = g[g.Constructe == 1]
 L('lake_stevens_wa', 'Lake Stevens', 'City of Lake Stevens WA', g, lambda r: {1.0: 'Bike path', 2.0: 'Bike lane', 2.1: 'Buffered bike lane', 3.0: 'Bike route'}.get(r['Class'], 'Bike facility'), RR('City of Lake Stevens WA', ''), lambda r: s(r['Road']))
