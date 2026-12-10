@@ -20,6 +20,14 @@ SOURCES = [
     # only the rack and repair-station folders (fountains, shops, restrooms, restricted, WIP, removed left out)
     {'id': 'houston', 'city': 'Houston TX (Houston Bike Racks map)', 'kind': 'mymaps', 'mid': '1zpGXNrvJji2tbZbVOx8fGrgVRqqYiC8',
      'folders': ['Bike Racks (Inside the Loop)', 'Bike Racks (Outside the Loop)', 'Repair Station']},
+    # Found Dec 2026 while searching nationally for bike-rack maps (public ArcGIS layers of the cities)
+    {'id': 'harrisonburg', 'city': 'Harrisonburg VA', 'kind': 'arcgis', 'url': 'https://services5.arcgis.com/RnpJxEjCkCrMvNB1/arcgis/rest/services/Bike_Racks/FeatureServer/0', 'name': 'Rack_Locat', 'cap': 'Number_of_'},
+    {'id': 'santarosa', 'city': 'Santa Rosa CA', 'kind': 'arcgis', 'url': 'https://services2.arcgis.com/BhTdzxiJkq4oXsPh/arcgis/rest/services/City_of_Santa_Rosa_Bike_Racks/FeatureServer/0', 'name': 'Location', 'cap': 'Quantity'},
+    {'id': 'lincoln_ne', 'city': 'Lincoln NE', 'kind': 'arcgis', 'url': 'https://gis.lincoln.ne.gov/public/rest/services/Planning/BikeLayers/MapServer/0', 'name': 'GeneralLoc', 'cap': 'Capacity_Real'},
+    {'id': 'lakeland', 'city': 'Lakeland FL', 'kind': 'arcgis', 'url': 'https://services1.arcgis.com/mcbQY5xNGGGM1vBX/arcgis/rest/services/BicycleRacks_view/FeatureServer/0', 'where': "PUB_PRIV IS NULL OR PUB_PRIV NOT LIKE 'Priv%'", 'name': 'RACK_LOCAT', 'cap': 'NUM_CAPACI'},
+    {'id': 'bellevue_wa', 'city': 'Bellevue WA', 'kind': 'arcgis', 'url': 'https://services1.arcgis.com/EYzEZbDhXZjURPbP/arcgis/rest/services/BikeRacks/FeatureServer/0', 'name': 'OnStr'},
+    {'id': 'cedarfalls', 'city': 'Cedar Falls IA (downtown)', 'kind': 'arcgis', 'url': 'https://services3.arcgis.com/SNEyrFWxwaiwo1KQ/arcgis/rest/services/Bike_Rack_Map/FeatureServer/0', 'cap': 'Capacity'},
+    {'id': 'fayetteville_nc', 'city': 'Fayetteville NC', 'kind': 'arcgis', 'url': 'https://services.arcgis.com/j3zNT485kmwrBtMJ/arcgis/rest/services/Bike_Racks_WFL1/FeatureServer/0', 'name': 'Location', 'cap': 'Spaces'},
     {'id': 'madison', 'city': 'Madison WI', 'kind': 'service', 'url': 'https://maps.cityofmadison.com/arcgis/rest/services/MPO/BicycleMap_Pro/MapServer'},
 ]
 
