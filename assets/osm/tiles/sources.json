@@ -1176,6 +1176,12 @@
   "places": 233
  },
  {
+  "key": "ago-49cd6bf4e6",
+  "label": "Columbia Regional Bike Map _4_6v2__WFL1 · weaverwe_USCGeography",
+  "url": "https://services.arcgis.com/oEazpvC7G00gPDRM/arcgis/rest/services/Columbia_Regional_Bike_Map__4_6v2__WFL1/FeatureServer/6",
+  "places": 230
+ },
+ {
   "key": "ago-24445ef43b",
   "label": "BikeCityBikeMap · maryandrews",
   "url": "https://services.arcgis.com/yygmGNIVQrHqSELP/arcgis/rest/services/BikeCityBikeMap/FeatureServer/1",
@@ -2310,15 +2316,15 @@
   "places": 69
  },
  {
-  "key": "ago-75232939c4",
-  "label": "Bike Repair Data · srwisniewski@wisc.edu_UW_Mad",
-  "url": "https://services.arcgis.com/HRPe58bUyBqyyiCt/arcgis/rest/services/Bike_Repair_Data/FeatureServer/0",
-  "places": 69
- },
- {
   "key": "ago-4679ec41da",
   "label": "bike repair station layer · jjimenez23@wisc.edu_UW_Mad",
   "url": "https://services.arcgis.com/HRPe58bUyBqyyiCt/arcgis/rest/services/bike_repair_station_layer/FeatureServer/0",
+  "places": 69
+ },
+ {
+  "key": "ago-75232939c4",
+  "label": "Bike Repair Data · srwisniewski@wisc.edu_UW_Mad",
+  "url": "https://services.arcgis.com/HRPe58bUyBqyyiCt/arcgis/rest/services/Bike_Repair_Data/FeatureServer/0",
   "places": 69
  },
  {
@@ -2487,6 +2493,12 @@
   "key": "ago-f480421df1",
   "label": "Bike Repair Station Madison File · rawat8@wisc.edu_UW_Mad",
   "url": "https://services.arcgis.com/HRPe58bUyBqyyiCt/arcgis/rest/services/Bike_Repair_Station_Madison_File/FeatureServer/0",
+  "places": 69
+ },
+ {
+  "key": "ago-7eac361acc",
+  "label": "CR_Bikeways - Bike Facilities · cwr5389_pennstate",
+  "url": "https://services7.arcgis.com/Kr1baS89p5maegub/ArcGIS/rest/services/CR_Bikeways/FeatureServer/3",
   "places": 69
  },
  {
@@ -2832,6 +2844,12 @@
   "places": 49
  },
  {
+  "key": "ago-cac7ff73cd",
+  "label": "Connectivity · GIS_Admin_TI",
+  "url": "https://services7.arcgis.com/HZJeRdkWfUYMPJ0A/arcgis/rest/services/Connectivity/FeatureServer/0",
+  "places": 49
+ },
+ {
   "key": "ago-c39e47fd7e",
   "label": "Sustainability - All Assets  · gis_facilities_WSU",
   "url": "https://services1.arcgis.com/wmQz6y3UQDFVJyfF/arcgis/rest/services/Sustainability_Feature_Map/FeatureServer/4",
@@ -2898,6 +2916,12 @@
   "places": 46
  },
  {
+  "key": "ago-0d980f29d2",
+  "label": "Bike Racks EV · vandee18_McMaster",
+  "url": "https://services.arcgis.com/3wgo1qnFL7YLB8lT/arcgis/rest/services/Bike_Racks_EV/FeatureServer/0",
+  "places": 46
+ },
+ {
   "key": "ago-f714308e29",
   "label": "Harristown_BikeRacks · clewis_HarrisburgU",
   "url": "https://services1.arcgis.com/mUXqozPoH6KKgbZo/arcgis/rest/services/Harristown_BikeRacks/FeatureServer/0",
@@ -2907,6 +2931,12 @@
   "key": "ago-391f866906",
   "label": "Geog 181 Lab 2a Campus Bike Rack Locations with Capactity · jwillson_UO_online",
   "url": "https://services5.arcgis.com/W1uyphp8h2tna3qJ/arcgis/rest/services/Geog_181_Lab_1a_Data_Points/FeatureServer/0",
+  "places": 45
+ },
+ {
+  "key": "ago-144c348839",
+  "label": "bike storage locations public view · 176596_boston",
+  "url": "https://services.arcgis.com/sFnw0xNflSi8J0uh/arcgis/rest/services/bike_storage_locations_public_view/FeatureServer/0",
   "places": 45
  },
  {
@@ -3786,6 +3816,12 @@
   "places": 18
  },
  {
+  "key": "ago-50a52f9d0f",
+  "label": "CR_Bikeways - Bike Facilities · cwr5389_pennstate",
+  "url": "https://services7.arcgis.com/Kr1baS89p5maegub/ArcGIS/rest/services/CR_Bikeways/FeatureServer/1",
+  "places": 18
+ },
+ {
   "key": "ago-ac35d3a84d",
   "label": "Feature Import _ Bike Rack · FC_FacilitiesInfo",
   "url": "https://services6.arcgis.com/CW9V3nyeWMKjs5jz/arcgis/rest/services/Feature_Import___Bike_Rack/FeatureServer/0",
@@ -4038,6 +4074,12 @@
   "places": 14
  },
  {
+  "key": "ago-65a1b84da9",
+  "label": "INDOOR BIKE STORAGE · mrichard@uvm.edu_UVM",
+  "url": "https://services1.arcgis.com/YiULsZbgRKmBtdZN/arcgis/rest/services/INDOOR_BIKE_STORAGE/FeatureServer/0",
+  "places": 14
+ },
+ {
   "key": "soc-cvnz-fq2z",
   "label": "Bike Fix It Stations · datahub.austintexas.gov",
   "url": "datahub.austintexas.gov/cvnz-fq2z",
@@ -4269,6 +4311,12 @@
   "key": "ago-c160890a55",
   "label": "2018_MSB_Bike_Map_V2 · nirby_CRWeng",
   "url": "https://services8.arcgis.com/bJ7zMMbMv45WoBgc/arcgis/rest/services/2018_MSB_Bike_Map_V2/FeatureServer/0",
+  "places": 11
+ },
+ {
+  "key": "ago-fbf3cd40e6",
+  "label": "11 Bike Racks Around UO · abaxter6_UO_online",
+  "url": "https://services5.arcgis.com/W1uyphp8h2tna3qJ/arcgis/rest/services/Bike_Racks_Around_UO/FeatureServer/0",
   "places": 11
  },
  {
@@ -5070,6 +5118,12 @@
   "places": 5
  },
  {
+  "key": "ago-583a26cd29",
+  "label": "MPO_BIKE_MAP_WFL1 · alexandra.peacock_mcwalis",
+  "url": "https://services6.arcgis.com/PNbDaOzMYanwjPQC/arcgis/rest/services/MPO_BIKE_MAP_WFL1/FeatureServer/12",
+  "places": 5
+ },
+ {
   "key": "ago-ce8b9f9ddb",
   "label": "FINAL_AMEN_MERGED_WFL1 · K_orf_IGTLab",
   "url": "https://services.arcgis.com/UnTXoPXBYERF0OH6/arcgis/rest/services/FINAL_AMEN_MERGED_WFL1/FeatureServer/22",
@@ -5640,6 +5694,12 @@
   "places": 2
  },
  {
+  "key": "ago-1c3fb11dcf",
+  "label": "BikeResources · rueding4_UWM",
+  "url": "https://services1.arcgis.com/O7h3OCRVxKceyg19/arcgis/rest/services/BikeResources/FeatureServer/3",
+  "places": 2
+ },
+ {
   "key": "ago-3f87a40aac",
   "label": "Bike Racks · gcoutu",
   "url": "https://services1.arcgis.com/xnOV358bj0tLwxji/arcgis/rest/services/Sustainability_WFL1/FeatureServer/2",
@@ -5967,6 +6027,12 @@
   "key": "ago-004221893a",
   "label": "Campus Bike Fix It Stands (Public) · julia_lenhardt_urops",
   "url": "https://services7.arcgis.com/ffy1QvCbgGDG2ZGG/arcgis/rest/services/Campus_Bike_Fix_It_Stands_(Public)/FeatureServer/0",
+  "places": 1
+ },
+ {
+  "key": "ago-0912baa6d4",
+  "label": "BikeResources · rueding4_UWM",
+  "url": "https://services1.arcgis.com/O7h3OCRVxKceyg19/arcgis/rest/services/BikeResources/FeatureServer/2",
   "places": 1
  }
 ]
