@@ -2316,6 +2316,12 @@
   "places": 69
  },
  {
+  "key": "ago-201747ae5d",
+  "label": "Bike Repair · rimoss@wisc.edu_UW_Mad",
+  "url": "https://services.arcgis.com/HRPe58bUyBqyyiCt/arcgis/rest/services/Bike_Repair/FeatureServer/0",
+  "places": 69
+ },
+ {
   "key": "ago-519396d7ee",
   "label": "Bike Repair Station Abby B · behailu@wisc.edu_UW_Mad",
   "url": "https://services.arcgis.com/HRPe58bUyBqyyiCt/arcgis/rest/services/Bike_Repair_Station_Abby_B/FeatureServer/0",
@@ -2472,10 +2478,10 @@
   "places": 69
  },
  {
-  "key": "ago-7eac361acc",
-  "label": "CR_Bikeways - Bike Facilities · cwr5389_pennstate",
-  "url": "https://services7.arcgis.com/Kr1baS89p5maegub/ArcGIS/rest/services/CR_Bikeways/FeatureServer/3",
-  "places": 69
+  "key": "ago-9f561fbb72",
+  "label": "Site_Selection_GDB · sjalmeha_asu",
+  "url": "https://services3.arcgis.com/0OPQIK59PJJqLK0A/arcgis/rest/services/Site_Selection_GDB/FeatureServer/0",
+  "places": 68
  },
  {
   "key": "ago-609c162853",
