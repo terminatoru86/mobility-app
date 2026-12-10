@@ -45,8 +45,16 @@ json.dump(res, open(OUT + 'the_dalles_or.json', 'w'), separators=(',', ':'))
 print('The Dalles lines', len(res), 'km', round(sum(r['km'] for r in res), 1))
 pts = []
 for addr, am, nm, src in [('325 Benchmark Road, Avon, CO 81620', 'bicycle_repair_station', 'Avon Recreation Center bike repair station', 'Town of Avon CO'),
-                          ('7 Court Street, Belmont, NY 14813', 'bicycle_parking', 'Allegany County Courthouse bike rack', 'Town of Amity NY')]:
+                          ('7 Court Street, Belmont, NY 14813', 'bicycle_parking', 'Allegany County Courthouse bike rack', 'Town of Amity NY'),
+                          ('Centerville Community Center, Fremont, CA', 'bicycle_parking', 'Centerville Community Center bike racks', 'City of Fremont CA'),
+                          ('Los Cerritos Community Center, Fremont, CA', 'bicycle_parking', 'Los Cerritos Community Center bike racks', 'City of Fremont CA'),
+                          ('Warm Springs Community Center, Fremont, CA', 'bicycle_parking', 'Warm Springs Community Center bike racks', 'City of Fremont CA'),
+                          ('4800 West 92nd Avenue, Westminster, CO', 'bicycle_rental', 'Bike share dock - Westminster City Hall', 'City of Westminster CO'),
+                          ('Central Plaza Park, Westminster, Colorado', 'bicycle_rental', 'Bike share dock - Central Plaza Park', 'City of Westminster CO'),
+                          ('Aerostat Park, Westminster, Colorado', 'bicycle_rental', 'Bike share dock - Aerostat Park', 'City of Westminster CO'),
+                          ('US 36 and Sheridan Station, Westminster, Colorado', 'bicycle_parking', 'US 36 & Sheridan Station bike-n-ride (lockers)', 'City of Westminster CO')]:
     g = geo(addr)
     if not g: print('no geocode', addr); continue
+    if ('CO' in addr or 'Colorado' in addr) and not (36.9 < g[0] < 41.1): print('bad geocode', addr, g); continue
     pts.append([add_pts.hid('dec10b', addr, nm), round(g[0], 6), round(g[1], 6), {'amenity': am, 'name': nm, 'source': f'{src} (public records reply, Dec 2026)'}])
 print('points', len(pts), add_pts.add(pts, 12))
