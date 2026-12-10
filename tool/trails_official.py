@@ -112,6 +112,10 @@ FIXED = [
      'Rhode Island bike paths', 'Bike paths · RIDOT', 'RIDOT'),
     ('https://kanplan.ksdot.gov/arcgis_web_adaptor/rest/services/Bike/USBR_System/MapServer', '1=1',
      'US Bike Routes Kansas', 'US Bike Routes · Kansas DOT', 'Kansas DOT'),
+    # Santa Clara County CA (VTA bikeways map 2023: trails, lanes, separated bikeways, routes & bike boulevards);
+    # found while following up the City of Santa Clara's PDF-only answer
+    ('https://services2.arcgis.com/cEcV2eKpmBtlBVpA/arcgis/rest/services/Santa_Clara_County_Bikeways_2023/FeatureServer/0', '1=1',
+     'Santa Clara County bikeways', 'Bikeways 2023 · Santa Clara VTA', 'Santa Clara VTA'),
     # Des Moines IA: the city's open-records reply pointed to its open GIS portal (Trails layer; proposed/planned dropped)
     ('https://services.arcgis.com/HT7H9QGiZQoRJDpJ/arcgis/rest/services/Trails_view/FeatureServer/0',
      "Status IS NULL OR (Status NOT LIKE '%ropos%' AND Status NOT LIKE '%lann%' AND Status NOT LIKE '%uture%')",
