@@ -16,6 +16,10 @@ SOURCES = [
     {'id': 'dero', 'city': 'Dero Fixit map', 'kind': 'dero', 'url': 'https://www.dero.com/fixitmap/fixitmap.html'},
     # Madison WI (Greater Madison MPO, answer to our request): the city bike map service; point layers about
     # repair stations / racks / parking are read, planned ones left out
+    # Houston TX: community-verified Houston Bike Racks map (Google My Maps; each pin checked on imagery / street view);
+    # only the rack and repair-station folders (fountains, shops, restrooms, restricted, WIP, removed left out)
+    {'id': 'houston', 'city': 'Houston TX (Houston Bike Racks map)', 'kind': 'mymaps', 'mid': '1zpGXNrvJji2tbZbVOx8fGrgVRqqYiC8',
+     'folders': ['Bike Racks (Inside the Loop)', 'Bike Racks (Outside the Loop)', 'Repair Station']},
     {'id': 'madison', 'city': 'Madison WI', 'kind': 'service', 'url': 'https://maps.cityofmadison.com/arcgis/rest/services/MPO/BicycleMap_Pro/MapServer'},
 ]
 
@@ -159,7 +163,15 @@ def mymaps(s):
     root = ET.fromstring(data)
     ns = {'k': 'http://www.opengis.net/kml/2.2'}
     out = []
-    for i, pm in enumerate(root.iter('{http://www.opengis.net/kml/2.2}Placemark')):
+    pms = []
+    for fo in root.iter('{http://www.opengis.net/kml/2.2}Folder'):
+        fn = (fo.findtext('k:name', default='', namespaces=ns) or '').strip()
+        pms += [(fn, pm) for pm in fo.findall('k:Placemark', ns)]
+    if not pms:
+        pms = [('', pm) for pm in root.iter('{http://www.opengis.net/kml/2.2}Placemark')]
+    for i, (fn, pm) in enumerate(pms):
+        if s.get('folders') is not None and fn not in s['folders']:
+            continue
         c = pm.find('.//k:Point/k:coordinates', ns)
         if c is None:
             continue
@@ -170,7 +182,7 @@ def mymaps(s):
         txt = (name + ' ' + desc).lower()
         if re.search(r'locker', txt):
             t['bicycle_parking'] = 'lockers'
-        if re.search(r'repair|fix-?it', txt):
+        if re.search(r'repair|fix-?it', txt + ' ' + fn.lower()) and 'shop' not in fn.lower():
             t = {'amenity': 'bicycle_repair_station'}
         if name:
             t['name'] = name[:80]
