@@ -44,6 +44,10 @@ YES = {'y', 'yes', 'true', '1', 'open', 'allowed', 'managed', 'permitted', 'desi
 NAME_FIELDS = ('trail_name', 'trailname', 'trlname', 'trail_nm', 'name', 'trail', 'label', 'route_name', 'pathname', 'segment_name', 'full_name', 'on_street', 'strname', 'routename', 'path_name')
 # layers the search does not find, added by hand (url, where, layer text, source, owner)
 FIXED = [
+    # Adams County CO CORA reply (Dec 2026) pointed to its open-data Trails layer: existing Bike / Multi-Use trails with public access
+    ('https://services3.arcgis.com/4PNQOtAivErR7nbT/arcgis/rest/services/Trails/FeatureServer/0',
+     "USE_ IN ('Bike','Multi-Use') AND (PUB_ACCESS IS NULL OR PUB_ACCESS <> 'No')",
+     'Adams County multi-use trails', 'Adams County CO · Trails (CORA reply)', 'Adams County CO'),
     # City of Fishers IN records reply (Dec 2026): Paths layer, multi-use trails, bike trails and lanes (sidewalks and pedestrian-only excluded)
     ('https://maps.fishers.in.us/arcgis/rest/services/Paths/MapServer/0',
      "TYPE_ IN ('MUL_USE_TR','BIC_TRAIL','BIC_LANE','PATHWAY') AND (TRAIL_USE IS NULL OR TRAIL_USE <> 'PED')",
