@@ -44,6 +44,13 @@ YES = {'y', 'yes', 'true', '1', 'open', 'allowed', 'managed', 'permitted', 'desi
 NAME_FIELDS = ('trail_name', 'trailname', 'trlname', 'trail_nm', 'name', 'trail', 'label', 'route_name', 'pathname', 'segment_name', 'full_name', 'on_street', 'strname', 'routename', 'path_name')
 # layers the search does not find, added by hand (url, where, layer text, source, owner)
 FIXED = [
+    # City of Fishers IN records reply (Dec 2026): Paths layer, multi-use trails, bike trails and lanes (sidewalks and pedestrian-only excluded)
+    ('https://maps.fishers.in.us/arcgis/rest/services/Paths/MapServer/0',
+     "TYPE_ IN ('MUL_USE_TR','BIC_TRAIL','BIC_LANE','PATHWAY') AND (TRAIL_USE IS NULL OR TRAIL_USE <> 'PED')",
+     'Fishers multi-use paths and bicycle trails', 'City of Fishers IN · Paths (records reply)', 'City of Fishers'),
+    # City of Rancho Cucamonga CA records reply (Dec 2026): Bicycle Plan layer, existing Class I-IV only
+    ('https://services1.arcgis.com/bF44QtfoYZDGo7TK/arcgis/rest/services/BicyclePlan/FeatureServer/0',
+     "Type <> 'Proposed'", 'Rancho Cucamonga bikeways (bicycle)', 'City of Rancho Cucamonga · Bicycle Plan (records reply)', 'City of Rancho Cucamonga'),
     # National Park Service: trails whose listed uses include bicycles (all parks, NPS national dataset)
     ('https://mapservices.nps.gov/arcgis/rest/services/NationalDatasets/NPS_Public_Trails_Geographic/FeatureServer/0',
      "UPPER(TRLUSE) LIKE '%BICYCLE%' AND (OPENTOPUBLIC IS NULL OR OPENTOPUBLIC <> 'No') AND (TRLSTATUS IS NULL OR UPPER(TRLSTATUS) NOT LIKE '%PLAN%')",
