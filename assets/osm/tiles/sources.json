@@ -1617,7 +1617,7 @@
   "key": "ago-e365f1cb78",
   "label": "Transportation Layers · arlgis",
   "url": "https://arlgis.arlingtonva.us/arcgis/rest/services/Open_Data/od_Transportation_Layers/FeatureServer/2",
-  "places": 138
+  "places": 139
  },
  {
   "key": "ago-62889198c0",
@@ -2214,15 +2214,15 @@
   "places": 69
  },
  {
-  "key": "ago-efdda51168",
-  "label": "Bike Repair Station222 · xchen2268@wisc.edu_UW_Mad",
-  "url": "https://services.arcgis.com/HRPe58bUyBqyyiCt/arcgis/rest/services/Bike_Repair_Station222/FeatureServer/0",
-  "places": 69
- },
- {
   "key": "ago-dc5de75a52",
   "label": "Bike Repair Station Madison 2 · asnow4@wisc.edu_UW_Mad",
   "url": "https://services.arcgis.com/HRPe58bUyBqyyiCt/arcgis/rest/services/Bike_Repair_Station_Madison_2/FeatureServer/0",
+  "places": 69
+ },
+ {
+  "key": "ago-efdda51168",
+  "label": "Bike Repair Station222 · xchen2268@wisc.edu_UW_Mad",
+  "url": "https://services.arcgis.com/HRPe58bUyBqyyiCt/arcgis/rest/services/Bike_Repair_Station222/FeatureServer/0",
   "places": 69
  },
  {
@@ -2328,15 +2328,15 @@
   "places": 69
  },
  {
-  "key": "ago-4679ec41da",
-  "label": "bike repair station layer · jjimenez23@wisc.edu_UW_Mad",
-  "url": "https://services.arcgis.com/HRPe58bUyBqyyiCt/arcgis/rest/services/bike_repair_station_layer/FeatureServer/0",
-  "places": 69
- },
- {
   "key": "ago-75232939c4",
   "label": "Bike Repair Data · srwisniewski@wisc.edu_UW_Mad",
   "url": "https://services.arcgis.com/HRPe58bUyBqyyiCt/arcgis/rest/services/Bike_Repair_Data/FeatureServer/0",
+  "places": 69
+ },
+ {
+  "key": "ago-4679ec41da",
+  "label": "bike repair station layer · jjimenez23@wisc.edu_UW_Mad",
+  "url": "https://services.arcgis.com/HRPe58bUyBqyyiCt/arcgis/rest/services/bike_repair_station_layer/FeatureServer/0",
   "places": 69
  },
  {
@@ -2346,9 +2346,9 @@
   "places": 69
  },
  {
-  "key": "ago-0a6a9b5d96",
-  "label": "Bike Repair Madison · eilundin@wisc.edu_UW_Mad",
-  "url": "https://services.arcgis.com/HRPe58bUyBqyyiCt/arcgis/rest/services/Bike_Repair_Madison/FeatureServer/0",
+  "key": "ago-519396d7ee",
+  "label": "Bike Repair Station Abby B · behailu@wisc.edu_UW_Mad",
+  "url": "https://services.arcgis.com/HRPe58bUyBqyyiCt/arcgis/rest/services/Bike_Repair_Station_Abby_B/FeatureServer/0",
   "places": 69
  },
  {
@@ -2358,9 +2358,9 @@
   "places": 69
  },
  {
-  "key": "ago-519396d7ee",
-  "label": "Bike Repair Station Abby B · behailu@wisc.edu_UW_Mad",
-  "url": "https://services.arcgis.com/HRPe58bUyBqyyiCt/arcgis/rest/services/Bike_Repair_Station_Abby_B/FeatureServer/0",
+  "key": "ago-0a6a9b5d96",
+  "label": "Bike Repair Madison · eilundin@wisc.edu_UW_Mad",
+  "url": "https://services.arcgis.com/HRPe58bUyBqyyiCt/arcgis/rest/services/Bike_Repair_Madison/FeatureServer/0",
   "places": 69
  },
  {
@@ -3432,6 +3432,12 @@
   "places": 26
  },
  {
+  "key": "ago-a1a80fd030",
+  "label": "Bicycle Repair Stations · ryan.stachurski_CityofKeywest",
+  "url": "https://services3.arcgis.com/aIpcLPHSEqH4LbLl/arcgis/rest/services/Bicycle_Repair_Stations_FVL/FeatureServer/0",
+  "places": 26
+ },
+ {
   "key": "ago-9f60a7bd13",
   "label": "BicycleRacks_view · lisa@lakelandgov.net_LakelandFlorida",
   "url": "https://services1.arcgis.com/mcbQY5xNGGGM1vBX/arcgis/rest/services/BicycleRacks_view/FeatureServer/0",
@@ -4203,6 +4209,12 @@
   "key": "ago-ac6a96dcf0",
   "label": "BikeRepairStations_WFL1 · erosenberry@butler.edu_ButlerU",
   "url": "https://services5.arcgis.com/Cu37bWw3PnkcZmcZ/arcgis/rest/services/BikeRepairStations_WFL1/FeatureServer/0",
+  "places": 12
+ },
+ {
+  "key": "ago-eb97473b07",
+  "label": "NoVA District Bike Lockers · Ryan.Bannon@vdot.virginia.gov_VDOT",
+  "url": "https://services.arcgis.com/p5v98VHDX9Atv3l7/arcgis/rest/services/NOVA_District_Bike_Lockers/FeatureServer/0",
   "places": 12
  },
  {
