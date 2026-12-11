@@ -1,36 +1,36 @@
-# Bike routes found (110765 routes, 597,990 km, file 30.0 MB)
+# Bike routes found (213736 routes, 1,157,866 km, file 55.6 MB)
 
-By source: {'Official layers': 104027, 'OpenStreetMap': 6738}
-By kind: {'motorcycle': 27356, 'bicycle': 81346, 'hiking': 475, 'mtb': 1588}
-OpenStreetMap network (ncn national, rcn regional, lcn local): {'-': 104840, 'lcn': 4779, 'rcn': 723, 'The Circuit Trails': 119, 'ncn': 65, 'US:CA:Scenic': 17, 'US:US:Historic': 14, 'US:KY:Scenic': 13}
-Longer than 10 km: 14687 · longer than 50 km: 33
+By source: {'Official layers': 206365, 'OpenStreetMap': 7371}
+By kind: {'motorcycle': 63038, 'bicycle': 148801, 'hiking': 475, 'mtb': 1422}
+OpenStreetMap network (ncn national, rcn regional, lcn local): {'-': 207163, 'lcn': 5144, 'rcn': 1012, 'The Circuit Trails': 119, 'ncn': 67, 'US:IA:Scenic': 15, 'US:KY:Scenic': 13, 'lwn': 12}
+Longer than 10 km: 28507 · longer than 50 km: 33
 
 ## Operators with the most routes
-- NFGMobile_Publisher: 54916
-- vwgeiser: 40131
-- -: 7228
+- NFGMobile_Publisher: 108978
+- vwgeiser: 58623
+- kyraprasad14@ucla.edu_gisucla: 10728
+- USFSEnterpriseContent: 9112
+- USDA Forest Service: 8378
+- -: 7852
+- hhaper_biohabitats: 878
 - Illinois DOT: 784
-- USFSRegion05: 686
+- USFSRegion05: 687
 - Florida DOT: 646
 - City of Kansas City MO: 564
 - Kansas DOT: 526
 - Metro East Park and Recreation District: 524
+- eespey@clemson.edu_Clemson: 493
 - National Park Service: 362
 - City of Saint Paul MN: 274
 - City of Lawrence: 224
 - mart6306@esri.com_EPN: 214
 - City of Rockford IL: 205
 - City of Chandler: 169
-- City of Portland: 168
+- City of Portland: 165
 - City of Virginia Beach: 144
 - City of Troy MI: 141
 - CoRR Public Works: 117
 - City of Bainbridge Island: 116
-- United States Forest Service: 95
-- City of Davis CA: 92
-- South Jordan City: 91
-- Wausau Area MPO: 82
-- City of Topeka KS: 81
 
 ## Longest routes
 - Tallahassee (bike lane) · 339.24 km · Tallahassee-Leon County GIS (Bike Tallahassee layers), via Leon County FL public records reply, Dec 2026 · a/027adcfdf0d6
