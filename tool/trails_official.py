@@ -194,12 +194,23 @@ def routes_from(features, layer_text, source, url, owner=''):
 
 
 def layer_features(url, where='1=1'):
-    feats, offset = [], 0
-    for _ in range(60):
+    feats, offset, n = [], 0, 1000
+    for _ in range(400):
         q = urllib.parse.urlencode({'where': where, 'outFields': '*', 'outSR': '4326', 'returnGeometry': 'true',
-                                    'geometryPrecision': 5, 'f': 'json', 'resultOffset': offset})
-        j = json.loads(http(f'{url}/query?{q}', timeout=120))
-        if j.get('error'):
+                                    'geometryPrecision': 5, 'maxAllowableOffset': 0.00005, 'f': 'json',
+                                    'resultOffset': offset, 'resultRecordCount': n})
+        j = None
+        for attempt in range(4):  # big national layers (US Forest Service) cut long answers: retry with smaller pages
+            try:
+                j = json.loads(http(f'{url}/query?{q}', timeout=180))
+                break
+            except Exception:
+                n = max(100, n // 2)
+                q = urllib.parse.urlencode({'where': where, 'outFields': '*', 'outSR': '4326', 'returnGeometry': 'true',
+                                            'geometryPrecision': 5, 'maxAllowableOffset': 0.00005, 'f': 'json',
+                                            'resultOffset': offset, 'resultRecordCount': n})
+                time.sleep(3)
+        if j is None or j.get('error'):
             break
         fs = j.get('features') or []
         for f in fs:
