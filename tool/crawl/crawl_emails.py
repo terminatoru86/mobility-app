@@ -51,6 +51,11 @@ def cand(html, base, host):
         if u not in seen: seen.add(u); res.append(u)
     return res[:10]
 async def one(s, site, sem):
+    try:
+        return await one_(s, site, sem)
+    except Exception as e:
+        return {'site': site, 'err': str(e)[:100]}
+async def one_(s, site, sem):
     async with sem:
         E, P = set(), set(); final = None
         for pre in ('https://', 'https://www.', 'http://'):
@@ -63,7 +68,7 @@ async def one(s, site, sem):
             h2, f2 = await get(s, u)
             if h2: scan(h2, f2, E, P, host)
         fams = {fam(site), fam(host)}
-        good = [e for e in E if not BADE.search(e) and len(e) < 80]
+        good = [e for e in E if e.count('@') == 1 and '.' in e.split('@')[1] and not BADE.search(e) and len(e) < 80]
         same = [e for e in good if fam(e.split('@')[1]) in fams]
         other_gov = [e for e in good if e not in same and re.search(r'\.(gov|us)$', e)]
         em = sorted(set(same), key=lambda e: (rank(e), len(e))) + sorted(set(other_gov), key=rank)
