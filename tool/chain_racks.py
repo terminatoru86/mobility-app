@@ -59,4 +59,12 @@ json.dump({'release': release, 'maxd_m': MAXD, 'racks_total': len(racks), 'racks
           open(os.path.join(ROOT, 'data/chain_racks_summary.json'), 'w'), indent=0)
 json.dump(tag, open(os.path.join(ROOT, 'data/chain_racks.json'), 'w'), separators=(',', ':'))
 print('racks at chains', len(tag), 'of', len(racks))
+# LEED-certified buildings from public lists (cities, counties, a USGBC export of large buildings, Esri): which have a mapped rack
+L = json.load(open(os.path.join(ROOT, 'data/leed_public.json')))
+LX = xy(np.array([x[0] for x in L]), np.array([x[1] for x in L]))
+dl, _ = cKDTree(RX).query(LX, distance_upper_bound=MAXD)
+withr = int(np.isfinite(dl).sum())
+json.dump({'buildings': len(L), 'with_rack_80m': withr, 'without_rack': [x for x, dd in zip(L, dl) if not math.isfinite(dd)]},
+          open(os.path.join(ROOT, 'data/leed_racks.json'), 'w'), separators=(',', ':'))
+print('LEED buildings', len(L), 'with a mapped rack within 80 m', withr)
 for x in out[:40]: print(x['brand'], x['locations'], x['locations_with_rack'], x['share'], x['racks'])
