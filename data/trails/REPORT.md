@@ -1,9 +1,9 @@
-# Bike routes found (213736 routes, 1,157,866 km, file 55.6 MB)
+# Bike routes found (213686 routes, 1,157,904 km, file 55.7 MB)
 
-By source: {'Official layers': 206365, 'OpenStreetMap': 7371}
-By kind: {'motorcycle': 63038, 'bicycle': 148801, 'hiking': 475, 'mtb': 1422}
-OpenStreetMap network (ncn national, rcn regional, lcn local): {'-': 207163, 'lcn': 5144, 'rcn': 1012, 'The Circuit Trails': 119, 'ncn': 67, 'US:IA:Scenic': 15, 'US:KY:Scenic': 13, 'lwn': 12}
-Longer than 10 km: 28507 · longer than 50 km: 33
+By source: {'Official layers': 206315, 'OpenStreetMap': 7371}
+By kind: {'motorcycle': 63038, 'bicycle': 148717, 'hiking': 475, 'mtb': 1456}
+OpenStreetMap network (ncn national, rcn regional, lcn local): {'-': 207113, 'lcn': 5144, 'rcn': 1012, 'The Circuit Trails': 119, 'ncn': 67, 'US:IA:Scenic': 15, 'US:KY:Scenic': 13, 'lwn': 12}
+Longer than 10 km: 28509 · longer than 50 km: 35
 
 ## Operators with the most routes
 - NFGMobile_Publisher: 108978
@@ -11,7 +11,7 @@ Longer than 10 km: 28507 · longer than 50 km: 33
 - kyraprasad14@ucla.edu_gisucla: 10728
 - USFSEnterpriseContent: 9112
 - USDA Forest Service: 8378
-- -: 7852
+- -: 8025
 - hhaper_biohabitats: 878
 - Illinois DOT: 784
 - USFSRegion05: 687
@@ -20,7 +20,6 @@ Longer than 10 km: 28507 · longer than 50 km: 33
 - Kansas DOT: 526
 - Metro East Park and Recreation District: 524
 - eespey@clemson.edu_Clemson: 493
-- National Park Service: 362
 - City of Saint Paul MN: 274
 - City of Lawrence: 224
 - mart6306@esri.com_EPN: 214
@@ -29,6 +28,7 @@ Longer than 10 km: 28507 · longer than 50 km: 33
 - City of Portland: 165
 - City of Virginia Beach: 144
 - City of Troy MI: 141
+- National Park Service: 119
 - CoRR Public Works: 117
 - City of Bainbridge Island: 116
 
@@ -52,9 +52,9 @@ Longer than 10 km: 28507 · longer than 50 km: 33
 - Unnamed (bike lane) · 77.3 km · Town of Erie · a/4bf7d8fdcc11
 - Katy Trail · 77.3 km · Metro East Park and Recreation District · a/ec6a30c9ca63
 - 6 Mile Canyon Tour (regional bike tour route) · 71.41 km · City of Reno / RTC Washoe / Washoe County public ArcGIS layers (Reno-Sparks bikeways, trails, racks), retrieved Dec 2026 · a/26df1fbb118c
+- Chico bikeway · 69.31 km · City of Chico CA public records reply #26-2377, Dec 2026 · a/d44758f85008
 - Sierra Valley Loop (regional bike tour route) · 68.34 km · City of Reno / RTC Washoe / Washoe County public ArcGIS layers (Reno-Sparks bikeways, trails, racks), retrieved Dec 2026 · a/4bdc16dbf0ba
 - River Mountains Loop Trail (shared-use trail) · 67.43 km · Regional Transportation Commission of Southern Nevada bikeway layers (public ArcGIS, City of Las Vegas org), retrieved Dec 2026 · a/7e5ef1f624a3
 - Mountains to Sea (signed shared route) · 66.4 km · City of Winston-Salem · a/83b91d811fb2
 - Santa Clarita shared use path · 66.4 km · City of Santa Clarita · a/fc444d165375
 - Las Vegas area shared-use path · 65.54 km · Regional Transportation Commission of Southern Nevada bikeway layers (public ArcGIS, City of Las Vegas org), retrieved Dec 2026 · a/36f6de72aa83
-- Forest Park · 62.2 km · Metro East Park and Recreation District · a/b14f1b64602d

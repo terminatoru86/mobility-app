@@ -1,4 +1,7 @@
-  362 routes  https://mapservices.nps.gov/arcgis/rest/services/NationalDatasets/NPS_Public_Trails_Geographic/FeatureServer/0  [NPS Public Trails · National Park Service] (fixed)
+   10 routes  https://services3.arcgis.com/4PNQOtAivErR7nbT/arcgis/rest/services/Trails/FeatureServer/0  [Adams County CO · Trails (CORA reply)] (fixed)
+   10 routes  https://maps.fishers.in.us/arcgis/rest/services/Paths/MapServer/0  [City of Fishers IN · Paths (records reply)] (fixed)
+    0 routes  https://services1.arcgis.com/bF44QtfoYZDGo7TK/arcgis/rest/services/BicyclePlan/FeatureServer/0  [City of Rancho Cucamonga · Bicycle Plan (records reply)] (fixed)
+  119 routes  https://mapservices.nps.gov/arcgis/rest/services/NationalDatasets/NPS_Public_Trails_Geographic/FeatureServer/0  [NPS Public Trails · National Park Service] (fixed)
  8378 routes  https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_TrailNFSPublish_01/MapServer/0  [National Forest System Trails · USDA Forest Service] (fixed)
    98 routes  https://services2.arcgis.com/CyVvlIiUfRBmMQuu/arcgis/rest/services/Bikeways_and_Trails/FeatureServer/0  [Bikeways and Trails · City of Virginia Beach] (fixed)
    46 routes  https://services2.arcgis.com/CyVvlIiUfRBmMQuu/arcgis/rest/services/Bikeways_and_Trail_Facilities/FeatureServer/0  [Bikeways and Trail Facilities · City of Virginia Beach] (fixed)
@@ -293,10 +296,10 @@
     4 routes  https://services1.arcgis.com/fBc8EJBxQRMcHlei/arcgis/rest/services/Keep_It_Wild___Work_Accomplished_2021_WFL1/FeatureServer/11  [YOSE Wilderness Restoration Keep It Wild 2021]
     0 routes  https://services1.arcgis.com/PwLrOgCfU0cYShcG/arcgis/rest/services/Benton_Mackaye_trail/FeatureServer/0  [Benton Mackaye Trail]
     7 routes  https://services1.arcgis.com/fBc8EJBxQRMcHlei/arcgis/rest/services/Yose_VER_WildernessRestoration_KeepItWildAccomplishments_2023_WFL1/FeatureServer/152  [Yose_WildernessRestoration_KeepItWildAccomplishmen]
-    8 routes  https://services.arcgis.com/8df8p0NlLFEShl0r/arcgis/rest/services/ESMC_Strategies_SWMN_WFL1/FeatureServer/40  [ESMC Strategies SWMN_WFL1]
-    0 routes  https://services.arcgis.com/8df8p0NlLFEShl0r/arcgis/rest/services/ESMC_Strategies_SWMN_WFL1/FeatureServer/66  [ESMC Strategies SWMN_WFL1]
   460 routes  https://services1.arcgis.com/x5wCko8UnSi4h0CB/arcgis/rest/services/Helene_Pollinator_Sampling_Map/FeatureServer/1  [Helene_Pollinator_Sampling_Map]
    33 routes  https://services1.arcgis.com/x5wCko8UnSi4h0CB/arcgis/rest/services/Helene_Pollinator_Sampling_Map/FeatureServer/3  [Helene_Pollinator_Sampling_Map]
+    8 routes  https://services.arcgis.com/8df8p0NlLFEShl0r/arcgis/rest/services/ESMC_Strategies_SWMN_WFL1/FeatureServer/40  [ESMC Strategies SWMN_WFL1]
+    0 routes  https://services.arcgis.com/8df8p0NlLFEShl0r/arcgis/rest/services/ESMC_Strategies_SWMN_WFL1/FeatureServer/66  [ESMC Strategies SWMN_WFL1]
     0 routes  https://services1.arcgis.com/RpUtm89cWZfyYWZf/arcgis/rest/services/NPS_Current_Trails/FeatureServer/0  [NPS_Trails_Current]
     0 routes  https://services1.arcgis.com/eQvj8DwdViKNjB0j/arcgis/rest/services/I69_Connector_ICM_BKGD/FeatureServer/20  [I69_Connector_ICM_BKGD]
     0 routes  https://services.arcgis.com/HRPe58bUyBqyyiCt/arcgis/rest/services/Olympic_National_Park_Trails/FeatureServer/0  [Olympic National Park Trails]
@@ -343,12 +346,12 @@
     0 routes  https://services2.arcgis.com/V2PQwgZMTFfgM0Xu/arcgis/rest/services/NPS_Trails/FeatureServer/0  [NPS_Trails]
     0 routes  https://services.arcgis.com/jIL9msH9OI208GCb/arcgis/rest/services/Joshua_Tree_NP_Trails/FeatureServer/2  [Joshua Tree NP Trails]
     0 routes  https://services2.arcgis.com/wCOMu5IS7YdSyPNx/arcgis/rest/services/Trails_Sentiers_PNLM_public/FeatureServer/29  [Trails_Sentiers_PNLM_public]
-    0 routes  https://services.arcgis.com/rD2ylXRs80UroD90/arcgis/rest/services/Border_Highway_East___Alternatives_Evaluation_WFL1/FeatureServer/603  [Border Highway East _ Alternatives Evaluation_WFL1]
     0 routes  https://services5.arcgis.com/uDH7J5btfEPyFsV4/arcgis/rest/services/Cultural_Resources/FeatureServer/2  [Cultural Resources]
     0 routes  https://services5.arcgis.com/uDH7J5btfEPyFsV4/arcgis/rest/services/Cultural_Resources/FeatureServer/4  [Cultural Resources]
     0 routes  https://services5.arcgis.com/uDH7J5btfEPyFsV4/arcgis/rest/services/Cultural_Resources/FeatureServer/5  [Cultural Resources]
     0 routes  https://services5.arcgis.com/uDH7J5btfEPyFsV4/arcgis/rest/services/Cultural_Resources/FeatureServer/6  [Cultural Resources]
     0 routes  https://services5.arcgis.com/uDH7J5btfEPyFsV4/arcgis/rest/services/Cultural_Resources/FeatureServer/7  [Cultural Resources]
+    0 routes  https://services.arcgis.com/rD2ylXRs80UroD90/arcgis/rest/services/Border_Highway_East___Alternatives_Evaluation_WFL1/FeatureServer/603  [Border Highway East _ Alternatives Evaluation_WFL1]
     0 routes  https://services6.arcgis.com/krSNOBBGf8rF7cNp/arcgis/rest/services/Appalachian_National_Scenic_Trail/FeatureServer/0  [Appalachian National Scenic Trail]
     0 routes  https://services7.arcgis.com/2hYXmwteFLemN5bW/arcgis/rest/services/Great_Smoky_Moutians_E_S_WFL1/FeatureServer/12  [Great Smoky Moutians_E_S_WFL1]
     0 routes  https://services7.arcgis.com/2hYXmwteFLemN5bW/arcgis/rest/services/RMNP_web_map_WFL1/FeatureServer/13  [RMNP web map_WFL1]
