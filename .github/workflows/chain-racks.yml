@@ -1,0 +1,41 @@
+name: Bike racks at chain stores
+
+# Overture branded places (chains with 150+ US locations) joined with every bike rack in the app tiles
+# (OpenStreetMap, city lists, records replies, Mapillary detections). Commits data/chain_racks*.json.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            tool
+            assets/osm/tiles
+            data/chain_racks_summary.json
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install duckdb numpy scipy
+      - run: python3 tool/chain_racks.py | tee chain_racks.log
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: chain-racks
+          path: |
+            chain_racks.log
+            data/chain_racks_summary.json
+      - name: commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898299+github-actions[bot]@users.noreply.github.com"
+          git sparse-checkout add data
+          git add data/chain_racks_summary.json data/chain_racks.json
+          git commit -m "Bike racks at chain stores $(date -u +%F)" || exit 0
+          git pull --rebase && git push
