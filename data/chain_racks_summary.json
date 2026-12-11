@@ -1,0 +1,11682 @@
+{
+"release": "2026-11-18.0",
+"maxd_m": 80,
+"racks_total": 315330,
+"racks_at_chains": 120212,
+"brands": [
+{
+"brand": "Starbucks",
+"locations": 13998,
+"locations_with_rack": 1968,
+"share": 0.1406,
+"racks": 5375,
+"by_source": {
+"Mapillary": 1309,
+"oficial/alte": 4066
+}
+},
+{
+"brand": "Western Union",
+"locations": 26202,
+"locations_with_rack": 1436,
+"share": 0.0548,
+"racks": 4575,
+"by_source": {
+"Mapillary": 716,
+"oficial/alte": 3859
+}
+},
+{
+"brand": "Amazon Locker",
+"locations": 12665,
+"locations_with_rack": 1275,
+"share": 0.1007,
+"racks": 3820,
+"by_source": {
+"Mapillary": 839,
+"oficial/alte": 2981
+}
+},
+{
+"brand": "Dunkin'",
+"locations": 10144,
+"locations_with_rack": 886,
+"share": 0.0873,
+"racks": 3322,
+"by_source": {
+"Mapillary": 435,
+"oficial/alte": 2887
+}
+},
+{
+"brand": "McDonald's",
+"locations": 14033,
+"locations_with_rack": 824,
+"share": 0.0587,
+"racks": 1949,
+"by_source": {
+"Mapillary": 426,
+"oficial/alte": 1523
+}
+},
+{
+"brand": "CVS Pharmacy",
+"locations": 7744,
+"locations_with_rack": 814,
+"share": 0.1051,
+"racks": 1654,
+"by_source": {
+"oficial/alte": 1336,
+"Mapillary": 318
+}
+},
+{
+"brand": "Subway",
+"locations": 14551,
+"locations_with_rack": 795,
+"share": 0.0546,
+"racks": 2428,
+"by_source": {
+"Mapillary": 725,
+"oficial/alte": 1703
+}
+},
+{
+"brand": "Shell",
+"locations": 11162,
+"locations_with_rack": 763,
+"share": 0.0684,
+"racks": 1480,
+"by_source": {
+"Mapillary": 920,
+"oficial/alte": 560
+}
+},
+{
+"brand": "Chase",
+"locations": 5013,
+"locations_with_rack": 721,
+"share": 0.1438,
+"racks": 2874,
+"by_source": {
+"oficial/alte": 2278,
+"Mapillary": 596
+}
+},
+{
+"brand": "Citibank",
+"locations": 8958,
+"locations_with_rack": 676,
+"share": 0.0755,
+"racks": 1844,
+"by_source": {
+"oficial/alte": 1419,
+"Mapillary": 425
+}
+},
+{
+"brand": "Target",
+"locations": 2039,
+"locations_with_rack": 651,
+"share": 0.3193,
+"racks": 918,
+"by_source": {
+"oficial/alte": 826,
+"Mapillary": 92
+}
+},
+{
+"brand": "Indigo",
+"locations": 1584,
+"locations_with_rack": 524,
+"share": 0.3308,
+"racks": 2030,
+"by_source": {
+"Mapillary": 724,
+"oficial/alte": 1306
+}
+},
+{
+"brand": "US Postal Service",
+"locations": 5536,
+"locations_with_rack": 516,
+"share": 0.0932,
+"racks": 1775,
+"by_source": {
+"oficial/alte": 1448,
+"Mapillary": 327
+}
+},
+{
+"brand": "H&R Block",
+"locations": 8787,
+"locations_with_rack": 513,
+"share": 0.0584,
+"racks": 1881,
+"by_source": {
+"Mapillary": 267,
+"oficial/alte": 1614
+}
+},
+{
+"brand": "Metro by T-Mobile",
+"locations": 5303,
+"locations_with_rack": 507,
+"share": 0.0956,
+"racks": 2164,
+"by_source": {
+"oficial/alte": 1896,
+"Mapillary": 268
+}
+},
+{
+"brand": "The UPS Store",
+"locations": 5599,
+"locations_with_rack": 506,
+"share": 0.0904,
+"racks": 1883,
+"by_source": {
+"oficial/alte": 1489,
+"Mapillary": 394
+}
+},
+{
+"brand": "Exxon & Mobil Stations",
+"locations": 5949,
+"locations_with_rack": 478,
+"share": 0.0803,
+"racks": 985,
+"by_source": {
+"oficial/alte": 301,
+"Mapillary": 684
+}
+},
+{
+"brand": "SP+",
+"locations": 1089,
+"locations_with_rack": 458,
+"share": 0.4206,
+"racks": 1983,
+"by_source": {
+"oficial/alte": 1283,
+"Mapillary": 700
+}
+},
+{
+"brand": "Blink",
+"locations": 3902,
+"locations_with_rack": 451,
+"share": 0.1156,
+"racks": 1339,
+"by_source": {
+"Mapillary": 276,
+"oficial/alte": 1063
+}
+},
+{
+"brand": "Chipotle Mexican Grill",
+"locations": 3716,
+"locations_with_rack": 439,
+"share": 0.1181,
+"racks": 1365,
+"by_source": {
+"Mapillary": 288,
+"oficial/alte": 1077
+}
+},
+{
+"brand": "Taco Bell",
+"locations": 7638,
+"locations_with_rack": 386,
+"share": 0.0505,
+"racks": 953,
+"by_source": {
+"oficial/alte": 787,
+"Mapillary": 166
+}
+},
+{
+"brand": "bp",
+"locations": 5091,
+"locations_with_rack": 386,
+"share": 0.0758,
+"racks": 877,
+"by_source": {
+"Mapillary": 473,
+"oficial/alte": 404
+}
+},
+{
+"brand": "State Farm",
+"locations": 6917,
+"locations_with_rack": 381,
+"share": 0.0551,
+"racks": 1137,
+"by_source": {
+"oficial/alte": 925,
+"Mapillary": 212
+}
+},
+{
+"brand": "Domino's Pizza",
+"locations": 6731,
+"locations_with_rack": 371,
+"share": 0.0551,
+"racks": 1006,
+"by_source": {
+"Mapillary": 179,
+"oficial/alte": 827
+}
+},
+{
+"brand": "T-Mobile",
+"locations": 6156,
+"locations_with_rack": 356,
+"share": 0.0578,
+"racks": 1076,
+"by_source": {
+"oficial/alte": 879,
+"Mapillary": 197
+}
+},
+{
+"brand": "Chevron",
+"locations": 6525,
+"locations_with_rack": 345,
+"share": 0.0529,
+"racks": 656,
+"by_source": {
+"Mapillary": 379,
+"oficial/alte": 277
+}
+},
+{
+"brand": "FedEx Ship Center",
+"locations": 2617,
+"locations_with_rack": 334,
+"share": 0.1276,
+"racks": 1260,
+"by_source": {
+"Mapillary": 415,
+"oficial/alte": 845
+}
+},
+{
+"brand": "Diamond Parking",
+"locations": 631,
+"locations_with_rack": 307,
+"share": 0.4865,
+"racks": 1782,
+"by_source": {
+"oficial/alte": 792,
+"Mapillary": 990
+}
+},
+{
+"brand": "Chick-fil-A",
+"locations": 3294,
+"locations_with_rack": 294,
+"share": 0.0893,
+"racks": 659,
+"by_source": {
+"oficial/alte": 599,
+"Mapillary": 60
+}
+},
+{
+"brand": "Farmers Insurance",
+"locations": 5963,
+"locations_with_rack": 291,
+"share": 0.0488,
+"racks": 840,
+"by_source": {
+"oficial/alte": 627,
+"Mapillary": 213
+}
+},
+{
+"brand": "Jimmy John's",
+"locations": 2753,
+"locations_with_rack": 289,
+"share": 0.105,
+"racks": 856,
+"by_source": {
+"oficial/alte": 663,
+"Mapillary": 193
+}
+},
+{
+"brand": "Burger King",
+"locations": 6786,
+"locations_with_rack": 285,
+"share": 0.042,
+"racks": 614,
+"by_source": {
+"oficial/alte": 479,
+"Mapillary": 135
+}
+},
+{
+"brand": "Boost Mobile",
+"locations": 3571,
+"locations_with_rack": 277,
+"share": 0.0776,
+"racks": 1028,
+"by_source": {
+"oficial/alte": 922,
+"Mapillary": 106
+}
+},
+{
+"brand": "U.S. Bank",
+"locations": 2270,
+"locations_with_rack": 272,
+"share": 0.1198,
+"racks": 859,
+"by_source": {
+"Mapillary": 189,
+"oficial/alte": 670
+}
+},
+{
+"brand": "Dollar Tree",
+"locations": 9005,
+"locations_with_rack": 264,
+"share": 0.0293,
+"racks": 605,
+"by_source": {
+"oficial/alte": 542,
+"Mapillary": 63
+}
+},
+{
+"brand": "Bank of America Plaza",
+"locations": 2013,
+"locations_with_rack": 258,
+"share": 0.1282,
+"racks": 965,
+"by_source": {
+"Mapillary": 312,
+"oficial/alte": 653
+}
+},
+{
+"brand": "Allstate",
+"locations": 5189,
+"locations_with_rack": 249,
+"share": 0.048,
+"racks": 819,
+"by_source": {
+"oficial/alte": 670,
+"Mapillary": 149
+}
+},
+{
+"brand": "Edward Jones",
+"locations": 4551,
+"locations_with_rack": 248,
+"share": 0.0545,
+"racks": 617,
+"by_source": {
+"oficial/alte": 486,
+"Mapillary": 131
+}
+},
+{
+"brand": "Pizza Hut",
+"locations": 6958,
+"locations_with_rack": 246,
+"share": 0.0354,
+"racks": 504,
+"by_source": {
+"oficial/alte": 394,
+"Mapillary": 110
+}
+},
+{
+"brand": "BMO",
+"locations": 4482,
+"locations_with_rack": 243,
+"share": 0.0542,
+"racks": 743,
+"by_source": {
+"Mapillary": 273,
+"oficial/alte": 470
+}
+},
+{
+"brand": "Orangetheory Fitness",
+"locations": 2249,
+"locations_with_rack": 239,
+"share": 0.1063,
+"racks": 663,
+"by_source": {
+"Mapillary": 144,
+"oficial/alte": 519
+}
+},
+{
+"brand": "Coinme",
+"locations": 5961,
+"locations_with_rack": 230,
+"share": 0.0386,
+"racks": 374,
+"by_source": {
+"oficial/alte": 280,
+"Mapillary": 94
+}
+},
+{
+"brand": "Verizon",
+"locations": 4631,
+"locations_with_rack": 221,
+"share": 0.0477,
+"racks": 787,
+"by_source": {
+"oficial/alte": 629,
+"Mapillary": 158
+}
+},
+{
+"brand": "Mobil",
+"locations": 2848,
+"locations_with_rack": 213,
+"share": 0.0748,
+"racks": 363,
+"by_source": {
+"Mapillary": 279,
+"oficial/alte": 84
+}
+},
+{
+"brand": "Wendy's",
+"locations": 5796,
+"locations_with_rack": 211,
+"share": 0.0364,
+"racks": 437,
+"by_source": {
+"oficial/alte": 355,
+"Mapillary": 82
+}
+},
+{
+"brand": "Marathon",
+"locations": 5014,
+"locations_with_rack": 210,
+"share": 0.0419,
+"racks": 372,
+"by_source": {
+"oficial/alte": 84,
+"Mapillary": 288
+}
+},
+{
+"brand": "Sunoco",
+"locations": 2685,
+"locations_with_rack": 208,
+"share": 0.0775,
+"racks": 500,
+"by_source": {
+"Mapillary": 336,
+"oficial/alte": 164
+}
+},
+{
+"brand": "Discover the Forest",
+"locations": 3686,
+"locations_with_rack": 207,
+"share": 0.0562,
+"racks": 399,
+"by_source": {
+"oficial/alte": 318,
+"Mapillary": 81
+}
+},
+{
+"brand": "Dollar General",
+"locations": 19775,
+"locations_with_rack": 205,
+"share": 0.0104,
+"racks": 404,
+"by_source": {
+"Mapillary": 91,
+"oficial/alte": 313
+}
+},
+{
+"brand": "Planet Fitness",
+"locations": 2857,
+"locations_with_rack": 203,
+"share": 0.0711,
+"racks": 464,
+"by_source": {
+"oficial/alte": 403,
+"Mapillary": 61
+}
+},
+{
+"brand": "AT&T",
+"locations": 4148,
+"locations_with_rack": 203,
+"share": 0.0489,
+"racks": 665,
+"by_source": {
+"oficial/alte": 465,
+"Mapillary": 200
+}
+},
+{
+"brand": "Baskin-Robbins",
+"locations": 2382,
+"locations_with_rack": 202,
+"share": 0.0848,
+"racks": 696,
+"by_source": {
+"oficial/alte": 650,
+"Mapillary": 46
+}
+},
+{
+"brand": "Exxon",
+"locations": 3530,
+"locations_with_rack": 202,
+"share": 0.0572,
+"racks": 368,
+"by_source": {
+"Mapillary": 323,
+"oficial/alte": 45
+}
+},
+{
+"brand": "Cricket Wireless",
+"locations": 4296,
+"locations_with_rack": 196,
+"share": 0.0456,
+"racks": 664,
+"by_source": {
+"Mapillary": 122,
+"oficial/alte": 542
+}
+},
+{
+"brand": "Popeyes Louisiana Kitchen",
+"locations": 2770,
+"locations_with_rack": 196,
+"share": 0.0708,
+"racks": 689,
+"by_source": {
+"oficial/alte": 613,
+"Mapillary": 76
+}
+},
+{
+"brand": "Whole Foods Market",
+"locations": 555,
+"locations_with_rack": 193,
+"share": 0.3477,
+"racks": 596,
+"by_source": {
+"oficial/alte": 446,
+"Mapillary": 150
+}
+},
+{
+"brand": "Family Dollar",
+"locations": 7303,
+"locations_with_rack": 192,
+"share": 0.0263,
+"racks": 410,
+"by_source": {
+"Mapillary": 94,
+"oficial/alte": 316
+}
+},
+{
+"brand": "PNC",
+"locations": 2238,
+"locations_with_rack": 191,
+"share": 0.0853,
+"racks": 498,
+"by_source": {
+"oficial/alte": 410,
+"Mapillary": 88
+}
+},
+{
+"brand": "Jackson Hewitt Tax Service",
+"locations": 5500,
+"locations_with_rack": 183,
+"share": 0.0333,
+"racks": 601,
+"by_source": {
+"Mapillary": 71,
+"oficial/alte": 530
+}
+},
+{
+"brand": "AutoZone",
+"locations": 6497,
+"locations_with_rack": 183,
+"share": 0.0282,
+"racks": 328,
+"by_source": {
+"Mapillary": 85,
+"oficial/alte": 243
+}
+},
+{
+"brand": "Panera Bread",
+"locations": 2253,
+"locations_with_rack": 182,
+"share": 0.0808,
+"racks": 409,
+"by_source": {
+"oficial/alte": 358,
+"Mapillary": 51
+}
+},
+{
+"brand": "Goodwill Industries International, Inc.",
+"locations": 3347,
+"locations_with_rack": 179,
+"share": 0.0535,
+"racks": 487,
+"by_source": {
+"Mapillary": 93,
+"oficial/alte": 394
+}
+},
+{
+"brand": "Enterprise",
+"locations": 4143,
+"locations_with_rack": 176,
+"share": 0.0425,
+"racks": 482,
+"by_source": {
+"oficial/alte": 357,
+"Mapillary": 125
+}
+},
+{
+"brand": "76",
+"locations": 2132,
+"locations_with_rack": 170,
+"share": 0.0797,
+"racks": 413,
+"by_source": {
+"oficial/alte": 182,
+"Mapillary": 231
+}
+},
+{
+"brand": "Trader Joe's",
+"locations": 600,
+"locations_with_rack": 167,
+"share": 0.2783,
+"racks": 438,
+"by_source": {
+"Mapillary": 94,
+"oficial/alte": 344
+}
+},
+{
+"brand": "Walgreens",
+"locations": 916,
+"locations_with_rack": 165,
+"share": 0.1801,
+"racks": 951,
+"by_source": {
+"oficial/alte": 640,
+"Mapillary": 311
+}
+},
+{
+"brand": "KeyBank",
+"locations": 1676,
+"locations_with_rack": 164,
+"share": 0.0979,
+"racks": 465,
+"by_source": {
+"oficial/alte": 296,
+"Mapillary": 169
+}
+},
+{
+"brand": "Great Clips",
+"locations": 4705,
+"locations_with_rack": 162,
+"share": 0.0344,
+"racks": 273,
+"by_source": {
+"oficial/alte": 226,
+"Mapillary": 47
+}
+},
+{
+"brand": "Santander Bank US",
+"locations": 1253,
+"locations_with_rack": 160,
+"share": 0.1277,
+"racks": 558,
+"by_source": {
+"oficial/alte": 473,
+"Mapillary": 85
+}
+},
+{
+"brand": "SP+ Parking",
+"locations": 467,
+"locations_with_rack": 159,
+"share": 0.3405,
+"racks": 561,
+"by_source": {
+"Mapillary": 175,
+"oficial/alte": 386
+}
+},
+{
+"brand": "Sherwin-Williams",
+"locations": 4012,
+"locations_with_rack": 157,
+"share": 0.0391,
+"racks": 390,
+"by_source": {
+"oficial/alte": 321,
+"Mapillary": 69
+}
+},
+{
+"brand": "Papa John's Pizza",
+"locations": 2948,
+"locations_with_rack": 155,
+"share": 0.0526,
+"racks": 500,
+"by_source": {
+"Mapillary": 66,
+"oficial/alte": 434
+}
+},
+{
+"brand": "Wells Fargo Center Miami",
+"locations": 1689,
+"locations_with_rack": 155,
+"share": 0.0918,
+"racks": 523,
+"by_source": {
+"oficial/alte": 330,
+"Mapillary": 193
+}
+},
+{
+"brand": "Jersey Mike's Subs",
+"locations": 3065,
+"locations_with_rack": 153,
+"share": 0.0499,
+"racks": 362,
+"by_source": {
+"Mapillary": 61,
+"oficial/alte": 301
+}
+},
+{
+"brand": "TD",
+"locations": 909,
+"locations_with_rack": 152,
+"share": 0.1672,
+"racks": 681,
+"by_source": {
+"oficial/alte": 612,
+"Mapillary": 69
+}
+},
+{
+"brand": "Ace Hardware",
+"locations": 2852,
+"locations_with_rack": 142,
+"share": 0.0498,
+"racks": 578,
+"by_source": {
+"oficial/alte": 462,
+"Mapillary": 116
+}
+},
+{
+"brand": "KFC",
+"locations": 3755,
+"locations_with_rack": 142,
+"share": 0.0378,
+"racks": 365,
+"by_source": {
+"oficial/alte": 287,
+"Mapillary": 78
+}
+},
+{
+"brand": "Pure Barre",
+"locations": 810,
+"locations_with_rack": 138,
+"share": 0.1704,
+"racks": 451,
+"by_source": {
+"Mapillary": 78,
+"oficial/alte": 373
+}
+},
+{
+"brand": "Impark",
+"locations": 237,
+"locations_with_rack": 138,
+"share": 0.5823,
+"racks": 943,
+"by_source": {
+"oficial/alte": 448,
+"Mapillary": 495
+}
+},
+{
+"brand": "O'Reilly Auto Parts",
+"locations": 6523,
+"locations_with_rack": 137,
+"share": 0.021,
+"racks": 247,
+"by_source": {
+"oficial/alte": 165,
+"Mapillary": 82
+}
+},
+{
+"brand": "The Church of Jesus Christ of Latter-day Saints Australia",
+"locations": 5890,
+"locations_with_rack": 135,
+"share": 0.0229,
+"racks": 272,
+"by_source": {
+"oficial/alte": 226,
+"Mapillary": 46
+}
+},
+{
+"brand": "Citgo",
+"locations": 1426,
+"locations_with_rack": 134,
+"share": 0.094,
+"racks": 263,
+"by_source": {
+"Mapillary": 202,
+"oficial/alte": 61
+}
+},
+{
+"brand": "Club Pilates",
+"locations": 1183,
+"locations_with_rack": 132,
+"share": 0.1116,
+"racks": 534,
+"by_source": {
+"Mapillary": 113,
+"oficial/alte": 421
+}
+},
+{
+"brand": "Ace Parking",
+"locations": 347,
+"locations_with_rack": 132,
+"share": 0.3804,
+"racks": 902,
+"by_source": {
+"oficial/alte": 311,
+"Mapillary": 591
+}
+},
+{
+"brand": "Ameriprise Financial",
+"locations": 2076,
+"locations_with_rack": 130,
+"share": 0.0626,
+"racks": 362,
+"by_source": {
+"oficial/alte": 248,
+"Mapillary": 114
+}
+},
+{
+"brand": "CVS Beauty",
+"locations": 1033,
+"locations_with_rack": 128,
+"share": 0.1239,
+"racks": 304,
+"by_source": {
+"oficial/alte": 251,
+"Mapillary": 53
+}
+},
+{
+"brand": "Fifth Third Bank",
+"locations": 1753,
+"locations_with_rack": 128,
+"share": 0.073,
+"racks": 310,
+"by_source": {
+"Mapillary": 56,
+"oficial/alte": 254
+}
+},
+{
+"brand": "Insomnia Cookies",
+"locations": 268,
+"locations_with_rack": 126,
+"share": 0.4701,
+"racks": 613,
+"by_source": {
+"Mapillary": 115,
+"oficial/alte": 498
+}
+},
+{
+"brand": "Little Caesars",
+"locations": 4310,
+"locations_with_rack": 125,
+"share": 0.029,
+"racks": 299,
+"by_source": {
+"Mapillary": 45,
+"oficial/alte": 254
+}
+},
+{
+"brand": "Five Guys",
+"locations": 1522,
+"locations_with_rack": 122,
+"share": 0.0802,
+"racks": 324,
+"by_source": {
+"oficial/alte": 284,
+"Mapillary": 40
+}
+},
+{
+"brand": "American Legion",
+"locations": 3910,
+"locations_with_rack": 120,
+"share": 0.0307,
+"racks": 277,
+"by_source": {
+"Mapillary": 68,
+"oficial/alte": 209
+}
+},
+{
+"brand": "Liberty Tax",
+"locations": 1960,
+"locations_with_rack": 117,
+"share": 0.0597,
+"racks": 442,
+"by_source": {
+"oficial/alte": 414,
+"Mapillary": 28
+}
+},
+{
+"brand": "Holiday Inn Express",
+"locations": 2575,
+"locations_with_rack": 116,
+"share": 0.045,
+"racks": 232,
+"by_source": {
+"oficial/alte": 186,
+"Mapillary": 46
+}
+},
+{
+"brand": "Bozzuto",
+"locations": 307,
+"locations_with_rack": 116,
+"share": 0.3779,
+"racks": 438,
+"by_source": {
+"oficial/alte": 300,
+"Mapillary": 138
+}
+},
+{
+"brand": "Panda Express M\u00e9xico",
+"locations": 1488,
+"locations_with_rack": 113,
+"share": 0.0759,
+"racks": 269,
+"by_source": {
+"Mapillary": 42,
+"oficial/alte": 227
+}
+},
+{
+"brand": "Wingstop",
+"locations": 2054,
+"locations_with_rack": 113,
+"share": 0.055,
+"racks": 314,
+"by_source": {
+"Mapillary": 29,
+"oficial/alte": 285
+}
+},
+{
+"brand": "Simple Mobile Authorized Retailers",
+"locations": 435,
+"locations_with_rack": 113,
+"share": 0.2598,
+"racks": 800,
+"by_source": {
+"oficial/alte": 793,
+"Mapillary": 7
+}
+},
+{
+"brand": "sweetgreen",
+"locations": 215,
+"locations_with_rack": 111,
+"share": 0.5163,
+"racks": 600,
+"by_source": {
+"oficial/alte": 396,
+"Mapillary": 204
+}
+},
+{
+"brand": "Valero",
+"locations": 3406,
+"locations_with_rack": 110,
+"share": 0.0323,
+"racks": 175,
+"by_source": {
+"Mapillary": 139,
+"oficial/alte": 36
+}
+},
+{
+"brand": "Mattress Firm",
+"locations": 2172,
+"locations_with_rack": 109,
+"share": 0.0502,
+"racks": 302,
+"by_source": {
+"Mapillary": 33,
+"oficial/alte": 269
+}
+},
+{
+"brand": "Einstein Bros. Bagels",
+"locations": 707,
+"locations_with_rack": 109,
+"share": 0.1542,
+"racks": 386,
+"by_source": {
+"Mapillary": 70,
+"oficial/alte": 316
+}
+},
+{
+"brand": "WeWork",
+"locations": 185,
+"locations_with_rack": 109,
+"share": 0.5892,
+"racks": 718,
+"by_source": {
+"oficial/alte": 393,
+"Mapillary": 325
+}
+},
+{
+"brand": "Good Neighbor Pharmacy",
+"locations": 2206,
+"locations_with_rack": 108,
+"share": 0.049,
+"racks": 414,
+"by_source": {
+"Mapillary": 70,
+"oficial/alte": 344
+}
+},
+{
+"brand": "Barnes & Noble",
+"locations": 963,
+"locations_with_rack": 108,
+"share": 0.1121,
+"racks": 254,
+"by_source": {
+"oficial/alte": 207,
+"Mapillary": 47
+}
+},
+{
+"brand": "Edward Jones - Financial Advisor: Jared Slagle",
+"locations": 2688,
+"locations_with_rack": 108,
+"share": 0.0402,
+"racks": 215,
+"by_source": {
+"oficial/alte": 177,
+"Mapillary": 38
+}
+},
+{
+"brand": "Greyhound Bus",
+"locations": 606,
+"locations_with_rack": 107,
+"share": 0.1766,
+"racks": 325,
+"by_source": {
+"oficial/alte": 185,
+"Mapillary": 140
+}
+},
+{
+"brand": "Kumon",
+"locations": 1432,
+"locations_with_rack": 106,
+"share": 0.074,
+"racks": 452,
+"by_source": {
+"oficial/alte": 404,
+"Mapillary": 48
+}
+},
+{
+"brand": "Walmart",
+"locations": 4753,
+"locations_with_rack": 106,
+"share": 0.0223,
+"racks": 130,
+"by_source": {
+"oficial/alte": 107,
+"Mapillary": 23
+}
+},
+{
+"brand": "ALDI",
+"locations": 2482,
+"locations_with_rack": 106,
+"share": 0.0427,
+"racks": 230,
+"by_source": {
+"Mapillary": 53,
+"oficial/alte": 177
+}
+},
+{
+"brand": "Cold Stone Creamery",
+"locations": 1279,
+"locations_with_rack": 104,
+"share": 0.0813,
+"racks": 233,
+"by_source": {
+"oficial/alte": 200,
+"Mapillary": 33
+}
+},
+{
+"brand": "Raising Cane's Chicken Fingers",
+"locations": 864,
+"locations_with_rack": 104,
+"share": 0.1204,
+"racks": 179,
+"by_source": {
+"oficial/alte": 150,
+"Mapillary": 29
+}
+},
+{
+"brand": "Anytime Fitness",
+"locations": 2324,
+"locations_with_rack": 103,
+"share": 0.0443,
+"racks": 240,
+"by_source": {
+"Mapillary": 31,
+"oficial/alte": 209
+}
+},
+{
+"brand": "Key Food",
+"locations": 219,
+"locations_with_rack": 101,
+"share": 0.4612,
+"racks": 700,
+"by_source": {
+"oficial/alte": 696,
+"Mapillary": 4
+}
+},
+{
+"brand": "Shake Shack",
+"locations": 476,
+"locations_with_rack": 101,
+"share": 0.2122,
+"racks": 346,
+"by_source": {
+"oficial/alte": 297,
+"Mapillary": 49
+}
+},
+{
+"brand": "Erie Insurance",
+"locations": 2472,
+"locations_with_rack": 101,
+"share": 0.0409,
+"racks": 263,
+"by_source": {
+"oficial/alte": 208,
+"Mapillary": 55
+}
+},
+{
+"brand": "Colonial Parking",
+"locations": 201,
+"locations_with_rack": 101,
+"share": 0.5025,
+"racks": 435,
+"by_source": {
+"oficial/alte": 247,
+"Mapillary": 188
+}
+},
+{
+"brand": "Dairy Queen",
+"locations": 4505,
+"locations_with_rack": 100,
+"share": 0.0222,
+"racks": 189,
+"by_source": {
+"oficial/alte": 124,
+"Mapillary": 65
+}
+},
+{
+"brand": "Public Storage",
+"locations": 3556,
+"locations_with_rack": 100,
+"share": 0.0281,
+"racks": 262,
+"by_source": {
+"oficial/alte": 181,
+"Mapillary": 81
+}
+},
+{
+"brand": "Hampton by Hilton",
+"locations": 2326,
+"locations_with_rack": 100,
+"share": 0.043,
+"racks": 332,
+"by_source": {
+"oficial/alte": 267,
+"Mapillary": 65
+}
+},
+{
+"brand": "First National Bank",
+"locations": 769,
+"locations_with_rack": 99,
+"share": 0.1287,
+"racks": 442,
+"by_source": {
+"oficial/alte": 293,
+"Mapillary": 149
+}
+},
+{
+"brand": "Conoco",
+"locations": 1965,
+"locations_with_rack": 99,
+"share": 0.0504,
+"racks": 224,
+"by_source": {
+"Mapillary": 105,
+"oficial/alte": 119
+}
+},
+{
+"brand": "ARCO",
+"locations": 1116,
+"locations_with_rack": 99,
+"share": 0.0887,
+"racks": 180,
+"by_source": {
+"oficial/alte": 99,
+"Mapillary": 81
+}
+},
+{
+"brand": "European Wax Center",
+"locations": 1073,
+"locations_with_rack": 98,
+"share": 0.0913,
+"racks": 357,
+"by_source": {
+"Mapillary": 53,
+"oficial/alte": 304
+}
+},
+{
+"brand": "YMCA",
+"locations": 623,
+"locations_with_rack": 97,
+"share": 0.1557,
+"racks": 316,
+"by_source": {
+"oficial/alte": 297,
+"Mapillary": 19
+}
+},
+{
+"brand": "F45 Training",
+"locations": 619,
+"locations_with_rack": 97,
+"share": 0.1567,
+"racks": 301,
+"by_source": {
+"oficial/alte": 215,
+"Mapillary": 86
+}
+},
+{
+"brand": "Sinclair Oil",
+"locations": 1804,
+"locations_with_rack": 97,
+"share": 0.0538,
+"racks": 157,
+"by_source": {
+"oficial/alte": 49,
+"Mapillary": 108
+}
+},
+{
+"brand": "Safeway",
+"locations": 1090,
+"locations_with_rack": 95,
+"share": 0.0872,
+"racks": 179,
+"by_source": {
+"oficial/alte": 126,
+"Mapillary": 53
+}
+},
+{
+"brand": "Carl's Jr.",
+"locations": 1038,
+"locations_with_rack": 95,
+"share": 0.0915,
+"racks": 155,
+"by_source": {
+"oficial/alte": 100,
+"Mapillary": 55
+}
+},
+{
+"brand": "Total Wireless Metro Detroit",
+"locations": 733,
+"locations_with_rack": 95,
+"share": 0.1296,
+"racks": 427,
+"by_source": {
+"oficial/alte": 410,
+"Mapillary": 17
+}
+},
+{
+"brand": "Kaiser Permanente",
+"locations": 713,
+"locations_with_rack": 94,
+"share": 0.1318,
+"racks": 275,
+"by_source": {
+"oficial/alte": 162,
+"Mapillary": 113
+}
+},
+{
+"brand": "Capital One",
+"locations": 503,
+"locations_with_rack": 94,
+"share": 0.1869,
+"racks": 423,
+"by_source": {
+"oficial/alte": 359,
+"Mapillary": 64
+}
+},
+{
+"brand": "Mathnasium Vi\u1ec7t Nam",
+"locations": 975,
+"locations_with_rack": 91,
+"share": 0.0933,
+"racks": 285,
+"by_source": {
+"oficial/alte": 250,
+"Mapillary": 35
+}
+},
+{
+"brand": "Citi",
+"locations": 333,
+"locations_with_rack": 91,
+"share": 0.2733,
+"racks": 382,
+"by_source": {
+"oficial/alte": 295,
+"Mapillary": 87
+}
+},
+{
+"brand": "Petco",
+"locations": 1436,
+"locations_with_rack": 90,
+"share": 0.0627,
+"racks": 193,
+"by_source": {
+"oficial/alte": 165,
+"Mapillary": 28
+}
+},
+{
+"brand": "Valero Energy",
+"locations": 1863,
+"locations_with_rack": 90,
+"share": 0.0483,
+"racks": 173,
+"by_source": {
+"Mapillary": 147,
+"oficial/alte": 26
+}
+},
+{
+"brand": "Potbelly Sandwich Shop",
+"locations": 411,
+"locations_with_rack": 90,
+"share": 0.219,
+"racks": 337,
+"by_source": {
+"oficial/alte": 241,
+"Mapillary": 96
+}
+},
+{
+"brand": "M&T Bank",
+"locations": 951,
+"locations_with_rack": 90,
+"share": 0.0946,
+"racks": 300,
+"by_source": {
+"oficial/alte": 242,
+"Mapillary": 58
+}
+},
+{
+"brand": "Supercuts",
+"locations": 1751,
+"locations_with_rack": 89,
+"share": 0.0508,
+"racks": 204,
+"by_source": {
+"Mapillary": 51,
+"oficial/alte": 153
+}
+},
+{
+"brand": "Courtyard by Marriott",
+"locations": 984,
+"locations_with_rack": 89,
+"share": 0.0904,
+"racks": 268,
+"by_source": {
+"Mapillary": 77,
+"oficial/alte": 191
+}
+},
+{
+"brand": "Cumberland Farms",
+"locations": 577,
+"locations_with_rack": 89,
+"share": 0.1542,
+"racks": 158,
+"by_source": {
+"Mapillary": 144,
+"oficial/alte": 14
+}
+},
+{
+"brand": "Gulf",
+"locations": 734,
+"locations_with_rack": 88,
+"share": 0.1199,
+"racks": 159,
+"by_source": {
+"Mapillary": 103,
+"oficial/alte": 56
+}
+},
+{
+"brand": "Peet's Coffee",
+"locations": 246,
+"locations_with_rack": 88,
+"share": 0.3577,
+"racks": 475,
+"by_source": {
+"oficial/alte": 299,
+"Mapillary": 176
+}
+},
+{
+"brand": "7-Eleven",
+"locations": 1164,
+"locations_with_rack": 87,
+"share": 0.0747,
+"racks": 274,
+"by_source": {
+"oficial/alte": 169,
+"Mapillary": 105
+}
+},
+{
+"brand": "Quest Diagnostics",
+"locations": 1582,
+"locations_with_rack": 87,
+"share": 0.055,
+"racks": 203,
+"by_source": {
+"Mapillary": 36,
+"oficial/alte": 167
+}
+},
+{
+"brand": "Extra Space Storage",
+"locations": 2998,
+"locations_with_rack": 85,
+"share": 0.0284,
+"racks": 205,
+"by_source": {
+"Mapillary": 30,
+"oficial/alte": 175
+}
+},
+{
+"brand": "GNC Live Well",
+"locations": 2237,
+"locations_with_rack": 85,
+"share": 0.038,
+"racks": 222,
+"by_source": {
+"oficial/alte": 182,
+"Mapillary": 40
+}
+},
+{
+"brand": "True Value",
+"locations": 1463,
+"locations_with_rack": 85,
+"share": 0.0581,
+"racks": 300,
+"by_source": {
+"oficial/alte": 267,
+"Mapillary": 33
+}
+},
+{
+"brand": "Publix",
+"locations": 1432,
+"locations_with_rack": 84,
+"share": 0.0587,
+"racks": 131,
+"by_source": {
+"oficial/alte": 97,
+"Mapillary": 34
+}
+},
+{
+"brand": "Sola Salons",
+"locations": 1016,
+"locations_with_rack": 83,
+"share": 0.0817,
+"racks": 240,
+"by_source": {
+"oficial/alte": 168,
+"Mapillary": 72
+}
+},
+{
+"brand": "IHOP",
+"locations": 1581,
+"locations_with_rack": 82,
+"share": 0.0519,
+"racks": 214,
+"by_source": {
+"Mapillary": 54,
+"oficial/alte": 160
+}
+},
+{
+"brand": "Tropical Smoothie Cafe",
+"locations": 1829,
+"locations_with_rack": 82,
+"share": 0.0448,
+"racks": 196,
+"by_source": {
+"oficial/alte": 162,
+"Mapillary": 34
+}
+},
+{
+"brand": "Kroger",
+"locations": 1917,
+"locations_with_rack": 82,
+"share": 0.0428,
+"racks": 101,
+"by_source": {
+"oficial/alte": 94,
+"Mapillary": 7
+}
+},
+{
+"brand": "CorePower Yoga NC",
+"locations": 188,
+"locations_with_rack": 81,
+"share": 0.4309,
+"racks": 304,
+"by_source": {
+"Mapillary": 90,
+"oficial/alte": 214
+}
+},
+{
+"brand": "Playa Bowls",
+"locations": 458,
+"locations_with_rack": 80,
+"share": 0.1747,
+"racks": 251,
+"by_source": {
+"Mapillary": 26,
+"oficial/alte": 225
+}
+},
+{
+"brand": "Texaco",
+"locations": 1512,
+"locations_with_rack": 79,
+"share": 0.0522,
+"racks": 121,
+"by_source": {
+"Mapillary": 108,
+"oficial/alte": 13
+}
+},
+{
+"brand": "LA Fitness",
+"locations": 844,
+"locations_with_rack": 79,
+"share": 0.0936,
+"racks": 141,
+"by_source": {
+"oficial/alte": 121,
+"Mapillary": 20
+}
+},
+{
+"brand": "Hertz",
+"locations": 2374,
+"locations_with_rack": 78,
+"share": 0.0329,
+"racks": 210,
+"by_source": {
+"oficial/alte": 159,
+"Mapillary": 51
+}
+},
+{
+"brand": "SEPHORA",
+"locations": 702,
+"locations_with_rack": 78,
+"share": 0.1111,
+"racks": 234,
+"by_source": {
+"oficial/alte": 143,
+"Mapillary": 91
+}
+},
+{
+"brand": "Wawa",
+"locations": 2108,
+"locations_with_rack": 78,
+"share": 0.037,
+"racks": 203,
+"by_source": {
+"Mapillary": 135,
+"oficial/alte": 68
+}
+},
+{
+"brand": "Bright Horizons",
+"locations": 333,
+"locations_with_rack": 78,
+"share": 0.2342,
+"racks": 327,
+"by_source": {
+"oficial/alte": 259,
+"Mapillary": 68
+}
+},
+{
+"brand": "Zenshi Sushi",
+"locations": 1902,
+"locations_with_rack": 77,
+"share": 0.0405,
+"racks": 120,
+"by_source": {
+"oficial/alte": 100,
+"Mapillary": 20
+}
+},
+{
+"brand": "Sprouts Farmers Market",
+"locations": 439,
+"locations_with_rack": 77,
+"share": 0.1754,
+"racks": 121,
+"by_source": {
+"oficial/alte": 101,
+"Mapillary": 20
+}
+},
+{
+"brand": "Buffalo Wild Wings",
+"locations": 1450,
+"locations_with_rack": 75,
+"share": 0.0517,
+"racks": 152,
+"by_source": {
+"oficial/alte": 132,
+"Mapillary": 20
+}
+},
+{
+"brand": "bp America",
+"locations": 853,
+"locations_with_rack": 75,
+"share": 0.0879,
+"racks": 184,
+"by_source": {
+"Mapillary": 85,
+"oficial/alte": 99
+}
+},
+{
+"brand": "Ulta Beauty",
+"locations": 1465,
+"locations_with_rack": 73,
+"share": 0.0498,
+"racks": 102,
+"by_source": {
+"oficial/alte": 96,
+"Mapillary": 6
+}
+},
+{
+"brand": "Hilton Garden Inn",
+"locations": 741,
+"locations_with_rack": 73,
+"share": 0.0985,
+"racks": 193,
+"by_source": {
+"oficial/alte": 141,
+"Mapillary": 52
+}
+},
+{
+"brand": "Edible Arrangements",
+"locations": 984,
+"locations_with_rack": 73,
+"share": 0.0742,
+"racks": 241,
+"by_source": {
+"Mapillary": 19,
+"oficial/alte": 222
+}
+},
+{
+"brand": "Qdoba",
+"locations": 803,
+"locations_with_rack": 73,
+"share": 0.0909,
+"racks": 225,
+"by_source": {
+"Mapillary": 29,
+"oficial/alte": 196
+}
+},
+{
+"brand": "REI",
+"locations": 198,
+"locations_with_rack": 73,
+"share": 0.3687,
+"racks": 147,
+"by_source": {
+"Mapillary": 41,
+"oficial/alte": 106
+}
+},
+{
+"brand": "Sunglass Hut",
+"locations": 1079,
+"locations_with_rack": 72,
+"share": 0.0667,
+"racks": 228,
+"by_source": {
+"oficial/alte": 165,
+"Mapillary": 63
+}
+},
+{
+"brand": "Jiffy Lube",
+"locations": 2609,
+"locations_with_rack": 72,
+"share": 0.0276,
+"racks": 129,
+"by_source": {
+"Mapillary": 49,
+"oficial/alte": 80
+}
+},
+{
+"brand": "Jamba",
+"locations": 671,
+"locations_with_rack": 71,
+"share": 0.1058,
+"racks": 182,
+"by_source": {
+"Mapillary": 32,
+"oficial/alte": 150
+}
+},
+{
+"brand": "Smile Generation",
+"locations": 1036,
+"locations_with_rack": 70,
+"share": 0.0676,
+"racks": 171,
+"by_source": {
+"oficial/alte": 91,
+"Mapillary": 80
+}
+},
+{
+"brand": "Choice Hotels",
+"locations": 4480,
+"locations_with_rack": 69,
+"share": 0.0154,
+"racks": 162,
+"by_source": {
+"oficial/alte": 116,
+"Mapillary": 46
+}
+},
+{
+"brand": "Warby Parker",
+"locations": 342,
+"locations_with_rack": 69,
+"share": 0.2018,
+"racks": 353,
+"by_source": {
+"Mapillary": 74,
+"oficial/alte": 279
+}
+},
+{
+"brand": "Residence Inn by Marriott",
+"locations": 709,
+"locations_with_rack": 68,
+"share": 0.0959,
+"racks": 186,
+"by_source": {
+"oficial/alte": 125,
+"Mapillary": 61
+}
+},
+{
+"brand": "Avis Car Rental",
+"locations": 991,
+"locations_with_rack": 66,
+"share": 0.0666,
+"racks": 187,
+"by_source": {
+"oficial/alte": 141,
+"Mapillary": 46
+}
+},
+{
+"brand": "GameStop",
+"locations": 2951,
+"locations_with_rack": 66,
+"share": 0.0224,
+"racks": 92,
+"by_source": {
+"oficial/alte": 82,
+"Mapillary": 10
+}
+},
+{
+"brand": "Banfield Pet Hospital",
+"locations": 1493,
+"locations_with_rack": 66,
+"share": 0.0442,
+"racks": 131,
+"by_source": {
+"oficial/alte": 90,
+"Mapillary": 41
+}
+},
+{
+"brand": "Spirit Halloween",
+"locations": 1409,
+"locations_with_rack": 65,
+"share": 0.0461,
+"racks": 133,
+"by_source": {
+"oficial/alte": 120,
+"Mapillary": 13
+}
+},
+{
+"brand": "Five Below",
+"locations": 1917,
+"locations_with_rack": 64,
+"share": 0.0334,
+"racks": 113,
+"by_source": {
+"oficial/alte": 103,
+"Mapillary": 10
+}
+},
+{
+"brand": "Auntie Anne's",
+"locations": 1147,
+"locations_with_rack": 63,
+"share": 0.0549,
+"racks": 172,
+"by_source": {
+"oficial/alte": 115,
+"Mapillary": 57
+}
+},
+{
+"brand": "Aveda",
+"locations": 388,
+"locations_with_rack": 63,
+"share": 0.1624,
+"racks": 199,
+"by_source": {
+"Mapillary": 36,
+"oficial/alte": 163
+}
+},
+{
+"brand": "Advance Auto Parts",
+"locations": 3932,
+"locations_with_rack": 63,
+"share": 0.016,
+"racks": 106,
+"by_source": {
+"oficial/alte": 72,
+"Mapillary": 34
+}
+},
+{
+"brand": "Huntington National Bank",
+"locations": 1031,
+"locations_with_rack": 63,
+"share": 0.0611,
+"racks": 131,
+"by_source": {
+"oficial/alte": 99,
+"Mapillary": 32
+}
+},
+{
+"brand": "Kohl's",
+"locations": 1138,
+"locations_with_rack": 62,
+"share": 0.0545,
+"racks": 83,
+"by_source": {
+"oficial/alte": 65,
+"Mapillary": 18
+}
+},
+{
+"brand": "Blue Rhino",
+"locations": 4034,
+"locations_with_rack": 61,
+"share": 0.0151,
+"racks": 107,
+"by_source": {
+"Mapillary": 77,
+"oficial/alte": 30
+}
+},
+{
+"brand": "Park Dental",
+"locations": 446,
+"locations_with_rack": 61,
+"share": 0.1368,
+"racks": 206,
+"by_source": {
+"oficial/alte": 182,
+"Mapillary": 24
+}
+},
+{
+"brand": "QuikTrip",
+"locations": 1226,
+"locations_with_rack": 61,
+"share": 0.0498,
+"racks": 85,
+"by_source": {
+"oficial/alte": 68,
+"Mapillary": 17
+}
+},
+{
+"brand": "Bank of America",
+"locations": 345,
+"locations_with_rack": 60,
+"share": 0.1739,
+"racks": 301,
+"by_source": {
+"Mapillary": 130,
+"oficial/alte": 171
+}
+},
+{
+"brand": "LibertyX Bitcoin ATM",
+"locations": 594,
+"locations_with_rack": 60,
+"share": 0.101,
+"racks": 190,
+"by_source": {
+"Mapillary": 32,
+"oficial/alte": 158
+}
+},
+{
+"brand": "Budget Car Rental",
+"locations": 1107,
+"locations_with_rack": 57,
+"share": 0.0515,
+"racks": 124,
+"by_source": {
+"oficial/alte": 90,
+"Mapillary": 34
+}
+},
+{
+"brand": "PetSmart",
+"locations": 1611,
+"locations_with_rack": 57,
+"share": 0.0354,
+"racks": 86,
+"by_source": {
+"oficial/alte": 77,
+"Mapillary": 9
+}
+},
+{
+"brand": "Sport Clips Haircuts",
+"locations": 1783,
+"locations_with_rack": 57,
+"share": 0.032,
+"racks": 103,
+"by_source": {
+"oficial/alte": 77,
+"Mapillary": 26
+}
+},
+{
+"brand": "Valvoline Instant Oil Change",
+"locations": 1865,
+"locations_with_rack": 57,
+"share": 0.0306,
+"racks": 135,
+"by_source": {
+"oficial/alte": 78,
+"Mapillary": 57
+}
+},
+{
+"brand": "The Home Depot",
+"locations": 2161,
+"locations_with_rack": 56,
+"share": 0.0259,
+"racks": 69,
+"by_source": {
+"oficial/alte": 62,
+"Mapillary": 7
+}
+},
+{
+"brand": "lululemon",
+"locations": 348,
+"locations_with_rack": 56,
+"share": 0.1609,
+"racks": 153,
+"by_source": {
+"oficial/alte": 136,
+"Mapillary": 17
+}
+},
+{
+"brand": "StretchLab",
+"locations": 457,
+"locations_with_rack": 56,
+"share": 0.1225,
+"racks": 200,
+"by_source": {
+"Mapillary": 49,
+"oficial/alte": 151
+}
+},
+{
+"brand": "Marshalls",
+"locations": 1499,
+"locations_with_rack": 56,
+"share": 0.0374,
+"racks": 115,
+"by_source": {
+"oficial/alte": 99,
+"Mapillary": 16
+}
+},
+{
+"brand": "Best Western Hotels & Resorts",
+"locations": 1856,
+"locations_with_rack": 56,
+"share": 0.0302,
+"racks": 191,
+"by_source": {
+"Mapillary": 43,
+"oficial/alte": 148
+}
+},
+{
+"brand": "Michaels Stores",
+"locations": 1206,
+"locations_with_rack": 56,
+"share": 0.0464,
+"racks": 83,
+"by_source": {
+"Mapillary": 10,
+"oficial/alte": 73
+}
+},
+{
+"brand": "Goosehead Insurance",
+"locations": 868,
+"locations_with_rack": 56,
+"share": 0.0645,
+"racks": 140,
+"by_source": {
+"oficial/alte": 102,
+"Mapillary": 38
+}
+},
+{
+"brand": "Potbelly",
+"locations": 260,
+"locations_with_rack": 56,
+"share": 0.2154,
+"racks": 159,
+"by_source": {
+"Mapillary": 47,
+"oficial/alte": 112
+}
+},
+{
+"brand": "Regal",
+"locations": 406,
+"locations_with_rack": 55,
+"share": 0.1355,
+"racks": 157,
+"by_source": {
+"oficial/alte": 128,
+"Mapillary": 29
+}
+},
+{
+"brand": "CrossFit",
+"locations": 833,
+"locations_with_rack": 55,
+"share": 0.066,
+"racks": 144,
+"by_source": {
+"oficial/alte": 112,
+"Mapillary": 32
+}
+},
+{
+"brand": "HOTWORX",
+"locations": 858,
+"locations_with_rack": 55,
+"share": 0.0641,
+"racks": 149,
+"by_source": {
+"oficial/alte": 92,
+"Mapillary": 57
+}
+},
+{
+"brand": "Circle K",
+"locations": 1064,
+"locations_with_rack": 55,
+"share": 0.0517,
+"racks": 133,
+"by_source": {
+"Mapillary": 60,
+"oficial/alte": 73
+}
+},
+{
+"brand": "CAVA",
+"locations": 349,
+"locations_with_rack": 55,
+"share": 0.1576,
+"racks": 176,
+"by_source": {
+"oficial/alte": 125,
+"Mapillary": 51
+}
+},
+{
+"brand": "Crunch Fitness",
+"locations": 665,
+"locations_with_rack": 54,
+"share": 0.0812,
+"racks": 234,
+"by_source": {
+"oficial/alte": 197,
+"Mapillary": 37
+}
+},
+{
+"brand": "ATI Physical Therapy",
+"locations": 980,
+"locations_with_rack": 54,
+"share": 0.0551,
+"racks": 178,
+"by_source": {
+"oficial/alte": 127,
+"Mapillary": 51
+}
+},
+{
+"brand": "Coldwell Banker",
+"locations": 747,
+"locations_with_rack": 53,
+"share": 0.071,
+"racks": 118,
+"by_source": {
+"oficial/alte": 95,
+"Mapillary": 23
+}
+},
+{
+"brand": "Ross Dress for Less",
+"locations": 1858,
+"locations_with_rack": 53,
+"share": 0.0285,
+"racks": 112,
+"by_source": {
+"oficial/alte": 66,
+"Mapillary": 46
+}
+},
+{
+"brand": "T.J.Maxx",
+"locations": 1362,
+"locations_with_rack": 53,
+"share": 0.0389,
+"racks": 109,
+"by_source": {
+"oficial/alte": 94,
+"Mapillary": 15
+}
+},
+{
+"brand": "Old Navy",
+"locations": 1130,
+"locations_with_rack": 53,
+"share": 0.0469,
+"racks": 109,
+"by_source": {
+"oficial/alte": 90,
+"Mapillary": 19
+}
+},
+{
+"brand": "LaserAway",
+"locations": 170,
+"locations_with_rack": 53,
+"share": 0.3118,
+"racks": 269,
+"by_source": {
+"oficial/alte": 217,
+"Mapillary": 52
+}
+},
+{
+"brand": "Casper",
+"locations": 767,
+"locations_with_rack": 53,
+"share": 0.0691,
+"racks": 188,
+"by_source": {
+"oficial/alte": 173,
+"Mapillary": 15
+}
+},
+{
+"brand": "Gong Cha",
+"locations": 238,
+"locations_with_rack": 53,
+"share": 0.2227,
+"racks": 217,
+"by_source": {
+"Mapillary": 31,
+"oficial/alte": 186
+}
+},
+{
+"brand": "Country Financial",
+"locations": 1036,
+"locations_with_rack": 53,
+"share": 0.0512,
+"racks": 122,
+"by_source": {
+"oficial/alte": 104,
+"Mapillary": 18
+}
+},
+{
+"brand": "Massage Envy",
+"locations": 987,
+"locations_with_rack": 52,
+"share": 0.0527,
+"racks": 137,
+"by_source": {
+"oficial/alte": 111,
+"Mapillary": 26
+}
+},
+{
+"brand": "Ben & Jerry's",
+"locations": 179,
+"locations_with_rack": 52,
+"share": 0.2905,
+"racks": 143,
+"by_source": {
+"oficial/alte": 105,
+"Mapillary": 38
+}
+},
+{
+"brand": "Phillips 66",
+"locations": 1691,
+"locations_with_rack": 52,
+"share": 0.0308,
+"racks": 87,
+"by_source": {
+"Mapillary": 68,
+"oficial/alte": 19
+}
+},
+{
+"brand": "In-N-Out Burger",
+"locations": 454,
+"locations_with_rack": 52,
+"share": 0.1145,
+"racks": 86,
+"by_source": {
+"oficial/alte": 58,
+"Mapillary": 28
+}
+},
+{
+"brand": "Sonic Drive-In",
+"locations": 3288,
+"locations_with_rack": 51,
+"share": 0.0155,
+"racks": 79,
+"by_source": {
+"Mapillary": 37,
+"oficial/alte": 42
+}
+},
+{
+"brand": "El Pollo Loco",
+"locations": 531,
+"locations_with_rack": 51,
+"share": 0.096,
+"racks": 98,
+"by_source": {
+"oficial/alte": 66,
+"Mapillary": 32
+}
+},
+{
+"brand": "Grocery Outlet",
+"locations": 599,
+"locations_with_rack": 51,
+"share": 0.0851,
+"racks": 120,
+"by_source": {
+"Mapillary": 28,
+"oficial/alte": 92
+}
+},
+{
+"brand": "Bath & Body Works",
+"locations": 2704,
+"locations_with_rack": 50,
+"share": 0.0185,
+"racks": 68,
+"by_source": {
+"Mapillary": 6,
+"oficial/alte": 62
+}
+},
+{
+"brand": "Urban Outfitters",
+"locations": 159,
+"locations_with_rack": 50,
+"share": 0.3145,
+"racks": 243,
+"by_source": {
+"Mapillary": 85,
+"oficial/alte": 158
+}
+},
+{
+"brand": "Santander",
+"locations": 503,
+"locations_with_rack": 50,
+"share": 0.0994,
+"racks": 141,
+"by_source": {
+"oficial/alte": 124,
+"Mapillary": 17
+}
+},
+{
+"brand": "Best Buy",
+"locations": 1009,
+"locations_with_rack": 49,
+"share": 0.0486,
+"racks": 76,
+"by_source": {
+"Mapillary": 7,
+"oficial/alte": 69
+}
+},
+{
+"brand": "KeyMe Locksmiths",
+"locations": 733,
+"locations_with_rack": 49,
+"share": 0.0668,
+"racks": 166,
+"by_source": {
+"oficial/alte": 129,
+"Mapillary": 37
+}
+},
+{
+"brand": "Kilwins",
+"locations": 182,
+"locations_with_rack": 49,
+"share": 0.2692,
+"racks": 150,
+"by_source": {
+"Mapillary": 23,
+"oficial/alte": 127
+}
+},
+{
+"brand": "Trek Bicycle",
+"locations": 264,
+"locations_with_rack": 49,
+"share": 0.1856,
+"racks": 143,
+"by_source": {
+"oficial/alte": 128,
+"Mapillary": 15
+}
+},
+{
+"brand": "Xfinity",
+"locations": 533,
+"locations_with_rack": 49,
+"share": 0.0919,
+"racks": 92,
+"by_source": {
+"Mapillary": 19,
+"oficial/alte": 73
+}
+},
+{
+"brand": "Kwik Trip",
+"locations": 785,
+"locations_with_rack": 49,
+"share": 0.0624,
+"racks": 63,
+"by_source": {
+"Mapillary": 30,
+"oficial/alte": 33
+}
+},
+{
+"brand": "Round Table Pizza",
+"locations": 542,
+"locations_with_rack": 48,
+"share": 0.0886,
+"racks": 113,
+"by_source": {
+"oficial/alte": 82,
+"Mapillary": 31
+}
+},
+{
+"brand": "Smoothie King",
+"locations": 1268,
+"locations_with_rack": 48,
+"share": 0.0379,
+"racks": 85,
+"by_source": {
+"oficial/alte": 71,
+"Mapillary": 14
+}
+},
+{
+"brand": "ampm",
+"locations": 960,
+"locations_with_rack": 48,
+"share": 0.05,
+"racks": 87,
+"by_source": {
+"oficial/alte": 56,
+"Mapillary": 31
+}
+},
+{
+"brand": "Costco",
+"locations": 610,
+"locations_with_rack": 47,
+"share": 0.077,
+"racks": 61,
+"by_source": {
+"oficial/alte": 54,
+"Mapillary": 7
+}
+},
+{
+"brand": "Fresenius Kidney Care",
+"locations": 1532,
+"locations_with_rack": 47,
+"share": 0.0307,
+"racks": 98,
+"by_source": {
+"oficial/alte": 93,
+"Mapillary": 5
+}
+},
+{
+"brand": "First Citizens Bank",
+"locations": 808,
+"locations_with_rack": 47,
+"share": 0.0582,
+"racks": 96,
+"by_source": {
+"oficial/alte": 73,
+"Mapillary": 23
+}
+},
+{
+"brand": "Sally Beauty",
+"locations": 1821,
+"locations_with_rack": 46,
+"share": 0.0253,
+"racks": 50,
+"by_source": {
+"oficial/alte": 47,
+"Mapillary": 3
+}
+},
+{
+"brand": "Sheetz",
+"locations": 691,
+"locations_with_rack": 46,
+"share": 0.0666,
+"racks": 81,
+"by_source": {
+"Mapillary": 59,
+"oficial/alte": 22
+}
+},
+{
+"brand": "Drybar Shops",
+"locations": 204,
+"locations_with_rack": 46,
+"share": 0.2255,
+"racks": 184,
+"by_source": {
+"oficial/alte": 101,
+"Mapillary": 83
+}
+},
+{
+"brand": "Dutch Bros. Coffee",
+"locations": 1127,
+"locations_with_rack": 46,
+"share": 0.0408,
+"racks": 75,
+"by_source": {
+"oficial/alte": 56,
+"Mapillary": 19
+}
+},
+{
+"brand": "Fairfield by Marriott",
+"locations": 1063,
+"locations_with_rack": 46,
+"share": 0.0433,
+"racks": 89,
+"by_source": {
+"Mapillary": 33,
+"oficial/alte": 56
+}
+},
+{
+"brand": "barre3",
+"locations": 173,
+"locations_with_rack": 46,
+"share": 0.2659,
+"racks": 181,
+"by_source": {
+"oficial/alte": 140,
+"Mapillary": 41
+}
+},
+{
+"brand": "Huntington Bank",
+"locations": 528,
+"locations_with_rack": 46,
+"share": 0.0871,
+"racks": 100,
+"by_source": {
+"oficial/alte": 75,
+"Mapillary": 25
+}
+},
+{
+"brand": "VCA Animal Hospitals",
+"locations": 904,
+"locations_with_rack": 45,
+"share": 0.0498,
+"racks": 113,
+"by_source": {
+"oficial/alte": 94,
+"Mapillary": 19
+}
+},
+{
+"brand": "Jazzercise",
+"locations": 552,
+"locations_with_rack": 45,
+"share": 0.0815,
+"racks": 74,
+"by_source": {
+"oficial/alte": 63,
+"Mapillary": 11
+}
+},
+{
+"brand": "Krispy Krunchy Chicken",
+"locations": 1278,
+"locations_with_rack": 45,
+"share": 0.0352,
+"racks": 112,
+"by_source": {
+"oficial/alte": 71,
+"Mapillary": 41
+}
+},
+{
+"brand": "Culver's",
+"locations": 1141,
+"locations_with_rack": 45,
+"share": 0.0394,
+"racks": 59,
+"by_source": {
+"oficial/alte": 51,
+"Mapillary": 8
+}
+},
+{
+"brand": "Victory Martial Arts",
+"locations": 470,
+"locations_with_rack": 44,
+"share": 0.0936,
+"racks": 148,
+"by_source": {
+"oficial/alte": 128,
+"Mapillary": 20
+}
+},
+{
+"brand": "Burlington",
+"locations": 1278,
+"locations_with_rack": 44,
+"share": 0.0344,
+"racks": 77,
+"by_source": {
+"oficial/alte": 65,
+"Mapillary": 12
+}
+},
+{
+"brand": "Dutch Bros Coffee",
+"locations": 1033,
+"locations_with_rack": 44,
+"share": 0.0426,
+"racks": 64,
+"by_source": {
+"oficial/alte": 50,
+"Mapillary": 14
+}
+},
+{
+"brand": "Kung Fu Tea",
+"locations": 209,
+"locations_with_rack": 44,
+"share": 0.2105,
+"racks": 243,
+"by_source": {
+"Mapillary": 12,
+"oficial/alte": 231
+}
+},
+{
+"brand": "Maverik Adventure's First Stop",
+"locations": 404,
+"locations_with_rack": 44,
+"share": 0.1089,
+"racks": 74,
+"by_source": {
+"Mapillary": 43,
+"oficial/alte": 31
+}
+},
+{
+"brand": "Rocket",
+"locations": 450,
+"locations_with_rack": 44,
+"share": 0.0978,
+"racks": 85,
+"by_source": {
+"oficial/alte": 40,
+"Mapillary": 45
+}
+},
+{
+"brand": "Goodwill",
+"locations": 1552,
+"locations_with_rack": 43,
+"share": 0.0277,
+"racks": 112,
+"by_source": {
+"oficial/alte": 49,
+"Mapillary": 63
+}
+},
+{
+"brand": "Nordstrom",
+"locations": 364,
+"locations_with_rack": 43,
+"share": 0.1181,
+"racks": 166,
+"by_source": {
+"oficial/alte": 133,
+"Mapillary": 33
+}
+},
+{
+"brand": "Rainbow Shops",
+"locations": 690,
+"locations_with_rack": 43,
+"share": 0.0623,
+"racks": 126,
+"by_source": {
+"oficial/alte": 125,
+"Mapillary": 1
+}
+},
+{
+"brand": "KinderCare Learning Centers",
+"locations": 1488,
+"locations_with_rack": 43,
+"share": 0.0289,
+"racks": 131,
+"by_source": {
+"Mapillary": 43,
+"oficial/alte": 88
+}
+},
+{
+"brand": "Waffle House",
+"locations": 2240,
+"locations_with_rack": 43,
+"share": 0.0192,
+"racks": 60,
+"by_source": {
+"Mapillary": 33,
+"oficial/alte": 27
+}
+},
+{
+"brand": "Caribou Coffee",
+"locations": 468,
+"locations_with_rack": 43,
+"share": 0.0919,
+"racks": 148,
+"by_source": {
+"Mapillary": 21,
+"oficial/alte": 127
+}
+},
+{
+"brand": "Geek Squad",
+"locations": 881,
+"locations_with_rack": 42,
+"share": 0.0477,
+"racks": 80,
+"by_source": {
+"oficial/alte": 70,
+"Mapillary": 10
+}
+},
+{
+"brand": "The Joint Chiropractic",
+"locations": 942,
+"locations_with_rack": 42,
+"share": 0.0446,
+"racks": 92,
+"by_source": {
+"oficial/alte": 77,
+"Mapillary": 15
+}
+},
+{
+"brand": "DICK'S Sporting Goods",
+"locations": 733,
+"locations_with_rack": 42,
+"share": 0.0573,
+"racks": 60,
+"by_source": {
+"Mapillary": 5,
+"oficial/alte": 55
+}
+},
+{
+"brand": "Red E",
+"locations": 565,
+"locations_with_rack": 42,
+"share": 0.0743,
+"racks": 85,
+"by_source": {
+"oficial/alte": 52,
+"Mapillary": 33
+}
+},
+{
+"brand": "Citizens Bank",
+"locations": 340,
+"locations_with_rack": 42,
+"share": 0.1235,
+"racks": 117,
+"by_source": {
+"oficial/alte": 110,
+"Mapillary": 7
+}
+},
+{
+"brand": "Associated Bank",
+"locations": 315,
+"locations_with_rack": 42,
+"share": 0.1333,
+"racks": 99,
+"by_source": {
+"Mapillary": 7,
+"oficial/alte": 92
+}
+},
+{
+"brand": "DaVita",
+"locations": 1231,
+"locations_with_rack": 41,
+"share": 0.0333,
+"racks": 114,
+"by_source": {
+"oficial/alte": 90,
+"Mapillary": 24
+}
+},
+{
+"brand": "Wells Fargo",
+"locations": 344,
+"locations_with_rack": 41,
+"share": 0.1192,
+"racks": 148,
+"by_source": {
+"oficial/alte": 134,
+"Mapillary": 14
+}
+},
+{
+"brand": "School of Rock",
+"locations": 288,
+"locations_with_rack": 41,
+"share": 0.1424,
+"racks": 133,
+"by_source": {
+"Mapillary": 17,
+"oficial/alte": 116
+}
+},
+{
+"brand": "Noodles & Company",
+"locations": 518,
+"locations_with_rack": 41,
+"share": 0.0792,
+"racks": 119,
+"by_source": {
+"oficial/alte": 111,
+"Mapillary": 8
+}
+},
+{
+"brand": "Providence",
+"locations": 371,
+"locations_with_rack": 41,
+"share": 0.1105,
+"racks": 81,
+"by_source": {
+"oficial/alte": 67,
+"Mapillary": 14
+}
+},
+{
+"brand": "Athletico",
+"locations": 315,
+"locations_with_rack": 41,
+"share": 0.1302,
+"racks": 124,
+"by_source": {
+"oficial/alte": 114,
+"Mapillary": 10
+}
+},
+{
+"brand": "Hyatt Place",
+"locations": 260,
+"locations_with_rack": 40,
+"share": 0.1538,
+"racks": 158,
+"by_source": {
+"oficial/alte": 105,
+"Mapillary": 53
+}
+},
+{
+"brand": "The Habit Burger Grill",
+"locations": 408,
+"locations_with_rack": 40,
+"share": 0.098,
+"racks": 77,
+"by_source": {
+"oficial/alte": 54,
+"Mapillary": 23
+}
+},
+{
+"brand": "Marriott Hotels",
+"locations": 230,
+"locations_with_rack": 40,
+"share": 0.1739,
+"racks": 139,
+"by_source": {
+"oficial/alte": 93,
+"Mapillary": 46
+}
+},
+{
+"brand": "Apple",
+"locations": 268,
+"locations_with_rack": 39,
+"share": 0.1455,
+"racks": 161,
+"by_source": {
+"Mapillary": 45,
+"oficial/alte": 116
+}
+},
+{
+"brand": "CubeSmart Self Storage",
+"locations": 1565,
+"locations_with_rack": 39,
+"share": 0.0249,
+"racks": 109,
+"by_source": {
+"oficial/alte": 101,
+"Mapillary": 8
+}
+},
+{
+"brand": "Bank of the West",
+"locations": 472,
+"locations_with_rack": 39,
+"share": 0.0826,
+"racks": 109,
+"by_source": {
+"Mapillary": 61,
+"oficial/alte": 48
+}
+},
+{
+"brand": "Lowe's Home Improvement",
+"locations": 1646,
+"locations_with_rack": 38,
+"share": 0.0231,
+"racks": 58,
+"by_source": {
+"oficial/alte": 49,
+"Mapillary": 9
+}
+},
+{
+"brand": "H&M",
+"locations": 514,
+"locations_with_rack": 38,
+"share": 0.0739,
+"racks": 91,
+"by_source": {
+"oficial/alte": 87,
+"Mapillary": 4
+}
+},
+{
+"brand": "Caliber Collision",
+"locations": 2419,
+"locations_with_rack": 38,
+"share": 0.0157,
+"racks": 117,
+"by_source": {
+"Mapillary": 17,
+"oficial/alte": 100
+}
+},
+{
+"brand": "Big 5 Sporting Goods",
+"locations": 404,
+"locations_with_rack": 38,
+"share": 0.0941,
+"racks": 50,
+"by_source": {
+"oficial/alte": 45,
+"Mapillary": 5
+}
+},
+{
+"brand": "Electrify America",
+"locations": 750,
+"locations_with_rack": 37,
+"share": 0.0493,
+"racks": 108,
+"by_source": {
+"oficial/alte": 85,
+"Mapillary": 23
+}
+},
+{
+"brand": "Men's Wearhouse",
+"locations": 776,
+"locations_with_rack": 37,
+"share": 0.0477,
+"racks": 78,
+"by_source": {
+"oficial/alte": 51,
+"Mapillary": 27
+}
+},
+{
+"brand": "Anthropologie",
+"locations": 214,
+"locations_with_rack": 37,
+"share": 0.1729,
+"racks": 96,
+"by_source": {
+"Mapillary": 18,
+"oficial/alte": 78
+}
+},
+{
+"brand": "Skylar Laundromat",
+"locations": 280,
+"locations_with_rack": 37,
+"share": 0.1321,
+"racks": 216,
+"by_source": {
+"oficial/alte": 209,
+"Mapillary": 7
+}
+},
+{
+"brand": "Natural Grocers",
+"locations": 235,
+"locations_with_rack": 37,
+"share": 0.1574,
+"racks": 63,
+"by_source": {
+"oficial/alte": 53,
+"Mapillary": 10
+}
+},
+{
+"brand": "FASTSIGNS",
+"locations": 665,
+"locations_with_rack": 37,
+"share": 0.0556,
+"racks": 131,
+"by_source": {
+"oficial/alte": 107,
+"Mapillary": 24
+}
+},
+{
+"brand": "Rent-A-Center",
+"locations": 1872,
+"locations_with_rack": 36,
+"share": 0.0192,
+"racks": 63,
+"by_source": {
+"oficial/alte": 44,
+"Mapillary": 19
+}
+},
+{
+"brand": "The Vitamin Shoppe",
+"locations": 651,
+"locations_with_rack": 36,
+"share": 0.0553,
+"racks": 83,
+"by_source": {
+"oficial/alte": 79,
+"Mapillary": 4
+}
+},
+{
+"brand": "MAC Cosmetics",
+"locations": 850,
+"locations_with_rack": 36,
+"share": 0.0424,
+"racks": 74,
+"by_source": {
+"oficial/alte": 63,
+"Mapillary": 11
+}
+},
+{
+"brand": "LensCrafters",
+"locations": 686,
+"locations_with_rack": 36,
+"share": 0.0525,
+"racks": 82,
+"by_source": {
+"oficial/alte": 62,
+"Mapillary": 20
+}
+},
+{
+"brand": "Passport Health",
+"locations": 272,
+"locations_with_rack": 36,
+"share": 0.1324,
+"racks": 144,
+"by_source": {
+"oficial/alte": 90,
+"Mapillary": 54
+}
+},
+{
+"brand": "Firehouse Subs",
+"locations": 1327,
+"locations_with_rack": 36,
+"share": 0.0271,
+"racks": 70,
+"by_source": {
+"oficial/alte": 49,
+"Mapillary": 21
+}
+},
+{
+"brand": "Home2 Suites by Hilton",
+"locations": 591,
+"locations_with_rack": 36,
+"share": 0.0609,
+"racks": 81,
+"by_source": {
+"oficial/alte": 55,
+"Mapillary": 26
+}
+},
+{
+"brand": "CubeSmart",
+"locations": 1349,
+"locations_with_rack": 36,
+"share": 0.0267,
+"racks": 81,
+"by_source": {
+"oficial/alte": 76,
+"Mapillary": 5
+}
+},
+{
+"brand": "Northwestern Medicine",
+"locations": 522,
+"locations_with_rack": 36,
+"share": 0.069,
+"racks": 81,
+"by_source": {
+"oficial/alte": 62,
+"Mapillary": 19
+}
+},
+{
+"brand": "Checkers and Rally's",
+"locations": 710,
+"locations_with_rack": 36,
+"share": 0.0507,
+"racks": 81,
+"by_source": {
+"oficial/alte": 63,
+"Mapillary": 18
+}
+},
+{
+"brand": "Floyd's 99 Barbershop",
+"locations": 205,
+"locations_with_rack": 36,
+"share": 0.1756,
+"racks": 122,
+"by_source": {
+"Mapillary": 24,
+"oficial/alte": 98
+}
+},
+{
+"brand": "PPG Paints",
+"locations": 1064,
+"locations_with_rack": 35,
+"share": 0.0329,
+"racks": 115,
+"by_source": {
+"oficial/alte": 60,
+"Mapillary": 55
+}
+},
+{
+"brand": "Gentle Dental",
+"locations": 337,
+"locations_with_rack": 35,
+"share": 0.1039,
+"racks": 81,
+"by_source": {
+"Mapillary": 16,
+"oficial/alte": 65
+}
+},
+{
+"brand": "American Automobile Association",
+"locations": 719,
+"locations_with_rack": 35,
+"share": 0.0487,
+"racks": 65,
+"by_source": {
+"oficial/alte": 56,
+"Mapillary": 9
+}
+},
+{
+"brand": "Salon Lofts",
+"locations": 369,
+"locations_with_rack": 35,
+"share": 0.0949,
+"racks": 107,
+"by_source": {
+"oficial/alte": 83,
+"Mapillary": 24
+}
+},
+{
+"brand": "Visionworks Doctors of Optometry",
+"locations": 779,
+"locations_with_rack": 35,
+"share": 0.0449,
+"racks": 59,
+"by_source": {
+"Mapillary": 12,
+"oficial/alte": 47
+}
+},
+{
+"brand": "Harbor Freight Tools",
+"locations": 1742,
+"locations_with_rack": 35,
+"share": 0.0201,
+"racks": 52,
+"by_source": {
+"oficial/alte": 43,
+"Mapillary": 9
+}
+},
+{
+"brand": "Aloft Hotels",
+"locations": 150,
+"locations_with_rack": 35,
+"share": 0.2333,
+"racks": 77,
+"by_source": {
+"Mapillary": 9,
+"oficial/alte": 68
+}
+},
+{
+"brand": "American Family Insurance",
+"locations": 838,
+"locations_with_rack": 35,
+"share": 0.0418,
+"racks": 95,
+"by_source": {
+"Mapillary": 35,
+"oficial/alte": 60
+}
+},
+{
+"brand": "PLS",
+"locations": 173,
+"locations_with_rack": 35,
+"share": 0.2023,
+"racks": 160,
+"by_source": {
+"oficial/alte": 154,
+"Mapillary": 6
+}
+},
+{
+"brand": "Office Depot",
+"locations": 1413,
+"locations_with_rack": 34,
+"share": 0.0241,
+"racks": 54,
+"by_source": {
+"oficial/alte": 43,
+"Mapillary": 11
+}
+},
+{
+"brand": "Banana Republic",
+"locations": 344,
+"locations_with_rack": 34,
+"share": 0.0988,
+"racks": 136,
+"by_source": {
+"oficial/alte": 93,
+"Mapillary": 43
+}
+},
+{
+"brand": "SpringHill Suites by Marriott",
+"locations": 501,
+"locations_with_rack": 34,
+"share": 0.0679,
+"racks": 67,
+"by_source": {
+"oficial/alte": 56,
+"Mapillary": 11
+}
+},
+{
+"brand": "Staples",
+"locations": 1020,
+"locations_with_rack": 34,
+"share": 0.0333,
+"racks": 77,
+"by_source": {
+"oficial/alte": 69,
+"Mapillary": 8
+}
+},
+{
+"brand": "World Market",
+"locations": 206,
+"locations_with_rack": 34,
+"share": 0.165,
+"racks": 99,
+"by_source": {
+"oficial/alte": 61,
+"Mapillary": 38
+}
+},
+{
+"brand": "YogaSix",
+"locations": 201,
+"locations_with_rack": 34,
+"share": 0.1692,
+"racks": 95,
+"by_source": {
+"oficial/alte": 70,
+"Mapillary": 25
+}
+},
+{
+"brand": "The Goddard School",
+"locations": 738,
+"locations_with_rack": 34,
+"share": 0.0461,
+"racks": 89,
+"by_source": {
+"oficial/alte": 76,
+"Mapillary": 13
+}
+},
+{
+"brand": "Carvel Ice Cream",
+"locations": 302,
+"locations_with_rack": 34,
+"share": 0.1126,
+"racks": 191,
+"by_source": {
+"oficial/alte": 186,
+"Mapillary": 5
+}
+},
+{
+"brand": "Avalon Union",
+"locations": 191,
+"locations_with_rack": 34,
+"share": 0.178,
+"racks": 135,
+"by_source": {
+"Mapillary": 44,
+"oficial/alte": 91
+}
+},
+{
+"brand": "Bruegger's Bagels",
+"locations": 163,
+"locations_with_rack": 34,
+"share": 0.2086,
+"racks": 95,
+"by_source": {
+"oficial/alte": 79,
+"Mapillary": 16
+}
+},
+{
+"brand": "Hilton Hotels & Resorts",
+"locations": 175,
+"locations_with_rack": 33,
+"share": 0.1886,
+"racks": 142,
+"by_source": {
+"oficial/alte": 73,
+"Mapillary": 69
+}
+},
+{
+"brand": "Cinnabon",
+"locations": 959,
+"locations_with_rack": 33,
+"share": 0.0344,
+"racks": 80,
+"by_source": {
+"oficial/alte": 73,
+"Mapillary": 7
+}
+},
+{
+"brand": "Olive Garden",
+"locations": 1024,
+"locations_with_rack": 33,
+"share": 0.0322,
+"racks": 44,
+"by_source": {
+"oficial/alte": 38,
+"Mapillary": 6
+}
+},
+{
+"brand": "Embassy Suites by Hilton",
+"locations": 235,
+"locations_with_rack": 33,
+"share": 0.1404,
+"racks": 114,
+"by_source": {
+"Mapillary": 30,
+"oficial/alte": 84
+}
+},
+{
+"brand": "ACE Cash Express",
+"locations": 708,
+"locations_with_rack": 33,
+"share": 0.0466,
+"racks": 100,
+"by_source": {
+"oficial/alte": 68,
+"Mapillary": 32
+}
+},
+{
+"brand": "Homewood Suites by Hilton",
+"locations": 528,
+"locations_with_rack": 33,
+"share": 0.0625,
+"racks": 59,
+"by_source": {
+"Mapillary": 15,
+"oficial/alte": 44
+}
+},
+{
+"brand": "HomeGoods",
+"locations": 964,
+"locations_with_rack": 33,
+"share": 0.0342,
+"racks": 47,
+"by_source": {
+"oficial/alte": 44,
+"Mapillary": 3
+}
+},
+{
+"brand": "Dental Health Society online",
+"locations": 1385,
+"locations_with_rack": 33,
+"share": 0.0238,
+"racks": 49,
+"by_source": {
+"oficial/alte": 42,
+"Mapillary": 7
+}
+},
+{
+"brand": "J.Crew",
+"locations": 385,
+"locations_with_rack": 33,
+"share": 0.0857,
+"racks": 99,
+"by_source": {
+"Mapillary": 10,
+"oficial/alte": 89
+}
+},
+{
+"brand": "Blaze Pizza",
+"locations": 423,
+"locations_with_rack": 33,
+"share": 0.078,
+"racks": 114,
+"by_source": {
+"oficial/alte": 97,
+"Mapillary": 17
+}
+},
+{
+"brand": "Discount Tire",
+"locations": 1178,
+"locations_with_rack": 32,
+"share": 0.0272,
+"racks": 34,
+"by_source": {
+"oficial/alte": 26,
+"Mapillary": 8
+}
+},
+{
+"brand": "Rate - Guaranteed Rate",
+"locations": 215,
+"locations_with_rack": 32,
+"share": 0.1488,
+"racks": 80,
+"by_source": {
+"oficial/alte": 68,
+"Mapillary": 12
+}
+},
+{
+"brand": "Concentra",
+"locations": 567,
+"locations_with_rack": 32,
+"share": 0.0564,
+"racks": 91,
+"by_source": {
+"oficial/alte": 51,
+"Mapillary": 40
+}
+},
+{
+"brand": "Cinemark",
+"locations": 397,
+"locations_with_rack": 32,
+"share": 0.0806,
+"racks": 40,
+"by_source": {
+"oficial/alte": 36,
+"Mapillary": 4
+}
+},
+{
+"brand": "MOD Pizza",
+"locations": 448,
+"locations_with_rack": 32,
+"share": 0.0714,
+"racks": 85,
+"by_source": {
+"oficial/alte": 50,
+"Mapillary": 35
+}
+},
+{
+"brand": "FedEx",
+"locations": 824,
+"locations_with_rack": 31,
+"share": 0.0376,
+"racks": 52,
+"by_source": {
+"Mapillary": 13,
+"oficial/alte": 39
+}
+},
+{
+"brand": "Benjamin Moore GR",
+"locations": 155,
+"locations_with_rack": 31,
+"share": 0.2,
+"racks": 177,
+"by_source": {
+"oficial/alte": 168,
+"Mapillary": 9
+}
+},
+{
+"brand": "Moe's Southwest Grill",
+"locations": 604,
+"locations_with_rack": 31,
+"share": 0.0513,
+"racks": 81,
+"by_source": {
+"Mapillary": 8,
+"oficial/alte": 73
+}
+},
+{
+"brand": "Jiffy Lube Augusta - Macon",
+"locations": 1042,
+"locations_with_rack": 31,
+"share": 0.0298,
+"racks": 78,
+"by_source": {
+"Mapillary": 28,
+"oficial/alte": 50
+}
+},
+{
+"brand": "Bonchon",
+"locations": 155,
+"locations_with_rack": 31,
+"share": 0.2,
+"racks": 130,
+"by_source": {
+"oficial/alte": 120,
+"Mapillary": 10
+}
+},
+{
+"brand": "Palm Beach Tan",
+"locations": 617,
+"locations_with_rack": 31,
+"share": 0.0502,
+"racks": 50,
+"by_source": {
+"Mapillary": 14,
+"oficial/alte": 36
+}
+},
+{
+"brand": "Tesla",
+"locations": 621,
+"locations_with_rack": 30,
+"share": 0.0483,
+"racks": 66,
+"by_source": {
+"Mapillary": 18,
+"oficial/alte": 48
+}
+},
+{
+"brand": "Foot Locker",
+"locations": 421,
+"locations_with_rack": 30,
+"share": 0.0713,
+"racks": 97,
+"by_source": {
+"oficial/alte": 91,
+"Mapillary": 6
+}
+},
+{
+"brand": "H-E-B",
+"locations": 553,
+"locations_with_rack": 30,
+"share": 0.0542,
+"racks": 34,
+"by_source": {
+"oficial/alte": 33,
+"Mapillary": 1
+}
+},
+{
+"brand": "Red Robin Gourmet Burgers",
+"locations": 441,
+"locations_with_rack": 30,
+"share": 0.068,
+"racks": 40,
+"by_source": {
+"oficial/alte": 38,
+"Mapillary": 2
+}
+},
+{
+"brand": "GoSunoco",
+"locations": 356,
+"locations_with_rack": 30,
+"share": 0.0843,
+"racks": 58,
+"by_source": {
+"Mapillary": 42,
+"oficial/alte": 16
+}
+},
+{
+"brand": "Snap Fitness",
+"locations": 864,
+"locations_with_rack": 30,
+"share": 0.0347,
+"racks": 58,
+"by_source": {
+"oficial/alte": 54,
+"Mapillary": 4
+}
+},
+{
+"brand": "White Castle",
+"locations": 363,
+"locations_with_rack": 30,
+"share": 0.0826,
+"racks": 104,
+"by_source": {
+"Mapillary": 8,
+"oficial/alte": 96
+}
+},
+{
+"brand": "Jefferson University Hospital",
+"locations": 226,
+"locations_with_rack": 30,
+"share": 0.1327,
+"racks": 110,
+"by_source": {
+"oficial/alte": 94,
+"Mapillary": 16
+}
+},
+{
+"brand": "CHANEL",
+"locations": 202,
+"locations_with_rack": 29,
+"share": 0.1436,
+"racks": 115,
+"by_source": {
+"oficial/alte": 61,
+"Mapillary": 54
+}
+},
+{
+"brand": "Victoria's Secret",
+"locations": 810,
+"locations_with_rack": 29,
+"share": 0.0358,
+"racks": 66,
+"by_source": {
+"oficial/alte": 42,
+"Mapillary": 24
+}
+},
+{
+"brand": "Hair Cuttery",
+"locations": 751,
+"locations_with_rack": 29,
+"share": 0.0386,
+"racks": 60,
+"by_source": {
+"oficial/alte": 42,
+"Mapillary": 18
+}
+},
+{
+"brand": "Church's Chicken",
+"locations": 856,
+"locations_with_rack": 29,
+"share": 0.0339,
+"racks": 52,
+"by_source": {
+"Mapillary": 26,
+"oficial/alte": 26
+}
+},
+{
+"brand": "First Watch",
+"locations": 693,
+"locations_with_rack": 29,
+"share": 0.0418,
+"racks": 47,
+"by_source": {
+"oficial/alte": 31,
+"Mapillary": 16
+}
+},
+{
+"brand": "Papa Murphy's",
+"locations": 928,
+"locations_with_rack": 29,
+"share": 0.0312,
+"racks": 49,
+"by_source": {
+"oficial/alte": 44,
+"Mapillary": 5
+}
+},
+{
+"brand": "Old National Bank",
+"locations": 305,
+"locations_with_rack": 29,
+"share": 0.0951,
+"racks": 62,
+"by_source": {
+"Mapillary": 8,
+"oficial/alte": 54
+}
+},
+{
+"brand": "See's Candies",
+"locations": 295,
+"locations_with_rack": 28,
+"share": 0.0949,
+"racks": 83,
+"by_source": {
+"oficial/alte": 51,
+"Mapillary": 32
+}
+},
+{
+"brand": "Midas",
+"locations": 982,
+"locations_with_rack": 28,
+"share": 0.0285,
+"racks": 43,
+"by_source": {
+"Mapillary": 9,
+"oficial/alte": 34
+}
+},
+{
+"brand": "Pet Supplies Plus - Coeur D'Alene, ID",
+"locations": 690,
+"locations_with_rack": 28,
+"share": 0.0406,
+"racks": 41,
+"by_source": {
+"oficial/alte": 36,
+"Mapillary": 5
+}
+},
+{
+"brand": "Regency Centers",
+"locations": 414,
+"locations_with_rack": 28,
+"share": 0.0676,
+"racks": 58,
+"by_source": {
+"oficial/alte": 45,
+"Mapillary": 13
+}
+},
+{
+"brand": "Rita's Italian Ice & Frozen Custard",
+"locations": 551,
+"locations_with_rack": 28,
+"share": 0.0508,
+"racks": 124,
+"by_source": {
+"oficial/alte": 73,
+"Mapillary": 51
+}
+},
+{
+"brand": "TGF Hair Salon",
+"locations": 259,
+"locations_with_rack": 28,
+"share": 0.1081,
+"racks": 79,
+"by_source": {
+"Mapillary": 7,
+"oficial/alte": 72
+}
+},
+{
+"brand": "Fine Wine & Good Spirits",
+"locations": 529,
+"locations_with_rack": 28,
+"share": 0.0529,
+"racks": 63,
+"by_source": {
+"oficial/alte": 60,
+"Mapillary": 3
+}
+},
+{
+"brand": "NAPA Auto Parts",
+"locations": 4450,
+"locations_with_rack": 27,
+"share": 0.0061,
+"racks": 65,
+"by_source": {
+"oficial/alte": 51,
+"Mapillary": 14
+}
+},
+{
+"brand": "The Coffee Bean & Tea Leaf",
+"locations": 176,
+"locations_with_rack": 27,
+"share": 0.1534,
+"racks": 63,
+"by_source": {
+"oficial/alte": 43,
+"Mapillary": 20
+}
+},
+{
+"brand": "J.McLaughlin",
+"locations": 162,
+"locations_with_rack": 27,
+"share": 0.1667,
+"racks": 57,
+"by_source": {
+"oficial/alte": 45,
+"Mapillary": 12
+}
+},
+{
+"brand": "Nothing Bundt Cakes",
+"locations": 763,
+"locations_with_rack": 27,
+"share": 0.0354,
+"racks": 40,
+"by_source": {
+"oficial/alte": 39,
+"Mapillary": 1
+}
+},
+{
+"brand": "Freeway Insurance",
+"locations": 756,
+"locations_with_rack": 27,
+"share": 0.0357,
+"racks": 132,
+"by_source": {
+"Mapillary": 68,
+"oficial/alte": 64
+}
+},
+{
+"brand": "DSW Designer Shoe Warehouse",
+"locations": 495,
+"locations_with_rack": 27,
+"share": 0.0545,
+"racks": 30,
+"by_source": {
+"oficial/alte": 26,
+"Mapillary": 4
+}
+},
+{
+"brand": "DoubleTree by Hilton",
+"locations": 327,
+"locations_with_rack": 27,
+"share": 0.0826,
+"racks": 70,
+"by_source": {
+"oficial/alte": 56,
+"Mapillary": 14
+}
+},
+{
+"brand": "Taqueria Taxco",
+"locations": 238,
+"locations_with_rack": 27,
+"share": 0.1134,
+"racks": 104,
+"by_source": {
+"oficial/alte": 92,
+"Mapillary": 12
+}
+},
+{
+"brand": "BMO U.S.",
+"locations": 360,
+"locations_with_rack": 27,
+"share": 0.075,
+"racks": 65,
+"by_source": {
+"oficial/alte": 53,
+"Mapillary": 12
+}
+},
+{
+"brand": "Jet's Pizza",
+"locations": 499,
+"locations_with_rack": 27,
+"share": 0.0541,
+"racks": 62,
+"by_source": {
+"oficial/alte": 56,
+"Mapillary": 6
+}
+},
+{
+"brand": "Rita's Italian Ice",
+"locations": 538,
+"locations_with_rack": 27,
+"share": 0.0502,
+"racks": 54,
+"by_source": {
+"oficial/alte": 47,
+"Mapillary": 7
+}
+},
+{
+"brand": "MyEyeDr.",
+"locations": 341,
+"locations_with_rack": 27,
+"share": 0.0792,
+"racks": 62,
+"by_source": {
+"Mapillary": 16,
+"oficial/alte": 46
+}
+},
+{
+"brand": "Bojangles",
+"locations": 834,
+"locations_with_rack": 27,
+"share": 0.0324,
+"racks": 48,
+"by_source": {
+"oficial/alte": 27,
+"Mapillary": 21
+}
+},
+{
+"brand": "Kum & Go",
+"locations": 362,
+"locations_with_rack": 27,
+"share": 0.0746,
+"racks": 49,
+"by_source": {
+"Mapillary": 25,
+"oficial/alte": 24
+}
+},
+{
+"brand": "Spectrum",
+"locations": 400,
+"locations_with_rack": 26,
+"share": 0.065,
+"racks": 67,
+"by_source": {
+"oficial/alte": 62,
+"Mapillary": 5
+}
+},
+{
+"brand": "Hanger Clinic",
+"locations": 661,
+"locations_with_rack": 26,
+"share": 0.0393,
+"racks": 55,
+"by_source": {
+"oficial/alte": 43,
+"Mapillary": 12
+}
+},
+{
+"brand": "America's Best Eyecare + Eyewear",
+"locations": 1014,
+"locations_with_rack": 26,
+"share": 0.0256,
+"racks": 42,
+"by_source": {
+"oficial/alte": 40,
+"Mapillary": 2
+}
+},
+{
+"brand": "Gold's Gym",
+"locations": 364,
+"locations_with_rack": 26,
+"share": 0.0714,
+"racks": 63,
+"by_source": {
+"oficial/alte": 35,
+"Mapillary": 28
+}
+},
+{
+"brand": "Freddy's Frozen Custard & Steakburgers",
+"locations": 549,
+"locations_with_rack": 26,
+"share": 0.0474,
+"racks": 96,
+"by_source": {
+"oficial/alte": 92,
+"Mapillary": 4
+}
+},
+{
+"brand": "SalonCentric",
+"locations": 644,
+"locations_with_rack": 26,
+"share": 0.0404,
+"racks": 73,
+"by_source": {
+"oficial/alte": 65,
+"Mapillary": 8
+}
+},
+{
+"brand": "TownePlace Suites by Marriott",
+"locations": 457,
+"locations_with_rack": 26,
+"share": 0.0569,
+"racks": 49,
+"by_source": {
+"oficial/alte": 40,
+"Mapillary": 9
+}
+},
+{
+"brand": "DolEx Dollar Express, Inc.",
+"locations": 285,
+"locations_with_rack": 26,
+"share": 0.0912,
+"racks": 128,
+"by_source": {
+"oficial/alte": 127,
+"Mapillary": 1
+}
+},
+{
+"brand": "My Salon Suite",
+"locations": 374,
+"locations_with_rack": 26,
+"share": 0.0695,
+"racks": 62,
+"by_source": {
+"oficial/alte": 41,
+"Mapillary": 21
+}
+},
+{
+"brand": "Regions Bank",
+"locations": 1216,
+"locations_with_rack": 26,
+"share": 0.0214,
+"racks": 45,
+"by_source": {
+"oficial/alte": 33,
+"Mapillary": 12
+}
+},
+{
+"brand": "Fred Astaire Dance Studios",
+"locations": 243,
+"locations_with_rack": 26,
+"share": 0.107,
+"racks": 68,
+"by_source": {
+"Mapillary": 9,
+"oficial/alte": 59
+}
+},
+{
+"brand": "DTLR",
+"locations": 280,
+"locations_with_rack": 26,
+"share": 0.0929,
+"racks": 68,
+"by_source": {
+"Mapillary": 12,
+"oficial/alte": 56
+}
+},
+{
+"brand": "Valley Bank",
+"locations": 232,
+"locations_with_rack": 26,
+"share": 0.1121,
+"racks": 146,
+"by_source": {
+"Mapillary": 19,
+"oficial/alte": 127
+}
+},
+{
+"brand": "Dogtopia",
+"locations": 289,
+"locations_with_rack": 26,
+"share": 0.09,
+"racks": 142,
+"by_source": {
+"oficial/alte": 71,
+"Mapillary": 71
+}
+},
+{
+"brand": "First Interstate Bank",
+"locations": 264,
+"locations_with_rack": 26,
+"share": 0.0985,
+"racks": 76,
+"by_source": {
+"oficial/alte": 53,
+"Mapillary": 23
+}
+},
+{
+"brand": "Pearle Vision",
+"locations": 537,
+"locations_with_rack": 25,
+"share": 0.0466,
+"racks": 96,
+"by_source": {
+"oficial/alte": 82,
+"Mapillary": 14
+}
+},
+{
+"brand": "Applebee's Grill & Bar",
+"locations": 1431,
+"locations_with_rack": 25,
+"share": 0.0175,
+"racks": 49,
+"by_source": {
+"Mapillary": 10,
+"oficial/alte": 39
+}
+},
+{
+"brand": "uBreakiFix by Asurion",
+"locations": 367,
+"locations_with_rack": 25,
+"share": 0.0681,
+"racks": 80,
+"by_source": {
+"oficial/alte": 67,
+"Mapillary": 13
+}
+},
+{
+"brand": "PNC Bank",
+"locations": 405,
+"locations_with_rack": 25,
+"share": 0.0617,
+"racks": 51,
+"by_source": {
+"oficial/alte": 39,
+"Mapillary": 12
+}
+},
+{
+"brand": "The Learning Experience",
+"locations": 462,
+"locations_with_rack": 25,
+"share": 0.0541,
+"racks": 140,
+"by_source": {
+"oficial/alte": 136,
+"Mapillary": 4
+}
+},
+{
+"brand": "Lush Cosmetics North America",
+"locations": 245,
+"locations_with_rack": 25,
+"share": 0.102,
+"racks": 78,
+"by_source": {
+"oficial/alte": 77,
+"Mapillary": 1
+}
+},
+{
+"brand": "ExtraMile",
+"locations": 443,
+"locations_with_rack": 25,
+"share": 0.0564,
+"racks": 41,
+"by_source": {
+"Mapillary": 11,
+"oficial/alte": 30
+}
+},
+{
+"brand": "WaFd Bank",
+"locations": 186,
+"locations_with_rack": 25,
+"share": 0.1344,
+"racks": 90,
+"by_source": {
+"oficial/alte": 60,
+"Mapillary": 30
+}
+},
+{
+"brand": "Les Schwab Tire Centers",
+"locations": 556,
+"locations_with_rack": 25,
+"share": 0.045,
+"racks": 48,
+"by_source": {
+"oficial/alte": 35,
+"Mapillary": 13
+}
+},
+{
+"brand": "Surgery Partners",
+"locations": 485,
+"locations_with_rack": 24,
+"share": 0.0495,
+"racks": 49,
+"by_source": {
+"oficial/alte": 39,
+"Mapillary": 10
+}
+},
+{
+"brand": "Charlotte Tilbury",
+"locations": 342,
+"locations_with_rack": 24,
+"share": 0.0702,
+"racks": 74,
+"by_source": {
+"oficial/alte": 72,
+"Mapillary": 2
+}
+},
+{
+"brand": "Fleet Feet",
+"locations": 169,
+"locations_with_rack": 24,
+"share": 0.142,
+"racks": 121,
+"by_source": {
+"oficial/alte": 103,
+"Mapillary": 18
+}
+},
+{
+"brand": "Chico's",
+"locations": 552,
+"locations_with_rack": 24,
+"share": 0.0435,
+"racks": 49,
+"by_source": {
+"oficial/alte": 42,
+"Mapillary": 7
+}
+},
+{
+"brand": "Regal Nails, Salon & Spa, LLC",
+"locations": 603,
+"locations_with_rack": 24,
+"share": 0.0398,
+"racks": 59,
+"by_source": {
+"Mapillary": 7,
+"oficial/alte": 52
+}
+},
+{
+"brand": "AMC Theatres",
+"locations": 223,
+"locations_with_rack": 24,
+"share": 0.1076,
+"racks": 77,
+"by_source": {
+"Mapillary": 30,
+"oficial/alte": 47
+}
+},
+{
+"brand": "Mellow Mushroom",
+"locations": 161,
+"locations_with_rack": 24,
+"share": 0.1491,
+"racks": 72,
+"by_source": {
+"Mapillary": 9,
+"oficial/alte": 63
+}
+},
+{
+"brand": "City National Bank",
+"locations": 239,
+"locations_with_rack": 24,
+"share": 0.1004,
+"racks": 100,
+"by_source": {
+"oficial/alte": 58,
+"Mapillary": 42
+}
+},
+{
+"brand": "Champions",
+"locations": 391,
+"locations_with_rack": 24,
+"share": 0.0614,
+"racks": 58,
+"by_source": {
+"oficial/alte": 42,
+"Mapillary": 16
+}
+},
+{
+"brand": "Albertsons",
+"locations": 466,
+"locations_with_rack": 24,
+"share": 0.0515,
+"racks": 29,
+"by_source": {
+"oficial/alte": 25,
+"Mapillary": 4
+}
+},
+{
+"brand": "Honda",
+"locations": 1159,
+"locations_with_rack": 23,
+"share": 0.0198,
+"racks": 59,
+"by_source": {
+"oficial/alte": 35,
+"Mapillary": 24
+}
+},
+{
+"brand": "Take 5 Oil Change",
+"locations": 1039,
+"locations_with_rack": 23,
+"share": 0.0221,
+"racks": 32,
+"by_source": {
+"oficial/alte": 24,
+"Mapillary": 8
+}
+},
+{
+"brand": "Total Wine & More",
+"locations": 274,
+"locations_with_rack": 23,
+"share": 0.0839,
+"racks": 41,
+"by_source": {
+"oficial/alte": 31,
+"Mapillary": 10
+}
+},
+{
+"brand": "Kiddie Academy",
+"locations": 402,
+"locations_with_rack": 23,
+"share": 0.0572,
+"racks": 83,
+"by_source": {
+"oficial/alte": 53,
+"Mapillary": 30
+}
+},
+{
+"brand": "labCorp",
+"locations": 634,
+"locations_with_rack": 23,
+"share": 0.0363,
+"racks": 71,
+"by_source": {
+"oficial/alte": 56,
+"Mapillary": 15
+}
+},
+{
+"brand": "Scooter's Coffee",
+"locations": 1624,
+"locations_with_rack": 23,
+"share": 0.0142,
+"racks": 34,
+"by_source": {
+"oficial/alte": 30,
+"Mapillary": 4
+}
+},
+{
+"brand": "Phillips 66 Gas",
+"locations": 662,
+"locations_with_rack": 23,
+"share": 0.0347,
+"racks": 30,
+"by_source": {
+"Mapillary": 21,
+"oficial/alte": 9
+}
+},
+{
+"brand": "Woof Gang Bakery & Grooming San Antonio",
+"locations": 264,
+"locations_with_rack": 23,
+"share": 0.0871,
+"racks": 51,
+"by_source": {
+"oficial/alte": 47,
+"Mapillary": 4
+}
+},
+{
+"brand": "Gulf Oil",
+"locations": 203,
+"locations_with_rack": 23,
+"share": 0.1133,
+"racks": 40,
+"by_source": {
+"Mapillary": 34,
+"oficial/alte": 6
+}
+},
+{
+"brand": "UMB Bank",
+"locations": 237,
+"locations_with_rack": 23,
+"share": 0.097,
+"racks": 34,
+"by_source": {
+"oficial/alte": 25,
+"Mapillary": 9
+}
+},
+{
+"brand": "Fred Meyer",
+"locations": 168,
+"locations_with_rack": 23,
+"share": 0.1369,
+"racks": 35,
+"by_source": {
+"oficial/alte": 31,
+"Mapillary": 4
+}
+},
+{
+"brand": "First American Title",
+"locations": 216,
+"locations_with_rack": 22,
+"share": 0.1019,
+"racks": 40,
+"by_source": {
+"oficial/alte": 27,
+"Mapillary": 13
+}
+},
+{
+"brand": "Gap",
+"locations": 257,
+"locations_with_rack": 22,
+"share": 0.0856,
+"racks": 59,
+"by_source": {
+"oficial/alte": 41,
+"Mapillary": 18
+}
+},
+{
+"brand": "The Cheesecake Factory",
+"locations": 216,
+"locations_with_rack": 22,
+"share": 0.1019,
+"racks": 43,
+"by_source": {
+"oficial/alte": 29,
+"Mapillary": 14
+}
+},
+{
+"brand": "Sleep Number",
+"locations": 428,
+"locations_with_rack": 22,
+"share": 0.0514,
+"racks": 30,
+"by_source": {
+"oficial/alte": 27,
+"Mapillary": 3
+}
+},
+{
+"brand": "DHL",
+"locations": 157,
+"locations_with_rack": 22,
+"share": 0.1401,
+"racks": 84,
+"by_source": {
+"oficial/alte": 67,
+"Mapillary": 17
+}
+},
+{
+"brand": "Chipotle",
+"locations": 441,
+"locations_with_rack": 22,
+"share": 0.0499,
+"racks": 51,
+"by_source": {
+"oficial/alte": 43,
+"Mapillary": 8
+}
+},
+{
+"brand": "Marco's Pizza",
+"locations": 1035,
+"locations_with_rack": 22,
+"share": 0.0213,
+"racks": 26,
+"by_source": {
+"oficial/alte": 18,
+"Mapillary": 8
+}
+},
+{
+"brand": "TOYOTA",
+"locations": 1089,
+"locations_with_rack": 22,
+"share": 0.0202,
+"racks": 46,
+"by_source": {
+"oficial/alte": 34,
+"Mapillary": 12
+}
+},
+{
+"brand": "Pilot Flying J",
+"locations": 725,
+"locations_with_rack": 22,
+"share": 0.0303,
+"racks": 46,
+"by_source": {
+"Mapillary": 46
+}
+},
+{
+"brand": "MINT dentistry",
+"locations": 263,
+"locations_with_rack": 22,
+"share": 0.0837,
+"racks": 41,
+"by_source": {
+"Mapillary": 8,
+"oficial/alte": 33
+}
+},
+{
+"brand": "Speedway",
+"locations": 532,
+"locations_with_rack": 22,
+"share": 0.0414,
+"racks": 33,
+"by_source": {
+"oficial/alte": 12,
+"Mapillary": 21
+}
+},
+{
+"brand": "Bitcoin of America",
+"locations": 226,
+"locations_with_rack": 22,
+"share": 0.0973,
+"racks": 53,
+"by_source": {
+"Mapillary": 25,
+"oficial/alte": 28
+}
+},
+{
+"brand": "Flagstar Bank Home Loans",
+"locations": 231,
+"locations_with_rack": 22,
+"share": 0.0952,
+"racks": 110,
+"by_source": {
+"oficial/alte": 83,
+"Mapillary": 27
+}
+},
+{
+"brand": "Royal Farms",
+"locations": 565,
+"locations_with_rack": 22,
+"share": 0.0389,
+"racks": 39,
+"by_source": {
+"oficial/alte": 5,
+"Mapillary": 34
+}
+},
+{
+"brand": "Carquest Auto Parts",
+"locations": 1135,
+"locations_with_rack": 21,
+"share": 0.0185,
+"racks": 42,
+"by_source": {
+"Mapillary": 14,
+"oficial/alte": 28
+}
+},
+{
+"brand": "Waxing the City",
+"locations": 196,
+"locations_with_rack": 21,
+"share": 0.1071,
+"racks": 49,
+"by_source": {
+"oficial/alte": 40,
+"Mapillary": 9
+}
+},
+{
+"brand": "Corner Store",
+"locations": 552,
+"locations_with_rack": 21,
+"share": 0.038,
+"racks": 51,
+"by_source": {
+"Mapillary": 29,
+"oficial/alte": 22
+}
+},
+{
+"brand": "LOFT",
+"locations": 446,
+"locations_with_rack": 21,
+"share": 0.0471,
+"racks": 83,
+"by_source": {
+"oficial/alte": 66,
+"Mapillary": 17
+}
+},
+{
+"brand": "Nike",
+"locations": 263,
+"locations_with_rack": 21,
+"share": 0.0798,
+"racks": 67,
+"by_source": {
+"Mapillary": 30,
+"oficial/alte": 37
+}
+},
+{
+"brand": "Stop & Shop",
+"locations": 523,
+"locations_with_rack": 21,
+"share": 0.0402,
+"racks": 35,
+"by_source": {
+"Mapillary": 11,
+"oficial/alte": 24
+}
+},
+{
+"brand": "AlphaGraphics",
+"locations": 178,
+"locations_with_rack": 21,
+"share": 0.118,
+"racks": 98,
+"by_source": {
+"Mapillary": 58,
+"oficial/alte": 40
+}
+},
+{
+"brand": "Elements Massage",
+"locations": 251,
+"locations_with_rack": 21,
+"share": 0.0837,
+"racks": 56,
+"by_source": {
+"oficial/alte": 38,
+"Mapillary": 18
+}
+},
+{
+"brand": "First Horizon Banking",
+"locations": 237,
+"locations_with_rack": 21,
+"share": 0.0886,
+"racks": 40,
+"by_source": {
+"Mapillary": 7,
+"oficial/alte": 33
+}
+},
+{
+"brand": "Select Physical Therapy",
+"locations": 625,
+"locations_with_rack": 21,
+"share": 0.0336,
+"racks": 58,
+"by_source": {
+"oficial/alte": 46,
+"Mapillary": 12
+}
+},
+{
+"brand": "Camden",
+"locations": 157,
+"locations_with_rack": 21,
+"share": 0.1338,
+"racks": 60,
+"by_source": {
+"oficial/alte": 35,
+"Mapillary": 25
+}
+},
+{
+"brand": "Restore Hyper Wellness",
+"locations": 203,
+"locations_with_rack": 21,
+"share": 0.1034,
+"racks": 65,
+"by_source": {
+"oficial/alte": 60,
+"Mapillary": 5
+}
+},
+{
+"brand": "Tim Hortons Cafe and Bake Shop",
+"locations": 637,
+"locations_with_rack": 21,
+"share": 0.033,
+"racks": 66,
+"by_source": {
+"oficial/alte": 50,
+"Mapillary": 16
+}
+},
+{
+"brand": "BevMo!",
+"locations": 156,
+"locations_with_rack": 21,
+"share": 0.1346,
+"racks": 61,
+"by_source": {
+"Mapillary": 28,
+"oficial/alte": 33
+}
+},
+{
+"brand": "Jewel-Osco",
+"locations": 347,
+"locations_with_rack": 21,
+"share": 0.0605,
+"racks": 25,
+"by_source": {
+"oficial/alte": 22,
+"Mapillary": 3
+}
+},
+{
+"brand": "U-Haul",
+"locations": 193,
+"locations_with_rack": 20,
+"share": 0.1036,
+"racks": 46,
+"by_source": {
+"Mapillary": 4,
+"oficial/alte": 42
+}
+},
+{
+"brand": "Quick-Tag",
+"locations": 1052,
+"locations_with_rack": 20,
+"share": 0.019,
+"racks": 27,
+"by_source": {
+"oficial/alte": 22,
+"Mapillary": 5
+}
+},
+{
+"brand": "Dave & Buster's",
+"locations": 183,
+"locations_with_rack": 20,
+"share": 0.1093,
+"racks": 24,
+"by_source": {
+"oficial/alte": 19,
+"Mapillary": 5
+}
+},
+{
+"brand": "Quiznos",
+"locations": 239,
+"locations_with_rack": 20,
+"share": 0.0837,
+"racks": 50,
+"by_source": {
+"oficial/alte": 41,
+"Mapillary": 9
+}
+},
+{
+"brand": "Carter's",
+"locations": 739,
+"locations_with_rack": 20,
+"share": 0.0271,
+"racks": 25,
+"by_source": {
+"oficial/alte": 23,
+"Mapillary": 2
+}
+},
+{
+"brand": "Hobby Lobby",
+"locations": 1130,
+"locations_with_rack": 20,
+"share": 0.0177,
+"racks": 24,
+"by_source": {
+"oficial/alte": 22,
+"Mapillary": 2
+}
+},
+{
+"brand": "Holiday Inn",
+"locations": 214,
+"locations_with_rack": 20,
+"share": 0.0935,
+"racks": 79,
+"by_source": {
+"oficial/alte": 70,
+"Mapillary": 9
+}
+},
+{
+"brand": "Krispy Kreme Doughnuts",
+"locations": 380,
+"locations_with_rack": 20,
+"share": 0.0526,
+"racks": 48,
+"by_source": {
+"oficial/alte": 35,
+"Mapillary": 13
+}
+},
+{
+"brand": "Arby's",
+"locations": 952,
+"locations_with_rack": 20,
+"share": 0.021,
+"racks": 38,
+"by_source": {
+"oficial/alte": 25,
+"Mapillary": 13
+}
+},
+{
+"brand": "Cost Plus World Market",
+"locations": 276,
+"locations_with_rack": 20,
+"share": 0.0725,
+"racks": 48,
+"by_source": {
+"oficial/alte": 25,
+"Mapillary": 23
+}
+},
+{
+"brand": "Prime IV Hydration & Wellness",
+"locations": 200,
+"locations_with_rack": 20,
+"share": 0.1,
+"racks": 35,
+"by_source": {
+"Mapillary": 2,
+"oficial/alte": 33
+}
+},
+{
+"brand": "Hand & Stone Massage and Facial Spa",
+"locations": 349,
+"locations_with_rack": 20,
+"share": 0.0573,
+"racks": 61,
+"by_source": {
+"oficial/alte": 58,
+"Mapillary": 3
+}
+},
+{
+"brand": "Smashburger",
+"locations": 165,
+"locations_with_rack": 20,
+"share": 0.1212,
+"racks": 34,
+"by_source": {
+"oficial/alte": 30,
+"Mapillary": 4
+}
+},
+{
+"brand": "Toll Brothers",
+"locations": 714,
+"locations_with_rack": 20,
+"share": 0.028,
+"racks": 105,
+"by_source": {
+"oficial/alte": 87,
+"Mapillary": 18
+}
+},
+{
+"brand": "Mountain Mike's Pizza",
+"locations": 294,
+"locations_with_rack": 20,
+"share": 0.068,
+"racks": 63,
+"by_source": {
+"oficial/alte": 20,
+"Mapillary": 43
+}
+},
+{
+"brand": "Smart & Final",
+"locations": 262,
+"locations_with_rack": 20,
+"share": 0.0763,
+"racks": 34,
+"by_source": {
+"oficial/alte": 25,
+"Mapillary": 9
+}
+},
+{
+"brand": "UVA Health",
+"locations": 150,
+"locations_with_rack": 20,
+"share": 0.1333,
+"racks": 32,
+"by_source": {
+"oficial/alte": 32
+}
+},
+{
+"brand": "National Park Service",
+"locations": 241,
+"locations_with_rack": 19,
+"share": 0.0788,
+"racks": 35,
+"by_source": {
+"oficial/alte": 31,
+"Mapillary": 4
+}
+},
+{
+"brand": "American Eagle",
+"locations": 778,
+"locations_with_rack": 19,
+"share": 0.0244,
+"racks": 39,
+"by_source": {
+"oficial/alte": 38,
+"Mapillary": 1
+}
+},
+{
+"brand": "Dr Todd M. Orszulak, Jr.",
+"locations": 416,
+"locations_with_rack": 19,
+"share": 0.0457,
+"racks": 33,
+"by_source": {
+"oficial/alte": 26,
+"Mapillary": 7
+}
+},
+{
+"brand": "Teriyaki Madness",
+"locations": 248,
+"locations_with_rack": 19,
+"share": 0.0766,
+"racks": 37,
+"by_source": {
+"oficial/alte": 31,
+"Mapillary": 6
+}
+},
+{
+"brand": "H\u00e4agen-Dazs",
+"locations": 152,
+"locations_with_rack": 19,
+"share": 0.125,
+"racks": 96,
+"by_source": {
+"oficial/alte": 87,
+"Mapillary": 9
+}
+},
+{
+"brand": "PetVet",
+"locations": 312,
+"locations_with_rack": 19,
+"share": 0.0609,
+"racks": 48,
+"by_source": {
+"Mapillary": 16,
+"oficial/alte": 32
+}
+},
+{
+"brand": "McAlister's Deli",
+"locations": 620,
+"locations_with_rack": 19,
+"share": 0.0306,
+"racks": 27,
+"by_source": {
+"oficial/alte": 26,
+"Mapillary": 1
+}
+},
+{
+"brand": "Karen Kane",
+"locations": 164,
+"locations_with_rack": 19,
+"share": 0.1159,
+"racks": 67,
+"by_source": {
+"oficial/alte": 62,
+"Mapillary": 5
+}
+},
+{
+"brand": "Meineke Car Care",
+"locations": 763,
+"locations_with_rack": 19,
+"share": 0.0249,
+"racks": 40,
+"by_source": {
+"oficial/alte": 27,
+"Mapillary": 13
+}
+},
+{
+"brand": "Color Me Mine",
+"locations": 150,
+"locations_with_rack": 19,
+"share": 0.1267,
+"racks": 52,
+"by_source": {
+"oficial/alte": 46,
+"Mapillary": 6
+}
+},
+{
+"brand": "Western Dental Kids",
+"locations": 230,
+"locations_with_rack": 19,
+"share": 0.0826,
+"racks": 32,
+"by_source": {
+"oficial/alte": 20,
+"Mapillary": 12
+}
+},
+{
+"brand": "NovaCare Rehabilitation",
+"locations": 428,
+"locations_with_rack": 19,
+"share": 0.0444,
+"racks": 44,
+"by_source": {
+"oficial/alte": 41,
+"Mapillary": 3
+}
+},
+{
+"brand": "Yogurtland",
+"locations": 232,
+"locations_with_rack": 18,
+"share": 0.0776,
+"racks": 28,
+"by_source": {
+"oficial/alte": 22,
+"Mapillary": 6
+}
+},
+{
+"brand": "CosmoProf",
+"locations": 677,
+"locations_with_rack": 18,
+"share": 0.0266,
+"racks": 34,
+"by_source": {
+"oficial/alte": 21,
+"Mapillary": 13
+}
+},
+{
+"brand": "Sbarro",
+"locations": 431,
+"locations_with_rack": 18,
+"share": 0.0418,
+"racks": 40,
+"by_source": {
+"oficial/alte": 37,
+"Mapillary": 3
+}
+},
+{
+"brand": "1st Family Dental",
+"locations": 150,
+"locations_with_rack": 18,
+"share": 0.12,
+"racks": 60,
+"by_source": {
+"Mapillary": 1,
+"oficial/alte": 59
+}
+},
+{
+"brand": "francesca's",
+"locations": 396,
+"locations_with_rack": 18,
+"share": 0.0455,
+"racks": 79,
+"by_source": {
+"Mapillary": 24,
+"oficial/alte": 55
+}
+},
+{
+"brand": "Mercy",
+"locations": 1018,
+"locations_with_rack": 18,
+"share": 0.0177,
+"racks": 61,
+"by_source": {
+"Mapillary": 11,
+"oficial/alte": 50
+}
+},
+{
+"brand": "Community Bank",
+"locations": 501,
+"locations_with_rack": 18,
+"share": 0.0359,
+"racks": 53,
+"by_source": {
+"Mapillary": 8,
+"oficial/alte": 45
+}
+},
+{
+"brand": "Commerce Bank",
+"locations": 206,
+"locations_with_rack": 18,
+"share": 0.0874,
+"racks": 29,
+"by_source": {
+"oficial/alte": 24,
+"Mapillary": 5
+}
+},
+{
+"brand": "Athleta",
+"locations": 242,
+"locations_with_rack": 18,
+"share": 0.0744,
+"racks": 61,
+"by_source": {
+"oficial/alte": 54,
+"Mapillary": 7
+}
+},
+{
+"brand": "The Little Gym India",
+"locations": 196,
+"locations_with_rack": 18,
+"share": 0.0918,
+"racks": 57,
+"by_source": {
+"oficial/alte": 55,
+"Mapillary": 2
+}
+},
+{
+"brand": "Arco",
+"locations": 240,
+"locations_with_rack": 18,
+"share": 0.075,
+"racks": 24,
+"by_source": {
+"oficial/alte": 5,
+"Mapillary": 19
+}
+},
+{
+"brand": "Beltone Hearing",
+"locations": 762,
+"locations_with_rack": 17,
+"share": 0.0223,
+"racks": 24,
+"by_source": {
+"oficial/alte": 17,
+"Mapillary": 7
+}
+},
+{
+"brand": "Penske",
+"locations": 1444,
+"locations_with_rack": 17,
+"share": 0.0118,
+"racks": 44,
+"by_source": {
+"oficial/alte": 40,
+"Mapillary": 4
+}
+},
+{
+"brand": "Volkswagen",
+"locations": 622,
+"locations_with_rack": 17,
+"share": 0.0273,
+"racks": 41,
+"by_source": {
+"Mapillary": 8,
+"oficial/alte": 33
+}
+},
+{
+"brand": "Vons",
+"locations": 219,
+"locations_with_rack": 17,
+"share": 0.0776,
+"racks": 19,
+"by_source": {
+"oficial/alte": 16,
+"Mapillary": 3
+}
+},
+{
+"brand": "Kaiser Permanente Los Angeles County",
+"locations": 189,
+"locations_with_rack": 17,
+"share": 0.0899,
+"racks": 43,
+"by_source": {
+"Mapillary": 13,
+"oficial/alte": 30
+}
+},
+{
+"brand": "Charleys Cheesesteaks",
+"locations": 813,
+"locations_with_rack": 17,
+"share": 0.0209,
+"racks": 22,
+"by_source": {
+"oficial/alte": 20,
+"Mapillary": 2
+}
+},
+{
+"brand": "P.F. Chang's",
+"locations": 234,
+"locations_with_rack": 17,
+"share": 0.0726,
+"racks": 45,
+"by_source": {
+"oficial/alte": 43,
+"Mapillary": 2
+}
+},
+{
+"brand": "Batteries Plus Bulbs",
+"locations": 728,
+"locations_with_rack": 17,
+"share": 0.0234,
+"racks": 36,
+"by_source": {
+"Mapillary": 21,
+"oficial/alte": 15
+}
+},
+{
+"brand": "Whataburger",
+"locations": 1097,
+"locations_with_rack": 17,
+"share": 0.0155,
+"racks": 33,
+"by_source": {
+"oficial/alte": 23,
+"Mapillary": 10
+}
+},
+{
+"brand": "CSL Plasma PR",
+"locations": 211,
+"locations_with_rack": 17,
+"share": 0.0806,
+"racks": 18,
+"by_source": {
+"oficial/alte": 18
+}
+},
+{
+"brand": "Jason's Deli",
+"locations": 253,
+"locations_with_rack": 17,
+"share": 0.0672,
+"racks": 27,
+"by_source": {
+"oficial/alte": 24,
+"Mapillary": 3
+}
+},
+{
+"brand": "Universal",
+"locations": 216,
+"locations_with_rack": 17,
+"share": 0.0787,
+"racks": 57,
+"by_source": {
+"Mapillary": 12,
+"oficial/alte": 45
+}
+},
+{
+"brand": "Toro Taxes",
+"locations": 194,
+"locations_with_rack": 17,
+"share": 0.0876,
+"racks": 71,
+"by_source": {
+"oficial/alte": 53,
+"Mapillary": 18
+}
+},
+{
+"brand": "Chuy's",
+"locations": 153,
+"locations_with_rack": 17,
+"share": 0.1111,
+"racks": 34,
+"by_source": {
+"oficial/alte": 26,
+"Mapillary": 8
+}
+},
+{
+"brand": "Hub International Quebec",
+"locations": 191,
+"locations_with_rack": 17,
+"share": 0.089,
+"racks": 29,
+"by_source": {
+"Mapillary": 5,
+"oficial/alte": 24
+}
+},
+{
+"brand": "Milan Laser Hair Removal",
+"locations": 348,
+"locations_with_rack": 17,
+"share": 0.0489,
+"racks": 40,
+"by_source": {
+"oficial/alte": 38,
+"Mapillary": 2
+}
+},
+{
+"brand": "AFC Urgent Care Natick",
+"locations": 285,
+"locations_with_rack": 17,
+"share": 0.0596,
+"racks": 30,
+"by_source": {
+"oficial/alte": 28,
+"Mapillary": 2
+}
+},
+{
+"brand": "Hardee's",
+"locations": 1557,
+"locations_with_rack": 17,
+"share": 0.0109,
+"racks": 31,
+"by_source": {
+"Mapillary": 29,
+"oficial/alte": 2
+}
+},
+{
+"brand": "E\u014dS Fitness",
+"locations": 196,
+"locations_with_rack": 17,
+"share": 0.0867,
+"racks": 18,
+"by_source": {
+"oficial/alte": 17,
+"Mapillary": 1
+}
+},
+{
+"brand": "LabCorp",
+"locations": 239,
+"locations_with_rack": 17,
+"share": 0.0711,
+"racks": 52,
+"by_source": {
+"oficial/alte": 40,
+"Mapillary": 12
+}
+},
+{
+"brand": "LifeTime.Life",
+"locations": 166,
+"locations_with_rack": 17,
+"share": 0.1024,
+"racks": 94,
+"by_source": {
+"oficial/alte": 90,
+"Mapillary": 4
+}
+},
+{
+"brand": "Papa Murphy's - Jefferson City",
+"locations": 636,
+"locations_with_rack": 17,
+"share": 0.0267,
+"racks": 28,
+"by_source": {
+"oficial/alte": 28
+}
+},
+{
+"brand": "Ascension",
+"locations": 374,
+"locations_with_rack": 17,
+"share": 0.0455,
+"racks": 43,
+"by_source": {
+"oficial/alte": 36,
+"Mapillary": 7
+}
+},
+{
+"brand": "Harris Teeter",
+"locations": 279,
+"locations_with_rack": 17,
+"share": 0.0609,
+"racks": 24,
+"by_source": {
+"oficial/alte": 20,
+"Mapillary": 4
+}
+},
+{
+"brand": "Giant Food",
+"locations": 223,
+"locations_with_rack": 17,
+"share": 0.0762,
+"racks": 40,
+"by_source": {
+"Mapillary": 21,
+"oficial/alte": 19
+}
+},
+{
+"brand": "Goodyear Auto Service",
+"locations": 403,
+"locations_with_rack": 16,
+"share": 0.0397,
+"racks": 30,
+"by_source": {
+"oficial/alte": 21,
+"Mapillary": 9
+}
+},
+{
+"brand": "SKECHERS",
+"locations": 561,
+"locations_with_rack": 16,
+"share": 0.0285,
+"racks": 54,
+"by_source": {
+"oficial/alte": 41,
+"Mapillary": 13
+}
+},
+{
+"brand": "NAPA AutoCare Center",
+"locations": 926,
+"locations_with_rack": 16,
+"share": 0.0173,
+"racks": 53,
+"by_source": {
+"oficial/alte": 52,
+"Mapillary": 1
+}
+},
+{
+"brand": "Michael Kors",
+"locations": 240,
+"locations_with_rack": 16,
+"share": 0.0667,
+"racks": 48,
+"by_source": {
+"oficial/alte": 41,
+"Mapillary": 7
+}
+},
+{
+"brand": "Safelite AutoGlass",
+"locations": 707,
+"locations_with_rack": 16,
+"share": 0.0226,
+"racks": 37,
+"by_source": {
+"oficial/alte": 35,
+"Mapillary": 2
+}
+},
+{
+"brand": "Coach",
+"locations": 387,
+"locations_with_rack": 16,
+"share": 0.0413,
+"racks": 55,
+"by_source": {
+"oficial/alte": 50,
+"Mapillary": 5
+}
+},
+{
+"brand": "Benihana",
+"locations": 156,
+"locations_with_rack": 16,
+"share": 0.1026,
+"racks": 68,
+"by_source": {
+"oficial/alte": 42,
+"Mapillary": 26
+}
+},
+{
+"brand": "Guitar Center",
+"locations": 295,
+"locations_with_rack": 16,
+"share": 0.0542,
+"racks": 52,
+"by_source": {
+"oficial/alte": 42,
+"Mapillary": 10
+}
+},
+{
+"brand": "Wienerschnitzel",
+"locations": 341,
+"locations_with_rack": 16,
+"share": 0.0469,
+"racks": 35,
+"by_source": {
+"oficial/alte": 28,
+"Mapillary": 7
+}
+},
+{
+"brand": "Wells Fargo Home Mortgage",
+"locations": 174,
+"locations_with_rack": 16,
+"share": 0.092,
+"racks": 34,
+"by_source": {
+"oficial/alte": 27,
+"Mapillary": 7
+}
+},
+{
+"brand": "Painting with a Twist",
+"locations": 198,
+"locations_with_rack": 16,
+"share": 0.0808,
+"racks": 55,
+"by_source": {
+"oficial/alte": 35,
+"Mapillary": 20
+}
+},
+{
+"brand": "Big O Tires",
+"locations": 448,
+"locations_with_rack": 16,
+"share": 0.0357,
+"racks": 32,
+"by_source": {
+"oficial/alte": 19,
+"Mapillary": 13
+}
+},
+{
+"brand": "Outback Steakhouse",
+"locations": 708,
+"locations_with_rack": 16,
+"share": 0.0226,
+"racks": 22,
+"by_source": {
+"oficial/alte": 19,
+"Mapillary": 3
+}
+},
+{
+"brand": "PostalAnnex",
+"locations": 215,
+"locations_with_rack": 16,
+"share": 0.0744,
+"racks": 81,
+"by_source": {
+"oficial/alte": 70,
+"Mapillary": 11
+}
+},
+{
+"brand": "TALBOTS",
+"locations": 397,
+"locations_with_rack": 16,
+"share": 0.0403,
+"racks": 28,
+"by_source": {
+"oficial/alte": 27,
+"Mapillary": 1
+}
+},
+{
+"brand": "Tide Cleaners",
+"locations": 188,
+"locations_with_rack": 16,
+"share": 0.0851,
+"racks": 28,
+"by_source": {
+"oficial/alte": 22,
+"Mapillary": 6
+}
+},
+{
+"brand": "maurices",
+"locations": 798,
+"locations_with_rack": 16,
+"share": 0.0201,
+"racks": 35,
+"by_source": {
+"oficial/alte": 31,
+"Mapillary": 4
+}
+},
+{
+"brand": "Pottery Barn",
+"locations": 181,
+"locations_with_rack": 16,
+"share": 0.0884,
+"racks": 44,
+"by_source": {
+"oficial/alte": 33,
+"Mapillary": 11
+}
+},
+{
+"brand": "Home Instead",
+"locations": 239,
+"locations_with_rack": 16,
+"share": 0.0669,
+"racks": 56,
+"by_source": {
+"Mapillary": 26,
+"oficial/alte": 30
+}
+},
+{
+"brand": "J.Jill",
+"locations": 250,
+"locations_with_rack": 16,
+"share": 0.064,
+"racks": 31,
+"by_source": {
+"oficial/alte": 24,
+"Mapillary": 7
+}
+},
+{
+"brand": "Hollywood Feed",
+"locations": 178,
+"locations_with_rack": 16,
+"share": 0.0899,
+"racks": 23,
+"by_source": {
+"oficial/alte": 22,
+"Mapillary": 1
+}
+},
+{
+"brand": "First Citizens' Federal Credit Union",
+"locations": 273,
+"locations_with_rack": 16,
+"share": 0.0586,
+"racks": 27,
+"by_source": {
+"oficial/alte": 23,
+"Mapillary": 4
+}
+},
+{
+"brand": "First Financial Bank",
+"locations": 234,
+"locations_with_rack": 16,
+"share": 0.0684,
+"racks": 25,
+"by_source": {
+"oficial/alte": 23,
+"Mapillary": 2
+}
+},
+{
+"brand": "Tom Thumb",
+"locations": 165,
+"locations_with_rack": 16,
+"share": 0.097,
+"racks": 19,
+"by_source": {
+"Mapillary": 14,
+"oficial/alte": 5
+}
+},
+{
+"brand": "Hy-Vee",
+"locations": 271,
+"locations_with_rack": 16,
+"share": 0.059,
+"racks": 28,
+"by_source": {
+"oficial/alte": 19,
+"Mapillary": 9
+}
+},
+{
+"brand": "Meijer",
+"locations": 453,
+"locations_with_rack": 16,
+"share": 0.0353,
+"racks": 17,
+"by_source": {
+"oficial/alte": 17
+}
+},
+{
+"brand": "Tractor Supply Co.",
+"locations": 2296,
+"locations_with_rack": 15,
+"share": 0.0065,
+"racks": 17,
+"by_source": {
+"oficial/alte": 10,
+"Mapillary": 7
+}
+},
+{
+"brand": "Ford Motor Company",
+"locations": 2788,
+"locations_with_rack": 15,
+"share": 0.0054,
+"racks": 19,
+"by_source": {
+"Mapillary": 8,
+"oficial/alte": 11
+}
+},
+{
+"brand": "Guild Mortgage Company",
+"locations": 211,
+"locations_with_rack": 15,
+"share": 0.0711,
+"racks": 48,
+"by_source": {
+"oficial/alte": 46,
+"Mapillary": 2
+}
+},
+{
+"brand": "Vans",
+"locations": 427,
+"locations_with_rack": 15,
+"share": 0.0351,
+"racks": 66,
+"by_source": {
+"oficial/alte": 63,
+"Mapillary": 3
+}
+},
+{
+"brand": "Sam's Club",
+"locations": 708,
+"locations_with_rack": 15,
+"share": 0.0212,
+"racks": 16,
+"by_source": {
+"oficial/alte": 13,
+"Mapillary": 3
+}
+},
+{
+"brand": "Pearson VUE Testing Center Isabela State University",
+"locations": 211,
+"locations_with_rack": 15,
+"share": 0.0711,
+"racks": 44,
+"by_source": {
+"oficial/alte": 39,
+"Mapillary": 5
+}
+},
+{
+"brand": "Shoe Palace Oman",
+"locations": 164,
+"locations_with_rack": 15,
+"share": 0.0915,
+"racks": 60,
+"by_source": {
+"oficial/alte": 42,
+"Mapillary": 18
+}
+},
+{
+"brand": "Party City",
+"locations": 547,
+"locations_with_rack": 15,
+"share": 0.0274,
+"racks": 26,
+"by_source": {
+"oficial/alte": 25,
+"Mapillary": 1
+}
+},
+{
+"brand": "Lebanon-Monticello Merle Norman Cosmetics and Facial Spa",
+"locations": 523,
+"locations_with_rack": 15,
+"share": 0.0287,
+"racks": 27,
+"by_source": {
+"oficial/alte": 20,
+"Mapillary": 7
+}
+},
+{
+"brand": "CPR Cell Phone Repair",
+"locations": 410,
+"locations_with_rack": 15,
+"share": 0.0366,
+"racks": 89,
+"by_source": {
+"oficial/alte": 28,
+"Mapillary": 61
+}
+},
+{
+"brand": "JCPenney",
+"locations": 710,
+"locations_with_rack": 15,
+"share": 0.0211,
+"racks": 17,
+"by_source": {
+"oficial/alte": 16,
+"Mapillary": 1
+}
+},
+{
+"brand": "Aeropostale",
+"locations": 485,
+"locations_with_rack": 15,
+"share": 0.0309,
+"racks": 19,
+"by_source": {
+"oficial/alte": 15,
+"Mapillary": 4
+}
+},
+{
+"brand": "Red Lobster",
+"locations": 541,
+"locations_with_rack": 15,
+"share": 0.0277,
+"racks": 22,
+"by_source": {
+"oficial/alte": 19,
+"Mapillary": 3
+}
+},
+{
+"brand": "CareNow Urgent Care",
+"locations": 265,
+"locations_with_rack": 15,
+"share": 0.0566,
+"racks": 23,
+"by_source": {
+"oficial/alte": 21,
+"Mapillary": 2
+}
+},
+{
+"brand": "Murphy USA",
+"locations": 959,
+"locations_with_rack": 15,
+"share": 0.0156,
+"racks": 26,
+"by_source": {
+"oficial/alte": 6,
+"Mapillary": 20
+}
+},
+{
+"brand": "Dave's Hot Chicken",
+"locations": 178,
+"locations_with_rack": 15,
+"share": 0.0843,
+"racks": 63,
+"by_source": {
+"oficial/alte": 54,
+"Mapillary": 9
+}
+},
+{
+"brand": "IGA",
+"locations": 614,
+"locations_with_rack": 15,
+"share": 0.0244,
+"racks": 36,
+"by_source": {
+"oficial/alte": 31,
+"Mapillary": 5
+}
+},
+{
+"brand": "Do it Best",
+"locations": 870,
+"locations_with_rack": 15,
+"share": 0.0172,
+"racks": 51,
+"by_source": {
+"oficial/alte": 40,
+"Mapillary": 11
+}
+},
+{
+"brand": "Zaxby's",
+"locations": 1041,
+"locations_with_rack": 15,
+"share": 0.0144,
+"racks": 27,
+"by_source": {
+"oficial/alte": 25,
+"Mapillary": 2
+}
+},
+{
+"brand": "Wetzel's Pretzels",
+"locations": 355,
+"locations_with_rack": 15,
+"share": 0.0423,
+"racks": 37,
+"by_source": {
+"oficial/alte": 20,
+"Mapillary": 17
+}
+},
+{
+"brand": "Bear Creek Family Dentistry",
+"locations": 360,
+"locations_with_rack": 15,
+"share": 0.0417,
+"racks": 30,
+"by_source": {
+"oficial/alte": 22,
+"Mapillary": 8
+}
+},
+{
+"brand": "Simmons Bank",
+"locations": 327,
+"locations_with_rack": 15,
+"share": 0.0459,
+"racks": 33,
+"by_source": {
+"oficial/alte": 23,
+"Mapillary": 10
+}
+},
+{
+"brand": "Marathon Food Mart- Upton Ky",
+"locations": 313,
+"locations_with_rack": 15,
+"share": 0.0479,
+"racks": 22,
+"by_source": {
+"Mapillary": 19,
+"oficial/alte": 3
+}
+},
+{
+"brand": "Menchie's Frozen Yogurt",
+"locations": 261,
+"locations_with_rack": 15,
+"share": 0.0575,
+"racks": 22,
+"by_source": {
+"Mapillary": 1,
+"oficial/alte": 21
+}
+},
+{
+"brand": "Comfort Dental",
+"locations": 222,
+"locations_with_rack": 15,
+"share": 0.0676,
+"racks": 23,
+"by_source": {
+"oficial/alte": 17,
+"Mapillary": 6
+}
+},
+{
+"brand": "Lovesac",
+"locations": 173,
+"locations_with_rack": 15,
+"share": 0.0867,
+"racks": 76,
+"by_source": {
+"Mapillary": 13,
+"oficial/alte": 63
+}
+},
+{
+"brand": "Primrose Schools",
+"locations": 571,
+"locations_with_rack": 15,
+"share": 0.0263,
+"racks": 37,
+"by_source": {
+"Mapillary": 9,
+"oficial/alte": 28
+}
+},
+{
+"brand": "Goldfish Swim School - Clifton Park",
+"locations": 196,
+"locations_with_rack": 15,
+"share": 0.0765,
+"racks": 49,
+"by_source": {
+"oficial/alte": 47,
+"Mapillary": 2
+}
+},
+{
+"brand": "Nekter Juice Bar",
+"locations": 206,
+"locations_with_rack": 15,
+"share": 0.0728,
+"racks": 28,
+"by_source": {
+"oficial/alte": 19,
+"Mapillary": 9
+}
+},
+{
+"brand": "L&L Hawaiian BBQ - Vancouver",
+"locations": 156,
+"locations_with_rack": 14,
+"share": 0.0897,
+"racks": 59,
+"by_source": {
+"oficial/alte": 24,
+"Mapillary": 35
+}
+},
+{
+"brand": "Mercedes-Benz",
+"locations": 563,
+"locations_with_rack": 14,
+"share": 0.0249,
+"racks": 26,
+"by_source": {
+"oficial/alte": 23,
+"Mapillary": 3
+}
+},
+{
+"brand": "Macy's",
+"locations": 342,
+"locations_with_rack": 14,
+"share": 0.0409,
+"racks": 21,
+"by_source": {
+"Mapillary": 3,
+"oficial/alte": 18
+}
+},
+{
+"brand": "Claire's",
+"locations": 829,
+"locations_with_rack": 14,
+"share": 0.0169,
+"racks": 33,
+"by_source": {
+"oficial/alte": 27,
+"Mapillary": 6
+}
+},
+{
+"brand": "National Car Rental",
+"locations": 308,
+"locations_with_rack": 14,
+"share": 0.0455,
+"racks": 82,
+"by_source": {
+"oficial/alte": 22,
+"Mapillary": 60
+}
+},
+{
+"brand": "Days Inn",
+"locations": 895,
+"locations_with_rack": 14,
+"share": 0.0156,
+"racks": 49,
+"by_source": {
+"oficial/alte": 24,
+"Mapillary": 25
+}
+},
+{
+"brand": "Fix Auto Canada",
+"locations": 214,
+"locations_with_rack": 14,
+"share": 0.0654,
+"racks": 54,
+"by_source": {
+"oficial/alte": 36,
+"Mapillary": 18
+}
+},
+{
+"brand": "Levi's",
+"locations": 249,
+"locations_with_rack": 14,
+"share": 0.0562,
+"racks": 68,
+"by_source": {
+"oficial/alte": 48,
+"Mapillary": 20
+}
+},
+{
+"brand": "Charleys Philly Steaks",
+"locations": 614,
+"locations_with_rack": 14,
+"share": 0.0228,
+"racks": 30,
+"by_source": {
+"oficial/alte": 27,
+"Mapillary": 3
+}
+},
+{
+"brand": "Kids Foot Locker",
+"locations": 278,
+"locations_with_rack": 14,
+"share": 0.0504,
+"racks": 65,
+"by_source": {
+"oficial/alte": 62,
+"Mapillary": 3
+}
+},
+{
+"brand": "Red Wing",
+"locations": 489,
+"locations_with_rack": 14,
+"share": 0.0286,
+"racks": 28,
+"by_source": {
+"oficial/alte": 26,
+"Mapillary": 2
+}
+},
+{
+"brand": "WW",
+"locations": 388,
+"locations_with_rack": 14,
+"share": 0.0361,
+"racks": 29,
+"by_source": {
+"oficial/alte": 14,
+"Mapillary": 15
+}
+},
+{
+"brand": "Express Employment International",
+"locations": 460,
+"locations_with_rack": 14,
+"share": 0.0304,
+"racks": 43,
+"by_source": {
+"oficial/alte": 20,
+"Mapillary": 23
+}
+},
+{
+"brand": "Right at Home",
+"locations": 287,
+"locations_with_rack": 14,
+"share": 0.0488,
+"racks": 34,
+"by_source": {
+"oficial/alte": 28,
+"Mapillary": 6
+}
+},
+{
+"brand": "La Quinta by Wyndham",
+"locations": 771,
+"locations_with_rack": 14,
+"share": 0.0182,
+"racks": 44,
+"by_source": {
+"oficial/alte": 33,
+"Mapillary": 11
+}
+},
+{
+"brand": "BJ's Restaurant & Brewhouse",
+"locations": 203,
+"locations_with_rack": 14,
+"share": 0.069,
+"racks": 22,
+"by_source": {
+"oficial/alte": 15,
+"Mapillary": 7
+}
+},
+{
+"brand": "Boot Barn",
+"locations": 532,
+"locations_with_rack": 14,
+"share": 0.0263,
+"racks": 17,
+"by_source": {
+"Mapillary": 2,
+"oficial/alte": 15
+}
+},
+{
+"brand": "Minuteman Press Kyalami",
+"locations": 204,
+"locations_with_rack": 14,
+"share": 0.0686,
+"racks": 51,
+"by_source": {
+"oficial/alte": 42,
+"Mapillary": 9
+}
+},
+{
+"brand": "Coinhub",
+"locations": 402,
+"locations_with_rack": 14,
+"share": 0.0348,
+"racks": 29,
+"by_source": {
+"oficial/alte": 21,
+"Mapillary": 8
+}
+},
+{
+"brand": "AMC Lynnhaven 18",
+"locations": 192,
+"locations_with_rack": 14,
+"share": 0.0729,
+"racks": 82,
+"by_source": {
+"oficial/alte": 44,
+"Mapillary": 38
+}
+},
+{
+"brand": "Warhammer",
+"locations": 188,
+"locations_with_rack": 14,
+"share": 0.0745,
+"racks": 39,
+"by_source": {
+"oficial/alte": 22,
+"Mapillary": 17
+}
+},
+{
+"brand": "Chicken Salad Chick",
+"locations": 347,
+"locations_with_rack": 14,
+"share": 0.0403,
+"racks": 74,
+"by_source": {
+"oficial/alte": 73,
+"Mapillary": 1
+}
+},
+{
+"brand": "Rosati's Pizza",
+"locations": 210,
+"locations_with_rack": 14,
+"share": 0.0667,
+"racks": 44,
+"by_source": {
+"Mapillary": 8,
+"oficial/alte": 36
+}
+},
+{
+"brand": "ByteFederal",
+"locations": 315,
+"locations_with_rack": 14,
+"share": 0.0444,
+"racks": 32,
+"by_source": {
+"Mapillary": 26,
+"oficial/alte": 6
+}
+},
+{
+"brand": "First Bank",
+"locations": 351,
+"locations_with_rack": 14,
+"share": 0.0399,
+"racks": 43,
+"by_source": {
+"Mapillary": 6,
+"oficial/alte": 37
+}
+},
+{
+"brand": "United Bank",
+"locations": 258,
+"locations_with_rack": 14,
+"share": 0.0543,
+"racks": 54,
+"by_source": {
+"oficial/alte": 35,
+"Mapillary": 19
+}
+},
+{
+"brand": "Arvest Bank",
+"locations": 223,
+"locations_with_rack": 14,
+"share": 0.0628,
+"racks": 29,
+"by_source": {
+"Mapillary": 7,
+"oficial/alte": 22
+}
+},
+{
+"brand": "Lidl",
+"locations": 150,
+"locations_with_rack": 14,
+"share": 0.0933,
+"racks": 31,
+"by_source": {
+"Mapillary": 5,
+"oficial/alte": 26
+}
+},
+{
+"brand": "Menards",
+"locations": 363,
+"locations_with_rack": 14,
+"share": 0.0386,
+"racks": 14,
+"by_source": {
+"oficial/alte": 14
+}
+},
+{
+"brand": "Stewart's Shops",
+"locations": 390,
+"locations_with_rack": 14,
+"share": 0.0359,
+"racks": 20,
+"by_source": {
+"Mapillary": 16,
+"oficial/alte": 4
+}
+},
+{
+"brand": "Zumiez",
+"locations": 444,
+"locations_with_rack": 13,
+"share": 0.0293,
+"racks": 26,
+"by_source": {
+"oficial/alte": 25,
+"Mapillary": 1
+}
+},
+{
+"brand": "Pandora",
+"locations": 298,
+"locations_with_rack": 13,
+"share": 0.0436,
+"racks": 28,
+"by_source": {
+"Mapillary": 8,
+"oficial/alte": 20
+}
+},
+{
+"brand": "Medicap Pharmacy",
+"locations": 230,
+"locations_with_rack": 13,
+"share": 0.0565,
+"racks": 29,
+"by_source": {
+"oficial/alte": 21,
+"Mapillary": 8
+}
+},
+{
+"brand": "The Lash Lounge",
+"locations": 170,
+"locations_with_rack": 13,
+"share": 0.0765,
+"racks": 35,
+"by_source": {
+"oficial/alte": 32,
+"Mapillary": 3
+}
+},
+{
+"brand": "Capriotti's Sandwich Shop",
+"locations": 150,
+"locations_with_rack": 13,
+"share": 0.0867,
+"racks": 22,
+"by_source": {
+"oficial/alte": 21,
+"Mapillary": 1
+}
+},
+{
+"brand": "Kendra Scott",
+"locations": 200,
+"locations_with_rack": 13,
+"share": 0.065,
+"racks": 34,
+"by_source": {
+"oficial/alte": 27,
+"Mapillary": 7
+}
+},
+{
+"brand": "Amazing Lash Studio",
+"locations": 185,
+"locations_with_rack": 13,
+"share": 0.0703,
+"racks": 32,
+"by_source": {
+"oficial/alte": 20,
+"Mapillary": 12
+}
+},
+{
+"brand": "Great American Cookies",
+"locations": 396,
+"locations_with_rack": 13,
+"share": 0.0328,
+"racks": 18,
+"by_source": {
+"oficial/alte": 11,
+"Mapillary": 7
+}
+},
+{
+"brand": "FIESTA AUTO INSURANCE",
+"locations": 257,
+"locations_with_rack": 13,
+"share": 0.0506,
+"racks": 20,
+"by_source": {
+"oficial/alte": 16,
+"Mapillary": 4
+}
+},
+{
+"brand": "Extended Stay America",
+"locations": 692,
+"locations_with_rack": 13,
+"share": 0.0188,
+"racks": 22,
+"by_source": {
+"oficial/alte": 15,
+"Mapillary": 7
+}
+},
+{
+"brand": "PJ's Coffee of Hammond",
+"locations": 157,
+"locations_with_rack": 13,
+"share": 0.0828,
+"racks": 27,
+"by_source": {
+"Mapillary": 2,
+"oficial/alte": 25
+}
+},
+{
+"brand": "PostNet",
+"locations": 177,
+"locations_with_rack": 13,
+"share": 0.0734,
+"racks": 62,
+"by_source": {
+"oficial/alte": 51,
+"Mapillary": 11
+}
+},
+{
+"brand": "Mavis Discount Tire",
+"locations": 920,
+"locations_with_rack": 13,
+"share": 0.0141,
+"racks": 26,
+"by_source": {
+"oficial/alte": 16,
+"Mapillary": 10
+}
+},
+{
+"brand": "Burn Boot Camp - Pensacola, FL",
+"locations": 399,
+"locations_with_rack": 13,
+"share": 0.0326,
+"racks": 17,
+"by_source": {
+"oficial/alte": 15,
+"Mapillary": 2
+}
+},
+{
+"brand": "Hand & Stone Massage and Facial Spa - St. Clair Shores",
+"locations": 249,
+"locations_with_rack": 13,
+"share": 0.0522,
+"racks": 35,
+"by_source": {
+"oficial/alte": 33,
+"Mapillary": 2
+}
+},
+{
+"brand": "Forefront Dermatology",
+"locations": 246,
+"locations_with_rack": 13,
+"share": 0.0528,
+"racks": 25,
+"by_source": {
+"Mapillary": 3,
+"oficial/alte": 22
+}
+},
+{
+"brand": "Andy's Frozen Custard",
+"locations": 166,
+"locations_with_rack": 13,
+"share": 0.0783,
+"racks": 15,
+"by_source": {
+"oficial/alte": 15
+}
+},
+{
+"brand": "Jos. A. Bank",
+"locations": 193,
+"locations_with_rack": 13,
+"share": 0.0674,
+"racks": 26,
+"by_source": {
+"Mapillary": 7,
+"oficial/alte": 19
+}
+},
+{
+"brand": "New Balance",
+"locations": 169,
+"locations_with_rack": 13,
+"share": 0.0769,
+"racks": 35,
+"by_source": {
+"oficial/alte": 30,
+"Mapillary": 5
+}
+},
+{
+"brand": "WaBa Grill",
+"locations": 383,
+"locations_with_rack": 13,
+"share": 0.0339,
+"racks": 16,
+"by_source": {
+"oficial/alte": 12,
+"Mapillary": 4
+}
+},
+{
+"brand": "Citizens State Bank Woodville",
+"locations": 163,
+"locations_with_rack": 13,
+"share": 0.0798,
+"racks": 41,
+"by_source": {
+"oficial/alte": 36,
+"Mapillary": 5
+}
+},
+{
+"brand": "United Dairy Farmers",
+"locations": 172,
+"locations_with_rack": 13,
+"share": 0.0756,
+"racks": 21,
+"by_source": {
+"oficial/alte": 16,
+"Mapillary": 5
+}
+},
+{
+"brand": "Domino's",
+"locations": 460,
+"locations_with_rack": 12,
+"share": 0.0261,
+"racks": 35,
+"by_source": {
+"oficial/alte": 34,
+"Mapillary": 1
+}
+},
+{
+"brand": "PeopleReady Skilled Trades MA",
+"locations": 181,
+"locations_with_rack": 12,
+"share": 0.0663,
+"racks": 38,
+"by_source": {
+"oficial/alte": 34,
+"Mapillary": 4
+}
+},
+{
+"brand": "kate spade new york",
+"locations": 157,
+"locations_with_rack": 12,
+"share": 0.0764,
+"racks": 43,
+"by_source": {
+"oficial/alte": 34,
+"Mapillary": 9
+}
+},
+{
+"brand": "GOLFTEC",
+"locations": 172,
+"locations_with_rack": 12,
+"share": 0.0698,
+"racks": 23,
+"by_source": {
+"oficial/alte": 22,
+"Mapillary": 1
+}
+},
+{
+"brand": "OneMain Financial",
+"locations": 612,
+"locations_with_rack": 12,
+"share": 0.0196,
+"racks": 39,
+"by_source": {
+"oficial/alte": 24,
+"Mapillary": 15
+}
+},
+{
+"brand": "Texas Roadhouse",
+"locations": 806,
+"locations_with_rack": 12,
+"share": 0.0149,
+"racks": 15,
+"by_source": {
+"oficial/alte": 12,
+"Mapillary": 3
+}
+},
+{
+"brand": "CoinFlip",
+"locations": 221,
+"locations_with_rack": 12,
+"share": 0.0543,
+"racks": 30,
+"by_source": {
+"Mapillary": 14,
+"oficial/alte": 16
+}
+},
+{
+"brand": "LongHorn Steakhouse",
+"locations": 690,
+"locations_with_rack": 12,
+"share": 0.0174,
+"racks": 15,
+"by_source": {
+"oficial/alte": 11,
+"Mapillary": 4
+}
+},
+{
+"brand": "Staybridge Suites",
+"locations": 302,
+"locations_with_rack": 12,
+"share": 0.0397,
+"racks": 78,
+"by_source": {
+"oficial/alte": 24,
+"Mapillary": 54
+}
+},
+{
+"brand": "Sylvan Learning",
+"locations": 226,
+"locations_with_rack": 12,
+"share": 0.0531,
+"racks": 29,
+"by_source": {
+"oficial/alte": 28,
+"Mapillary": 1
+}
+},
+{
+"brand": "TCBY",
+"locations": 158,
+"locations_with_rack": 12,
+"share": 0.0759,
+"racks": 25,
+"by_source": {
+"oficial/alte": 24,
+"Mapillary": 1
+}
+},
+{
+"brand": "KidStrong",
+"locations": 169,
+"locations_with_rack": 12,
+"share": 0.071,
+"racks": 59,
+"by_source": {
+"oficial/alte": 59
+}
+},
+{
+"brand": "RaceTrac",
+"locations": 1218,
+"locations_with_rack": 12,
+"share": 0.0099,
+"racks": 12,
+"by_source": {
+"Mapillary": 5,
+"oficial/alte": 7
+}
+},
+{
+"brand": "Portillo's",
+"locations": 210,
+"locations_with_rack": 12,
+"share": 0.0571,
+"racks": 14,
+"by_source": {
+"oficial/alte": 13,
+"Mapillary": 1
+}
+},
+{
+"brand": "Thorntons",
+"locations": 231,
+"locations_with_rack": 12,
+"share": 0.0519,
+"racks": 14,
+"by_source": {
+"Mapillary": 9,
+"oficial/alte": 5
+}
+},
+{
+"brand": "Brightway Insurance",
+"locations": 240,
+"locations_with_rack": 12,
+"share": 0.05,
+"racks": 16,
+"by_source": {
+"oficial/alte": 14,
+"Mapillary": 2
+}
+},
+{
+"brand": "Catholic Charities SF",
+"locations": 195,
+"locations_with_rack": 12,
+"share": 0.0615,
+"racks": 112,
+"by_source": {
+"oficial/alte": 36,
+"Mapillary": 76
+}
+},
+{
+"brand": "Mathnasium",
+"locations": 209,
+"locations_with_rack": 12,
+"share": 0.0574,
+"racks": 48,
+"by_source": {
+"oficial/alte": 42,
+"Mapillary": 6
+}
+},
+{
+"brand": "Amoco",
+"locations": 228,
+"locations_with_rack": 12,
+"share": 0.0526,
+"racks": 34,
+"by_source": {
+"Mapillary": 16,
+"oficial/alte": 18
+}
+},
+{
+"brand": "Sunrise Senior Living",
+"locations": 221,
+"locations_with_rack": 12,
+"share": 0.0543,
+"racks": 31,
+"by_source": {
+"oficial/alte": 27,
+"Mapillary": 4
+}
+},
+{
+"brand": "Allina Health",
+"locations": 190,
+"locations_with_rack": 12,
+"share": 0.0632,
+"racks": 35,
+"by_source": {
+"oficial/alte": 29,
+"Mapillary": 6
+}
+},
+{
+"brand": "Food Lion",
+"locations": 1276,
+"locations_with_rack": 12,
+"share": 0.0094,
+"racks": 12,
+"by_source": {
+"oficial/alte": 12
+}
+},
+{
+"brand": "Hannaford Supermarkets",
+"locations": 181,
+"locations_with_rack": 12,
+"share": 0.0663,
+"racks": 17,
+"by_source": {
+"oficial/alte": 17
+}
+},
+{
+"brand": "Chrysler",
+"locations": 1450,
+"locations_with_rack": 11,
+"share": 0.0076,
+"racks": 11,
+"by_source": {
+"Mapillary": 6,
+"oficial/alte": 5
+}
+},
+{
+"brand": "Texaco with Techron",
+"locations": 285,
+"locations_with_rack": 11,
+"share": 0.0386,
+"racks": 19,
+"by_source": {
+"Mapillary": 9,
+"oficial/alte": 10
+}
+},
+{
+"brand": "Journeys",
+"locations": 665,
+"locations_with_rack": 11,
+"share": 0.0165,
+"racks": 26,
+"by_source": {
+"oficial/alte": 22,
+"Mapillary": 4
+}
+},
+{
+"brand": "SWAROVSKI",
+"locations": 169,
+"locations_with_rack": 11,
+"share": 0.0651,
+"racks": 44,
+"by_source": {
+"oficial/alte": 23,
+"Mapillary": 21
+}
+},
+{
+"brand": "Fantastic Sams",
+"locations": 555,
+"locations_with_rack": 11,
+"share": 0.0198,
+"racks": 13,
+"by_source": {
+"oficial/alte": 13
+}
+},
+{
+"brand": "GUESS",
+"locations": 160,
+"locations_with_rack": 11,
+"share": 0.0688,
+"racks": 25,
+"by_source": {
+"oficial/alte": 24,
+"Mapillary": 1
+}
+},
+{
+"brand": "KIA Motors",
+"locations": 608,
+"locations_with_rack": 11,
+"share": 0.0181,
+"racks": 27,
+"by_source": {
+"oficial/alte": 19,
+"Mapillary": 8
+}
+},
+{
+"brand": "West Marine",
+"locations": 211,
+"locations_with_rack": 11,
+"share": 0.0521,
+"racks": 28,
+"by_source": {
+"oficial/alte": 22,
+"Mapillary": 6
+}
+},
+{
+"brand": "Fred Loya Insurance",
+"locations": 515,
+"locations_with_rack": 11,
+"share": 0.0214,
+"racks": 34,
+"by_source": {
+"oficial/alte": 25,
+"Mapillary": 9
+}
+},
+{
+"brand": "Lane Bryant",
+"locations": 536,
+"locations_with_rack": 11,
+"share": 0.0205,
+"racks": 11,
+"by_source": {
+"oficial/alte": 11
+}
+},
+{
+"brand": "The Children's Place",
+"locations": 363,
+"locations_with_rack": 11,
+"share": 0.0303,
+"racks": 15,
+"by_source": {
+"oficial/alte": 15
+}
+},
+{
+"brand": "David's Bridal",
+"locations": 226,
+"locations_with_rack": 11,
+"share": 0.0487,
+"racks": 28,
+"by_source": {
+"oficial/alte": 25,
+"Mapillary": 3
+}
+},
+{
+"brand": "Aaron's",
+"locations": 1137,
+"locations_with_rack": 11,
+"share": 0.0097,
+"racks": 20,
+"by_source": {
+"Mapillary": 3,
+"oficial/alte": 17
+}
+},
+{
+"brand": "Grifols Plasma",
+"locations": 179,
+"locations_with_rack": 11,
+"share": 0.0615,
+"racks": 23,
+"by_source": {
+"Mapillary": 1,
+"oficial/alte": 22
+}
+},
+{
+"brand": "Jack's",
+"locations": 375,
+"locations_with_rack": 11,
+"share": 0.0293,
+"racks": 56,
+"by_source": {
+"Mapillary": 22,
+"oficial/alte": 34
+}
+},
+{
+"brand": "Cafe Rio Mexican Grill",
+"locations": 167,
+"locations_with_rack": 11,
+"share": 0.0659,
+"racks": 28,
+"by_source": {
+"Mapillary": 5,
+"oficial/alte": 23
+}
+},
+{
+"brand": "Hungry Howie's Pizza",
+"locations": 466,
+"locations_with_rack": 11,
+"share": 0.0236,
+"racks": 18,
+"by_source": {
+"oficial/alte": 11,
+"Mapillary": 7
+}
+},
+{
+"brand": "Subaru",
+"locations": 434,
+"locations_with_rack": 11,
+"share": 0.0253,
+"racks": 25,
+"by_source": {
+"oficial/alte": 20,
+"Mapillary": 5
+}
+},
+{
+"brand": "Volvo Cars",
+"locations": 205,
+"locations_with_rack": 11,
+"share": 0.0537,
+"racks": 20,
+"by_source": {
+"oficial/alte": 16,
+"Mapillary": 4
+}
+},
+{
+"brand": "Stretch Zone Stone Oak",
+"locations": 323,
+"locations_with_rack": 11,
+"share": 0.0341,
+"racks": 43,
+"by_source": {
+"Mapillary": 18,
+"oficial/alte": 25
+}
+},
+{
+"brand": "The Honey Baked Ham Company",
+"locations": 446,
+"locations_with_rack": 11,
+"share": 0.0247,
+"racks": 12,
+"by_source": {
+"Mapillary": 4,
+"oficial/alte": 8
+}
+},
+{
+"brand": "Bright Now Dental",
+"locations": 178,
+"locations_with_rack": 11,
+"share": 0.0618,
+"racks": 13,
+"by_source": {
+"oficial/alte": 12,
+"Mapillary": 1
+}
+},
+{
+"brand": "Play It Again Sports",
+"locations": 253,
+"locations_with_rack": 11,
+"share": 0.0435,
+"racks": 35,
+"by_source": {
+"oficial/alte": 24,
+"Mapillary": 11
+}
+},
+{
+"brand": "Shoprite South Africa",
+"locations": 288,
+"locations_with_rack": 11,
+"share": 0.0382,
+"racks": 13,
+"by_source": {
+"oficial/alte": 13
+}
+},
+{
+"brand": "Code Ninjas",
+"locations": 221,
+"locations_with_rack": 11,
+"share": 0.0498,
+"racks": 20,
+"by_source": {
+"oficial/alte": 16,
+"Mapillary": 4
+}
+},
+{
+"brand": "Ideal Dental",
+"locations": 156,
+"locations_with_rack": 11,
+"share": 0.0705,
+"racks": 22,
+"by_source": {
+"Mapillary": 4,
+"oficial/alte": 18
+}
+},
+{
+"brand": "Utility Housewares",
+"locations": 177,
+"locations_with_rack": 11,
+"share": 0.0621,
+"racks": 39,
+"by_source": {
+"Mapillary": 13,
+"oficial/alte": 26
+}
+},
+{
+"brand": "Ralphs",
+"locations": 220,
+"locations_with_rack": 11,
+"share": 0.05,
+"racks": 34,
+"by_source": {
+"oficial/alte": 33,
+"Mapillary": 1
+}
+},
+{
+"brand": "Sierra",
+"locations": 172,
+"locations_with_rack": 11,
+"share": 0.064,
+"racks": 17,
+"by_source": {
+"Mapillary": 5,
+"oficial/alte": 12
+}
+},
+{
+"brand": "Rally House",
+"locations": 168,
+"locations_with_rack": 11,
+"share": 0.0655,
+"racks": 22,
+"by_source": {
+"Mapillary": 1,
+"oficial/alte": 21
+}
+},
+{
+"brand": "Cenex",
+"locations": 725,
+"locations_with_rack": 11,
+"share": 0.0152,
+"racks": 32,
+"by_source": {
+"oficial/alte": 1,
+"Mapillary": 31
+}
+},
+{
+"brand": "Kwik Fill",
+"locations": 325,
+"locations_with_rack": 11,
+"share": 0.0338,
+"racks": 14,
+"by_source": {
+"Mapillary": 11,
+"oficial/alte": 3
+}
+},
+{
+"brand": "Penn Station Sandwiches",
+"locations": 315,
+"locations_with_rack": 11,
+"share": 0.0349,
+"racks": 32,
+"by_source": {
+"oficial/alte": 32
+}
+},
+{
+"brand": "Alamo Rent A Car",
+"locations": 192,
+"locations_with_rack": 10,
+"share": 0.0521,
+"racks": 32,
+"by_source": {
+"oficial/alte": 17,
+"Mapillary": 15
+}
+},
+{
+"brand": "NAPA AUTO PARTS",
+"locations": 585,
+"locations_with_rack": 10,
+"share": 0.0171,
+"racks": 14,
+"by_source": {
+"oficial/alte": 5,
+"Mapillary": 9
+}
+},
+{
+"brand": "Windsor Fashions",
+"locations": 339,
+"locations_with_rack": 10,
+"share": 0.0295,
+"racks": 12,
+"by_source": {
+"oficial/alte": 11,
+"Mapillary": 1
+}
+},
+{
+"brand": "Champs Sports",
+"locations": 345,
+"locations_with_rack": 10,
+"share": 0.029,
+"racks": 25,
+"by_source": {
+"oficial/alte": 25
+}
+},
+{
+"brand": "The Good Feet Store",
+"locations": 255,
+"locations_with_rack": 10,
+"share": 0.0392,
+"racks": 12,
+"by_source": {
+"oficial/alte": 9,
+"Mapillary": 3
+}
+},
+{
+"brand": "Aerotek",
+"locations": 168,
+"locations_with_rack": 10,
+"share": 0.0595,
+"racks": 22,
+"by_source": {
+"oficial/alte": 18,
+"Mapillary": 4
+}
+},
+{
+"brand": "Happy nails & spa #2",
+"locations": 153,
+"locations_with_rack": 10,
+"share": 0.0654,
+"racks": 28,
+"by_source": {
+"oficial/alte": 26,
+"Mapillary": 2
+}
+},
+{
+"brand": "DQ Grill & Chill",
+"locations": 916,
+"locations_with_rack": 10,
+"share": 0.0109,
+"racks": 13,
+"by_source": {
+"oficial/alte": 11,
+"Mapillary": 2
+}
+},
+{
+"brand": "Tillys",
+"locations": 203,
+"locations_with_rack": 10,
+"share": 0.0493,
+"racks": 21,
+"by_source": {
+"oficial/alte": 20,
+"Mapillary": 1
+}
+},
+{
+"brand": "Express",
+"locations": 297,
+"locations_with_rack": 10,
+"share": 0.0337,
+"racks": 30,
+"by_source": {
+"oficial/alte": 29,
+"Mapillary": 1
+}
+},
+{
+"brand": "Frost",
+"locations": 178,
+"locations_with_rack": 10,
+"share": 0.0562,
+"racks": 12,
+"by_source": {
+"oficial/alte": 8,
+"Mapillary": 4
+}
+},
+{
+"brand": "Under Armour",
+"locations": 235,
+"locations_with_rack": 10,
+"share": 0.0426,
+"racks": 13,
+"by_source": {
+"Mapillary": 2,
+"oficial/alte": 11
+}
+},
+{
+"brand": "Cellular Sales",
+"locations": 557,
+"locations_with_rack": 10,
+"share": 0.018,
+"racks": 19,
+"by_source": {
+"oficial/alte": 13,
+"Mapillary": 6
+}
+},
+{
+"brand": "BP",
+"locations": 284,
+"locations_with_rack": 10,
+"share": 0.0352,
+"racks": 23,
+"by_source": {
+"Mapillary": 20,
+"oficial/alte": 3
+}
+},
+{
+"brand": "Hancock Whitney",
+"locations": 195,
+"locations_with_rack": 10,
+"share": 0.0513,
+"racks": 15,
+"by_source": {
+"oficial/alte": 14,
+"Mapillary": 1
+}
+},
+{
+"brand": "Ameris Bank",
+"locations": 161,
+"locations_with_rack": 10,
+"share": 0.0621,
+"racks": 18,
+"by_source": {
+"Mapillary": 8,
+"oficial/alte": 10
+}
+},
+{
+"brand": "Oppenheimer & Co. Inc.",
+"locations": 529,
+"locations_with_rack": 10,
+"share": 0.0189,
+"racks": 23,
+"by_source": {
+"Mapillary": 4,
+"oficial/alte": 19
+}
+},
+{
+"brand": "Huntington Learning Center",
+"locations": 226,
+"locations_with_rack": 10,
+"share": 0.0442,
+"racks": 54,
+"by_source": {
+"Mapillary": 13,
+"oficial/alte": 41
+}
+},
+{
+"brand": "Wayback Burgers United Arab Emirates",
+"locations": 160,
+"locations_with_rack": 10,
+"share": 0.0625,
+"racks": 12,
+"by_source": {
+"oficial/alte": 10,
+"Mapillary": 2
+}
+},
+{
+"brand": "Philly Pretzel Factory",
+"locations": 163,
+"locations_with_rack": 10,
+"share": 0.0613,
+"racks": 29,
+"by_source": {
+"Mapillary": 3,
+"oficial/alte": 26
+}
+},
+{
+"brand": "Sanford Health",
+"locations": 410,
+"locations_with_rack": 10,
+"share": 0.0244,
+"racks": 12,
+"by_source": {
+"oficial/alte": 11,
+"Mapillary": 1
+}
+},
+{
+"brand": "Mountain America Credit Union",
+"locations": 191,
+"locations_with_rack": 10,
+"share": 0.0524,
+"racks": 22,
+"by_source": {
+"Mapillary": 10,
+"oficial/alte": 12
+}
+},
+{
+"brand": "Parkview Health",
+"locations": 192,
+"locations_with_rack": 10,
+"share": 0.0521,
+"racks": 10,
+"by_source": {
+"oficial/alte": 10
+}
+},
+{
+"brand": "State Employees' Credit Union",
+"locations": 203,
+"locations_with_rack": 10,
+"share": 0.0493,
+"racks": 14,
+"by_source": {
+"oficial/alte": 14
+}
+},
+{
+"brand": "Belle Tire",
+"locations": 198,
+"locations_with_rack": 10,
+"share": 0.0505,
+"racks": 10,
+"by_source": {
+"oficial/alte": 9,
+"Mapillary": 1
+}
+},
+{
+"brand": "Lukoil",
+"locations": 176,
+"locations_with_rack": 10,
+"share": 0.0568,
+"racks": 27,
+"by_source": {
+"Mapillary": 7,
+"oficial/alte": 20
+}
+},
+{
+"brand": "Nissan",
+"locations": 1025,
+"locations_with_rack": 9,
+"share": 0.0088,
+"racks": 17,
+"by_source": {
+"oficial/alte": 15,
+"Mapillary": 2
+}
+},
+{
+"brand": "Hot Topic",
+"locations": 382,
+"locations_with_rack": 9,
+"share": 0.0236,
+"racks": 10,
+"by_source": {
+"oficial/alte": 10
+}
+},
+{
+"brand": "Miracle-Ear USA",
+"locations": 507,
+"locations_with_rack": 9,
+"share": 0.0178,
+"racks": 20,
+"by_source": {
+"oficial/alte": 14,
+"Mapillary": 6
+}
+},
+{
+"brand": "Sears",
+"locations": 195,
+"locations_with_rack": 9,
+"share": 0.0462,
+"racks": 10,
+"by_source": {
+"oficial/alte": 10
+}
+},
+{
+"brand": "Savers",
+"locations": 198,
+"locations_with_rack": 9,
+"share": 0.0455,
+"racks": 11,
+"by_source": {
+"oficial/alte": 8,
+"Mapillary": 3
+}
+},
+{
+"brand": "Torrid",
+"locations": 422,
+"locations_with_rack": 9,
+"share": 0.0213,
+"racks": 9,
+"by_source": {
+"oficial/alte": 8,
+"Mapillary": 1
+}
+},
+{
+"brand": "Bankers Life",
+"locations": 175,
+"locations_with_rack": 9,
+"share": 0.0514,
+"racks": 15,
+"by_source": {
+"Mapillary": 4,
+"oficial/alte": 11
+}
+},
+{
+"brand": "Crumbl",
+"locations": 305,
+"locations_with_rack": 9,
+"share": 0.0295,
+"racks": 19,
+"by_source": {
+"oficial/alte": 18,
+"Mapillary": 1
+}
+},
+{
+"brand": "Hugo Boss",
+"locations": 160,
+"locations_with_rack": 9,
+"share": 0.0563,
+"racks": 17,
+"by_source": {
+"oficial/alte": 10,
+"Mapillary": 7
+}
+},
+{
+"brand": "Popeyes",
+"locations": 250,
+"locations_with_rack": 9,
+"share": 0.036,
+"racks": 10,
+"by_source": {
+"oficial/alte": 8,
+"Mapillary": 2
+}
+},
+{
+"brand": "Stripes",
+"locations": 365,
+"locations_with_rack": 9,
+"share": 0.0247,
+"racks": 12,
+"by_source": {
+"Mapillary": 11,
+"oficial/alte": 1
+}
+},
+{
+"brand": "Motel 6",
+"locations": 874,
+"locations_with_rack": 9,
+"share": 0.0103,
+"racks": 18,
+"by_source": {
+"oficial/alte": 15,
+"Mapillary": 3
+}
+},
+{
+"brand": "SmartStyle Hair Salons",
+"locations": 881,
+"locations_with_rack": 9,
+"share": 0.0102,
+"racks": 9,
+"by_source": {
+"oficial/alte": 9
+}
+},
+{
+"brand": "EZPAWN",
+"locations": 348,
+"locations_with_rack": 9,
+"share": 0.0259,
+"racks": 21,
+"by_source": {
+"oficial/alte": 19,
+"Mapillary": 2
+}
+},
+{
+"brand": "Soma Intimates",
+"locations": 231,
+"locations_with_rack": 9,
+"share": 0.039,
+"racks": 11,
+"by_source": {
+"oficial/alte": 10,
+"Mapillary": 1
+}
+},
+{
+"brand": "Tesla Supercharger",
+"locations": 312,
+"locations_with_rack": 9,
+"share": 0.0288,
+"racks": 18,
+"by_source": {
+"Mapillary": 1,
+"oficial/alte": 17
+}
+},
+{
+"brand": "Rack Room Shoes",
+"locations": 478,
+"locations_with_rack": 9,
+"share": 0.0188,
+"racks": 11,
+"by_source": {
+"oficial/alte": 8,
+"Mapillary": 3
+}
+},
+{
+"brand": "dd's DISCOUNTS",
+"locations": 361,
+"locations_with_rack": 9,
+"share": 0.0249,
+"racks": 10,
+"by_source": {
+"Mapillary": 2,
+"oficial/alte": 8
+}
+},
+{
+"brand": "DXL Big + Tall",
+"locations": 246,
+"locations_with_rack": 9,
+"share": 0.0366,
+"racks": 16,
+"by_source": {
+"oficial/alte": 15,
+"Mapillary": 1
+}
+},
+{
+"brand": "Floor & Decor",
+"locations": 282,
+"locations_with_rack": 9,
+"share": 0.0319,
+"racks": 9,
+"by_source": {
+"oficial/alte": 8,
+"Mapillary": 1
+}
+},
+{
+"brand": "Cycle Gear",
+"locations": 163,
+"locations_with_rack": 9,
+"share": 0.0552,
+"racks": 14,
+"by_source": {
+"oficial/alte": 9,
+"Mapillary": 5
+}
+},
+{
+"brand": "At Home",
+"locations": 234,
+"locations_with_rack": 9,
+"share": 0.0385,
+"racks": 10,
+"by_source": {
+"oficial/alte": 9,
+"Mapillary": 1
+}
+},
+{
+"brand": "Shipley Do-Nuts",
+"locations": 378,
+"locations_with_rack": 9,
+"share": 0.0238,
+"racks": 14,
+"by_source": {
+"oficial/alte": 10,
+"Mapillary": 4
+}
+},
+{
+"brand": "CARSTAR",
+"locations": 368,
+"locations_with_rack": 9,
+"share": 0.0245,
+"racks": 17,
+"by_source": {
+"oficial/alte": 15,
+"Mapillary": 2
+}
+},
+{
+"brand": "FYZICAL - Brockton",
+"locations": 247,
+"locations_with_rack": 9,
+"share": 0.0364,
+"racks": 27,
+"by_source": {
+"oficial/alte": 26,
+"Mapillary": 1
+}
+},
+{
+"brand": "Citi Trends",
+"locations": 614,
+"locations_with_rack": 9,
+"share": 0.0147,
+"racks": 9,
+"by_source": {
+"oficial/alte": 9
+}
+},
+{
+"brand": "Taco John's",
+"locations": 331,
+"locations_with_rack": 9,
+"share": 0.0272,
+"racks": 16,
+"by_source": {
+"oficial/alte": 12,
+"Mapillary": 4
+}
+},
+{
+"brand": "Tru by Hilton",
+"locations": 281,
+"locations_with_rack": 9,
+"share": 0.032,
+"racks": 27,
+"by_source": {
+"oficial/alte": 24,
+"Mapillary": 3
+}
+},
+{
+"brand": "Wild Birds Unlimited",
+"locations": 341,
+"locations_with_rack": 9,
+"share": 0.0264,
+"racks": 10,
+"by_source": {
+"oficial/alte": 9,
+"Mapillary": 1
+}
+},
+{
+"brand": "Russell Cellular",
+"locations": 455,
+"locations_with_rack": 9,
+"share": 0.0198,
+"racks": 37,
+"by_source": {
+"oficial/alte": 22,
+"Mapillary": 15
+}
+},
+{
+"brand": "Sarku Japan",
+"locations": 161,
+"locations_with_rack": 9,
+"share": 0.0559,
+"racks": 15,
+"by_source": {
+"Mapillary": 2,
+"oficial/alte": 13
+}
+},
+{
+"brand": "Steak 'n Shake",
+"locations": 377,
+"locations_with_rack": 9,
+"share": 0.0239,
+"racks": 16,
+"by_source": {
+"Mapillary": 6,
+"oficial/alte": 10
+}
+},
+{
+"brand": "Bitcoin Depot",
+"locations": 359,
+"locations_with_rack": 9,
+"share": 0.0251,
+"racks": 13,
+"by_source": {
+"Mapillary": 9,
+"oficial/alte": 4
+}
+},
+{
+"brand": "Slim Chickens",
+"locations": 175,
+"locations_with_rack": 9,
+"share": 0.0514,
+"racks": 13,
+"by_source": {
+"oficial/alte": 13
+}
+},
+{
+"brand": "Banner Health",
+"locations": 266,
+"locations_with_rack": 9,
+"share": 0.0338,
+"racks": 14,
+"by_source": {
+"oficial/alte": 7,
+"Mapillary": 7
+}
+},
+{
+"brand": "NTB BelAir",
+"locations": 332,
+"locations_with_rack": 9,
+"share": 0.0271,
+"racks": 16,
+"by_source": {
+"oficial/alte": 11,
+"Mapillary": 5
+}
+},
+{
+"brand": "Peoples Bank",
+"locations": 222,
+"locations_with_rack": 9,
+"share": 0.0405,
+"racks": 19,
+"by_source": {
+"Mapillary": 2,
+"oficial/alte": 17
+}
+},
+{
+"brand": "Houston Methodist",
+"locations": 153,
+"locations_with_rack": 9,
+"share": 0.0588,
+"racks": 11,
+"by_source": {
+"oficial/alte": 11
+}
+},
+{
+"brand": "Giant Eagle",
+"locations": 220,
+"locations_with_rack": 9,
+"share": 0.0409,
+"racks": 13,
+"by_source": {
+"oficial/alte": 13
+}
+},
+{
+"brand": "Medstar Health",
+"locations": 249,
+"locations_with_rack": 9,
+"share": 0.0361,
+"racks": 23,
+"by_source": {
+"Mapillary": 5,
+"oficial/alte": 18
+}
+},
+{
+"brand": "Regal Cinemas",
+"locations": 203,
+"locations_with_rack": 8,
+"share": 0.0394,
+"racks": 17,
+"by_source": {
+"oficial/alte": 6,
+"Mapillary": 11
+}
+},
+{
+"brand": "Sunbelt Rentals",
+"locations": 457,
+"locations_with_rack": 8,
+"share": 0.0175,
+"racks": 9,
+"by_source": {
+"oficial/alte": 9
+}
+},
+{
+"brand": "Land Rover",
+"locations": 206,
+"locations_with_rack": 8,
+"share": 0.0388,
+"racks": 13,
+"by_source": {
+"oficial/alte": 7,
+"Mapillary": 6
+}
+},
+{
+"brand": "Chevrolet",
+"locations": 2370,
+"locations_with_rack": 8,
+"share": 0.0034,
+"racks": 12,
+"by_source": {
+"oficial/alte": 5,
+"Mapillary": 7
+}
+},
+{
+"brand": "Gap Factory",
+"locations": 163,
+"locations_with_rack": 8,
+"share": 0.0491,
+"racks": 44,
+"by_source": {
+"oficial/alte": 42,
+"Mapillary": 2
+}
+},
+{
+"brand": "Chuck E. Cheese",
+"locations": 486,
+"locations_with_rack": 8,
+"share": 0.0165,
+"racks": 10,
+"by_source": {
+"oficial/alte": 6,
+"Mapillary": 4
+}
+},
+{
+"brand": "Planet Smoothie",
+"locations": 175,
+"locations_with_rack": 8,
+"share": 0.0457,
+"racks": 16,
+"by_source": {
+"Mapillary": 5,
+"oficial/alte": 11
+}
+},
+{
+"brand": "Cadillac",
+"locations": 394,
+"locations_with_rack": 8,
+"share": 0.0203,
+"racks": 10,
+"by_source": {
+"oficial/alte": 5,
+"Mapillary": 5
+}
+},
+{
+"brand": "Delta Air Lines",
+"locations": 154,
+"locations_with_rack": 8,
+"share": 0.0519,
+"racks": 20,
+"by_source": {
+"oficial/alte": 20
+}
+},
+{
+"brand": "SureStay Hotels",
+"locations": 248,
+"locations_with_rack": 8,
+"share": 0.0323,
+"racks": 16,
+"by_source": {
+"oficial/alte": 9,
+"Mapillary": 7
+}
+},
+{
+"brand": "Manpower",
+"locations": 171,
+"locations_with_rack": 8,
+"share": 0.0468,
+"racks": 33,
+"by_source": {
+"oficial/alte": 27,
+"Mapillary": 6
+}
+},
+{
+"brand": "White House Black Market",
+"locations": 308,
+"locations_with_rack": 8,
+"share": 0.026,
+"racks": 10,
+"by_source": {
+"oficial/alte": 7,
+"Mapillary": 3
+}
+},
+{
+"brand": "Build-A-Bear Workshop",
+"locations": 315,
+"locations_with_rack": 8,
+"share": 0.0254,
+"racks": 13,
+"by_source": {
+"oficial/alte": 13
+}
+},
+{
+"brand": "Shoe Carnival",
+"locations": 292,
+"locations_with_rack": 8,
+"share": 0.0274,
+"racks": 9,
+"by_source": {
+"oficial/alte": 8,
+"Mapillary": 1
+}
+},
+{
+"brand": "Columbia Sportswear",
+"locations": 165,
+"locations_with_rack": 8,
+"share": 0.0485,
+"racks": 29,
+"by_source": {
+"oficial/alte": 22,
+"Mapillary": 7
+}
+},
+{
+"brand": "Crumbl Cookies",
+"locations": 278,
+"locations_with_rack": 8,
+"share": 0.0288,
+"racks": 23,
+"by_source": {
+"oficial/alte": 14,
+"Mapillary": 9
+}
+},
+{
+"brand": "Brookdale Senior Living",
+"locations": 557,
+"locations_with_rack": 8,
+"share": 0.0144,
+"racks": 10,
+"by_source": {
+"oficial/alte": 9,
+"Mapillary": 1
+}
+},
+{
+"brand": "Acceptance Insurance",
+"locations": 269,
+"locations_with_rack": 8,
+"share": 0.0297,
+"racks": 11,
+"by_source": {
+"Mapillary": 1,
+"oficial/alte": 10
+}
+},
+{
+"brand": "Central Bank",
+"locations": 212,
+"locations_with_rack": 8,
+"share": 0.0377,
+"racks": 13,
+"by_source": {
+"oficial/alte": 12,
+"Mapillary": 1
+}
+},
+{
+"brand": "Mattress Warehouse",
+"locations": 407,
+"locations_with_rack": 8,
+"share": 0.0197,
+"racks": 15,
+"by_source": {
+"oficial/alte": 13,
+"Mapillary": 2
+}
+},
+{
+"brand": "Signarama",
+"locations": 190,
+"locations_with_rack": 8,
+"share": 0.0421,
+"racks": 9,
+"by_source": {
+"Mapillary": 5,
+"oficial/alte": 4
+}
+},
+{
+"brand": "Ethan Allen",
+"locations": 161,
+"locations_with_rack": 8,
+"share": 0.0497,
+"racks": 18,
+"by_source": {
+"oficial/alte": 18
+}
+},
+{
+"brand": "Buff City Soap",
+"locations": 152,
+"locations_with_rack": 8,
+"share": 0.0526,
+"racks": 11,
+"by_source": {
+"Mapillary": 1,
+"oficial/alte": 10
+}
+},
+{
+"brand": "Music & Arts Marietta - Formerly Ken Stanton",
+"locations": 192,
+"locations_with_rack": 8,
+"share": 0.0417,
+"racks": 9,
+"by_source": {
+"oficial/alte": 9
+}
+},
+{
+"brand": "Farmer Boys",
+"locations": 210,
+"locations_with_rack": 8,
+"share": 0.0381,
+"racks": 9,
+"by_source": {
+"oficial/alte": 8,
+"Mapillary": 1
+}
+},
+{
+"brand": "Biggby",
+"locations": 290,
+"locations_with_rack": 8,
+"share": 0.0276,
+"racks": 24,
+"by_source": {
+"oficial/alte": 13,
+"Mapillary": 11
+}
+},
+{
+"brand": "Monro",
+"locations": 311,
+"locations_with_rack": 8,
+"share": 0.0257,
+"racks": 12,
+"by_source": {
+"oficial/alte": 6,
+"Mapillary": 6
+}
+},
+{
+"brand": "Giant Eagle Pharmacy",
+"locations": 193,
+"locations_with_rack": 8,
+"share": 0.0415,
+"racks": 12,
+"by_source": {
+"oficial/alte": 12
+}
+},
+{
+"brand": "Children's Hospital of Philadelphia",
+"locations": 234,
+"locations_with_rack": 8,
+"share": 0.0342,
+"racks": 35,
+"by_source": {
+"oficial/alte": 25,
+"Mapillary": 10
+}
+},
+{
+"brand": "BMW",
+"locations": 333,
+"locations_with_rack": 7,
+"share": 0.021,
+"racks": 11,
+"by_source": {
+"oficial/alte": 10,
+"Mapillary": 1
+}
+},
+{
+"brand": "Oakley",
+"locations": 177,
+"locations_with_rack": 7,
+"share": 0.0395,
+"racks": 12,
+"by_source": {
+"oficial/alte": 11,
+"Mapillary": 1
+}
+},
+{
+"brand": "Hollister Co.",
+"locations": 376,
+"locations_with_rack": 7,
+"share": 0.0186,
+"racks": 8,
+"by_source": {
+"oficial/alte": 8
+}
+},
+{
+"brand": "Hyundai",
+"locations": 668,
+"locations_with_rack": 7,
+"share": 0.0105,
+"racks": 20,
+"by_source": {
+"oficial/alte": 15,
+"Mapillary": 5
+}
+},
+{
+"brand": "TJ Maxx",
+"locations": 334,
+"locations_with_rack": 7,
+"share": 0.021,
+"racks": 7,
+"by_source": {
+"oficial/alte": 7
+}
+},
+{
+"brand": "OshKosh B'gosh",
+"locations": 348,
+"locations_with_rack": 7,
+"share": 0.0201,
+"racks": 14,
+"by_source": {
+"oficial/alte": 14
+}
+},
+{
+"brand": "Buckle",
+"locations": 460,
+"locations_with_rack": 7,
+"share": 0.0152,
+"racks": 7,
+"by_source": {
+"oficial/alte": 7
+}
+},
+{
+"brand": "Kirkland's",
+"locations": 346,
+"locations_with_rack": 7,
+"share": 0.0202,
+"racks": 11,
+"by_source": {
+"oficial/alte": 8,
+"Mapillary": 3
+}
+},
+{
+"brand": "JD Sports",
+"locations": 259,
+"locations_with_rack": 7,
+"share": 0.027,
+"racks": 14,
+"by_source": {
+"oficial/alte": 14
+}
+},
+{
+"brand": "Stanton Optical",
+"locations": 298,
+"locations_with_rack": 7,
+"share": 0.0235,
+"racks": 9,
+"by_source": {
+"oficial/alte": 4,
+"Mapillary": 5
+}
+},
+{
+"brand": "rue21",
+"locations": 177,
+"locations_with_rack": 7,
+"share": 0.0395,
+"racks": 9,
+"by_source": {
+"oficial/alte": 8,
+"Mapillary": 1
+}
+},
+{
+"brand": "Grease Monkey International",
+"locations": 355,
+"locations_with_rack": 7,
+"share": 0.0197,
+"racks": 8,
+"by_source": {
+"oficial/alte": 3,
+"Mapillary": 5
+}
+},
+{
+"brand": "Take 5",
+"locations": 238,
+"locations_with_rack": 7,
+"share": 0.0294,
+"racks": 7,
+"by_source": {
+"Mapillary": 3,
+"oficial/alte": 4
+}
+},
+{
+"brand": "Christian Brothers Automotive",
+"locations": 316,
+"locations_with_rack": 7,
+"share": 0.0222,
+"racks": 10,
+"by_source": {
+"Mapillary": 1,
+"oficial/alte": 9
+}
+},
+{
+"brand": "Pet Supermarket",
+"locations": 191,
+"locations_with_rack": 7,
+"share": 0.0366,
+"racks": 9,
+"by_source": {
+"oficial/alte": 9
+}
+},
+{
+"brand": "Village Inn Restaurants",
+"locations": 223,
+"locations_with_rack": 7,
+"share": 0.0314,
+"racks": 16,
+"by_source": {
+"oficial/alte": 15,
+"Mapillary": 1
+}
+},
+{
+"brand": "Hooters",
+"locations": 180,
+"locations_with_rack": 7,
+"share": 0.0389,
+"racks": 20,
+"by_source": {
+"Mapillary": 10,
+"oficial/alte": 10
+}
+},
+{
+"brand": "CORA Physical Therapy",
+"locations": 249,
+"locations_with_rack": 7,
+"share": 0.0281,
+"racks": 20,
+"by_source": {
+"oficial/alte": 14,
+"Mapillary": 6
+}
+},
+{
+"brand": "Minuteman Press",
+"locations": 157,
+"locations_with_rack": 7,
+"share": 0.0446,
+"racks": 36,
+"by_source": {
+"oficial/alte": 35,
+"Mapillary": 1
+}
+},
+{
+"brand": "Iron Mountain",
+"locations": 218,
+"locations_with_rack": 7,
+"share": 0.0321,
+"racks": 21,
+"by_source": {
+"oficial/alte": 21
+}
+},
+{
+"brand": "SouthState Bank",
+"locations": 189,
+"locations_with_rack": 7,
+"share": 0.037,
+"racks": 13,
+"by_source": {
+"oficial/alte": 12,
+"Mapillary": 1
+}
+},
+{
+"brand": "Challenger School",
+"locations": 152,
+"locations_with_rack": 7,
+"share": 0.0461,
+"racks": 8,
+"by_source": {
+"oficial/alte": 8
+}
+},
+{
+"brand": "Donatos Pizza",
+"locations": 179,
+"locations_with_rack": 7,
+"share": 0.0391,
+"racks": 15,
+"by_source": {
+"oficial/alte": 15
+}
+},
+{
+"brand": "sweetFrog Premium Frozen Yogurt",
+"locations": 214,
+"locations_with_rack": 7,
+"share": 0.0327,
+"racks": 12,
+"by_source": {
+"oficial/alte": 12
+}
+},
+{
+"brand": "Baptist Health Louisville",
+"locations": 172,
+"locations_with_rack": 7,
+"share": 0.0407,
+"racks": 11,
+"by_source": {
+"oficial/alte": 9,
+"Mapillary": 2
+}
+},
+{
+"brand": "Brakes Plus",
+"locations": 163,
+"locations_with_rack": 7,
+"share": 0.0429,
+"racks": 14,
+"by_source": {
+"oficial/alte": 11,
+"Mapillary": 3
+}
+},
+{
+"brand": "Fox's Pizza Den",
+"locations": 166,
+"locations_with_rack": 7,
+"share": 0.0422,
+"racks": 11,
+"by_source": {
+"Mapillary": 1,
+"oficial/alte": 10
+}
+},
+{
+"brand": "Trustmark",
+"locations": 212,
+"locations_with_rack": 7,
+"share": 0.033,
+"racks": 12,
+"by_source": {
+"oficial/alte": 11,
+"Mapillary": 1
+}
+},
+{
+"brand": "Sun Tan City",
+"locations": 244,
+"locations_with_rack": 7,
+"share": 0.0287,
+"racks": 10,
+"by_source": {
+"oficial/alte": 8,
+"Mapillary": 2
+}
+},
+{
+"brand": "MAPCO",
+"locations": 201,
+"locations_with_rack": 7,
+"share": 0.0348,
+"racks": 12,
+"by_source": {
+"Mapillary": 11,
+"oficial/alte": 1
+}
+},
+{
+"brand": "Northwest Bank",
+"locations": 181,
+"locations_with_rack": 7,
+"share": 0.0387,
+"racks": 14,
+"by_source": {
+"oficial/alte": 14
+}
+},
+{
+"brand": "Carilion Clinic",
+"locations": 154,
+"locations_with_rack": 7,
+"share": 0.0455,
+"racks": 10,
+"by_source": {
+"oficial/alte": 10
+}
+},
+{
+"brand": "John Deere",
+"locations": 1710,
+"locations_with_rack": 6,
+"share": 0.0035,
+"racks": 12,
+"by_source": {
+"Mapillary": 2,
+"oficial/alte": 10
+}
+},
+{
+"brand": "ABC Supply Co",
+"locations": 646,
+"locations_with_rack": 6,
+"share": 0.0093,
+"racks": 13,
+"by_source": {
+"oficial/alte": 12,
+"Mapillary": 1
+}
+},
+{
+"brand": "Acura",
+"locations": 269,
+"locations_with_rack": 6,
+"share": 0.0223,
+"racks": 6,
+"by_source": {
+"oficial/alte": 6
+}
+},
+{
+"brand": "QXO",
+"locations": 440,
+"locations_with_rack": 6,
+"share": 0.0136,
+"racks": 14,
+"by_source": {
+"Mapillary": 2,
+"oficial/alte": 12
+}
+},
+{
+"brand": "Smart Start Ignition Interlock",
+"locations": 187,
+"locations_with_rack": 6,
+"share": 0.0321,
+"racks": 10,
+"by_source": {
+"Mapillary": 3,
+"oficial/alte": 7
+}
+},
+{
+"brand": "Maaco Auto Body Shop & Painting USA",
+"locations": 366,
+"locations_with_rack": 6,
+"share": 0.0164,
+"racks": 17,
+"by_source": {
+"oficial/alte": 16,
+"Mapillary": 1
+}
+},
+{
+"brand": "Valvoline",
+"locations": 251,
+"locations_with_rack": 6,
+"share": 0.0239,
+"racks": 7,
+"by_source": {
+"oficial/alte": 7
+}
+},
+{
+"brand": "Watermill Express",
+"locations": 343,
+"locations_with_rack": 6,
+"share": 0.0175,
+"racks": 6,
+"by_source": {
+"oficial/alte": 3,
+"Mapillary": 3
+}
+},
+{
+"brand": "World Finance",
+"locations": 1055,
+"locations_with_rack": 6,
+"share": 0.0057,
+"racks": 9,
+"by_source": {
+"oficial/alte": 8,
+"Mapillary": 1
+}
+},
+{
+"brand": "Pizza Factory, Inc.",
+"locations": 154,
+"locations_with_rack": 6,
+"share": 0.039,
+"racks": 10,
+"by_source": {
+"oficial/alte": 7,
+"Mapillary": 3
+}
+},
+{
+"brand": "Marble Slab Creamery Kuwait",
+"locations": 197,
+"locations_with_rack": 6,
+"share": 0.0305,
+"racks": 14,
+"by_source": {
+"oficial/alte": 6,
+"Mapillary": 8
+}
+},
+{
+"brand": "Dillard's",
+"locations": 230,
+"locations_with_rack": 6,
+"share": 0.0261,
+"racks": 6,
+"by_source": {
+"oficial/alte": 6
+}
+},
+{
+"brand": "Academy Sports + Outdoors",
+"locations": 359,
+"locations_with_rack": 6,
+"share": 0.0167,
+"racks": 7,
+"by_source": {
+"oficial/alte": 6,
+"Mapillary": 1
+}
+},
+{
+"brand": "Urban Air Adventure Park",
+"locations": 225,
+"locations_with_rack": 6,
+"share": 0.0267,
+"racks": 6,
+"by_source": {
+"oficial/alte": 6
+}
+},
+{
+"brand": "Golden Corral Buffet & Grill",
+"locations": 338,
+"locations_with_rack": 6,
+"share": 0.0178,
+"racks": 7,
+"by_source": {
+"oficial/alte": 6,
+"Mapillary": 1
+}
+},
+{
+"brand": "Murphy Express",
+"locations": 233,
+"locations_with_rack": 6,
+"share": 0.0258,
+"racks": 16,
+"by_source": {
+"Mapillary": 14,
+"oficial/alte": 2
+}
+},
+{
+"brand": "CarMax",
+"locations": 348,
+"locations_with_rack": 6,
+"share": 0.0172,
+"racks": 6,
+"by_source": {
+"oficial/alte": 6
+}
+},
+{
+"brand": "Nwapaciremahsac",
+"locations": 219,
+"locations_with_rack": 6,
+"share": 0.0274,
+"racks": 12,
+"by_source": {
+"Mapillary": 6,
+"oficial/alte": 6
+}
+},
+{
+"brand": "Long John Silver's",
+"locations": 581,
+"locations_with_rack": 6,
+"share": 0.0103,
+"racks": 7,
+"by_source": {
+"oficial/alte": 5,
+"Mapillary": 2
+}
+},
+{
+"brand": "Builders FirstSource",
+"locations": 922,
+"locations_with_rack": 6,
+"share": 0.0065,
+"racks": 7,
+"by_source": {
+"oficial/alte": 5,
+"Mapillary": 2
+}
+},
+{
+"brand": "Airrosti",
+"locations": 151,
+"locations_with_rack": 6,
+"share": 0.0397,
+"racks": 14,
+"by_source": {
+"oficial/alte": 7,
+"Mapillary": 7
+}
+},
+{
+"brand": "Low Cost Interlock",
+"locations": 156,
+"locations_with_rack": 6,
+"share": 0.0385,
+"racks": 12,
+"by_source": {
+"oficial/alte": 9,
+"Mapillary": 3
+}
+},
+{
+"brand": "American Legion Baseball",
+"locations": 273,
+"locations_with_rack": 6,
+"share": 0.022,
+"racks": 22,
+"by_source": {
+"oficial/alte": 20,
+"Mapillary": 2
+}
+},
+{
+"brand": "Skechers",
+"locations": 310,
+"locations_with_rack": 6,
+"share": 0.0194,
+"racks": 15,
+"by_source": {
+"oficial/alte": 15
+}
+},
+{
+"brand": "Red Roof",
+"locations": 599,
+"locations_with_rack": 6,
+"share": 0.01,
+"racks": 17,
+"by_source": {
+"oficial/alte": 17
+}
+},
+{
+"brand": "Chicken Express",
+"locations": 243,
+"locations_with_rack": 6,
+"share": 0.0247,
+"racks": 18,
+"by_source": {
+"oficial/alte": 12,
+"Mapillary": 6
+}
+},
+{
+"brand": "Mister Car Wash",
+"locations": 792,
+"locations_with_rack": 6,
+"share": 0.0076,
+"racks": 13,
+"by_source": {
+"Mapillary": 10,
+"oficial/alte": 3
+}
+},
+{
+"brand": "Once Upon A Child",
+"locations": 346,
+"locations_with_rack": 6,
+"share": 0.0173,
+"racks": 8,
+"by_source": {
+"oficial/alte": 8
+}
+},
+{
+"brand": "Gordon Food Service Store",
+"locations": 188,
+"locations_with_rack": 6,
+"share": 0.0319,
+"racks": 9,
+"by_source": {
+"oficial/alte": 6,
+"Mapillary": 3
+}
+},
+{
+"brand": "Jeremiah's Italian Ice",
+"locations": 178,
+"locations_with_rack": 6,
+"share": 0.0337,
+"racks": 8,
+"by_source": {
+"oficial/alte": 5,
+"Mapillary": 3
+}
+},
+{
+"brand": "Bonefish Grill",
+"locations": 173,
+"locations_with_rack": 6,
+"share": 0.0347,
+"racks": 6,
+"by_source": {
+"oficial/alte": 6
+}
+},
+{
+"brand": "Save A Lot",
+"locations": 622,
+"locations_with_rack": 6,
+"share": 0.0096,
+"racks": 7,
+"by_source": {
+"Mapillary": 1,
+"oficial/alte": 6
+}
+},
+{
+"brand": "Comfort Keepers Homecare Ireland",
+"locations": 174,
+"locations_with_rack": 6,
+"share": 0.0345,
+"racks": 7,
+"by_source": {
+"oficial/alte": 6,
+"Mapillary": 1
+}
+},
+{
+"brand": "Marathon GX Market - Prattville",
+"locations": 163,
+"locations_with_rack": 6,
+"share": 0.0368,
+"racks": 8,
+"by_source": {
+"oficial/alte": 3,
+"Mapillary": 5
+}
+},
+{
+"brand": "BJ's Wholesale Club",
+"locations": 304,
+"locations_with_rack": 6,
+"share": 0.0197,
+"racks": 11,
+"by_source": {
+"oficial/alte": 5,
+"Mapillary": 6
+}
+},
+{
+"brand": "Richmond American Homes",
+"locations": 433,
+"locations_with_rack": 6,
+"share": 0.0139,
+"racks": 6,
+"by_source": {
+"Mapillary": 2,
+"oficial/alte": 4
+}
+},
+{
+"brand": "Bumper to Bumper",
+"locations": 172,
+"locations_with_rack": 6,
+"share": 0.0349,
+"racks": 8,
+"by_source": {
+"oficial/alte": 5,
+"Mapillary": 3
+}
+},
+{
+"brand": "Minit Mart",
+"locations": 195,
+"locations_with_rack": 6,
+"share": 0.0308,
+"racks": 8,
+"by_source": {
+"Mapillary": 5,
+"oficial/alte": 3
+}
+},
+{
+"brand": "Allsup\u2019s",
+"locations": 354,
+"locations_with_rack": 6,
+"share": 0.0169,
+"racks": 15,
+"by_source": {
+"Mapillary": 15
+}
+},
+{
+"brand": "Pizza Ranch",
+"locations": 231,
+"locations_with_rack": 6,
+"share": 0.026,
+"racks": 15,
+"by_source": {
+"oficial/alte": 14,
+"Mapillary": 1
+}
+},
+{
+"brand": "Dunham's Sports",
+"locations": 289,
+"locations_with_rack": 6,
+"share": 0.0208,
+"racks": 6,
+"by_source": {
+"oficial/alte": 6
+}
+},
+{
+"brand": "Cook Out",
+"locations": 237,
+"locations_with_rack": 6,
+"share": 0.0253,
+"racks": 12,
+"by_source": {
+"Mapillary": 6,
+"oficial/alte": 6
+}
+},
+{
+"brand": "Piedmont",
+"locations": 216,
+"locations_with_rack": 6,
+"share": 0.0278,
+"racks": 14,
+"by_source": {
+"oficial/alte": 12,
+"Mapillary": 2
+}
+},
+{
+"brand": "Ingles Markets",
+"locations": 191,
+"locations_with_rack": 6,
+"share": 0.0314,
+"racks": 9,
+"by_source": {
+"Mapillary": 8,
+"oficial/alte": 1
+}
+},
+{
+"brand": "Lexus",
+"locations": 239,
+"locations_with_rack": 5,
+"share": 0.0209,
+"racks": 13,
+"by_source": {
+"oficial/alte": 9,
+"Mapillary": 4
+}
+},
+{
+"brand": "Goodyear",
+"locations": 191,
+"locations_with_rack": 5,
+"share": 0.0262,
+"racks": 10,
+"by_source": {
+"Mapillary": 6,
+"oficial/alte": 4
+}
+},
+{
+"brand": "Porsche",
+"locations": 211,
+"locations_with_rack": 5,
+"share": 0.0237,
+"racks": 13,
+"by_source": {
+"oficial/alte": 11,
+"Mapillary": 2
+}
+},
+{
+"brand": "PacSun",
+"locations": 388,
+"locations_with_rack": 5,
+"share": 0.0129,
+"racks": 21,
+"by_source": {
+"Mapillary": 2,
+"oficial/alte": 19
+}
+},
+{
+"brand": "EyeCare Associates",
+"locations": 158,
+"locations_with_rack": 5,
+"share": 0.0316,
+"racks": 12,
+"by_source": {
+"oficial/alte": 12
+}
+},
+{
+"brand": "CVS Health",
+"locations": 155,
+"locations_with_rack": 5,
+"share": 0.0323,
+"racks": 14,
+"by_source": {
+"oficial/alte": 12,
+"Mapillary": 2
+}
+},
+{
+"brand": "Starkey HearCare",
+"locations": 242,
+"locations_with_rack": 5,
+"share": 0.0207,
+"racks": 6,
+"by_source": {
+"oficial/alte": 4,
+"Mapillary": 2
+}
+},
+{
+"brand": "Clarks Shoes",
+"locations": 185,
+"locations_with_rack": 5,
+"share": 0.027,
+"racks": 7,
+"by_source": {
+"oficial/alte": 6,
+"Mapillary": 1
+}
+},
+{
+"brand": "GMC",
+"locations": 654,
+"locations_with_rack": 5,
+"share": 0.0076,
+"racks": 13,
+"by_source": {
+"oficial/alte": 12,
+"Mapillary": 1
+}
+},
+{
+"brand": "Coast Dental",
+"locations": 189,
+"locations_with_rack": 5,
+"share": 0.0265,
+"racks": 6,
+"by_source": {
+"oficial/alte": 6
+}
+},
+{
+"brand": "Dickey's Barbecue Pit National",
+"locations": 237,
+"locations_with_rack": 5,
+"share": 0.0211,
+"racks": 20,
+"by_source": {
+"oficial/alte": 9,
+"Mapillary": 11
+}
+},
+{
+"brand": "Daltile",
+"locations": 156,
+"locations_with_rack": 5,
+"share": 0.0321,
+"racks": 9,
+"by_source": {
+"oficial/alte": 8,
+"Mapillary": 1
+}
+},
+{
+"brand": "Godfather's Pizza",
+"locations": 166,
+"locations_with_rack": 5,
+"share": 0.0301,
+"racks": 6,
+"by_source": {
+"Mapillary": 4,
+"oficial/alte": 2
+}
+},
+{
+"brand": "GO Car Wash",
+"locations": 197,
+"locations_with_rack": 5,
+"share": 0.0254,
+"racks": 5,
+"by_source": {
+"oficial/alte": 5
+}
+},
+{
+"brand": "La-Z-Boy",
+"locations": 291,
+"locations_with_rack": 5,
+"share": 0.0172,
+"racks": 7,
+"by_source": {
+"oficial/alte": 7
+}
+},
+{
+"brand": "SHOE DEPT. ENCORE",
+"locations": 311,
+"locations_with_rack": 5,
+"share": 0.0161,
+"racks": 6,
+"by_source": {
+"oficial/alte": 6
+}
+},
+{
+"brand": "Black Bear Diner",
+"locations": 192,
+"locations_with_rack": 5,
+"share": 0.026,
+"racks": 8,
+"by_source": {
+"oficial/alte": 6,
+"Mapillary": 2
+}
+},
+{
+"brand": "Complete Care",
+"locations": 155,
+"locations_with_rack": 5,
+"share": 0.0323,
+"racks": 25,
+"by_source": {
+"oficial/alte": 24,
+"Mapillary": 1
+}
+},
+{
+"brand": "A-MAX Auto Insurance",
+"locations": 192,
+"locations_with_rack": 5,
+"share": 0.026,
+"racks": 8,
+"by_source": {
+"oficial/alte": 6,
+"Mapillary": 2
+}
+},
+{
+"brand": "Schlotzsky's",
+"locations": 270,
+"locations_with_rack": 5,
+"share": 0.0185,
+"racks": 6,
+"by_source": {
+"oficial/alte": 6
+}
+},
+{
+"brand": "Hibbett",
+"locations": 238,
+"locations_with_rack": 5,
+"share": 0.021,
+"racks": 7,
+"by_source": {
+"Mapillary": 3,
+"oficial/alte": 4
+}
+},
+{
+"brand": "Ann Taylor",
+"locations": 191,
+"locations_with_rack": 5,
+"share": 0.0262,
+"racks": 12,
+"by_source": {
+"oficial/alte": 10,
+"Mapillary": 2
+}
+},
+{
+"brand": "UPS",
+"locations": 281,
+"locations_with_rack": 5,
+"share": 0.0178,
+"racks": 11,
+"by_source": {
+"oficial/alte": 8,
+"Mapillary": 3
+}
+},
+{
+"brand": "Regal Nails",
+"locations": 1083,
+"locations_with_rack": 5,
+"share": 0.0046,
+"racks": 5,
+"by_source": {
+"oficial/alte": 4,
+"Mapillary": 1
+}
+},
+{
+"brand": "Golden Chick",
+"locations": 272,
+"locations_with_rack": 5,
+"share": 0.0184,
+"racks": 13,
+"by_source": {
+"oficial/alte": 13
+}
+},
+{
+"brand": "Mattress By Appointment",
+"locations": 231,
+"locations_with_rack": 5,
+"share": 0.0216,
+"racks": 6,
+"by_source": {
+"Mapillary": 2,
+"oficial/alte": 4
+}
+},
+{
+"brand": "Champs Chicken",
+"locations": 244,
+"locations_with_rack": 5,
+"share": 0.0205,
+"racks": 10,
+"by_source": {
+"oficial/alte": 5,
+"Mapillary": 5
+}
+},
+{
+"brand": "Cost Cutters North",
+"locations": 349,
+"locations_with_rack": 5,
+"share": 0.0143,
+"racks": 5,
+"by_source": {
+"oficial/alte": 5
+}
+},
+{
+"brand": "Affordable Dentures & Implants - Catoosa, OK",
+"locations": 258,
+"locations_with_rack": 5,
+"share": 0.0194,
+"racks": 7,
+"by_source": {
+"oficial/alte": 7
+}
+},
+{
+"brand": "Any Lab Test Now",
+"locations": 218,
+"locations_with_rack": 5,
+"share": 0.0229,
+"racks": 11,
+"by_source": {
+"oficial/alte": 9,
+"Mapillary": 2
+}
+},
+{
+"brand": "Bank OZK",
+"locations": 251,
+"locations_with_rack": 5,
+"share": 0.0199,
+"racks": 13,
+"by_source": {
+"oficial/alte": 5,
+"Mapillary": 8
+}
+},
+{
+"brand": "Sky Zone",
+"locations": 232,
+"locations_with_rack": 5,
+"share": 0.0216,
+"racks": 11,
+"by_source": {
+"oficial/alte": 11
+}
+},
+{
+"brand": "Ramada by Wyndham",
+"locations": 165,
+"locations_with_rack": 5,
+"share": 0.0303,
+"racks": 17,
+"by_source": {
+"oficial/alte": 9,
+"Mapillary": 8
+}
+},
+{
+"brand": "Perkins American Food Co.",
+"locations": 247,
+"locations_with_rack": 5,
+"share": 0.0202,
+"racks": 6,
+"by_source": {
+"oficial/alte": 4,
+"Mapillary": 2
+}
+},
+{
+"brand": "Swig",
+"locations": 155,
+"locations_with_rack": 5,
+"share": 0.0323,
+"racks": 8,
+"by_source": {
+"oficial/alte": 5,
+"Mapillary": 3
+}
+},
+{
+"brand": "MISSION BBQ",
+"locations": 158,
+"locations_with_rack": 5,
+"share": 0.0316,
+"racks": 5,
+"by_source": {
+"Mapillary": 3,
+"oficial/alte": 2
+}
+},
+{
+"brand": "Bubbakoo's Burritos",
+"locations": 152,
+"locations_with_rack": 5,
+"share": 0.0329,
+"racks": 7,
+"by_source": {
+"Mapillary": 1,
+"oficial/alte": 6
+}
+},
+{
+"brand": "Cadence Academy Preschool, Tualatin",
+"locations": 179,
+"locations_with_rack": 5,
+"share": 0.0279,
+"racks": 9,
+"by_source": {
+"oficial/alte": 9
+}
+},
+{
+"brand": "Bruster's Real Ice Cream",
+"locations": 221,
+"locations_with_rack": 5,
+"share": 0.0226,
+"racks": 6,
+"by_source": {
+"Mapillary": 3,
+"oficial/alte": 3
+}
+},
+{
+"brand": "Classic Collision",
+"locations": 160,
+"locations_with_rack": 5,
+"share": 0.0312,
+"racks": 11,
+"by_source": {
+"oficial/alte": 10,
+"Mapillary": 1
+}
+},
+{
+"brand": "Precision Tune Auto Care",
+"locations": 217,
+"locations_with_rack": 5,
+"share": 0.023,
+"racks": 12,
+"by_source": {
+"oficial/alte": 9,
+"Mapillary": 3
+}
+},
+{
+"brand": "Bob's Discount Furniture",
+"locations": 237,
+"locations_with_rack": 5,
+"share": 0.0211,
+"racks": 7,
+"by_source": {
+"oficial/alte": 7
+}
+},
+{
+"brand": "Maverik",
+"locations": 186,
+"locations_with_rack": 5,
+"share": 0.0269,
+"racks": 7,
+"by_source": {
+"Mapillary": 3,
+"oficial/alte": 4
+}
+},
+{
+"brand": "Stater Bros. Markets",
+"locations": 168,
+"locations_with_rack": 5,
+"share": 0.0298,
+"racks": 6,
+"by_source": {
+"oficial/alte": 6
+}
+},
+{
+"brand": "Ochsner Health",
+"locations": 223,
+"locations_with_rack": 5,
+"share": 0.0224,
+"racks": 16,
+"by_source": {
+"oficial/alte": 11,
+"Mapillary": 5
+}
+},
+{
+"brand": "Shopko Optical",
+"locations": 168,
+"locations_with_rack": 5,
+"share": 0.0298,
+"racks": 5,
+"by_source": {
+"oficial/alte": 4,
+"Mapillary": 1
+}
+},
+{
+"brand": "Loaf 'N Jug",
+"locations": 158,
+"locations_with_rack": 5,
+"share": 0.0316,
+"racks": 10,
+"by_source": {
+"Mapillary": 4,
+"oficial/alte": 6
+}
+},
+{
+"brand": "Acme Markets",
+"locations": 161,
+"locations_with_rack": 5,
+"share": 0.0311,
+"racks": 6,
+"by_source": {
+"oficial/alte": 5,
+"Mapillary": 1
+}
+},
+{
+"brand": "Weis Markets",
+"locations": 213,
+"locations_with_rack": 5,
+"share": 0.0235,
+"racks": 5,
+"by_source": {
+"Mapillary": 2,
+"oficial/alte": 3
+}
+},
+{
+"brand": "Mazda",
+"locations": 559,
+"locations_with_rack": 4,
+"share": 0.0072,
+"racks": 6,
+"by_source": {
+"Mapillary": 1,
+"oficial/alte": 5
+}
+},
+{
+"brand": "Famous Footwear",
+"locations": 193,
+"locations_with_rack": 4,
+"share": 0.0207,
+"racks": 6,
+"by_source": {
+"oficial/alte": 3,
+"Mapillary": 3
+}
+},
+{
+"brand": "Jaguar",
+"locations": 166,
+"locations_with_rack": 4,
+"share": 0.0241,
+"racks": 14,
+"by_source": {
+"Mapillary": 1,
+"oficial/alte": 13
+}
+},
+{
+"brand": "Lovisa",
+"locations": 221,
+"locations_with_rack": 4,
+"share": 0.0181,
+"racks": 9,
+"by_source": {
+"oficial/alte": 5,
+"Mapillary": 4
+}
+},
+{
+"brand": "Rooms To Go Kids",
+"locations": 221,
+"locations_with_rack": 4,
+"share": 0.0181,
+"racks": 5,
+"by_source": {
+"oficial/alte": 3,
+"Mapillary": 2
+}
+},
+{
+"brand": "Spec's Wines, Spirits & Finer Foods",
+"locations": 184,
+"locations_with_rack": 4,
+"share": 0.0217,
+"racks": 5,
+"by_source": {
+"oficial/alte": 3,
+"Mapillary": 2
+}
+},
+{
+"brand": "Clinical Pathology Laboratories",
+"locations": 200,
+"locations_with_rack": 4,
+"share": 0.02,
+"racks": 6,
+"by_source": {
+"oficial/alte": 2,
+"Mapillary": 4
+}
+},
+{
+"brand": "Cato Fashions",
+"locations": 873,
+"locations_with_rack": 4,
+"share": 0.0046,
+"racks": 5,
+"by_source": {
+"oficial/alte": 3,
+"Mapillary": 2
+}
+},
+{
+"brand": "Gentiva Hospice",
+"locations": 233,
+"locations_with_rack": 4,
+"share": 0.0172,
+"racks": 5,
+"by_source": {
+"Mapillary": 1,
+"oficial/alte": 4
+}
+},
+{
+"brand": "HTeaO",
+"locations": 197,
+"locations_with_rack": 4,
+"share": 0.0203,
+"racks": 7,
+"by_source": {
+"oficial/alte": 7
+}
+},
+{
+"brand": "Prosperity Bank",
+"locations": 299,
+"locations_with_rack": 4,
+"share": 0.0134,
+"racks": 7,
+"by_source": {
+"oficial/alte": 7
+}
+},
+{
+"brand": "bealls",
+"locations": 260,
+"locations_with_rack": 4,
+"share": 0.0154,
+"racks": 6,
+"by_source": {
+"oficial/alte": 6
+}
+},
+{
+"brand": "Plato's Closet - Overland Park, KS",
+"locations": 315,
+"locations_with_rack": 4,
+"share": 0.0127,
+"racks": 5,
+"by_source": {
+"Mapillary": 1,
+"oficial/alte": 4
+}
+},
+{
+"brand": "D1 Training",
+"locations": 158,
+"locations_with_rack": 4,
+"share": 0.0253,
+"racks": 6,
+"by_source": {
+"oficial/alte": 6
+}
+},
+{
+"brand": "AMSURG",
+"locations": 194,
+"locations_with_rack": 4,
+"share": 0.0206,
+"racks": 11,
+"by_source": {
+"oficial/alte": 6,
+"Mapillary": 5
+}
+},
+{
+"brand": "Krystal",
+"locations": 589,
+"locations_with_rack": 4,
+"share": 0.0068,
+"racks": 10,
+"by_source": {
+"oficial/alte": 3,
+"Mapillary": 7
+}
+},
+{
+"brand": "Clarkson Eyecare Michigan",
+"locations": 152,
+"locations_with_rack": 4,
+"share": 0.0263,
+"racks": 9,
+"by_source": {
+"oficial/alte": 9
+}
+},
+{
+"brand": "Spark by Hilton",
+"locations": 152,
+"locations_with_rack": 4,
+"share": 0.0263,
+"racks": 7,
+"by_source": {
+"Mapillary": 2,
+"oficial/alte": 5
+}
+},
+{
+"brand": "Sinclair",
+"locations": 277,
+"locations_with_rack": 4,
+"share": 0.0144,
+"racks": 8,
+"by_source": {
+"oficial/alte": 4,
+"Mapillary": 4
+}
+},
+{
+"brand": "Fry's Food Stores",
+"locations": 186,
+"locations_with_rack": 4,
+"share": 0.0215,
+"racks": 7,
+"by_source": {
+"oficial/alte": 3,
+"Mapillary": 4
+}
+},
+{
+"brand": "Food City",
+"locations": 158,
+"locations_with_rack": 4,
+"share": 0.0253,
+"racks": 6,
+"by_source": {
+"oficial/alte": 1,
+"Mapillary": 5
+}
+},
+{
+"brand": "Baylor Scott & White Health",
+"locations": 317,
+"locations_with_rack": 4,
+"share": 0.0126,
+"racks": 7,
+"by_source": {
+"oficial/alte": 4,
+"Mapillary": 3
+}
+},
+{
+"brand": "MUSC Health",
+"locations": 228,
+"locations_with_rack": 4,
+"share": 0.0175,
+"racks": 5,
+"by_source": {
+"oficial/alte": 5
+}
+},
+{
+"brand": "Turkey Hill Minit Markets",
+"locations": 225,
+"locations_with_rack": 4,
+"share": 0.0178,
+"racks": 7,
+"by_source": {
+"Mapillary": 5,
+"oficial/alte": 2
+}
+},
+{
+"brand": "Crocs",
+"locations": 156,
+"locations_with_rack": 3,
+"share": 0.0192,
+"racks": 13,
+"by_source": {
+"Mapillary": 3,
+"oficial/alte": 10
+}
+},
+{
+"brand": "White Cap",
+"locations": 177,
+"locations_with_rack": 3,
+"share": 0.0169,
+"racks": 8,
+"by_source": {
+"Mapillary": 3,
+"oficial/alte": 5
+}
+},
+{
+"brand": "Ryder System, Inc.",
+"locations": 391,
+"locations_with_rack": 3,
+"share": 0.0077,
+"racks": 8,
+"by_source": {
+"oficial/alte": 6,
+"Mapillary": 2
+}
+},
+{
+"brand": "Buddy's Home Furnishings",
+"locations": 250,
+"locations_with_rack": 3,
+"share": 0.012,
+"racks": 3,
+"by_source": {
+"Mapillary": 2,
+"oficial/alte": 1
+}
+},
+{
+"brand": "Texas Health Family Care",
+"locations": 295,
+"locations_with_rack": 3,
+"share": 0.0102,
+"racks": 3,
+"by_source": {
+"oficial/alte": 2,
+"Mapillary": 1
+}
+},
+{
+"brand": "Linde Gas & Equipment",
+"locations": 282,
+"locations_with_rack": 3,
+"share": 0.0106,
+"racks": 5,
+"by_source": {
+"oficial/alte": 5
+}
+},
+{
+"brand": "Cracker Barrel Old Country Store",
+"locations": 689,
+"locations_with_rack": 3,
+"share": 0.0044,
+"racks": 3,
+"by_source": {
+"oficial/alte": 2,
+"Mapillary": 1
+}
+},
+{
+"brand": "Studio 6",
+"locations": 170,
+"locations_with_rack": 3,
+"share": 0.0176,
+"racks": 5,
+"by_source": {
+"oficial/alte": 5
+}
+},
+{
+"brand": "Regional Finance",
+"locations": 376,
+"locations_with_rack": 3,
+"share": 0.008,
+"racks": 3,
+"by_source": {
+"oficial/alte": 2,
+"Mapillary": 1
+}
+},
+{
+"brand": "Leslie Pools",
+"locations": 181,
+"locations_with_rack": 3,
+"share": 0.0166,
+"racks": 3,
+"by_source": {
+"oficial/alte": 3
+}
+},
+{
+"brand": "Intoxalock",
+"locations": 374,
+"locations_with_rack": 3,
+"share": 0.008,
+"racks": 4,
+"by_source": {
+"oficial/alte": 4
+}
+},
+{
+"brand": "SHOE DEPT.",
+"locations": 344,
+"locations_with_rack": 3,
+"share": 0.0087,
+"racks": 3,
+"by_source": {
+"oficial/alte": 3
+}
+},
+{
+"brand": "Super 8 by Wyndham",
+"locations": 172,
+"locations_with_rack": 3,
+"share": 0.0174,
+"racks": 3,
+"by_source": {
+"oficial/alte": 3
+}
+},
+{
+"brand": "cintas",
+"locations": 430,
+"locations_with_rack": 3,
+"share": 0.007,
+"racks": 4,
+"by_source": {
+"oficial/alte": 4
+}
+},
+{
+"brand": "iStorage",
+"locations": 171,
+"locations_with_rack": 3,
+"share": 0.0175,
+"racks": 3,
+"by_source": {
+"oficial/alte": 3
+}
+},
+{
+"brand": "Express Factory Outlet",
+"locations": 161,
+"locations_with_rack": 3,
+"share": 0.0186,
+"racks": 4,
+"by_source": {
+"oficial/alte": 2,
+"Mapillary": 2
+}
+},
+{
+"brand": "Amedisys",
+"locations": 287,
+"locations_with_rack": 3,
+"share": 0.0105,
+"racks": 3,
+"by_source": {
+"oficial/alte": 3
+}
+},
+{
+"brand": "WoodSpring Suites",
+"locations": 237,
+"locations_with_rack": 3,
+"share": 0.0127,
+"racks": 3,
+"by_source": {
+"oficial/alte": 3
+}
+},
+{
+"brand": "RNR Tire Express",
+"locations": 211,
+"locations_with_rack": 3,
+"share": 0.0142,
+"racks": 3,
+"by_source": {
+"oficial/alte": 2,
+"Mapillary": 1
+}
+},
+{
+"brand": "TNT Fireworks Warehouse",
+"locations": 183,
+"locations_with_rack": 3,
+"share": 0.0164,
+"racks": 3,
+"by_source": {
+"oficial/alte": 3
+}
+},
+{
+"brand": "Tint World",
+"locations": 161,
+"locations_with_rack": 3,
+"share": 0.0186,
+"racks": 4,
+"by_source": {
+"oficial/alte": 4
+}
+},
+{
+"brand": "Bricks & Minifigs Canby",
+"locations": 172,
+"locations_with_rack": 3,
+"share": 0.0174,
+"racks": 9,
+"by_source": {
+"oficial/alte": 9
+}
+},
+{
+"brand": "Glo Tanning",
+"locations": 150,
+"locations_with_rack": 3,
+"share": 0.02,
+"racks": 3,
+"by_source": {
+"oficial/alte": 2,
+"Mapillary": 1
+}
+},
+{
+"brand": "Splash Car Wash & 10-Minute Oil Change",
+"locations": 209,
+"locations_with_rack": 3,
+"share": 0.0144,
+"racks": 3,
+"by_source": {
+"Mapillary": 1,
+"oficial/alte": 2
+}
+},
+{
+"brand": "Kwik Kar",
+"locations": 189,
+"locations_with_rack": 3,
+"share": 0.0159,
+"racks": 3,
+"by_source": {
+"Mapillary": 2,
+"oficial/alte": 1
+}
+},
+{
+"brand": "LL Flooring",
+"locations": 217,
+"locations_with_rack": 3,
+"share": 0.0138,
+"racks": 5,
+"by_source": {
+"oficial/alte": 5
+}
+},
+{
+"brand": "Interstate All Battery Center",
+"locations": 157,
+"locations_with_rack": 3,
+"share": 0.0191,
+"racks": 8,
+"by_source": {
+"oficial/alte": 8
+}
+},
+{
+"brand": "First State Bank",
+"locations": 160,
+"locations_with_rack": 3,
+"share": 0.0187,
+"racks": 9,
+"by_source": {
+"oficial/alte": 9
+}
+},
+{
+"brand": "Winn-Dixie",
+"locations": 165,
+"locations_with_rack": 3,
+"share": 0.0182,
+"racks": 6,
+"by_source": {
+"oficial/alte": 6
+}
+},
+{
+"brand": "Strickland Brothers 10 Minute Oil Change",
+"locations": 225,
+"locations_with_rack": 3,
+"share": 0.0133,
+"racks": 3,
+"by_source": {
+"oficial/alte": 2,
+"Mapillary": 1
+}
+},
+{
+"brand": "Pinch A Penny Pool Patio Spa",
+"locations": 219,
+"locations_with_rack": 3,
+"share": 0.0137,
+"racks": 3,
+"by_source": {
+"oficial/alte": 3
+}
+},
+{
+"brand": "KB Home",
+"locations": 176,
+"locations_with_rack": 3,
+"share": 0.017,
+"racks": 5,
+"by_source": {
+"oficial/alte": 5
+}
+},
+{
+"brand": "Phantom Fireworks Tents Phoenix",
+"locations": 280,
+"locations_with_rack": 3,
+"share": 0.0107,
+"racks": 6,
+"by_source": {
+"oficial/alte": 1,
+"Mapillary": 5
+}
+},
+{
+"brand": "US Storage Centers",
+"locations": 165,
+"locations_with_rack": 3,
+"share": 0.0182,
+"racks": 4,
+"by_source": {
+"Mapillary": 2,
+"oficial/alte": 2
+}
+},
+{
+"brand": "AdventHealth",
+"locations": 176,
+"locations_with_rack": 3,
+"share": 0.017,
+"racks": 4,
+"by_source": {
+"oficial/alte": 4
+}
+},
+{
+"brand": "Camp Bow Wow",
+"locations": 224,
+"locations_with_rack": 3,
+"share": 0.0134,
+"racks": 6,
+"by_source": {
+"oficial/alte": 6
+}
+},
+{
+"brand": "Belk",
+"locations": 281,
+"locations_with_rack": 3,
+"share": 0.0107,
+"racks": 5,
+"by_source": {
+"oficial/alte": 5
+}
+},
+{
+"brand": "Rubio's",
+"locations": 157,
+"locations_with_rack": 3,
+"share": 0.0191,
+"racks": 4,
+"by_source": {
+"oficial/alte": 4
+}
+},
+{
+"brand": "Tradehome Shoes",
+"locations": 183,
+"locations_with_rack": 3,
+"share": 0.0164,
+"racks": 3,
+"by_source": {
+"oficial/alte": 3
+}
+},
+{
+"brand": "American Deli",
+"locations": 216,
+"locations_with_rack": 3,
+"share": 0.0139,
+"racks": 5,
+"by_source": {
+"oficial/alte": 5
+}
+},
+{
+"brand": "Fast Pace Health",
+"locations": 253,
+"locations_with_rack": 3,
+"share": 0.0119,
+"racks": 4,
+"by_source": {
+"oficial/alte": 4
+}
+},
+{
+"brand": "Family Fare",
+"locations": 160,
+"locations_with_rack": 3,
+"share": 0.0187,
+"racks": 4,
+"by_source": {
+"oficial/alte": 4
+}
+},
+{
+"brand": "Kwik Star",
+"locations": 175,
+"locations_with_rack": 3,
+"share": 0.0171,
+"racks": 4,
+"by_source": {
+"Mapillary": 3,
+"oficial/alte": 1
+}
+},
+{
+"brand": "truenorth",
+"locations": 179,
+"locations_with_rack": 3,
+"share": 0.0168,
+"racks": 3,
+"by_source": {
+"oficial/alte": 1,
+"Mapillary": 2
+}
+},
+{
+"brand": "Lincoln",
+"locations": 327,
+"locations_with_rack": 2,
+"share": 0.0061,
+"racks": 5,
+"by_source": {
+"oficial/alte": 4,
+"Mapillary": 1
+}
+},
+{
+"brand": "Pittsburgh Paints",
+"locations": 197,
+"locations_with_rack": 2,
+"share": 0.0102,
+"racks": 4,
+"by_source": {
+"oficial/alte": 2,
+"Mapillary": 2
+}
+},
+{
+"brand": "Helzberg Diamonds",
+"locations": 169,
+"locations_with_rack": 2,
+"share": 0.0118,
+"racks": 2,
+"by_source": {
+"oficial/alte": 2
+}
+},
+{
+"brand": "LKQ Corporation",
+"locations": 260,
+"locations_with_rack": 2,
+"share": 0.0077,
+"racks": 2,
+"by_source": {
+"oficial/alte": 1,
+"Mapillary": 1
+}
+},
+{
+"brand": "Davi Nails",
+"locations": 181,
+"locations_with_rack": 2,
+"share": 0.011,
+"racks": 2,
+"by_source": {
+"oficial/alte": 1,
+"Mapillary": 1
+}
+},
+{
+"brand": "Cheddar's Scratch Kitchen",
+"locations": 184,
+"locations_with_rack": 2,
+"share": 0.0109,
+"racks": 2,
+"by_source": {
+"oficial/alte": 2
+}
+},
+{
+"brand": "Restaurant Depot",
+"locations": 156,
+"locations_with_rack": 2,
+"share": 0.0128,
+"racks": 2,
+"by_source": {
+"oficial/alte": 2
+}
+},
+{
+"brand": "Eyemart Express",
+"locations": 241,
+"locations_with_rack": 2,
+"share": 0.0083,
+"racks": 5,
+"by_source": {
+"Mapillary": 2,
+"oficial/alte": 3
+}
+},
+{
+"brand": "OYO Rooms",
+"locations": 233,
+"locations_with_rack": 2,
+"share": 0.0086,
+"racks": 2,
+"by_source": {
+"oficial/alte": 2
+}
+},
+{
+"brand": "OYO",
+"locations": 316,
+"locations_with_rack": 2,
+"share": 0.0063,
+"racks": 5,
+"by_source": {
+"oficial/alte": 4,
+"Mapillary": 1
+}
+},
+{
+"brand": "Rug Doctor",
+"locations": 379,
+"locations_with_rack": 2,
+"share": 0.0053,
+"racks": 2,
+"by_source": {
+"oficial/alte": 2
+}
+},
+{
+"brand": "Ollie's",
+"locations": 591,
+"locations_with_rack": 2,
+"share": 0.0034,
+"racks": 2,
+"by_source": {
+"oficial/alte": 2
+}
+},
+{
+"brand": "Woodforest National Bank",
+"locations": 323,
+"locations_with_rack": 2,
+"share": 0.0062,
+"racks": 2,
+"by_source": {
+"Mapillary": 1,
+"oficial/alte": 1
+}
+},
+{
+"brand": "United Rentals",
+"locations": 817,
+"locations_with_rack": 2,
+"share": 0.0024,
+"racks": 2,
+"by_source": {
+"oficial/alte": 1,
+"Mapillary": 1
+}
+},
+{
+"brand": "Huddle House",
+"locations": 273,
+"locations_with_rack": 2,
+"share": 0.0073,
+"racks": 2,
+"by_source": {
+"Mapillary": 2
+}
+},
+{
+"brand": "Kampgrounds of America, Inc.",
+"locations": 423,
+"locations_with_rack": 2,
+"share": 0.0047,
+"racks": 2,
+"by_source": {
+"oficial/alte": 2
+}
+},
+{
+"brand": "Direct Auto Insurance",
+"locations": 256,
+"locations_with_rack": 2,
+"share": 0.0078,
+"racks": 2,
+"by_source": {
+"oficial/alte": 2
+}
+},
+{
+"brand": "Sea-Doo",
+"locations": 190,
+"locations_with_rack": 2,
+"share": 0.0105,
+"racks": 6,
+"by_source": {
+"oficial/alte": 5,
+"Mapillary": 1
+}
+},
+{
+"brand": "Fastest Labs",
+"locations": 168,
+"locations_with_rack": 2,
+"share": 0.0119,
+"racks": 3,
+"by_source": {
+"oficial/alte": 2,
+"Mapillary": 1
+}
+},
+{
+"brand": "Budget Inn",
+"locations": 192,
+"locations_with_rack": 2,
+"share": 0.0104,
+"racks": 5,
+"by_source": {
+"Mapillary": 5
+}
+},
+{
+"brand": "Petsense by Tractor Supply",
+"locations": 194,
+"locations_with_rack": 2,
+"share": 0.0103,
+"racks": 5,
+"by_source": {
+"oficial/alte": 5
+}
+},
+{
+"brand": "ServiceMaster Restore",
+"locations": 204,
+"locations_with_rack": 2,
+"share": 0.0098,
+"racks": 2,
+"by_source": {
+"oficial/alte": 2
+}
+},
+{
+"brand": "Motel 6 Morehead",
+"locations": 161,
+"locations_with_rack": 2,
+"share": 0.0124,
+"racks": 3,
+"by_source": {
+"oficial/alte": 3
+}
+},
+{
+"brand": "SmartStop Self Storage",
+"locations": 188,
+"locations_with_rack": 2,
+"share": 0.0106,
+"racks": 3,
+"by_source": {
+"oficial/alte": 3
+}
+},
+{
+"brand": "Carrabba's Italian Grill",
+"locations": 224,
+"locations_with_rack": 2,
+"share": 0.0089,
+"racks": 2,
+"by_source": {
+"oficial/alte": 2
+}
+},
+{
+"brand": "Bob Evans",
+"locations": 432,
+"locations_with_rack": 2,
+"share": 0.0046,
+"racks": 2,
+"by_source": {
+"oficial/alte": 2
+}
+},
+{
+"brand": "Morgan Properties",
+"locations": 290,
+"locations_with_rack": 2,
+"share": 0.0069,
+"racks": 3,
+"by_source": {
+"oficial/alte": 3
+}
+},
+{
+"brand": "IFixandRepair",
+"locations": 175,
+"locations_with_rack": 2,
+"share": 0.0114,
+"racks": 2,
+"by_source": {
+"oficial/alte": 2
+}
+},
+{
+"brand": "Express Oil Change & Tire Engineers",
+"locations": 386,
+"locations_with_rack": 2,
+"share": 0.0052,
+"racks": 2,
+"by_source": {
+"oficial/alte": 2
+}
+},
+{
+"brand": "La Petite Academy",
+"locations": 309,
+"locations_with_rack": 2,
+"share": 0.0065,
+"racks": 2,
+"by_source": {
+"oficial/alte": 2
+}
+},
+{
+"brand": "Lennar",
+"locations": 455,
+"locations_with_rack": 2,
+"share": 0.0044,
+"racks": 3,
+"by_source": {
+"oficial/alte": 1,
+"Mapillary": 2
+}
+},
+{
+"brand": "Meritage Homes",
+"locations": 199,
+"locations_with_rack": 2,
+"share": 0.0101,
+"racks": 2,
+"by_source": {
+"oficial/alte": 1,
+"Mapillary": 1
+}
+},
+{
+"brand": "Ollie's Bargain Outlet",
+"locations": 174,
+"locations_with_rack": 2,
+"share": 0.0115,
+"racks": 2,
+"by_source": {
+"Mapillary": 1,
+"oficial/alte": 1
+}
+},
+{
+"brand": "Workout Anytime",
+"locations": 186,
+"locations_with_rack": 2,
+"share": 0.0108,
+"racks": 2,
+"by_source": {
+"oficial/alte": 1,
+"Mapillary": 1
+}
+},
+{
+"brand": "Best Brains Learning Centers",
+"locations": 183,
+"locations_with_rack": 2,
+"share": 0.0109,
+"racks": 2,
+"by_source": {
+"Mapillary": 1,
+"oficial/alte": 1
+}
+},
+{
+"brand": "TravelCenters-TA-Petro",
+"locations": 286,
+"locations_with_rack": 2,
+"share": 0.007,
+"racks": 5,
+"by_source": {
+"Mapillary": 5
+}
+},
+{
+"brand": "Fazoli's",
+"locations": 200,
+"locations_with_rack": 2,
+"share": 0.01,
+"racks": 2,
+"by_source": {
+"oficial/alte": 2
+}
+},
+{
+"brand": "Baptist Health Medical Center",
+"locations": 185,
+"locations_with_rack": 2,
+"share": 0.0108,
+"racks": 2,
+"by_source": {
+"oficial/alte": 2
+}
+},
+{
+"brand": "Zips Car Wash",
+"locations": 182,
+"locations_with_rack": 2,
+"share": 0.011,
+"racks": 2,
+"by_source": {
+"oficial/alte": 2
+}
+},
+{
+"brand": "Service King Collision",
+"locations": 178,
+"locations_with_rack": 2,
+"share": 0.0112,
+"racks": 3,
+"by_source": {
+"oficial/alte": 3
+}
+},
+{
+"brand": "Community Choice Financial",
+"locations": 254,
+"locations_with_rack": 2,
+"share": 0.0079,
+"racks": 3,
+"by_source": {
+"oficial/alte": 1,
+"Mapillary": 2
+}
+},
+{
+"brand": "Brookshire Brothers",
+"locations": 180,
+"locations_with_rack": 2,
+"share": 0.0111,
+"racks": 16,
+"by_source": {
+"oficial/alte": 6,
+"Mapillary": 10
+}
+},
+{
+"brand": "Shoe Sensation",
+"locations": 232,
+"locations_with_rack": 2,
+"share": 0.0086,
+"racks": 2,
+"by_source": {
+"oficial/alte": 2
+}
+},
+{
+"brand": "Childcare Network",
+"locations": 351,
+"locations_with_rack": 2,
+"share": 0.0057,
+"racks": 5,
+"by_source": {
+"oficial/alte": 3,
+"Mapillary": 2
+}
+},
+{
+"brand": "Braums",
+"locations": 204,
+"locations_with_rack": 2,
+"share": 0.0098,
+"racks": 2,
+"by_source": {
+"oficial/alte": 2
+}
+},
+{
+"brand": "Norton Healthcare",
+"locations": 1666,
+"locations_with_rack": 2,
+"share": 0.0012,
+"racks": 2,
+"by_source": {
+"oficial/alte": 2
+}
+},
+{
+"brand": "Northside Hospital",
+"locations": 287,
+"locations_with_rack": 2,
+"share": 0.007,
+"racks": 3,
+"by_source": {
+"oficial/alte": 1,
+"Mapillary": 2
+}
+},
+{
+"brand": "QuickChek",
+"locations": 271,
+"locations_with_rack": 2,
+"share": 0.0074,
+"racks": 2,
+"by_source": {
+"oficial/alte": 2
+}
+},
+{
+"brand": "FAST STOP",
+"locations": 157,
+"locations_with_rack": 2,
+"share": 0.0127,
+"racks": 3,
+"by_source": {
+"Mapillary": 3
+}
+},
+{
+"brand": "Franciscan Health",
+"locations": 154,
+"locations_with_rack": 2,
+"share": 0.013,
+"racks": 3,
+"by_source": {
+"oficial/alte": 3
+}
+},
+{
+"brand": "XPO Logistics",
+"locations": 328,
+"locations_with_rack": 1,
+"share": 0.003,
+"racks": 1,
+"by_source": {
+"Mapillary": 1
+}
+},
+{
+"brand": "OfficeMax",
+"locations": 196,
+"locations_with_rack": 1,
+"share": 0.0051,
+"racks": 1,
+"by_source": {
+"oficial/alte": 1
+}
+},
+{
+"brand": "Spencer\u2019s Hair Salon",
+"locations": 244,
+"locations_with_rack": 1,
+"share": 0.0041,
+"racks": 1,
+"by_source": {
+"oficial/alte": 1
+}
+},
+{
+"brand": "SiteOne Landscape Supply",
+"locations": 405,
+"locations_with_rack": 1,
+"share": 0.0025,
+"racks": 1,
+"by_source": {
+"oficial/alte": 1
+}
+},
+{
+"brand": "Window World",
+"locations": 154,
+"locations_with_rack": 1,
+"share": 0.0065,
+"racks": 1,
+"by_source": {
+"oficial/alte": 1
+}
+},
+{
+"brand": "Quick Lane Dominicana",
+"locations": 377,
+"locations_with_rack": 1,
+"share": 0.0027,
+"racks": 1,
+"by_source": {
+"oficial/alte": 1
+}
+},
+{
+"brand": "Lamar",
+"locations": 173,
+"locations_with_rack": 1,
+"share": 0.0058,
+"racks": 1,
+"by_source": {
+"oficial/alte": 1
+}
+},
+{
+"brand": "Mariner Finance",
+"locations": 277,
+"locations_with_rack": 1,
+"share": 0.0036,
+"racks": 1,
+"by_source": {
+"Mapillary": 1
+}
+},
+{
+"brand": "Southern Tire Mart",
+"locations": 196,
+"locations_with_rack": 1,
+"share": 0.0051,
+"racks": 1,
+"by_source": {
+"Mapillary": 1
+}
+},
+{
+"brand": "Ferrellgas",
+"locations": 663,
+"locations_with_rack": 1,
+"share": 0.0015,
+"racks": 1,
+"by_source": {
+"Mapillary": 1
+}
+},
+{
+"brand": "Saia LTL Freight",
+"locations": 174,
+"locations_with_rack": 1,
+"share": 0.0057,
+"racks": 1,
+"by_source": {
+"oficial/alte": 1
+}
+},
+{
+"brand": "Gateway Mortgage",
+"locations": 150,
+"locations_with_rack": 1,
+"share": 0.0067,
+"racks": 6,
+"by_source": {
+"oficial/alte": 6
+}
+},
+{
+"brand": "FleetPride",
+"locations": 336,
+"locations_with_rack": 1,
+"share": 0.003,
+"racks": 1,
+"by_source": {
+"Mapillary": 1
+}
+},
+{
+"brand": "Interim HealthCare",
+"locations": 159,
+"locations_with_rack": 1,
+"share": 0.0063,
+"racks": 4,
+"by_source": {
+"oficial/alte": 4
+}
+},
+{
+"brand": "Johnstone Supply",
+"locations": 184,
+"locations_with_rack": 1,
+"share": 0.0054,
+"racks": 7,
+"by_source": {
+"oficial/alte": 7
+}
+},
+{
+"brand": "Valvoline Express Care",
+"locations": 161,
+"locations_with_rack": 1,
+"share": 0.0062,
+"racks": 1,
+"by_source": {
+"oficial/alte": 1
+}
+},
+{
+"brand": "AmeriGas",
+"locations": 268,
+"locations_with_rack": 1,
+"share": 0.0037,
+"racks": 1,
+"by_source": {
+"Mapillary": 1
+}
+},
+{
+"brand": "Baymont by Wyndham",
+"locations": 313,
+"locations_with_rack": 1,
+"share": 0.0032,
+"racks": 1,
+"by_source": {
+"oficial/alte": 1
+}
+},
+{
+"brand": "International Paper",
+"locations": 194,
+"locations_with_rack": 1,
+"share": 0.0052,
+"racks": 4,
+"by_source": {
+"oficial/alte": 4
+}
+},
+{
+"brand": "OYO USA",
+"locations": 168,
+"locations_with_rack": 1,
+"share": 0.006,
+"racks": 1,
+"by_source": {
+"oficial/alte": 1
+}
+},
+{
+"brand": "Tidal Wave Auto Spa",
+"locations": 308,
+"locations_with_rack": 1,
+"share": 0.0032,
+"racks": 2,
+"by_source": {
+"Mapillary": 2
+}
+},
+{
+"brand": "Fedex Freight - NEM",
+"locations": 186,
+"locations_with_rack": 1,
+"share": 0.0054,
+"racks": 1,
+"by_source": {
+"oficial/alte": 1
+}
+},
+{
+"brand": "The Yankee Candle Company",
+"locations": 190,
+"locations_with_rack": 1,
+"share": 0.0053,
+"racks": 1,
+"by_source": {
+"oficial/alte": 1
+}
+},
+{
+"brand": "Tire Kingdom",
+"locations": 207,
+"locations_with_rack": 1,
+"share": 0.0048,
+"racks": 1,
+"by_source": {
+"Mapillary": 1
+}
+},
+{
+"brand": "Tommy's Express Car Wash",
+"locations": 263,
+"locations_with_rack": 1,
+"share": 0.0038,
+"racks": 9,
+"by_source": {
+"oficial/alte": 9
+}
+},
+{
+"brand": "Perkins",
+"locations": 239,
+"locations_with_rack": 1,
+"share": 0.0042,
+"racks": 1,
+"by_source": {
+"oficial/alte": 1
+}
+},
+{
+"brand": "Quality Inn",
+"locations": 183,
+"locations_with_rack": 1,
+"share": 0.0055,
+"racks": 1,
+"by_source": {
+"oficial/alte": 1
+}
+},
+{
+"brand": "M/I Homes, Inc.",
+"locations": 165,
+"locations_with_rack": 1,
+"share": 0.0061,
+"racks": 1,
+"by_source": {
+"oficial/alte": 1
+}
+},
+{
+"brand": "Captain D's",
+"locations": 535,
+"locations_with_rack": 1,
+"share": 0.0019,
+"racks": 1,
+"by_source": {
+"Mapillary": 1
+}
+},
+{
+"brand": "Brookshire's",
+"locations": 210,
+"locations_with_rack": 1,
+"share": 0.0048,
+"racks": 2,
+"by_source": {
+"Mapillary": 1,
+"oficial/alte": 1
+}
+},
+{
+"brand": "Aspirus Health",
+"locations": 151,
+"locations_with_rack": 1,
+"share": 0.0066,
+"racks": 1,
+"by_source": {
+"oficial/alte": 1
+}
+},
+{
+"brand": "Daylight Donuts of Portales",
+"locations": 204,
+"locations_with_rack": 0,
+"share": 0.0,
+"racks": 0,
+"by_source": {}
+},
+{
+"brand": "Clayton",
+"locations": 407,
+"locations_with_rack": 0,
+"share": 0.0,
+"racks": 0,
+"by_source": {}
+},
+{
+"brand": "Check 'n Go",
+"locations": 153,
+"locations_with_rack": 0,
+"share": 0.0,
+"racks": 0,
+"by_source": {}
+},
+{
+"brand": "Leslie's Pool Supplies",
+"locations": 171,
+"locations_with_rack": 0,
+"share": 0.0,
+"racks": 0,
+"by_source": {}
+},
+{
+"brand": "Frito-Lay - The Boston Zone",
+"locations": 216,
+"locations_with_rack": 0,
+"share": 0.0,
+"racks": 0,
+"by_source": {}
+},
+{
+"brand": "Mitsubishi Motors",
+"locations": 181,
+"locations_with_rack": 0,
+"share": 0.0,
+"racks": 0,
+"by_source": {}
+},
+{
+"brand": "Love",
+"locations": 192,
+"locations_with_rack": 0,
+"share": 0.0,
+"racks": 0,
+"by_source": {}
+},
+{
+"brand": "Estes Express Lines",
+"locations": 162,
+"locations_with_rack": 0,
+"share": 0.0,
+"racks": 0,
+"by_source": {}
+},
+{
+"brand": "Books-A-Million",
+"locations": 158,
+"locations_with_rack": 0,
+"share": 0.0,
+"racks": 0,
+"by_source": {}
+},
+{
+"brand": "Big Lots",
+"locations": 243,
+"locations_with_rack": 0,
+"share": 0.0,
+"racks": 0,
+"by_source": {}
+},
+{
+"brand": "Commercial Tire",
+"locations": 272,
+"locations_with_rack": 0,
+"share": 0.0,
+"racks": 0,
+"by_source": {}
+},
+{
+"brand": "Nutrien Ag Solutions : South-Central Division",
+"locations": 171,
+"locations_with_rack": 0,
+"share": 0.0,
+"racks": 0,
+"by_source": {}
+},
+{
+"brand": "InTown Suites - Hattiesburg",
+"locations": 173,
+"locations_with_rack": 0,
+"share": 0.0,
+"racks": 0,
+"by_source": {}
+},
+{
+"brand": "BLU Beach Bar & Grill",
+"locations": 182,
+"locations_with_rack": 0,
+"share": 0.0,
+"racks": 0,
+"by_source": {}
+},
+{
+"brand": "Estrella Insurance",
+"locations": 213,
+"locations_with_rack": 0,
+"share": 0.0,
+"racks": 0,
+"by_source": {}
+},
+{
+"brand": "my MH community",
+"locations": 169,
+"locations_with_rack": 0,
+"share": 0.0,
+"racks": 0,
+"by_source": {}
+},
+{
+"brand": "Camping World",
+"locations": 210,
+"locations_with_rack": 0,
+"share": 0.0,
+"racks": 0,
+"by_source": {}
+},
+{
+"brand": "Sun Outdoors",
+"locations": 179,
+"locations_with_rack": 0,
+"share": 0.0,
+"racks": 0,
+"by_source": {}
+},
+{
+"brand": "Mavis",
+"locations": 155,
+"locations_with_rack": 0,
+"share": 0.0,
+"racks": 0,
+"by_source": {}
+},
+{
+"brand": "84 Lumber Company",
+"locations": 224,
+"locations_with_rack": 0,
+"share": 0.0,
+"racks": 0,
+"by_source": {}
+},
+{
+"brand": "Storage Rentals of America",
+"locations": 237,
+"locations_with_rack": 0,
+"share": 0.0,
+"racks": 0,
+"by_source": {}
+},
+{
+"brand": "Rural King",
+"locations": 162,
+"locations_with_rack": 0,
+"share": 0.0,
+"racks": 0,
+"by_source": {}
+},
+{
+"brand": "memorialplanning.com",
+"locations": 306,
+"locations_with_rack": 0,
+"share": 0.0,
+"racks": 0,
+"by_source": {}
+},
+{
+"brand": "SHOE SHOW",
+"locations": 288,
+"locations_with_rack": 0,
+"share": 0.0,
+"racks": 0,
+"by_source": {}
+},
+{
+"brand": "Roses Express",
+"locations": 156,
+"locations_with_rack": 0,
+"share": 0.0,
+"racks": 0,
+"by_source": {}
+},
+{
+"brand": "West State Street",
+"locations": 169,
+"locations_with_rack": 0,
+"share": 0.0,
+"racks": 0,
+"by_source": {}
+},
+{
+"brand": "SecurCare Self Storage",
+"locations": 193,
+"locations_with_rack": 0,
+"share": 0.0,
+"racks": 0,
+"by_source": {}
+},
+{
+"brand": "Factory Connection",
+"locations": 226,
+"locations_with_rack": 0,
+"share": 0.0,
+"racks": 0,
+"by_source": {}
+},
+{
+"brand": "CEFCO Convenience Stores",
+"locations": 162,
+"locations_with_rack": 0,
+"share": 0.0,
+"racks": 0,
+"by_source": {}
+},
+{
+"brand": "BomgaarsSupply",
+"locations": 157,
+"locations_with_rack": 0,
+"share": 0.0,
+"racks": 0,
+"by_source": {}
+},
+{
+"brand": "Farmers Home Furniture",
+"locations": 273,
+"locations_with_rack": 0,
+"share": 0.0,
+"racks": 0,
+"by_source": {}
+},
+{
+"brand": "Piggly Wiggly - Midlands",
+"locations": 247,
+"locations_with_rack": 0,
+"share": 0.0,
+"racks": 0,
+"by_source": {}
+},
+{
+"brand": "Tire Discounters",
+"locations": 200,
+"locations_with_rack": 0,
+"share": 0.0,
+"racks": 0,
+"by_source": {}
+},
+{
+"brand": "Alfa Insurance",
+"locations": 152,
+"locations_with_rack": 0,
+"share": 0.0,
+"racks": 0,
+"by_source": {}
+},
+{
+"brand": "Ocean State Job Lot",
+"locations": 165,
+"locations_with_rack": 0,
+"share": 0.0,
+"racks": 0,
+"by_source": {}
+},
+{
+"brand": "Pomp's Tire Service",
+"locations": 174,
+"locations_with_rack": 0,
+"share": 0.0,
+"racks": 0,
+"by_source": {}
+},
+{
+"brand": "Twin Cities Orthopedics",
+"locations": 317,
+"locations_with_rack": 0,
+"share": 0.0,
+"racks": 0,
+"by_source": {}
+}
+]
+}
