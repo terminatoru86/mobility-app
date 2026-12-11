@@ -44,6 +44,14 @@ YES = {'y', 'yes', 'true', '1', 'open', 'allowed', 'managed', 'permitted', 'desi
 NAME_FIELDS = ('trail_name', 'trailname', 'trlname', 'trail_nm', 'name', 'trail', 'label', 'route_name', 'pathname', 'segment_name', 'full_name', 'on_street', 'strname', 'routename', 'path_name')
 # layers the search does not find, added by hand (url, where, layer text, source, owner)
 FIXED = [
+    # National Park Service: trails whose listed uses include bicycles (all parks, NPS national dataset)
+    ('https://mapservices.nps.gov/arcgis/rest/services/NationalDatasets/NPS_Public_Trails_Geographic/FeatureServer/0',
+     "UPPER(TRLUSE) LIKE '%BICYCLE%' AND (OPENTOPUBLIC IS NULL OR OPENTOPUBLIC <> 'No') AND (TRLSTATUS IS NULL OR UPPER(TRLSTATUS) NOT LIKE '%PLAN%')",
+     'National park trails open to bicycles', 'NPS Public Trails · National Park Service', 'National Park Service'),
+    # US Forest Service: National Forest System trails where bicycles are a managed or accepted use (season dates)
+    ('https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_TrailNFSPublish_01/MapServer/0',
+     "BICYCLE_MANAGED IS NOT NULL OR BICYCLE_ACCPT IS NOT NULL",
+     'National forest trails', 'National Forest System Trails · USDA Forest Service', 'USDA Forest Service'),
     ('https://services2.arcgis.com/CyVvlIiUfRBmMQuu/arcgis/rest/services/Bikeways_and_Trails/FeatureServer/0', "STATUS='Active'",
      'Bikeways and Trails', 'Bikeways and Trails · City of Virginia Beach', 'City of Virginia Beach'),
     ('https://services2.arcgis.com/CyVvlIiUfRBmMQuu/arcgis/rest/services/Bikeways_and_Trail_Facilities/FeatureServer/0', '1=1',
@@ -130,7 +138,8 @@ def http(url, timeout=90):
 
 def _yes(v):
     v = str(v).strip().lower()
-    return v in YES or v.startswith('yes')
+    # US Forest Service trail layers give the season when a use is managed / accepted, e.g. '06/01-10/31'
+    return v in YES or v.startswith('yes') or bool(re.match(r'\d{2}/\d{2}\s*-\s*\d{2}/\d{2}', v))
 
 
 def kinds_of(props, layer_text):
@@ -138,6 +147,8 @@ def kinds_of(props, layer_text):
     column, the layer itself has to be about bike paths (or motorcycle routes)."""
     out = set()
     for f in props:
+        if re.search(r'restrict|prohib|discourag|closed', f, re.I):
+            continue
         if BIKE_FIELD.search(f) and _yes(props.get(f)):
             out.add('bicycle')
         if MOTO_FIELD.search(f) and _yes(props.get(f)):
