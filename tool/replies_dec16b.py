@@ -132,10 +132,10 @@ def webmaps():
     dump('riverton_ut.json', 'riverton', rows, S('Riverton City UT'))
     dump('elkins_wv.json', 'elkins', [(x['properties'].get('trailName') or x['properties'].get('name') or 'Elkins trail', f"Trail ({x['properties'].get('trailSurface')})", G(x)) for x in wl('Elkins WV', 'Elkins_Trails') if x['properties'].get('bike') == 'Yes'],
          S('City of Elkins WV') + ' (bike=Yes only)', kind='mtb')
-if not set(sys.argv) & {'EXTRA','TEXT','BUR'}:
+if not set(sys.argv) & {'EXTRA','TEXT','BUR','HH'}:
   for f in [statesville, claremont, fairfield_ct, northglenn, mariposa, webmaps]:
     run(f)
-if not set(sys.argv) & {'EXTRA','TEXT','BUR'}:
+if not set(sys.argv) & {'EXTRA','TEXT','BUR','HH'}:
   print('points', len(pts), collections.Counter(p[3]['amenity'] for p in pts))
   print('added, dup', add_pts.add(pts, 12))
   json.dump({'lines': STAT, 'points': len(pts)}, open('/home/claude/d16c/dec16b_stats.json', 'w'))
@@ -169,3 +169,20 @@ def burbank_indianwells():
          'City of Indian Wells CA records reply (ShareFile Bikeways.gdb, existing classes), Dec 2026')
 if __name__ == '__main__' and 'BUR' in sys.argv:
     pts.clear(); run(burbank_indianwells); print(add_pts.add(pts, 12))
+def howard_herriman():
+    D4 = '/home/claude/d16f/'
+    S = 'Howard County MD PIA0003859 reply (2026 Existing Bike Facilities, signed routes), Dec 2026'
+    h = gpd.read_file(D4 + 'hc/2026 Existing Bike Facilities.shp').to_crs(4326)
+    rows = [('Columbia pathway' if x.Owner == 'Columbia Association' else 'Howard County bikeway', str(x.BMC_FACI_1), x.geometry) for _, x in h.iterrows()]
+    for f, n in [('MD 32 Signed Bike Route.shp', 'MD 32 signed bike route'), ('Indigo Route.shp', 'Indigo Route')]:
+        rows += [(n, 'Signed bike route', g) for g in gpd.read_file(D4 + 'hc/' + f).to_crs(4326).geometry]
+    dump('howard_county_md.json', 'howardmd', rows, S)
+    S2 = 'Herriman City UT GRAMA reply (OneDrive: bike lanes, trails/paths, racks), Dec 2026'
+    l = gpd.read_file(D4 + 'her/BikeLane.shp').to_crs(4326)
+    t = gpd.read_file(D4 + 'her/BikeTrailsPaths.shp').to_crs(4326); t = t[t.DIFFICULIT.fillna('') != 'HIKING ONLY']
+    dump('herriman_ut.json', 'herriman', [('Herriman bike lane', 'Bike lane', g) for g in l.geometry] +
+         [(x.NAME if isinstance(x.NAME, str) and x.NAME.strip() else 'Herriman trail', f'{x.Type} trail', x.geometry) for _, x in t[t.Type.isin(['Paved', 'Dual'])].iterrows()], S2)
+    dump('herriman_ut_mtb.json', 'herrimanmtb', [(x.NAME if isinstance(x.NAME, str) and x.NAME.strip() else 'Herriman dirt trail', f'{x.Type} trail ({str(x.DIFFICULIT).lower()})', x.geometry) for _, x in t[~t.Type.isin(['Paved', 'Dual'])].iterrows()], S2, kind='mtb')
+    ptsof(gpd.read_file(D4 + 'her/BikeRack.shp'), 'herriman', lambda x: rack(S2, f'Bike rack - {x.Name}' if isinstance(x.Name, str) else None))
+if __name__ == '__main__' and 'HH' in sys.argv:
+    pts.clear(); run(howard_herriman); print(add_pts.add(pts, 12))
