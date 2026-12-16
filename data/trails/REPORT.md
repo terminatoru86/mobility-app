@@ -1,17 +1,15 @@
-# Bike routes found (206622 routes, 1,118,942 km, file 56.2 MB)
+# Bike routes found (194633 routes, 1,069,856 km, file 53.2 MB)
 
-By source: {'Official layers': 202208, 'OpenStreetMap': 4414}
-By kind: {'motorcycle': 60032, 'bicycle': 144825, 'hiking': 475, 'mtb': 1290}
-OpenStreetMap network (ncn national, rcn regional, lcn local): {'-': 202727, 'lcn': 3158, 'rcn': 412, 'The Circuit Trails': 119, 'ncn': 38, 'US:CA:Scenic': 17, 'US:AZ:Scenic': 12, 'US:NY:Parkway:NYC': 11}
-Longer than 10 km: 27155 · longer than 50 km: 50
+By source: {'Official layers': 187095, 'OpenStreetMap': 7538}
+By kind: {'motorcycle': 51372, 'bicycle': 141026, 'hiking': 475, 'mtb': 1760}
+OpenStreetMap network (ncn national, rcn regional, lcn local): {'-': 188077, 'lcn': 5192, 'rcn': 951, 'The Circuit Trails': 119, 'ncn': 51, 'US:CA:Scenic': 17, 'US:IA:Scenic': 15, 'US:AZ:Scenic': 12}
+Longer than 10 km: 26294 · longer than 50 km: 50
 
 ## Operators with the most routes
 - NFGMobile_Publisher: 108978
 - vwgeiser: 58623
-- kyraprasad14@ucla.edu_gisucla: 10728
+- -: 9115
 - USDA Forest Service: 8378
-- -: 6338
-- USFSEnterpriseContent: 4278
 - hhaper_biohabitats: 878
 - Illinois DOT: 784
 - USFSRegion05: 687
@@ -31,6 +29,8 @@ Longer than 10 km: 27155 · longer than 50 km: 50
 - CoRR Public Works: 117
 - City of Bainbridge Island: 116
 - City of Davis CA: 92
+- South Jordan City: 91
+- United States Forest Service: 90
 
 ## Longest routes
 - NC state bike route · 5910.95 km · City of Sanford NC records reply (city ArcGIS web map linked in the reply), Dec 2026 - NCDOT statewide bicycle routes · a/9b538a73e1d3
