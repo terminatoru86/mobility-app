@@ -327,7 +327,7 @@
   "key": "ago-3cb6820140",
   "label": "Verified Bike Racks Public Layer · Publisher_SacCity",
   "url": "https://services5.arcgis.com/54falWtcpty3V47Z/arcgis/rest/services/Verified_Bike_Racks_Public_Layer/FeatureServer/0",
-  "places": 1719
+  "places": 1720
  },
  {
   "key": "ago-b54fb7889a",
@@ -406,12 +406,6 @@
   "label": "Bike Facilities - Open Data · Open_Data_Admin",
   "url": "https://maps.cityofrochester.gov/server/rest/services/Bike_Facilities_ODP/MapServer/1",
   "places": 1095
- },
- {
-  "key": "ago-55e8996b0b",
-  "label": "BikeparkingToronto · natalm",
-  "url": "https://services7.arcgis.com/AHJOWTX3sFcnmA9U/arcgis/rest/services/BikeparkingToronto/FeatureServer/0",
-  "places": 1084
  },
  {
   "key": "ago-899982cda9",
@@ -568,12 +562,6 @@
   "label": "NC State Campus Bike Racks · trn_gis3",
   "url": "https://services1.arcgis.com/aT1T0pU1ZdpuDk1t/arcgis/rest/services/bike_racks_2023/FeatureServer/0",
   "places": 687
- },
- {
-  "key": "ago-f7634486d8",
-  "label": "Jersey City Bike Parking · EGuseman_JC",
-  "url": "https://services2.arcgis.com/UXbywc7dSkfgdPp4/arcgis/rest/services/Jersey_City_Bike_Parking/FeatureServer/0",
-  "places": 664
  },
  {
   "key": "ago-8b45c50b8f",
@@ -1174,6 +1162,12 @@
   "label": "BIKE PARKING _SHOWER LOCATIONS · mrichard@uvm.edu_UVM",
   "url": "https://services1.arcgis.com/YiULsZbgRKmBtdZN/arcgis/rest/services/BIKE_PARKING__SHOWER_LOCATIONS/FeatureServer/6",
   "places": 233
+ },
+ {
+  "key": "ago-49cd6bf4e6",
+  "label": "Columbia Regional Bike Map _4_6v2__WFL1 · weaverwe_USCGeography",
+  "url": "https://services.arcgis.com/oEazpvC7G00gPDRM/arcgis/rest/services/Columbia_Regional_Bike_Map__4_6v2__WFL1/FeatureServer/6",
+  "places": 230
  },
  {
   "key": "ago-24445ef43b",
@@ -2514,6 +2508,12 @@
   "places": 69
  },
  {
+  "key": "ago-7eac361acc",
+  "label": "CR_Bikeways - Bike Facilities · cwr5389_pennstate",
+  "url": "https://services7.arcgis.com/Kr1baS89p5maegub/ArcGIS/rest/services/CR_Bikeways/FeatureServer/3",
+  "places": 69
+ },
+ {
   "key": "ago-9f561fbb72",
   "label": "Site_Selection_GDB · sjalmeha_asu",
   "url": "https://services3.arcgis.com/0OPQIK59PJJqLK0A/arcgis/rest/services/Site_Selection_GDB/FeatureServer/0",
@@ -2865,6 +2865,12 @@
   "key": "ago-827b89ebea",
   "label": "Pocatello Campus Bike racks · GIS4ISU",
   "url": "https://services1.arcgis.com/z5tlnpYHokW9isdE/arcgis/rest/services/Pocatello_Campus_Bike_racks/FeatureServer/0",
+  "places": 49
+ },
+ {
+  "key": "ago-cac7ff73cd",
+  "label": "Connectivity · GIS_Admin_TI",
+  "url": "https://services7.arcgis.com/HZJeRdkWfUYMPJ0A/arcgis/rest/services/Connectivity/FeatureServer/0",
   "places": 49
  },
  {
@@ -3831,6 +3837,12 @@
   "key": "ago-dc36012b74",
   "label": "GR Bikeablity_WFL1 · csm28_CalvinGIS",
   "url": "https://services2.arcgis.com/DBcRJmfPI2l07jMS/arcgis/rest/services/GR_Bikeablity_WFL1/FeatureServer/1",
+  "places": 18
+ },
+ {
+  "key": "ago-50a52f9d0f",
+  "label": "CR_Bikeways - Bike Facilities · cwr5389_pennstate",
+  "url": "https://services7.arcgis.com/Kr1baS89p5maegub/ArcGIS/rest/services/CR_Bikeways/FeatureServer/1",
   "places": 18
  },
  {
@@ -5124,6 +5136,12 @@
   "places": 5
  },
  {
+  "key": "ago-583a26cd29",
+  "label": "MPO_BIKE_MAP_WFL1 · alexandra.peacock_mcwalis",
+  "url": "https://services6.arcgis.com/PNbDaOzMYanwjPQC/arcgis/rest/services/MPO_BIKE_MAP_WFL1/FeatureServer/12",
+  "places": 5
+ },
+ {
   "key": "ago-ce8b9f9ddb",
   "label": "FINAL_AMEN_MERGED_WFL1 · K_orf_IGTLab",
   "url": "https://services.arcgis.com/UnTXoPXBYERF0OH6/arcgis/rest/services/FINAL_AMEN_MERGED_WFL1/FeatureServer/22",
@@ -5175,18 +5193,6 @@
   "key": "ago-41d703091e",
   "label": "Bike Parking_Taylor McKinney · taylor717",
   "url": "https://services2.arcgis.com/4aUxCaDLaSFPHO9o/arcgis/rest/services/Bike_Parking_Taylor_McKinney/FeatureServer/0",
-  "places": 4
- },
- {
-  "key": "ago-2da65cd133",
-  "label": "Bike Parking_McKennan Jones · mckennjo.gis3",
-  "url": "https://services2.arcgis.com/4aUxCaDLaSFPHO9o/arcgis/rest/services/Bike_Parking_McKennan_Jones/FeatureServer/0",
-  "places": 4
- },
- {
-  "key": "ago-1f6b7b3cd9",
-  "label": "Bike Parking_MattieSisk · mattietaeler",
-  "url": "https://services2.arcgis.com/4aUxCaDLaSFPHO9o/arcgis/rest/services/Bike_Parking_MattieSisk/FeatureServer/0",
   "places": 4
  },
  {
