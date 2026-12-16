@@ -132,10 +132,10 @@ def webmaps():
     dump('riverton_ut.json', 'riverton', rows, S('Riverton City UT'))
     dump('elkins_wv.json', 'elkins', [(x['properties'].get('trailName') or x['properties'].get('name') or 'Elkins trail', f"Trail ({x['properties'].get('trailSurface')})", G(x)) for x in wl('Elkins WV', 'Elkins_Trails') if x['properties'].get('bike') == 'Yes'],
          S('City of Elkins WV') + ' (bike=Yes only)', kind='mtb')
-if 'EXTRA' not in sys.argv:
+if not set(sys.argv) & {'EXTRA','TEXT','BUR'}:
   for f in [statesville, claremont, fairfield_ct, northglenn, mariposa, webmaps]:
     run(f)
-if 'EXTRA' not in sys.argv:
+if not set(sys.argv) & {'EXTRA','TEXT','BUR'}:
   print('points', len(pts), collections.Counter(p[3]['amenity'] for p in pts))
   print('added, dup', add_pts.add(pts, 12))
   json.dump({'lines': STAT, 'points': len(pts)}, open('/home/claude/d16c/dec16b_stats.json', 'w'))
@@ -158,3 +158,14 @@ def text_more():
         geo(q, city, key, t, 15)
 if __name__ == '__main__' and 'TEXT' in sys.argv:
     pts.clear(); run(text_more); print(add_pts.add(pts, 12), bad)
+def burbank_indianwells():
+    D3 = '/home/claude/d16e/'; S = 'City of Burbank CA records reply (cloud share: bikeways + bicycle racks), Dec 2026'
+    b = gpd.read_file(D3 + 'bur/Bikes etc 12-2026/bikeways.shp').to_crs(4326)
+    lab = {'Class I': 'Bike path (Class I)', 'Class II': 'Bike lane (Class II)', 'Class III': 'Bike route (Class III)', 'Class IV': 'Separated bikeway (Class IV)'}
+    dump('burbank_ca.json', 'burbank', [(x.Name if isinstance(x.Name, str) and x.Name else 'Burbank bikeway', lab.get(x.Class, 'Bikeway'), x.geometry) for _, x in b.iterrows()], S)
+    ptsof(gpd.read_file(D3 + 'bur/Bikes etc 12-2026/bicycleracks.shp'), 'burbank', lambda x: rack(S, f'Bike rack - {x.Descript}' if isinstance(x.Descript, str) and x.Descript.strip() else None))
+    w = gpd.read_file(D3 + 'iw/Bikeways.gdb', layer='Indian_Wells_Bikeway').to_crs(4326); w = w[w.Class_E.astype(float) > 0]
+    dump('indian_wells_ca.json', 'indianwells', [(x.Name if isinstance(x.Name, str) and x.Name else 'Indian Wells bikeway', 'Bike lane (Class II)' if float(x.Class_E) == 2 else 'Bike route (Class III)', x.geometry) for _, x in w.iterrows()],
+         'City of Indian Wells CA records reply (ShareFile Bikeways.gdb, existing classes), Dec 2026')
+if __name__ == '__main__' and 'BUR' in sys.argv:
+    pts.clear(); run(burbank_indianwells); print(add_pts.add(pts, 12))
