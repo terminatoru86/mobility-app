@@ -1,8 +1,8 @@
-# Bike routes found (319811 routes, 1,742,609 km, file 84.7 MB)
+# Bike routes found (319821 routes, 1,742,640 km, file 84.7 MB)
 
-By source: {'Official layers': 314744, 'OpenStreetMap': 5067}
-By kind: {'motorcycle': 96305, 'bicycle': 221687, 'hiking': 475, 'mtb': 1344}
-OpenStreetMap network (ncn national, rcn regional, lcn local): {'-': 315248, 'lcn': 3537, 'rcn': 704, 'The Circuit Trails': 119, 'ncn': 42, 'US:IA:Scenic': 15, 'US:NY:Parkway:NYC': 11, 'lwn': 9}
+By source: {'Official layers': 314754, 'OpenStreetMap': 5067}
+By kind: {'motorcycle': 96305, 'bicycle': 221697, 'hiking': 475, 'mtb': 1344}
+OpenStreetMap network (ncn national, rcn regional, lcn local): {'-': 315258, 'lcn': 3537, 'rcn': 704, 'The Circuit Trails': 119, 'ncn': 42, 'US:IA:Scenic': 15, 'US:NY:Parkway:NYC': 11, 'lwn': 9}
 Longer than 10 km: 42719 · longer than 50 km: 50
 
 ## Operators with the most routes
