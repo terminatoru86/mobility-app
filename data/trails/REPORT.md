@@ -1,17 +1,19 @@
-# Bike routes found (218830 routes, 1,183,672 km, file 59.4 MB)
+# Bike routes found (321431 routes, 1,768,010 km, file 85.8 MB)
 
-By source: {'Official layers': 214415, 'OpenStreetMap': 4415}
-By kind: {'motorcycle': 67542, 'bicycle': 149315, 'hiking': 475, 'mtb': 1498}
-OpenStreetMap network (ncn national, rcn regional, lcn local): {'-': 214935, 'lcn': 3158, 'rcn': 412, 'The Circuit Trails': 119, 'ncn': 38, 'US:CA:Scenic': 17, 'US:AZ:Scenic': 12, 'US:NY:Parkway:NYC': 11}
-Longer than 10 km: 28720 · longer than 50 km: 50
+By source: {'Official layers': 313856, 'OpenStreetMap': 7575}
+By kind: {'motorcycle': 92725, 'bicycle': 226260, 'hiking': 475, 'mtb': 1971}
+OpenStreetMap network (ncn national, rcn regional, lcn local): {'-': 314841, 'lcn': 5220, 'rcn': 953, 'The Circuit Trails': 119, 'ncn': 53, 'US:CA:Scenic': 17, 'US:IA:Scenic': 15, 'US:AZ:Scenic': 12}
+Longer than 10 km: 43645 · longer than 50 km: 50
 
 ## Operators with the most routes
-- NFGMobile_Publisher: 108978
+- NFGMobile_Publisher: 208664
 - vwgeiser: 58623
-- USFSEnterpriseContent: 16132
 - kyraprasad14@ucla.edu_gisucla: 10728
+- -: 9505
 - USDA Forest Service: 8378
-- -: 6692
+- USFSEnterpriseContent: 8273
+- esri_devlabs: 5424
+- WildWorkshop: 1068
 - hhaper_biohabitats: 878
 - Illinois DOT: 784
 - USFSRegion05: 687
@@ -22,15 +24,13 @@ Longer than 10 km: 28720 · longer than 50 km: 50
 - eespey@clemson.edu_Clemson: 493
 - City of Saint Paul MN: 274
 - City of Lawrence: 224
+- USFSRegion06: 216
 - mart6306@esri.com_EPN: 214
 - City of Rockford IL: 205
+- taeil: 200
+- agrygo_GarCo: 192
 - City of Chandler: 169
 - City of Portland: 168
-- City of Virginia Beach: 144
-- City of Troy MI: 141
-- CoRR Public Works: 117
-- City of Bainbridge Island: 116
-- City of Davis CA: 92
 
 ## Longest routes
 - NC state bike route · 5910.95 km · City of Sanford NC records reply (city ArcGIS web map linked in the reply), Dec 2026 - NCDOT statewide bicycle routes · a/9b538a73e1d3
