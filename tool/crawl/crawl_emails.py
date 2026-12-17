@@ -5,7 +5,7 @@ of the same domain family and links to records-request portals (NextRequest, Gov
 Output: out/emails_<shard>.json  [{site, emails:[...ranked], portals:[...], final_url, err}]
     python3 tool/crawl/crawl_emails.py <shard> <nshards>
 """
-import sys, json, re, asyncio, urllib.parse, aiohttp
+import sys, json, re, asyncio, urllib.parse, aiohttp, html as H, urllib.robotparser
 SH, N = int(sys.argv[1]), int(sys.argv[2])
 sites = json.load(open('tool/crawl/sites.json'))[SH::N]
 UA = 'Mozilla/5.0 (compatible; MOBIlityContactFinder/1.0; public records contact lookup)'
@@ -22,10 +22,10 @@ def rank(e):
     return 3
 def fam(host): 
     p = host.lower().split('.'); return '.'.join(p[-2:]) if len(p) >= 2 else host
-async def get(s, url):
+async def get(s, url, raw=False):
     try:
         async with s.get(url, timeout=aiohttp.ClientTimeout(total=20), allow_redirects=True, ssl=False) as r:
-            if r.status >= 400 or 'html' not in r.headers.get('content-type', 'text/html'): return None, str(r.url)
+            if r.status >= 400 or (not raw and 'html' not in r.headers.get('content-type', 'text/html')): return None, str(r.url)
             return (await r.text(errors='ignore'))[:800000], str(r.url)
     except Exception as e: return None, url
 def scan(html, base, E, P, host):
@@ -36,7 +36,15 @@ def scan(html, base, E, P, host):
         try: u = urllib.parse.urljoin(base, h)
         except Exception: continue
         if PORT.search(u) and re.search(r'request|portal|form|nextrequest|govqa|justfoia|mycusthelp', u + t, re.I): P.add(u[:200])
-    for e in ER.findall(re.sub(r'<[^>]+>', ' ', html)): E.add(e.lower())
+    for m in re.finditer(r'data-cfemail="([0-9a-fA-F]+)"|email-protection#([0-9a-fA-F]+)', html):
+        x = m.group(1) or m.group(2)
+        try:
+            k = int(x[:2], 16); E.add(''.join(chr(int(x[i:i + 2], 16) ^ k) for i in range(2, len(x), 2)).lower())
+        except Exception: pass
+    t = H.unescape(re.sub(r'<[^>]+>', ' ', html))
+    t = re.sub(r'\s*[\[\(\{]\s*at\s*[\]\)\}]\s*', '@', t, flags=re.I); t = re.sub(r'\s*[\[\(\{]\s*dot\s*[\]\)\}]\s*', '.', t, flags=re.I)
+    for e in ER.findall(t): E.add(e.lower())
+    for e in ER.findall(H.unescape(html)): E.add(e.lower())
 def cand(html, base, host):
     out = []
     for m in LINK.finditer(html):
@@ -64,7 +72,15 @@ async def one_(s, site, sem):
         if not html: return {'site': site, 'err': 'unreachable'}
         host = urllib.parse.urlparse(final).hostname or site
         scan(html, final, E, P, host)
-        for u in cand(html, final, host):
+        rp = urllib.robotparser.RobotFileParser()
+        try:
+            rt, _ = await get(s, f'{urllib.parse.urlparse(final).scheme}://{host}/robots.txt', raw=True)
+            rp.parse((rt or '').splitlines())
+        except Exception: rp.parse([])
+        if not rp.can_fetch(UA, final): return {'site': site, 'err': 'robots'}
+        base = f'{urllib.parse.urlparse(final).scheme}://{host}'
+        extra = [base + p for p in ('/directory.aspx', '/Directory.aspx', '/staff-directory', '/contact-us', '/contact')]
+        for u in [u for u in cand(html, final, host) + extra if rp.can_fetch(UA, u)][:14]:
             h2, f2 = await get(s, u)
             if h2: scan(h2, f2, E, P, host)
         fams = {fam(site), fam(host)}
