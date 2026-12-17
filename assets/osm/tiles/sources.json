@@ -198,12 +198,6 @@
   "places": 5967
  },
  {
-  "key": "ago-8ff0153605",
-  "label": "Bike_Amenities_WFL1 · ablackketter_uagis",
-  "url": "https://services1.arcgis.com/Ezk9fcjSUkeadg6u/arcgis/rest/services/Bike_Amenities_WFL1/FeatureServer/1",
-  "places": 5967
- },
- {
   "key": "ago-13af318b2e",
   "label": "Bivariate Map of Active Index vs Transit Density in San Francisco · S536076_NWMSUGIS",
   "url": "https://services.arcgis.com/h4jNYexE41HKnu98/arcgis/rest/services/Bivariate_Map_of_Active_Index_vs_Transit_Density_in_San_Francisco/FeatureServer/6",
@@ -400,12 +394,6 @@
   "label": "BikeRacks · agage@fcgov.com_fcgov",
   "url": "https://services1.arcgis.com/dLpFH5mwVvxSN4OE/arcgis/rest/services/BikeRacks/FeatureServer/0",
   "places": 1110
- },
- {
-  "key": "ago-30c4d9c0a0",
-  "label": "Bike Facilities - Open Data · Open_Data_Admin",
-  "url": "https://maps.cityofrochester.gov/server/rest/services/Bike_Facilities_ODP/MapServer/1",
-  "places": 1095
  },
  {
   "key": "ago-55e8996b0b",
@@ -1686,12 +1674,6 @@
   "places": 131
  },
  {
-  "key": "ago-3a38b34eed",
-  "label": "Vanderbilt Bicycle Amenities · wooda10_vanderbilt",
-  "url": "https://services3.arcgis.com/58WV6GqBWodG9Kll/arcgis/rest/services/Vanderbilt_Bike_Racks_WFL1/FeatureServer/15",
-  "places": 130
- },
- {
   "key": "ago-1d202cb49d",
   "label": "Bicycle_Racks_SPIN_Overflow_in_Racks · rszakmaryhawkins",
   "url": "https://services9.arcgis.com/mXNwDpiENQiMIzRv/arcgis/rest/services/Bicycle_Racks_SPIN_Overflow_in_Racks/FeatureServer/0",
@@ -2232,15 +2214,15 @@
   "places": 69
  },
  {
-  "key": "ago-efdda51168",
-  "label": "Bike Repair Station222 · xchen2268@wisc.edu_UW_Mad",
-  "url": "https://services.arcgis.com/HRPe58bUyBqyyiCt/arcgis/rest/services/Bike_Repair_Station222/FeatureServer/0",
-  "places": 69
- },
- {
   "key": "ago-03bcda44dc",
   "label": "Bike Repair Station Version 2 · lee2275@wisc.edu_UW_Mad",
   "url": "https://services.arcgis.com/HRPe58bUyBqyyiCt/arcgis/rest/services/Bike_Repair_Station_Version_2/FeatureServer/0",
+  "places": 69
+ },
+ {
+  "key": "ago-efdda51168",
+  "label": "Bike Repair Station222 · xchen2268@wisc.edu_UW_Mad",
+  "url": "https://services.arcgis.com/HRPe58bUyBqyyiCt/arcgis/rest/services/Bike_Repair_Station222/FeatureServer/0",
   "places": 69
  },
  {
@@ -2268,15 +2250,15 @@
   "places": 69
  },
  {
-  "key": "ago-c3425514dd",
-  "label": "Bike Repair Station 123 · cthao44@wisc.edu_UW_Mad",
-  "url": "https://services.arcgis.com/HRPe58bUyBqyyiCt/arcgis/rest/services/Bike_Repair_Station_123/FeatureServer/0",
-  "places": 69
- },
- {
   "key": "ago-700cba12de",
   "label": "Bike repair station 4 · sminge@wisc.edu_UW_Mad",
   "url": "https://services.arcgis.com/HRPe58bUyBqyyiCt/arcgis/rest/services/Bike_repair_station_4/FeatureServer/0",
+  "places": 69
+ },
+ {
+  "key": "ago-c3425514dd",
+  "label": "Bike Repair Station 123 · cthao44@wisc.edu_UW_Mad",
+  "url": "https://services.arcgis.com/HRPe58bUyBqyyiCt/arcgis/rest/services/Bike_Repair_Station_123/FeatureServer/0",
   "places": 69
  },
  {
@@ -2730,12 +2712,6 @@
   "places": 57
  },
  {
-  "key": "ago-6c5ab5df7d",
-  "label": "AmberFrancis_FinalProject · amber_francis@redlands.edu_univredlands",
-  "url": "https://services.arcgis.com/o6oETlrWetREI1A2/arcgis/rest/services/AmberFrancis_FinalProject/FeatureServer/0",
-  "places": 56
- },
- {
   "key": "ago-d8d0f356f9",
   "label": "Campus_Bike_Racks_view · SUUCampusEditor",
   "url": "https://services1.arcgis.com/QsZ6YNp8DCrBlhlg/arcgis/rest/services/Campus_Bike_Racks_view/FeatureServer/0",
@@ -2787,12 +2763,6 @@
   "key": "ago-3607bd3695",
   "label": "COMP6035 SilvaS  Accessibility Audit View · s_silva281137@fanshaweonline.ca_Fanshawe",
   "url": "https://services1.arcgis.com/BcZYUdYklVTk714E/arcgis/rest/services/COMP6035_SilvaS__Accessibility_Audit_View/FeatureServer/2",
-  "places": 53
- },
- {
-  "key": "ago-b35d2fdf70",
-  "label": "UCD CAMPUS bike racks group 6 · lily.curley@ucdconnect.ie_UCDIrelandEU",
-  "url": "https://services-eu1.arcgis.com/d6WajiXkixlJUEtR/arcgis/rest/services/UCD_CAMPUS_bike_racks_group_6/FeatureServer/0",
   "places": 53
  },
  {
@@ -2856,21 +2826,9 @@
   "places": 50
  },
  {
-  "key": "ago-c2ac921a35",
-  "label": "Campus Bike Rack Usage Project_WFL1 · yluo11@calpoly.edu_CalPoly",
-  "url": "https://services1.arcgis.com/0j6vZbECadDEXdAS/arcgis/rest/services/Campus_Bike_Rack_Usage_Project_WFL1/FeatureServer/0",
-  "places": 50
- },
- {
   "key": "ago-ded45a0931",
   "label": "ISU Bike Racks_WFL1 · principles_gis15",
   "url": "https://services1.arcgis.com/z5tlnpYHokW9isdE/arcgis/rest/services/ISU_Bike_Racks_WFL1/FeatureServer/0",
-  "places": 49
- },
- {
-  "key": "ago-827b89ebea",
-  "label": "Pocatello Campus Bike racks · GIS4ISU",
-  "url": "https://services1.arcgis.com/z5tlnpYHokW9isdE/arcgis/rest/services/Pocatello_Campus_Bike_racks/FeatureServer/0",
   "places": 49
  },
  {
@@ -2934,21 +2892,9 @@
   "places": 46
  },
  {
-  "key": "ago-6b36e6a870",
-  "label": "Micromobility Corrals · EAust@AtlantaGa.Gov_dpwatl",
-  "url": "https://services2.arcgis.com/zLeajbicrDRLQcny/arcgis/rest/services/Micromobility_Corrals/FeatureServer/1",
-  "places": 46
- },
- {
   "key": "ago-f714308e29",
   "label": "Harristown_BikeRacks · clewis_HarrisburgU",
   "url": "https://services1.arcgis.com/mUXqozPoH6KKgbZo/arcgis/rest/services/Harristown_BikeRacks/FeatureServer/0",
-  "places": 45
- },
- {
-  "key": "ago-391f866906",
-  "label": "Geog 181 Lab 2a Campus Bike Rack Locations with Capactity · jwillson_UO_online",
-  "url": "https://services5.arcgis.com/W1uyphp8h2tna3qJ/arcgis/rest/services/Geog_181_Lab_1a_Data_Points/FeatureServer/0",
   "places": 45
  },
  {
@@ -3360,12 +3306,6 @@
   "places": 29
  },
  {
-  "key": "ago-8544ef3d2a",
-  "label": "Active Transport Amenities view · mattielehman",
-  "url": "https://services8.arcgis.com/trHxDV6stlqDdGWV/arcgis/rest/services/Active_Transport_Amenities_view/FeatureServer/0",
-  "places": 29
- },
- {
   "key": "ago-9d6ba5a250",
   "label": "Bike Racks · DES_GIS_Support",
   "url": "https://services9.arcgis.com/VatvCKAYJJVi8sva/arcgis/rest/services/Bike_racks/FeatureServer/0",
@@ -3459,12 +3399,6 @@
   "key": "ago-174a975b13",
   "label": "Street Furniture Inventory · AScottDSDP",
   "url": "https://services2.arcgis.com/IJ19H4d4R88g1FZ8/arcgis/rest/services/Street_Furniture_Inventory/FeatureServer/3",
-  "places": 26
- },
- {
-  "key": "ago-a1a80fd030",
-  "label": "Bicycle Repair Stations · ryan.stachurski_CityofKeywest",
-  "url": "https://services3.arcgis.com/aIpcLPHSEqH4LbLl/arcgis/rest/services/Bicycle_Repair_Stations_FVL/FeatureServer/0",
   "places": 26
  },
  {
@@ -3672,12 +3606,6 @@
   "places": 22
  },
  {
-  "key": "ago-31dfe3bd8a",
-  "label": "Fixit Station · admin_mapa",
-  "url": "https://services.arcgis.com/CHjpJeHqytL8t8op/arcgis/rest/services/Fixit_Station/FeatureServer/0",
-  "places": 22
- },
- {
   "key": "ago-6b539ed3a5",
   "label": "Brattleboro Bike Infrastructure_WFL · wrcgis",
   "url": "https://services2.arcgis.com/3xVssd0FD416APnB/arcgis/rest/services/Brattleboro_Bike_Infrastructure/FeatureServer/2",
@@ -3717,12 +3645,6 @@
   "key": "ago-b152fcadb4",
   "label": "Vermont Bike Repair Stations · 027997955_CSULB",
   "url": "https://services3.arcgis.com/vq5vGR4r1YX7ueLg/arcgis/rest/services/Vermont_Bike_Repair_Stations/FeatureServer/1",
-  "places": 21
- },
- {
-  "key": "ago-f1b49a9356",
-  "label": "Bike Amenities · erinspel@bu.edu_BostonUniversity",
-  "url": "https://services7.arcgis.com/Xyb5Em31DEqE85ri/arcgis/rest/services/Bike_Amenities/FeatureServer/0",
   "places": 21
  },
  {
@@ -3921,12 +3843,6 @@
   "key": "ago-f31793842e",
   "label": "Motorcycle Parking · dapeng.li_SDState",
   "url": "https://services2.arcgis.com/1sM9tpOC8N7GGkbw/arcgis/rest/services/Motorcycle_Parking/FeatureServer/0",
-  "places": 17
- },
- {
-  "key": "ago-83aa9cf337",
-  "label": "Bicycle Repair Stations · uifir_admin1",
-  "url": "https://services6.arcgis.com/IBVibtFba9uVXj6D/arcgis/rest/services/Bicycle_Repair_Stations/FeatureServer/22",
   "places": 17
  },
  {
@@ -4152,18 +4068,6 @@
   "places": 13
  },
  {
-  "key": "ago-5f3413b3df",
-  "label": "Micromobility Corrals · Anne.Conlon@raleighnc.gov_ral",
-  "url": "https://services.arcgis.com/v400IkDOw1ad7Yad/arcgis/rest/services/Micromobility_Corrals/FeatureServer/3",
-  "places": 13
- },
- {
-  "key": "ago-bf6dbf7d33",
-  "label": "SLOBikeAmenities · maryandrews",
-  "url": "https://services.arcgis.com/yygmGNIVQrHqSELP/arcgis/rest/services/SLOBikeAmenities/FeatureServer/0",
-  "places": 13
- },
- {
   "key": "ago-d2b67f022c",
   "label": "Tualatin Recreation Resources Map · CityofTualatin",
   "url": "https://services7.arcgis.com/cw66lBk1O7OM8APn/arcgis/rest/services/Tualatin_Recreation_Resources_Map/FeatureServer/41",
@@ -4260,12 +4164,6 @@
   "places": 12
  },
  {
-  "key": "ago-f6513a8963",
-  "label": "Ebike Charging Stations · devin.boyle",
-  "url": "https://services1.arcgis.com/wmY050uFnMPcgSCc/arcgis/rest/services/Ebike_Charging_Stations/FeatureServer/0",
-  "places": 12
- },
- {
   "key": "ago-d32596d579",
   "label": "Meridian Township Bike Racks · meridianstaff",
   "url": "https://services3.arcgis.com/HRPzojnqx690rKLQ/arcgis/rest/services/Meridian_Township_Bike_Racks/FeatureServer/0",
@@ -4323,12 +4221,6 @@
   "key": "ago-715af9c6fe",
   "label": "MSUM_Campus_Map · User_Backup_MSUM",
   "url": "https://services5.arcgis.com/moaA3HxQt4OOoZz7/arcgis/rest/services/MSUM_Campus_Map/FeatureServer/2",
-  "places": 11
- },
- {
-  "key": "ago-c160890a55",
-  "label": "2018_MSB_Bike_Map_V2 · nirby_CRWeng",
-  "url": "https://services8.arcgis.com/bJ7zMMbMv45WoBgc/arcgis/rest/services/2018_MSB_Bike_Map_V2/FeatureServer/0",
   "places": 11
  },
  {
@@ -4476,12 +4368,6 @@
   "places": 10
  },
  {
-  "key": "ago-16c19f117d",
-  "label": "Anch_Bike_Map_2018_V2 · nirby_CRWeng",
-  "url": "https://services8.arcgis.com/bJ7zMMbMv45WoBgc/arcgis/rest/services/Anch_Bike_Map_2018_V2/FeatureServer/0",
-  "places": 10
- },
- {
   "key": "ago-7f8b3daa5d",
   "label": "Bike Repair Stations · UMD_GIS",
   "url": "https://services9.arcgis.com/1rOwFRpAwrxe0rBl/arcgis/rest/services/Bike_Repair_Stations/FeatureServer/0",
@@ -4584,24 +4470,6 @@
   "places": 9
  },
  {
-  "key": "ago-7e66769354",
-  "label": "WalkAndRollPeel · edwin.niemeyer@peelregion.ca_RegionofPeel",
-  "url": "https://services6.arcgis.com/ONZht79c8QWuX759/arcgis/rest/services/WalkAndRollPeel/FeatureServer/42",
-  "places": 9
- },
- {
-  "key": "ago-41df59f033",
-  "label": "WMPO Bicycle Self Repair Stations · halberta_wilmingtonnc",
-  "url": "https://services1.arcgis.com/GwaLJVJq0Y6voqEc/arcgis/rest/services/WMPO_Bicycle_Self_Repair_Stations/FeatureServer/16",
-  "places": 9
- },
- {
-  "key": "ago-eb77010ed2",
-  "label": "ParkAssets · Ben_Allamong",
-  "url": "https://services1.arcgis.com/UTZTmZoX2rsa9yFA/arcgis/rest/services/ParkAssets/FeatureServer/6",
-  "places": 9
- },
- {
   "key": "ago-d7c50b4059",
   "label": "Bicycle parking · jcornwell265",
   "url": "https://services8.arcgis.com/TjQwpWVAA5lh4b05/arcgis/rest/services/Bicycle_parking/FeatureServer/0",
@@ -4689,24 +4557,6 @@
   "key": "ago-b808ac0297",
   "label": "Sidewalk Scooter Parking Corrals · erin.curry@dallascityhall.com_DallasGIS",
   "url": "https://services2.arcgis.com/rwnOSbfKSwyTBcwN/arcgis/rest/services/Sidewalk_Scooter_Parking_Corrals/FeatureServer/9",
-  "places": 8
- },
- {
-  "key": "ago-a2151c54de",
-  "label": "Bicycle Repair Stations · mcoenen",
-  "url": "https://services1.arcgis.com/6oz1ALkDiRZ7VlIc/arcgis/rest/services/Bicycle_Repair_Stations/FeatureServer/0",
-  "places": 8
- },
- {
-  "key": "ago-2d03176217",
-  "label": "Transportation_WFL1 · boesterling_Holladay",
-  "url": "https://services6.arcgis.com/mGvwEqK9FI5j4ecF/arcgis/rest/services/Transportation_WFL1/FeatureServer/54",
-  "places": 8
- },
- {
-  "key": "ago-3cf8e133de",
-  "label": "PSU_Web_SPC_Campus_Bike_Facilities · richendrfer",
-  "url": "https://services1.arcgis.com/fmL63zawJNFGptQt/arcgis/rest/services/PSU_Web_SPC_Campus_Bike_Facilities/FeatureServer/0",
   "places": 8
  },
  {
@@ -4956,18 +4806,6 @@
   "places": 6
  },
  {
-  "key": "ago-c56a5dbf95",
-  "label": "Bicycle Repair Station · UnivNorthTexas",
-  "url": "https://services6.arcgis.com/nwPkaLXTDexHnmsW/arcgis/rest/services/Bicycle_Repair_Station/FeatureServer/0",
-  "places": 6
- },
- {
-  "key": "ago-50ab47b5f3",
-  "label": "Bike FixIt stations · joshjones",
-  "url": "https://services.arcgis.com/5bEsxSBu0dtu5rkP/arcgis/rest/services/Bike_FixIt_stations/FeatureServer/0",
-  "places": 6
- },
- {
   "key": "soc-fbvs-aj5g",
   "label": "Public Bicycle Parking · data.calgary.ca",
   "url": "data.calgary.ca/fbvs-aj5g",
@@ -5109,24 +4947,6 @@
   "key": "ago-620470112f",
   "label": "ECU Motorcycle and Moped Parking · benjaminealy",
   "url": "https://services2.arcgis.com/sJvSsHKKEOKRemAr/arcgis/rest/services/ECUMotorcycleMopedParking/FeatureServer/0",
-  "places": 5
- },
- {
-  "key": "ago-6ff8ce2afc",
-  "label": "Vanderbilt Bicycle Amenities · wooda10_vanderbilt",
-  "url": "https://services3.arcgis.com/58WV6GqBWodG9Kll/arcgis/rest/services/Vanderbilt_Bike_Racks_WFL1/FeatureServer/13",
-  "places": 5
- },
- {
-  "key": "ago-8dfa7ea393",
-  "label": "Comp_Plan_2023_Bicycle_Repair_Station · matthewl_NM",
-  "url": "https://services5.arcgis.com/2EqaWBnOOFtbyU4P/arcgis/rest/services/Comp_Plan_2023_Bicycle_Repair_Station/FeatureServer/10",
-  "places": 5
- },
- {
-  "key": "ago-57b4c0b383",
-  "label": "bike_fixit_stations · ecurrier_LCOG",
-  "url": "https://services5.arcgis.com/9s1YtFmLS0YTl10F/arcgis/rest/services/bike_fixit_stations/FeatureServer/0",
   "places": 5
  },
  {
@@ -5430,12 +5250,6 @@
   "places": 3
  },
  {
-  "key": "ago-46ad8611b2",
-  "label": "Bicycle Repair Stations view · sbuzaleski_elgis",
-  "url": "https://services7.arcgis.com/833h6XYEsfI2T0wc/arcgis/rest/services/Bicycle_Repair_Stations_view/FeatureServer/0",
-  "places": 3
- },
- {
   "key": "ago-9984efc298",
   "label": "RiverPark_App · AGONRPRpblsh",
   "url": "https://services2.arcgis.com/UTBp78iglGpbqp1B/arcgis/rest/services/RiverPark_App/FeatureServer/4",
@@ -5673,24 +5487,6 @@
   "key": "ago-4af59a1727",
   "label": "Bike Lockers · rolandrc",
   "url": "https://services7.arcgis.com/HiJTKvDQwtoAF6l9/arcgis/rest/services/Bike_Lockers/FeatureServer/0",
-  "places": 2
- },
- {
-  "key": "ago-653b3268f7",
-  "label": "3.19 CSP Map Additions · gchrist2@uvm.edu_UVM",
-  "url": "https://services1.arcgis.com/YiULsZbgRKmBtdZN/arcgis/rest/services/3.19_CSP_Map_Additions/FeatureServer/2",
-  "places": 2
- },
- {
-  "key": "ago-d644272a4c",
-  "label": "Repair Stands · jlanders_UWM",
-  "url": "https://services1.arcgis.com/O7h3OCRVxKceyg19/arcgis/rest/services/Repair_Stands/FeatureServer/0",
-  "places": 2
- },
- {
-  "key": "ago-4b05457a97",
-  "label": "Fixit_Stations_2 · mgriffiths_natick",
-  "url": "https://services5.arcgis.com/cgVgixFlRPcpfnJj/arcgis/rest/services/Fixit_Stations_2/FeatureServer/0",
   "places": 2
  },
  {
@@ -5991,18 +5787,6 @@
   "key": "ago-718bfe6226",
   "label": "Blowing_Rock_Parking · BRPlanner",
   "url": "https://services5.arcgis.com/qWbsNTne6eidnUv9/arcgis/rest/services/Blowing_Rock_Parking/FeatureServer/1",
-  "places": 1
- },
- {
-  "key": "ago-59dc743346",
-  "label": "2024_04_18 MRGT Scoping Map_WFL1 · damonfarberlandscape2",
-  "url": "https://services3.arcgis.com/svVUYzT4RNkza1qW/arcgis/rest/services/2024_04_18_MRGT_Scoping_Map_WFL1/FeatureServer/3",
-  "places": 1
- },
- {
-  "key": "ago-004221893a",
-  "label": "Campus Bike Fix It Stands (Public) · julia_lenhardt_urops",
-  "url": "https://services7.arcgis.com/ffy1QvCbgGDG2ZGG/arcgis/rest/services/Campus_Bike_Fix_It_Stands_(Public)/FeatureServer/0",
   "places": 1
  }
 ]
