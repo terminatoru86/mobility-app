@@ -78,5 +78,25 @@ def dec17():
     P('bowdoinhamme', 'lib', 44.0083545, -69.8999784, rack(SB, 'Bike rack - Bowdoinham Public Library (summer)', seasonal='summer'))
     P('bowdoinhamme', 'mailly', 44.0079672, -69.8954604, rack(SB, 'Bike rack - Mailly Waterfront Park (summer)', seasonal='summer'))
     geo('75 N Main St', 'Hiawassee, GA', 'hiawasseega', rack('City of Hiawassee GA reply, Dec 2026', 'Bike rack - Trailful Outdoor Co'), maxkm=4)
-if __name__ == '__main__':
+if __name__ == '__main__' and len(sys.argv) == 1:
     run(dec17); print('points', len(pts), 'bad', bad); print('added, dup', add_pts.add(pts, 12))
+
+def bloomington():
+    B = '/home/claude/d17/blm/'
+    S = 'City of Bloomington MN data request 2026-859 (Pedestrian Facilities GIS + Bike Rack Dashboard), Dec 2026'
+    g = gpd.read_file(B + 'DBO_Pedestrian_Facilities.shp').to_crs(4326)
+    keep = {'Multi-Use Trail': 'Multi-use trail', 'Bikeable Shoulder': 'Bikeable shoulder', 'Bike/Ped Bridge': 'Bike/ped bridge', 'Standard Bike Lane': 'Bike lane', 'Bike/Ped Tunnel': 'Bike/ped tunnel'}
+    g = g[g.Facility_T.isin(list(keep)) & (g.TRLSTATUS.fillna('') != 'Proposed') & (g.PRVTE_SYS.fillna('') != 'Yes') & (g.AGENCYNAME.fillna('') != 'Private')]
+    rows = [((x.SHAREDNAME if isinstance(x.SHAREDNAME, str) else (x.TRLSYSNAME if isinstance(x.TRLSYSNAME, str) else 'Bloomington ' + keep[x.Facility_T].lower())), keep[x.Facility_T], x.geometry) for _, x in g.iterrows()]
+    dump('bloomington_mn.json', 'bloomingtonmn', rows, S)
+    R = json.load(open(B + 'bloomington_mn_bikeracks_17dec.json'))['Bike_Racks']['features']
+    for f in R:
+        p = f['properties']
+        if p.get('indoor') == 'Yes' or not f.get('geometry'): continue
+        lo, la = f['geometry']['coordinates'][:2]
+        t = rack(S.replace('Pedestrian Facilities GIS + ', ''), 'Bike rack' + (f" - {p['address'].title()}" if p.get('address') else ''), capacity=str(int(p['no_of_bikes'])) if p.get('no_of_bikes') else None)
+        if p.get('covered') == 'Yes': t['covered'] = 'yes'
+        if p.get('bike_rack_type') and p['bike_rack_type'] not in ('Other', 'None'): t['bicycle_parking'] = {'Wave': 'wave', 'Inverted U': 'stands', 'Post & Ring': 'stands', 'Wheelwell Secure': 'wall_loops', 'Vertical': 'wall_loops', 'Architectural/Art': 'stands'}.get(p['bike_rack_type'])
+        P('bloomingtonmn', f"rack{p['OBJECTID']}", la, lo, {k: v for k, v in t.items() if v is not None})
+if __name__ == '__main__' and 'BLM' in sys.argv:
+    pts.clear(); run(bloomington); print('points', len(pts), 'bad', len(bad)); print('added, dup', add_pts.add(pts, 12))
