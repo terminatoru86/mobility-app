@@ -1,14 +1,15 @@
-# Bike routes found (194749 routes, 1,070,269 km, file 53.3 MB)
+# Bike routes found (205366 routes, 1,119,646 km, file 55.7 MB)
 
-By source: {'Official layers': 187175, 'OpenStreetMap': 7574}
-By kind: {'motorcycle': 51372, 'bicycle': 141070, 'hiking': 475, 'mtb': 1832}
-OpenStreetMap network (ncn national, rcn regional, lcn local): {'-': 188159, 'lcn': 5220, 'rcn': 953, 'The Circuit Trails': 119, 'ncn': 53, 'US:CA:Scenic': 17, 'US:IA:Scenic': 15, 'US:AZ:Scenic': 12}
-Longer than 10 km: 26307 · longer than 50 km: 50
+By source: {'Official layers': 197988, 'OpenStreetMap': 7378}
+By kind: {'motorcycle': 56546, 'bicycle': 146749, 'hiking': 475, 'mtb': 1596}
+OpenStreetMap network (ncn national, rcn regional, lcn local): {'-': 198785, 'lcn': 5152, 'rcn': 1012, 'The Circuit Trails': 119, 'ncn': 67, 'US:IA:Scenic': 15, 'US:KY:Scenic': 13, 'lwn': 12}
+Longer than 10 km: 27401 · longer than 50 km: 50
 
 ## Operators with the most routes
 - NFGMobile_Publisher: 108978
 - vwgeiser: 58623
-- -: 9231
+- kyraprasad14@ucla.edu_gisucla: 10728
+- -: 9008
 - USDA Forest Service: 8378
 - hhaper_biohabitats: 878
 - Illinois DOT: 784
@@ -23,12 +24,13 @@ Longer than 10 km: 26307 · longer than 50 km: 50
 - mart6306@esri.com_EPN: 214
 - City of Rockford IL: 205
 - City of Chandler: 169
-- City of Portland: 168
+- City of Portland: 165
 - City of Virginia Beach: 144
 - City of Troy MI: 141
 - CoRR Public Works: 117
 - City of Bainbridge Island: 116
-- United States Forest Service: 95
+- City of Davis CA: 92
+- South Jordan City: 91
 
 ## Longest routes
 - NC state bike route · 5910.95 km · City of Sanford NC records reply (city ArcGIS web map linked in the reply), Dec 2026 - NCDOT statewide bicycle routes · a/9b538a73e1d3
