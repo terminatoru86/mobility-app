@@ -229,3 +229,23 @@ def dec16e():
     geo('Edythe Dyer Community Library, 269 Main Road North', 'Hampden, ME', 'hampdenme', rack('Town of Hampden ME FOAA 2026-35 response, Dec 2026', 'Bike rack - Edythe Dyer Community Library'), 8)
 if __name__ == '__main__' and 'D16E' in sys.argv:
     pts.clear(); run(dec16e); print(add_pts.add(pts, 12), bad)
+def dec16f():
+    F = '/home/claude/d16f/'
+    S = 'City of North Las Vegas NV records reply PRR-13313 (BikeData GIS), Dec 2026'
+    a = gpd.read_file(F + 'BikeData/MappingLayerObject_object_at_0x000001A1EF92D030.shp').to_crs(4326)
+    b = gpd.read_file(F + 'BikeData/MappingLayerObject_object_at_0x000001A1EF922F60.shp').to_crs(4326)
+    rows = [(str(x.NAME).title() if isinstance(x.NAME, str) else 'North Las Vegas path', str(x.TYPE).capitalize(), x.geometry) for _, x in a[a.PLAN_ORIG == 'Existing'].iterrows()]
+    rows += [(str(x.NAME).title() if isinstance(x.NAME, str) else 'North Las Vegas bikeway', str(x.TYPE).capitalize(), x.geometry) for _, x in b[b.PLAN_ORIG == 'Existing'].iterrows()]
+    dump('north_las_vegas_nv.json', 'nlvnv', rows, S)
+    SB = 'City of Bishop CA reply (BishopBikeData GIS), Dec 2026'
+    t = gpd.read_file(F + 'BishopBikeData/TrailsForMOB.shp').to_crs(4326)
+    t = t[(t.Status == 'Existing') & (~t.Type.str.contains('OHV|County Road', na=False))]
+    dump('bishop_ca_trails.json', 'bishopca', [(x.Name if isinstance(x.Name, str) else 'Bishop trail', 'Paved bike path' if x.Type == 'Paved Bike Path' else f'Dirt trail ({str(x.Type).lower()})', x.geometry) for _, x in t.iterrows()], SB, kind='mtb')
+    SM = 'City of Milton WA records reply (GIS: bicycle lanes, trails, racks), Dec 2026'
+    r = gpd.read_file(F + 'Bicycle_Racks/Bicycle_Racks.shp').to_crs(4326)
+    for i, x in r.iterrows(): P('miltonwa', f'rack{i}', x.geometry.y, x.geometry.x, rack(SM, 'Bike rack (City of Milton)'))
+    l = gpd.read_file(F + 'Bicycle_Lane/Bike_Network.shp').to_crs(4326)
+    tr = gpd.read_file(F + 'Trails6/Trails.shp').to_crs(4326)
+    dump('milton_wa.json', 'miltonwa', [('Milton bike lane', 'Bike lane', g) for g in l.geometry] + [('Interurban Trail', 'Shared-use trail', g) for g in tr.geometry], SM)
+if __name__ == '__main__' and 'D16F' in sys.argv:
+    pts.clear(); run(dec16f); print(add_pts.add(pts, 12), bad)
