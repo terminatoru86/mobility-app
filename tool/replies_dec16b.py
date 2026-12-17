@@ -199,3 +199,33 @@ def hoodriver_franklin():
     geo('604 Main Street', 'Franklin, LA', 'franklinla', rack('City of Franklin LA records reply, Dec 2026', 'Bike rack - 604 Main Street'), 6)
 if __name__ == '__main__' and 'HRF' in sys.argv:
     pts.clear(); run(hoodriver_franklin); print(add_pts.add(pts, 12), bad)
+def waco():
+    W = '/home/claude/waco/'
+    S = 'City of Waco TX public information release W109845-120326 (GIS + asset list), Dec 2026'
+    c = gpd.read_file(W + 'CameronParkTrails.shp').to_crs(4326)
+    dump('waco_tx_cameron_park_mtb.json', 'wacocpmtb', [(x.NAME if isinstance(x.NAME, str) and x.NAME.strip() else 'Cameron Park trail', f'Mountain bike trail ({str(x.DIFFICULTY).lower()})' if isinstance(x.DIFFICULTY, str) else 'Mountain bike trail', x.geometry) for _, x in c.iterrows()], S, kind='mtb')
+    b = gpd.read_file(W + 'PublicWorksAssetBikeLanes.shp').to_crs(4326)
+    dump('waco_tx_bike_lanes.json', 'wacolanes', [(str(x.ROAD_NAME).title(), 'Bike lane (painted)' if x.BIKELANE_T == 'Standard Painted Path' else 'Shared-use path', x.geometry) for _, x in b.iterrows()], S)
+    df = pd.read_csv(W + 'BikeRacks-BikeRepairStations_-_2026-1210.csv', encoding='utf-8-sig')
+    for _, r in df.iterrows():
+        nm = str(r['Location Name']).strip()
+        t = rep(S, f'Bike repair station - {nm}') if 'Repair' in str(r['Property Feature Type']) else rack(S, f'Bike rack - {nm}')
+        P('waco' + str(r['EAM Asset ID']), nm, float(r['Latitude']), float(r['Longitude']), t)
+if __name__ == '__main__' and 'WACO' in sys.argv:
+    pts.clear(); run(waco); print(add_pts.add(pts, 12), bad)
+def dec16e():
+    E = '/home/claude/d16e/'
+    S = 'City of Washington UT GRAMA reply (Parks & Trails ArcGIS layers), Dec 2026'
+    g = gpd.read_file(E + 'wa_4.geojson')
+    g = g[(g.MTBCYCLE == 'Yes') | (g.ROADCYCLE == 'Yes')]
+    dump('washington_ut.json', 'washingtonut', [(x.NAME if isinstance(x.NAME, str) and x.NAME.strip() else 'Washington City trail', 'Paved multi-use trail' if x.SURFTYPE in ('Asphalt', 'Concrete') else 'Trail (bikes allowed)', x.geometry) for _, x in g.iterrows()], S)
+    r = gpd.read_file(E + 'wa_1.geojson'); r = r[r.BIKE == 'Yes']
+    dump('red_cliffs_nca_ut_mtb.json', 'redcliffsmtb', [(x.TRAIL_NAME if isinstance(x.TRAIL_NAME, str) else 'Red Cliffs trail', f'Mountain bike trail ({str(x.TYPE).strip().lower()})', x.geometry) for _, x in r.iterrows()], S + ' - Red Cliffs NCA trails layer', kind='mtb')
+    a = pd.read_excel(E + 'alameda.xlsx', sheet_name='BikeRackExport_WGS')
+    SA = 'County of Alameda CA public records request 26-1370 (Bike Parking Locations WGS, 12/11/26)'
+    for i, x in a.iterrows():
+        P('alamedaco', f'Bike rack {i}', float(x['Latitude (N)']), float(x['Longitude (W)']), rack(SA, 'Bike rack (County facility)', capacity=str(int(x.Parking_Spaces)) if x.Parking_Spaces == x.Parking_Spaces else None))
+    P('downsil', 'McManus Park', 40.3955213, -88.8722791, rack('Village of Downs IL records reply, Dec 2026', 'Bike rack - McManus Park'))
+    geo('Edythe Dyer Community Library, 269 Main Road North', 'Hampden, ME', 'hampdenme', rack('Town of Hampden ME FOAA 2026-35 response, Dec 2026', 'Bike rack - Edythe Dyer Community Library'), 8)
+if __name__ == '__main__' and 'D16E' in sys.argv:
+    pts.clear(); run(dec16e); print(add_pts.add(pts, 12), bad)
