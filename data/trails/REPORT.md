@@ -1,16 +1,14 @@
-# Bike routes found (224026 routes, 1,227,578 km, file 60.5 MB)
+# Bike routes found (194749 routes, 1,070,269 km, file 53.3 MB)
 
-By source: {'Official layers': 214142, 'OpenStreetMap': 9884}
-By kind: {'motorcycle': 67684, 'bicycle': 153645, 'hiking': 475, 'mtb': 2222}
-OpenStreetMap network (ncn national, rcn regional, lcn local): {'-': 215419, 'lcn': 6834, 'rcn': 1261, 'The Circuit Trails': 119, 'ncn': 78, 'US:US:Historic': 18, 'US:CA:Scenic': 17, 'US:IA:Scenic': 15}
-Longer than 10 km: 30120 · longer than 50 km: 50
+By source: {'Official layers': 187175, 'OpenStreetMap': 7574}
+By kind: {'motorcycle': 51372, 'bicycle': 141070, 'hiking': 475, 'mtb': 1832}
+OpenStreetMap network (ncn national, rcn regional, lcn local): {'-': 188159, 'lcn': 5220, 'rcn': 953, 'The Circuit Trails': 119, 'ncn': 53, 'US:CA:Scenic': 17, 'US:IA:Scenic': 15, 'US:AZ:Scenic': 12}
+Longer than 10 km: 26307 · longer than 50 km: 50
 
 ## Operators with the most routes
 - NFGMobile_Publisher: 108978
 - vwgeiser: 58623
-- USFSEnterpriseContent: 16132
-- -: 11185
-- kyraprasad14@ucla.edu_gisucla: 10728
+- -: 9231
 - USDA Forest Service: 8378
 - hhaper_biohabitats: 878
 - Illinois DOT: 784
