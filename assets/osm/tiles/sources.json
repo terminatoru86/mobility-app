@@ -1188,6 +1188,12 @@
   "places": 233
  },
  {
+  "key": "ago-49cd6bf4e6",
+  "label": "Columbia Regional Bike Map _4_6v2__WFL1 · weaverwe_USCGeography",
+  "url": "https://services.arcgis.com/oEazpvC7G00gPDRM/arcgis/rest/services/Columbia_Regional_Bike_Map__4_6v2__WFL1/FeatureServer/6",
+  "places": 230
+ },
+ {
   "key": "ago-24445ef43b",
   "label": "BikeCityBikeMap · maryandrews",
   "url": "https://services.arcgis.com/yygmGNIVQrHqSELP/arcgis/rest/services/BikeCityBikeMap/FeatureServer/1",
@@ -2526,6 +2532,12 @@
   "places": 69
  },
  {
+  "key": "ago-7eac361acc",
+  "label": "CR_Bikeways - Bike Facilities · cwr5389_pennstate",
+  "url": "https://services7.arcgis.com/Kr1baS89p5maegub/ArcGIS/rest/services/CR_Bikeways/FeatureServer/3",
+  "places": 69
+ },
+ {
   "key": "ago-9f561fbb72",
   "label": "Site_Selection_GDB · sjalmeha_asu",
   "url": "https://services3.arcgis.com/0OPQIK59PJJqLK0A/arcgis/rest/services/Site_Selection_GDB/FeatureServer/0",
@@ -3852,6 +3864,12 @@
   "places": 18
  },
  {
+  "key": "ago-50a52f9d0f",
+  "label": "CR_Bikeways - Bike Facilities · cwr5389_pennstate",
+  "url": "https://services7.arcgis.com/Kr1baS89p5maegub/ArcGIS/rest/services/CR_Bikeways/FeatureServer/1",
+  "places": 18
+ },
+ {
   "key": "ago-ac35d3a84d",
   "label": "Feature Import _ Bike Rack · FC_FacilitiesInfo",
   "url": "https://services6.arcgis.com/CW9V3nyeWMKjs5jz/arcgis/rest/services/Feature_Import___Bike_Rack/FeatureServer/0",
@@ -5133,6 +5151,12 @@
   "key": "ago-57b4c0b383",
   "label": "bike_fixit_stations · ecurrier_LCOG",
   "url": "https://services5.arcgis.com/9s1YtFmLS0YTl10F/arcgis/rest/services/bike_fixit_stations/FeatureServer/0",
+  "places": 5
+ },
+ {
+  "key": "ago-583a26cd29",
+  "label": "MPO_BIKE_MAP_WFL1 · alexandra.peacock_mcwalis",
+  "url": "https://services6.arcgis.com/PNbDaOzMYanwjPQC/arcgis/rest/services/MPO_BIKE_MAP_WFL1/FeatureServer/12",
   "places": 5
  },
  {
