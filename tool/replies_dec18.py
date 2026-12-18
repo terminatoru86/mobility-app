@@ -20,5 +20,24 @@ def dec18():
     S3 = 'City of Wamego KS records response (email), Dec 2026'
     for a in ['500 Ash St', '599 6th St', '431 Lincoln Ave']:
         geo(a, 'Wamego, KS', 'wamegoks', rack(S3, 'Bike rack - ' + a))
-if __name__ == '__main__':
+if __name__ == '__main__' and len(sys.argv) == 1:
     pts.clear(); run(dec18); print('points', len(pts), 'bad', bad); print('added, dup', add_pts.add(pts, 12)); print(R.STAT)
+
+def boise():
+    import pandas as pd
+    from pyproj import Transformer
+    T = Transformer.from_crs(3857, 4326, always_xy=True)
+    B = '/tmp/d18/boise/2026-4096/Parks and Recreation/'
+    S = 'City of Boise ID public records request 2026-4096 (Parks & Recreation), Dec 2026'
+    x = pd.read_excel(B + 'Bike Racks.xlsx')
+    for _, r in x[x.Status.fillna('') == 'Active'].iterrows():
+        lo, la = T.transform(r.x, r.y)
+        t = rack(S, 'Bike rack' + (f' - {r.Park}' if isinstance(r.Park, str) else ''))
+        if isinstance(r.Style, str) and 'U' in r.Style: t['bicycle_parking'] = 'stands'
+        P('boiseid', f'rack{r.FID}', la, lo, t)
+    c = pd.read_csv(B + 'Corral Locations.csv')
+    for _, r in c[c.Installed.fillna('') == 'Yes'].iterrows():
+        lo, la = T.transform(r.x, r.y)
+        P('boiseid', f'corral{r.FID}', la, lo, {'amenity': 'small_electric_vehicle_parking', 'name': f'Scooter / micromobility corral ({r.CorralType})', 'source': S})
+if __name__ == '__main__' and 'BOISE' in sys.argv:
+    pts.clear(); run(boise); print('points', len(pts), 'bad', len(bad)); print('added, dup', add_pts.add(pts, 12))
