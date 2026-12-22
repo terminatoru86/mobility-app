@@ -67,8 +67,15 @@ def osm22():
 def gis22():
     d = gpd.read_file(N22 + 'mo/MCBikeTrails.shp').to_crs(4326)
     dump('montgomery_county_il_trails.json', 'montgomeryil', [(r.Name, 'Rail trail', r.geometry) for r in d.itertuples()], 'Montgomery County IL records reply (bike trails GIS), Dec 2026')
+def late22():
+    from shapely.geometry import shape as sh
+    S = 'City of Caseville MI records reply (addresses given by email), Dec 2026'
+    geo2('6770 Pine Street', 'Caseville, MI', 'd22casevillemir', rack(S, 'Bike rack - Main Street Park (about 20 bikes)')); geo2('6474 Bayview Street', 'Caseville, MI', 'd22casevillemir', rack(S, 'Bike rack - Point Park, Breakwall (about 15 bikes)'))
+    F = lambda n: [(f['properties'], sh(f['geometry'])) for f in json.load(open(N22 + f'jx/{n}.json'))['features'] if f.get('geometry')]
+    L = {'On-Street': 'On-street bike route', 'Off-Street': 'Multi-use path'}
+    dump('jackson_county_or_bike.json', 'jacksonor', [((p.get('STREETNAME') or 'Bike route').strip() or 'Bike route', L.get(p.get('LANE_TYPE'), 'Bike route'), g) for p, g in F(5) if p.get('STAGE') == 'Complete'] + [(p['NAME'], 'Multi-use path', g) for p, g in F(6) if p.get('STAGE') == 'Complete'], 'Jackson County OR records reply (Bike Routes and Bear Creek Greenway open GIS), Dec 2026')
 if __name__ == '__main__':
-    for f in (text22, osm22, gis22): run(f)
+    for f in ((late22,) if 'LATE' in sys.argv else (text22, osm22, gis22)): run(f)
     print('points', len(pts), 'bad', len(bad)); [print('  -', b) for b in bad]
     if 'ADD' in sys.argv: print('added, dup', add_pts.add(pts, 12))
     print(R.STAT)
