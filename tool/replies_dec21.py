@@ -154,7 +154,34 @@ def gis21():
     S = 'County of San Luis Obispo CA records reply (existing bikeways 2021 GIS), Dec 2026'
     def cl(p): return 'Bike path' if p['ClassI'] == 'Existing' else 'Bike lane' if p['ClassII'] == 'Existing' else 'Signed bike route' if p['ClassIII'] == 'Existing' else None
     dump('slo_county_ca_bikeways.json', 'slocountyca', [(str(p.get('FULLNAME') or p.get('BikeName') or 'SLO County bikeway').strip().title() or 'SLO County bikeway', cl(p), g) for p, g in F('871c22e4a7.geojson') if cl(p)], S)
-if __name__ == '__main__' and 'GIS' in sys.argv:
+def late21():
+    B = N21 + 'b/'
+    d = gpd.read_file(B + 'aur/Trails.shp').to_crs(4326)
+    dump('aurora_ne_trails.json', 'aurorane', [('Aurora trail', 'Multi-use trail', g) for g in d.geometry], 'City of Aurora NE records reply (GIS), Dec 2026')
+    d = gpd.read_file(B + 'doug/Trails/Existing_Trails.shp').to_crs(4326)
+    dump('douglas_county_nv_trails.json', 'douglasnv', [(r.TRAIL or r.Segment or 'Douglas County path', 'Bike lane' if r.STATUS == 'Bike Lane' else 'Shared-use path', r.geometry) for r in d.itertuples() if r.STATUS in ('Bike Lane', 'Paved Shared-Use Path')], 'Douglas County NV records reply (existing trails GIS), Dec 2026')
+    d = gpd.read_file(B + 'dal/BikeTrail.shp').to_crs(4326)
+    dump('dallas_county_ia_trails.json', 'dallasia', [(str(r.Name).title() if isinstance(r.Name, str) else 'Dallas County bike trail', 'Multi-use trail', r.geometry) for r in d.itertuples() if r.Status == 'OPEN'], 'Dallas County IA records reply (GIS), Dec 2026')
+    d = gpd.read_file(B + 'tracc/TRACC.gdb', layer='Trails').to_crs(4326); L = {'Shared Use Path': 'Shared-use path', 'Marked Bike Lane': 'Bike lane', 'Bike Routes with Signage': 'Signed bike route', 'Bike Routes Wide Shoulder': 'Bike route (wide shoulder)', 'Hiking Mt Bike and Equestrian': 'Mountain bike trail'}
+    dump('churchill_county_nv_bike.json', 'churchillnv', [('Churchill County ' + L[r.TYPE].lower(), L[r.TYPE], r.geometry) for r in d.itertuples() if r.TYPE in L], 'Churchill County NV records reply (TRACC GIS), Dec 2026')
+    def q(city, rows, src='place named in email, located on OpenStreetMap'):
+        S = f'{city} records reply ({src}), Nov-Dec 2026'
+        for k, n, la, lo in rows: P('d21b' + re.sub(r'\W', '', city.lower()), n, la, lo, rack(S, 'Bike rack - ' + n) if k == 'r' else rep(S, 'Bike repair station - ' + n))
+    q('Norway, ME', [('r', 'Bob Butters Park', 44.213348, -70.546784), ('r', 'Witherell Park', 44.212874, -70.538697)])
+    q('Walcott, IA', [('r', 'Water Tower Park', 41.582781, -90.774311)])
+    q('DeFuniak Springs, FL', [('r', 'Pat Covell Park 1', 30.721220, -86.133035), ('r', 'Pat Covell Park 2', 30.726860, -86.101776)])
+    q('Cresco, IA', [('r', 'Fareway', 43.372054, -92.117918)])
+    q('Castle Pines, CO', [('r', 'Pronghorn Park', 39.476294, -104.85591)])
+    q('Seal Beach, CA', [('r', 'Marina Park', 33.746324, -118.11029)])
+    q('Worcester County, MD', [('r', 'Herring Creek Nature Park', 38.347871, -75.123287), ('r', 'Newark Park', 38.248416, -75.292585)])
+    q('Fairfield, ME', [('r', 'Mill Island Park', 44.591588, -69.593535), ('r', "Veterans' Monument Park", 44.588708, -69.598581)])
+    q('Lincoln, NE', [('r', 'Center Park Garage bike corral', 40.812841, -96.704794), ('r', 'Haymarket Garage', 40.816521, -96.708930), ('r', 'Cornhusker Garage', 40.811030, -96.703675), ('r', 'Carriage Park Garage', 40.810613, -96.704797)])
+    for k, n, a in [('r', 'Red 1 Garage (18 bike lockers)', '555 R Street'), ('r', 'Green 2 Garage', '530 P Street')]: geo2(a, 'Lincoln, NE', 'd21blincolnne', rack('Lincoln, NE records reply (address from the City parking website), Nov-Dec 2026', 'Bike rack - ' + n))
+    geo2('701 N 7th St', 'Kansas City, KS 66101', 'd21bkck', rack('Kansas City, KS records reply (City Hall, public address), Dec 2026', 'Bike rack - City Hall'))
+    geo2('5 Washburn Rd', 'East Freetown, MA', 'd21bfreetown', rack('Freetown, MA records reply (library, public address), Dec 2026', 'Bike rack - James White Memorial Library'))
+if __name__ == '__main__' and 'LATE' in sys.argv:
+    run(late21); print('points', len(pts), 'bad', bad); print('added, dup', add_pts.add(pts, 12))
+elif __name__ == '__main__' and 'GIS' in sys.argv:
     run(gis21); print('points', len(pts)); print('added, dup', add_pts.add(pts, 12))
 elif __name__ == '__main__':
     for f in (files21, miss21, addr21): run(f)
