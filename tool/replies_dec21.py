@@ -179,7 +179,13 @@ def late21():
     for k, n, a in [('r', 'Red 1 Garage (18 bike lockers)', '555 R Street'), ('r', 'Green 2 Garage', '530 P Street')]: geo2(a, 'Lincoln, NE', 'd21blincolnne', rack('Lincoln, NE records reply (address from the City parking website), Nov-Dec 2026', 'Bike rack - ' + n))
     geo2('701 N 7th St', 'Kansas City, KS 66101', 'd21bkck', rack('Kansas City, KS records reply (City Hall, public address), Dec 2026', 'Bike rack - City Hall'))
     geo2('5 Washburn Rd', 'East Freetown, MA', 'd21bfreetown', rack('Freetown, MA records reply (library, public address), Dec 2026', 'Bike rack - James White Memorial Library'))
-if __name__ == '__main__' and 'LATE' in sys.argv:
+def pdf21():
+    from shapely.geometry import LineString
+    J = json.load(open(N21 + 'pdf_lines.json'))
+    dump('forsyth_il_paths.json', 'forsythil', [('Forsyth multi-use path', 'Multi-use path', LineString(c)) for c in J['forsyth']], 'Village of Forsyth IL records reply (bikeways map PDF, traced), Dec 2026')
+    dump('new_prague_mn_trails.json', 'newpraguemn', [('New Prague trail', 'Multi-use trail', LineString(c)) for c in J['newprague']], 'City of New Prague MN records reply (trails map PDF, traced), Dec 2026')
+if __name__ == '__main__' and 'PDF' in sys.argv: run(pdf21)
+elif __name__ == '__main__' and 'LATE' in sys.argv:
     run(late21); print('points', len(pts), 'bad', bad); print('added, dup', add_pts.add(pts, 12))
 elif __name__ == '__main__' and 'GIS' in sys.argv:
     run(gis21); print('points', len(pts)); print('added, dup', add_pts.add(pts, 12))
