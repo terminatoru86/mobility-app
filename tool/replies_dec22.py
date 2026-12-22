@@ -74,8 +74,15 @@ def late22():
     F = lambda n: [(f['properties'], sh(f['geometry'])) for f in json.load(open(N22 + f'jx/{n}.json'))['features'] if f.get('geometry')]
     L = {'On-Street': 'Signed bike route', 'Bike Lanes': 'Bike lane', 'Multi Use Path': 'Multi-use path', 'Mountain Bike': 'Mountain bike trail', '3 Foot Plus Shoulders': 'Paved shoulder', 'Sharrows': 'Shared lane', 'Shared Lane': 'Shared lane'}
     dump('jackson_county_or_bike.json', 'jacksonor', [((p.get('STREETNAME') or 'Bike route').strip() or 'Bike route', L.get(p.get('LANE_TYPE'), 'Bike route'), g) for p, g in F(5) if p.get('STAGE') == 'Complete'] + [(p['NAME'], 'Multi-use path', g) for p, g in F(6) if p.get('STAGE') == 'Complete'], 'Jackson County OR records reply (Bike Routes and Bear Creek Greenway open GIS), Dec 2026')
+def maps22():
+    from shapely.geometry import shape as sh
+    F = [(f['properties'], sh(f['geometry'])) for f in json.load(open(N22 + 'maps22.geojson'))['features']]
+    for k, fn, key, src in (('al', 'alpena_mi_bipath.json', 'alpenami', 'City of Alpena MI records reply (Bi-Path map PDF, georeferenced to street lines), Dec 2026'),
+                            ('bl', 'blue_lake_township_mi_trails.json', 'bluelakemi', 'Blue Lake Township MI records reply (trail map PDF, georeferenced to roads, approximate), Dec 2026'),
+                            ('mh', 'morehead_city_nc_trails.json', 'moreheadnc', 'Morehead City NC records reply (trail map PDF, georeferenced to street lines), Dec 2026')):
+        dump(fn, key, [(p['name'], p['type'], g) for p, g in F if p['key'] == k], src)
 if __name__ == '__main__':
-    for f in ((late22,) if 'LATE' in sys.argv else (text22, osm22, gis22)): run(f)
+    for f in ((maps22,) if 'MAPS' in sys.argv else (late22,) if 'LATE' in sys.argv else (text22, osm22, gis22)): run(f)
     print('points', len(pts), 'bad', len(bad)); [print('  -', b) for b in bad]
     if 'ADD' in sys.argv: print('added, dup', add_pts.add(pts, 12))
     print(R.STAT)
