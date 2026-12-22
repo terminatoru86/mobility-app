@@ -270,6 +270,12 @@
   "places": 2887
  },
  {
+  "key": "ago-0c3493bdc4",
+  "label": "BikeRacks · b.muyskens@bowdoin.edu_bowdoincollege",
+  "url": "https://services5.arcgis.com/XxUCAomfrlQ5WmO5/arcgis/rest/services/BikeRacks/FeatureServer/20",
+  "places": 2887
+ },
+ {
   "key": "ago-5ce1f8bcfc",
   "label": "Cambridge Utopia_WFL1 · b.muyskens@bowdoin.edu_bowdoincollege",
   "url": "https://services5.arcgis.com/XxUCAomfrlQ5WmO5/arcgis/rest/services/Cambridge_Utopia_WFL1/FeatureServer/48",
@@ -321,7 +327,7 @@
   "key": "ago-3cb6820140",
   "label": "Verified Bike Racks Public Layer · Publisher_SacCity",
   "url": "https://services5.arcgis.com/54falWtcpty3V47Z/arcgis/rest/services/Verified_Bike_Racks_Public_Layer/FeatureServer/0",
-  "places": 1724
+  "places": 1725
  },
  {
   "key": "ago-b54fb7889a",
@@ -357,7 +363,7 @@
   "key": "ago-34933d2e74",
   "label": "Bike Parking (Public) · Parking_Publisher",
   "url": "https://services.arcgis.com/0L95CJ0VTaxqcmED/arcgis/rest/services/Bike_Parking_VL/FeatureServer/0",
-  "places": 1379
+  "places": 1377
  },
  {
   "key": "ago-d50df06120",
@@ -969,12 +975,6 @@
   "key": "ago-b8769c8581",
   "label": "City Context · kcascarelliDEGC",
   "url": "https://services5.arcgis.com/yZ3ZZyIX1raKMZEM/arcgis/rest/services/City_Context/FeatureServer/68",
-  "places": 282
- },
- {
-  "key": "ago-24ebc6e0c6",
-  "label": "Stclair 2024 Bike Parking Detroit · yelenas2@illinois.edu_UnivofIllinois_1190444167",
-  "url": "https://services.arcgis.com/GL0fWlNkwysZaKeV/arcgis/rest/services/Stclair_2024_Bike_Parking_Detroit/FeatureServer/0",
   "places": 282
  },
  {
@@ -2178,15 +2178,15 @@
   "places": 69
  },
  {
-  "key": "ago-03bcda44dc",
-  "label": "Bike Repair Station Version 2 · lee2275@wisc.edu_UW_Mad",
-  "url": "https://services.arcgis.com/HRPe58bUyBqyyiCt/arcgis/rest/services/Bike_Repair_Station_Version_2/FeatureServer/0",
-  "places": 69
- },
- {
   "key": "ago-efdda51168",
   "label": "Bike Repair Station222 · xchen2268@wisc.edu_UW_Mad",
   "url": "https://services.arcgis.com/HRPe58bUyBqyyiCt/arcgis/rest/services/Bike_Repair_Station222/FeatureServer/0",
+  "places": 69
+ },
+ {
+  "key": "ago-03bcda44dc",
+  "label": "Bike Repair Station Version 2 · lee2275@wisc.edu_UW_Mad",
+  "url": "https://services.arcgis.com/HRPe58bUyBqyyiCt/arcgis/rest/services/Bike_Repair_Station_Version_2/FeatureServer/0",
   "places": 69
  },
  {
@@ -2214,12 +2214,6 @@
   "places": 69
  },
  {
-  "key": "ago-c3425514dd",
-  "label": "Bike Repair Station 123 · cthao44@wisc.edu_UW_Mad",
-  "url": "https://services.arcgis.com/HRPe58bUyBqyyiCt/arcgis/rest/services/Bike_Repair_Station_123/FeatureServer/0",
-  "places": 69
- },
- {
   "key": "ago-c6540bcdfd",
   "label": "Bike Repair Station UWMad · smwells3@wisc.edu_UW_Mad",
   "url": "https://services.arcgis.com/HRPe58bUyBqyyiCt/arcgis/rest/services/Bike_Repair_Station_UWMad/FeatureServer/0",
@@ -2229,6 +2223,12 @@
   "key": "ago-700cba12de",
   "label": "Bike repair station 4 · sminge@wisc.edu_UW_Mad",
   "url": "https://services.arcgis.com/HRPe58bUyBqyyiCt/arcgis/rest/services/Bike_repair_station_4/FeatureServer/0",
+  "places": 69
+ },
+ {
+  "key": "ago-c3425514dd",
+  "label": "Bike Repair Station 123 · cthao44@wisc.edu_UW_Mad",
+  "url": "https://services.arcgis.com/HRPe58bUyBqyyiCt/arcgis/rest/services/Bike_Repair_Station_123/FeatureServer/0",
   "places": 69
  },
  {
@@ -2304,9 +2304,9 @@
   "places": 69
  },
  {
-  "key": "ago-519396d7ee",
-  "label": "Bike Repair Station Abby B · behailu@wisc.edu_UW_Mad",
-  "url": "https://services.arcgis.com/HRPe58bUyBqyyiCt/arcgis/rest/services/Bike_Repair_Station_Abby_B/FeatureServer/0",
+  "key": "ago-201747ae5d",
+  "label": "Bike Repair · rimoss@wisc.edu_UW_Mad",
+  "url": "https://services.arcgis.com/HRPe58bUyBqyyiCt/arcgis/rest/services/Bike_Repair/FeatureServer/0",
   "places": 69
  },
  {
@@ -2316,9 +2316,9 @@
   "places": 69
  },
  {
-  "key": "ago-201747ae5d",
-  "label": "Bike Repair · rimoss@wisc.edu_UW_Mad",
-  "url": "https://services.arcgis.com/HRPe58bUyBqyyiCt/arcgis/rest/services/Bike_Repair/FeatureServer/0",
+  "key": "ago-519396d7ee",
+  "label": "Bike Repair Station Abby B · behailu@wisc.edu_UW_Mad",
+  "url": "https://services.arcgis.com/HRPe58bUyBqyyiCt/arcgis/rest/services/Bike_Repair_Station_Abby_B/FeatureServer/0",
   "places": 69
  },
  {
@@ -2424,6 +2424,48 @@
   "places": 69
  },
  {
+  "key": "ago-0fec869cde",
+  "label": "Bike Repair Station Zip 1 · gbpalm@wisc.edu_UW_Mad",
+  "url": "https://services.arcgis.com/HRPe58bUyBqyyiCt/arcgis/rest/services/Bike_Repair_Station_Zip_1/FeatureServer/0",
+  "places": 69
+ },
+ {
+  "key": "ago-208295f9cf",
+  "label": "Madison Bike Repair · srubas@wisc.edu_UW_Mad",
+  "url": "https://services.arcgis.com/HRPe58bUyBqyyiCt/arcgis/rest/services/Madison_Bike_Repair/FeatureServer/0",
+  "places": 69
+ },
+ {
+  "key": "ago-94882dd3a4",
+  "label": "Bike Repair Station Upload · anrosser@wisc.edu_UW_Mad",
+  "url": "https://services.arcgis.com/HRPe58bUyBqyyiCt/arcgis/rest/services/Bike_Repair_Station_Upload/FeatureServer/0",
+  "places": 69
+ },
+ {
+  "key": "ago-aeac0207c8",
+  "label": "Bike Repair Station Madiso · skilpatrick@wisc.edu_UW_Mad",
+  "url": "https://services.arcgis.com/HRPe58bUyBqyyiCt/arcgis/rest/services/Bike_Repair_Station_Madiso/FeatureServer/0",
+  "places": 69
+ },
+ {
+  "key": "ago-9c1bc67c8c",
+  "label": "1 Bike Repair Station · eadams36@wisc.edu_UW_Mad",
+  "url": "https://services.arcgis.com/HRPe58bUyBqyyiCt/arcgis/rest/services/1_Bike_Repair_Station/FeatureServer/0",
+  "places": 69
+ },
+ {
+  "key": "ago-39d672dd1f",
+  "label": "Bike Repair Stations Madison · pbannon@wisc.edu_UW_Mad",
+  "url": "https://services.arcgis.com/HRPe58bUyBqyyiCt/arcgis/rest/services/Bike_Repair_Stations_Madison/FeatureServer/0",
+  "places": 69
+ },
+ {
+  "key": "ago-f480421df1",
+  "label": "Bike Repair Station Madison File · rawat8@wisc.edu_UW_Mad",
+  "url": "https://services.arcgis.com/HRPe58bUyBqyyiCt/arcgis/rest/services/Bike_Repair_Station_Madison_File/FeatureServer/0",
+  "places": 69
+ },
+ {
   "key": "ago-9f561fbb72",
   "label": "Site_Selection_GDB · sjalmeha_asu",
   "url": "https://services3.arcgis.com/0OPQIK59PJJqLK0A/arcgis/rest/services/Site_Selection_GDB/FeatureServer/0",
@@ -2479,7 +2521,7 @@
  },
  {
   "key": "ago-be445d88de",
-  "label": "North Quarter CDBG Screening Webmap_WFL1 · ktomaszewski@grand_rapids.mi.us_grandrapids",
+  "label": "North Quarter CDBG Screening Webmap_WFL1 · adoede@grand_rapids.mi.us_grandrapids",
   "url": "https://services2.arcgis.com/L81TiOwAPO1ZvU9b/arcgis/rest/services/North_Quarter_CDBG_Screening_Webmap_WFL1/FeatureServer/5",
   "places": 63
  },
@@ -2757,6 +2799,12 @@
   "key": "ago-eb7d3f30f5",
   "label": "Bicycle Parking Crowdsource_results · JTMTJTMT",
   "url": "https://services.arcgis.com/IYUfZFmrlf94i3k0/arcgis/rest/services/survey123_af95348bb358423bb4b8b871cb56dfee_results/FeatureServer/0",
+  "places": 47
+ },
+ {
+  "key": "ago-81c1695021",
+  "label": "Bike Repair Station in Ottawa · johnkevin.nerier",
+  "url": "https://services7.arcgis.com/AHJOWTX3sFcnmA9U/arcgis/rest/services/Bike_Repair_Station_in_Ottawa/FeatureServer/0",
   "places": 47
  },
  {
@@ -3157,7 +3205,7 @@
  },
  {
   "key": "ago-2753eaf028",
-  "label": "Bike Repair Stations · ktomaszewski@grand_rapids.mi.us_grandrapids",
+  "label": "Bike Repair Stations · adoede@grand_rapids.mi.us_grandrapids",
   "url": "https://services2.arcgis.com/L81TiOwAPO1ZvU9b/arcgis/rest/services/Bike_Repair_Stations/FeatureServer/0",
   "places": 30
  },
@@ -3171,6 +3219,12 @@
   "key": "ago-a0111bad3d",
   "label": "UMB Green Features · aober_UMBaltimore",
   "url": "https://services9.arcgis.com/awz3BiyWKdptFpuD/arcgis/rest/services/UMB_Green_Features/FeatureServer/0",
+  "places": 29
+ },
+ {
+  "key": "ago-0979275a9d",
+  "label": "Fix_It Stations view · gis_ufgis",
+  "url": "https://services9.arcgis.com/IiuFUnlkob76Az9k/arcgis/rest/services/Fix_It_Stations_view/FeatureServer/0",
   "places": 29
  },
  {
@@ -3201,6 +3255,18 @@
   "key": "ago-66ee2dd7e6",
   "label": "UVIC BIKE PARKING · rubyforde_UVGeog",
   "url": "https://services2.arcgis.com/qRqOFxxnwUHOSocZ/arcgis/rest/services/UVIC_BIKE_PARKING/FeatureServer/0",
+  "places": 28
+ },
+ {
+  "key": "ago-f5a5aa267d",
+  "label": "CRD Bike Repair Stations · SouthVancouverIslandProsperityProject",
+  "url": "https://mapservices.crd.bc.ca/arcgis/rest/services/BikeRepairStations/MapServer/0",
+  "places": 28
+ },
+ {
+  "key": "ago-b3c4b6f0cd",
+  "label": "Bike Repair Stations · w549li_uwaterloo",
+  "url": "https://services1.arcgis.com/DwLTn0u9VBSZvUPe/arcgis/rest/services/Bike_Repair_Stations/FeatureServer/0",
   "places": 28
  },
  {
@@ -3363,6 +3429,12 @@
   "key": "ago-5f96ad79a7",
   "label": "Bike Parking Locations · scottief_UO_online",
   "url": "https://services5.arcgis.com/W1uyphp8h2tna3qJ/arcgis/rest/services/Bike_Parking_Locations/FeatureServer/0",
+  "places": 24
+ },
+ {
+  "key": "ago-0a02d0d760",
+  "label": "Fix it Station · admin_mapa",
+  "url": "https://services.arcgis.com/CHjpJeHqytL8t8op/arcgis/rest/services/FixitStation/FeatureServer/83",
   "places": 24
  },
  {
@@ -3834,6 +3906,12 @@
   "places": 13
  },
  {
+  "key": "ago-7f65e4f6e2",
+  "label": "Bike Repair Station · mtrent4_utadminol",
+  "url": "https://services5.arcgis.com/BXVf0KVnxj1jGako/arcgis/rest/services/Bike_Repair_Station_(view)/FeatureServer/2",
+  "places": 13
+ },
+ {
   "key": "ago-d2b67f022c",
   "label": "Tualatin Recreation Resources Map · CityofTualatin",
   "url": "https://services7.arcgis.com/cw66lBk1O7OM8APn/arcgis/rest/services/Tualatin_Recreation_Resources_Map/FeatureServer/41",
@@ -3909,6 +3987,12 @@
   "key": "ago-6c2c611b98",
   "label": "Bike Parking_MollySayre · sayrem511",
   "url": "https://services5.arcgis.com/ZYK688A64hFRZ5yX/arcgis/rest/services/Bike_Parking_MollySayre/FeatureServer/0",
+  "places": 12
+ },
+ {
+  "key": "ago-ac6a96dcf0",
+  "label": "BikeRepairStations_WFL1 · erosenberry@butler.edu_ButlerU",
+  "url": "https://services5.arcgis.com/Cu37bWw3PnkcZmcZ/arcgis/rest/services/BikeRepairStations_WFL1/FeatureServer/0",
   "places": 12
  },
  {
@@ -4009,7 +4093,7 @@
  },
  {
   "key": "ago-651184e484",
-  "label": "North Quarter CDBG Screening Webmap_WFL1 · ktomaszewski@grand_rapids.mi.us_grandrapids",
+  "label": "North Quarter CDBG Screening Webmap_WFL1 · adoede@grand_rapids.mi.us_grandrapids",
   "url": "https://services2.arcgis.com/L81TiOwAPO1ZvU9b/arcgis/rest/services/North_Quarter_CDBG_Screening_Webmap_WFL1/FeatureServer/1",
   "places": 10
  },
@@ -4095,6 +4179,12 @@
   "key": "ago-73dc780328",
   "label": "MIT Bike Infrastructure - Public View · nrburns",
   "url": "https://services5.arcgis.com/FXrk7QY7CN707pF1/arcgis/rest/services/MIT_Bike_Infrastructure_-_Public_VIew/FeatureServer/2",
+  "places": 10
+ },
+ {
+  "key": "ago-8a1c843a85",
+  "label": "Transportation_Fix_It_Stations · sustainability_uok",
+  "url": "https://services.arcgis.com/3xOwF6p0r7IHIjfn/arcgis/rest/services/Transportation_Fix_It_Stations/FeatureServer/0",
   "places": 10
  },
  {
@@ -4272,6 +4362,12 @@
   "places": 8
  },
  {
+  "key": "ago-8a2c558f1e",
+  "label": "GMR Fix-It Stations · kypolk",
+  "url": "https://services.arcgis.com/3TIUdMHOqnLBrZEH/arcgis/rest/services/GMRFixItStations/FeatureServer/0",
+  "places": 8
+ },
+ {
   "key": "ago-016c7cc7eb",
   "label": "Green Earth Nature Preserves · Green_Earth_Director",
   "url": "https://services6.arcgis.com/uLLic6qa9moCfPLX/arcgis/rest/services/Nature_Preserves/FeatureServer/1",
@@ -4392,6 +4488,12 @@
   "places": 7
  },
  {
+  "key": "ago-97b013d7d3",
+  "label": "Bike Fix-It Stations · DublinOhio",
+  "url": "https://services1.arcgis.com/NqY8dnPSEdMJhuRw/arcgis/rest/services/Bike_Fix-It_Stations/FeatureServer/0",
+  "places": 7
+ },
+ {
   "key": "ago-178397345d",
   "label": "Wayfinder Map PROD · asmbari_ub_admin",
   "url": "https://services.arcgis.com/8M4ouO6B2QmFQC5a/arcgis/rest/services/UB_Layers_for_Web/FeatureServer/504",
@@ -4473,12 +4575,6 @@
   "key": "ago-bffca6ee44",
   "label": "jw1423_BikeParking_ViewLayer · jw1423_uoe",
   "url": "https://services5.arcgis.com/N6Nhpnxaedla81he/arcgis/rest/services/jw1423_BikeParking_ViewLayer/FeatureServer/0",
-  "places": 6
- },
- {
-  "key": "ago-e367d9ddf3",
-  "label": "Bike Parking_Leesan Mobarek · mobarek.leesan_ZGIS",
-  "url": "https://services.arcgis.com/Sf0q24s0oDKgX14j/arcgis/rest/services/Bike_Parking_Leesan_Mobarek/FeatureServer/0",
   "places": 6
  },
  {
@@ -4644,12 +4740,6 @@
   "places": 4
  },
  {
-  "key": "ago-978438c699",
-  "label": "Livernois Bike Racks · dmovilla_Ferndale",
-  "url": "https://services6.arcgis.com/2TPYEzbyXSiAqSUs/arcgis/rest/services/livernois_bike_racks/FeatureServer/0",
-  "places": 4
- },
- {
   "key": "ago-9f03899733",
   "label": "test_health_map_WFL1 · grandmontrosedale",
   "url": "https://services8.arcgis.com/e8Pu1YrHHRGHG0yu/arcgis/rest/services/test_health_map_WFL1/FeatureServer/13",
@@ -4677,6 +4767,12 @@
   "key": "ago-57d3323c4e",
   "label": "Bike/Ped Data · tosaeng_admin",
   "url": "https://services5.arcgis.com/gyXZ0hXCxDXxFxHi/arcgis/rest/services/BikePed_Mapping/FeatureServer/1",
+  "places": 4
+ },
+ {
+  "key": "ago-1101e311e7",
+  "label": "AccessibilityAudit_NU_view · n_umayahara@fanshaweonline.ca_Fanshawe",
+  "url": "https://services1.arcgis.com/BcZYUdYklVTk714E/arcgis/rest/services/AccessibilityAudit_NU_view/FeatureServer/3",
   "places": 4
  },
  {
@@ -4740,6 +4836,12 @@
   "places": 3
  },
  {
+  "key": "ago-44554f2b6a",
+  "label": "Accessibility Audit · c_duncan280309@fanshaweonline.ca_Fanshawe",
+  "url": "https://services1.arcgis.com/BcZYUdYklVTk714E/arcgis/rest/services/Accessibility_Audit_COMP6035/FeatureServer/3",
+  "places": 3
+ },
+ {
   "key": "ago-b7e956999d",
   "label": "Transport_Utility_Energy · ericmain",
   "url": "https://services1.arcgis.com/7Csm4eKNP8xsiEc1/arcgis/rest/services/Transport_Utility_Energy/FeatureServer/9",
@@ -4776,6 +4878,30 @@
   "places": 3
  },
  {
+  "key": "ago-604d714bf0",
+  "label": "AccessibilityAudit_LDN_HB · h_bildy@fanshaweonline.ca_Fanshawe",
+  "url": "https://services1.arcgis.com/BcZYUdYklVTk714E/arcgis/rest/services/AccessibilityAudit_LDN_HB/FeatureServer/1",
+  "places": 3
+ },
+ {
+  "key": "ago-858b76fc6d",
+  "label": "Barrie Map Assignment 02_ LAST UPLOAD_WFL1 · a_villani@fanshaweonline.ca_Fanshawe",
+  "url": "https://services1.arcgis.com/BcZYUdYklVTk714E/arcgis/rest/services/Barrie_Map_Assignment_02__LAST_UPLOAD_WFL1/FeatureServer/1",
+  "places": 3
+ },
+ {
+  "key": "ago-5cb2c7bdca",
+  "label": "AP_OTTAWA_AUDIT · a_pryymak@fanshaweonline.ca_Fanshawe",
+  "url": "https://services1.arcgis.com/BcZYUdYklVTk714E/arcgis/rest/services/AP_TESTING/FeatureServer/2",
+  "places": 3
+ },
+ {
+  "key": "ago-ff99ac479a",
+  "label": "AccessibilityAuditTool_MISS_SA · s_ali281212@fanshaweonline.ca_Fanshawe",
+  "url": "https://services1.arcgis.com/BcZYUdYklVTk714E/arcgis/rest/services/AccessibilityAuditTool_MISS_SA/FeatureServer/1",
+  "places": 3
+ },
+ {
   "key": "ago-651a8a7b79",
   "label": "AP_OTTAWA_AUDIT view · a_pryymak@fanshaweonline.ca_Fanshawe",
   "url": "https://services1.arcgis.com/BcZYUdYklVTk714E/arcgis/rest/services/AP_OTTAWA_AUDIT_view/FeatureServer/2",
@@ -4785,6 +4911,12 @@
   "key": "ago-e1cc2a4783",
   "label": "Bike Parking_Dayton Poff · ChristiansburgGIS",
   "url": "https://services.arcgis.com/hK4vGUcrLZsYhZjD/arcgis/rest/services/Bike_Parking_Dayton_Poff/FeatureServer/0",
+  "places": 3
+ },
+ {
+  "key": "ago-0083403d93",
+  "label": "AccessibilityAuditTool_MISS_SA view · s_ali281212@fanshaweonline.ca_Fanshawe",
+  "url": "https://services1.arcgis.com/BcZYUdYklVTk714E/arcgis/rest/services/AccessibilityAuditTool_MISS_SA_view/FeatureServer/1",
   "places": 3
  },
  {
@@ -4803,12 +4935,6 @@
   "key": "ago-7014491582",
   "label": "Bike Parking_HeatherRoss · hdr10psu",
   "url": "https://services3.arcgis.com/l8WMRXQvoma7xG3I/arcgis/rest/services/Bike_Parking_HeatherRoss/FeatureServer/0",
-  "places": 3
- },
- {
-  "key": "ago-42febc644b",
-  "label": "Bike Parking_Connor Lehr · connorlehr",
-  "url": "https://services2.arcgis.com/4aUxCaDLaSFPHO9o/arcgis/rest/services/Bike_Parking_Connor_Lehr/FeatureServer/0",
   "places": 3
  },
  {
@@ -4875,6 +5001,24 @@
   "key": "ago-661bbf99ee",
   "label": "Bike Repair Stations 1 · jprather@butler.edu",
   "url": "https://services5.arcgis.com/Cu37bWw3PnkcZmcZ/arcgis/rest/services/Bike_Repair_Stations_1/FeatureServer/0",
+  "places": 3
+ },
+ {
+  "key": "ago-55e03a3422",
+  "label": "Bike Fix It Station view · Breck_GIS",
+  "url": "https://services1.arcgis.com/iKiXR351dz5u0ZXs/arcgis/rest/services/Bike_Fix_It_Station_view/FeatureServer/1",
+  "places": 3
+ },
+ {
+  "key": "ago-d97cc32729",
+  "label": "Bike Fix It Station view · GIS_Breck",
+  "url": "https://services7.arcgis.com/eiphdGIhOeaxJr5P/arcgis/rest/services/Bike_Fix_It_Station_view/FeatureServer/1",
+  "places": 3
+ },
+ {
+  "key": "ago-75d2bd4c27",
+  "label": "2026 Bike Fix it Stations v1.1 · brown471@purdue.edu_purduepf",
+  "url": "https://services.arcgis.com/Mh1AYiEF22sva4s8/arcgis/rest/services/2026_Bike_Fix_it_Stations_v1.1/FeatureServer/0",
   "places": 3
  },
  {
@@ -4974,6 +5118,12 @@
   "places": 2
  },
  {
+  "key": "ago-92b02f55ad",
+  "label": "AccessibilityAudit_LDN_AD · a_dhillon277948@fanshaweonline.ca_Fanshawe",
+  "url": "https://services1.arcgis.com/BcZYUdYklVTk714E/arcgis/rest/services/AccessibilityAudit_LDN_AD/FeatureServer/21",
+  "places": 2
+ },
+ {
   "key": "ago-9f3151bc93",
   "label": "St_ Martha_WFL1 · EducationalPlanning",
   "url": "https://services9.arcgis.com/PYP8banOFBPNSYo3/arcgis/rest/services/St__Martha_WFL1/FeatureServer/2",
@@ -5046,6 +5196,12 @@
   "places": 2
  },
  {
+  "key": "ago-33b43789ec",
+  "label": "AccessibilityAudit_CHTM_DM · d_maslen@fanshaweonline.ca_Fanshawe",
+  "url": "https://services1.arcgis.com/BcZYUdYklVTk714E/arcgis/rest/services/AccessibilityAudit_CHTM_DM/FeatureServer/2",
+  "places": 2
+ },
+ {
   "key": "ago-a86b51b7d0",
   "label": "Paris Accessibility Assessment - Project 2 Collection · c_hardie@fanshaweonline.ca_Fanshaw",
   "url": "https://services1.arcgis.com/BcZYUdYklVTk714E/arcgis/rest/services/London_Accessibility_Assessment_-_Project_2_Collection/FeatureServer/3",
@@ -5109,6 +5265,12 @@
   "key": "ago-6118107584",
   "label": "Lawrence Bike Map Points of Interest · gmtma2015",
   "url": "https://services5.arcgis.com/h9rfBxQ2Y2P0FlYA/arcgis/rest/services/Lawrence_Bike_Map_Points_of_Interest/FeatureServer/0",
+  "places": 2
+ },
+ {
+  "key": "ago-534c997841",
+  "label": "Bike Fix It Station · pwatson@towson.edu_TowsonU",
+  "url": "https://services1.arcgis.com/ZwA0Q1mheCEc5yXS/arcgis/rest/services/Bike_Fix_It_Station/FeatureServer/0",
   "places": 2
  },
  {
@@ -5209,7 +5371,7 @@
  },
  {
   "key": "ago-85f3834fc2",
-  "label": "North Quarter CDBG Screening Webmap_WFL1 · ktomaszewski@grand_rapids.mi.us_grandrapids",
+  "label": "North Quarter CDBG Screening Webmap_WFL1 · adoede@grand_rapids.mi.us_grandrapids",
   "url": "https://services2.arcgis.com/L81TiOwAPO1ZvU9b/arcgis/rest/services/North_Quarter_CDBG_Screening_Webmap_WFL1/FeatureServer/3",
   "places": 1
  },
@@ -5217,6 +5379,12 @@
   "key": "ago-887ae9f102",
   "label": "boardwalk 1A bike parking · sipoa1",
   "url": "https://services3.arcgis.com/HjOBgeW0b64YKvkh/arcgis/rest/services/boardwalk_1A_bike_parking/FeatureServer/0",
+  "places": 1
+ },
+ {
+  "key": "ago-3a7ae4ab03",
+  "label": "COMP_6035_Proj4_MB · m_briscoe@fanshaweonline.ca_Fanshawe",
+  "url": "https://services1.arcgis.com/BcZYUdYklVTk714E/arcgis/rest/services/COMP_6035_Proj2_MB_WFL1/FeatureServer/1",
   "places": 1
  },
  {
@@ -5241,6 +5409,18 @@
   "key": "ago-9a0bdbc0ed",
   "label": "Bike Parking_TPriebel · tpriebel_cityofrockledge",
   "url": "https://services8.arcgis.com/DiqQTpGSIFghI3eM/arcgis/rest/services/Bike_Parking_TPriebel/FeatureServer/0",
+  "places": 1
+ },
+ {
+  "key": "ago-13b88b5997",
+  "label": "Accessibility_Assets_View · m_briscoe@fanshaweonline.ca_Fanshawe",
+  "url": "https://services1.arcgis.com/BcZYUdYklVTk714E/arcgis/rest/services/Accessibility_Assets_View/FeatureServer/1",
+  "places": 1
+ },
+ {
+  "key": "ago-e62df07e31",
+  "label": "Local Accessibility Features_WFL1 view · b_ali@fanshaweonline.ca_Fanshawe",
+  "url": "https://services1.arcgis.com/BcZYUdYklVTk714E/arcgis/rest/services/Local_Accessibility_Features_WFL1_view/FeatureServer/2",
   "places": 1
  },
  {
@@ -5322,12 +5502,6 @@
   "places": 1
  },
  {
-  "key": "ago-d5ac6561f4",
-  "label": "Bike Parking Stefanie · stefaniewenker_Selkirk",
-  "url": "https://services2.arcgis.com/Atlhpf089cGUuFTD/arcgis/rest/services/Bike_Parking_Stefanie/FeatureServer/0",
-  "places": 1
- },
- {
   "key": "ago-0e1fdad7c8",
   "label": "Transportation · ejerez2_ucmerced",
   "url": "https://services2.arcgis.com/wx8u046p68e0iGuj/arcgis/rest/services/Transportation/FeatureServer/2",
@@ -5385,6 +5559,12 @@
   "key": "ago-4f53b0a3ba",
   "label": "Transportation · ejerez2_ucmAdmin",
   "url": "https://services.arcgis.com/Sy5h8HVu9Y4AH4YX/arcgis/rest/services/Transportation/FeatureServer/2",
+  "places": 1
+ },
+ {
+  "key": "ago-cdefabe5f1",
+  "label": "Wisconsin Rapids_WFL1 · robin@1kfriends.org",
+  "url": "https://services5.arcgis.com/w3nEESmML9guA8uQ/arcgis/rest/services/Wisconsin_Rapids_WFL1/FeatureServer/2",
   "places": 1
  }
 ]
