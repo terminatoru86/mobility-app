@@ -4,7 +4,7 @@ import json, os, re, xml.etree.ElementTree as ET
 import requests
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-UA = {'User-Agent': 'MOBIlity-data-bot/1.0 (albis_iulian@yahoo.com)'}
+UA = {'User-Agent': 'MOBIlity-data-bot/1.0 (https://github.com/terminatoru86/mobility-app)'}
 SOURCES = [
     # Salt Lake City: ~1,400 public racks in the right-of-way (slc.gov/transportation/bike/bikeparking)
     {'id': 'slc', 'city': 'Salt Lake City UT', 'kind': 'arcgis',

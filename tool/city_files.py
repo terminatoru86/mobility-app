@@ -7,7 +7,7 @@ import requests
 from bs4 import BeautifulSoup
 
 OUT = os.environ.get('OUT', 'data/city_files')
-UA = {'User-Agent': 'MOBIlity-data-bot/1.0 (public bike-parking data; contact albis_iulian@yahoo.com)'}
+UA = {'User-Agent': 'MOBIlity-data-bot/1.0 (public bike-parking data; https://github.com/terminatoru86/mobility-app)'}
 KEY = re.compile(r'bike|bicycl|cycl|rack|corral|locker|scooter|moped|motorcycle|trail|greenway|bikeway|gis|open.?data|'
                  r'transportation|mobility|parking|garage|public.?works|map|route|historic|waterfront|charging|repair|'
                  r'micromobility|parks|recreation|data|download|dataset', re.I)

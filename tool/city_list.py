@@ -21,7 +21,7 @@ for c in json.load(open('data/foia/contacts.json')):
     if h not in seen:
         seen.add(h); out.append({'city': c['city'], 'site': h})
 r = requests.get('https://query.wikidata.org/sparql', params={'query': Q, 'format': 'json'},
-                 headers={'User-Agent': 'MOBIlity-app/1.0 (albis_iulian@yahoo.com)'}, timeout=180)
+                 headers={'User-Agent': 'MOBIlity-app/1.0 (https://github.com/terminatoru86/mobility-app)'}, timeout=180)
 r.raise_for_status()
 for b in r.json()['results']['bindings']:
     site, name = b['site']['value'], b['cLabel']['value']

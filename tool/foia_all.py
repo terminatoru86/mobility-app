@@ -73,7 +73,7 @@ def wikidata():
         url = 'https://query.wikidata.org/sparql?' + urllib.parse.urlencode({'query': Q % t, 'format': 'json'})
         for i in range(6):
             try:
-                req = urllib.request.Request(url, headers={'User-Agent': 'MOBIlityBot/1.0 (albis_iulian@yahoo.com)'})
+                req = urllib.request.Request(url, headers={'User-Agent': 'MOBIlityBot/1.0 (https://github.com/terminatoru86/mobility-app)'})
                 got = json.loads(urllib.request.urlopen(req, timeout=300).read())['results']['bindings']
                 print(f'wikidata {t}: {len(got)}', flush=True)
                 out += got

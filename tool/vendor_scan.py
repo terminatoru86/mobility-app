@@ -29,7 +29,7 @@ sys.path.insert(0, os.path.join(ROOT, 'tool'))
 from public_maps import in_us  # noqa: E402
 
 OUT = os.path.join(ROOT, 'data', 'vendors')
-UA = {'User-Agent': 'MOBIlity-data-bot/1.0 (public bike-parking data; contact albis_iulian@yahoo.com)'}
+UA = {'User-Agent': 'MOBIlity-data-bot/1.0 (public bike-parking data; https://github.com/terminatoru86/mobility-app)'}
 SHARD, NSHARDS = int(os.environ.get('SHARD', 0)), int(os.environ.get('NSHARDS', 1))
 THREADS = int(os.environ.get('THREADS', 24))
 PAGES = int(os.environ.get('PAGES', 25))

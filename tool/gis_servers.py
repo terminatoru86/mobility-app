@@ -17,7 +17,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, 'data', 'gis_servers')
 SHARD, NSHARDS = int(os.environ.get('SHARD', 0)), int(os.environ.get('NSHARDS', 1))
 THREADS, BUDGET = int(os.environ.get('THREADS', 24)), int(os.environ.get('BUDGET', 300))
-UA = {'User-Agent': 'MOBIlity-data-bot/1.0 (public bike-parking data; albis_iulian@yahoo.com)'}
+UA = {'User-Agent': 'MOBIlity-data-bot/1.0 (public bike-parking data; https://github.com/terminatoru86/mobility-app)'}
 
 WANT = re.compile(r'bike\s*_?rack|bicycle\s*_?rack|bike\s*_?park|bicycle\s*_?park|bike\s*_?corral|bicycle\s*_?corral|'
                   r'micromobility|scooter|moped|motorcycle|motorbike|bike\s*_?repair|bicycle\s*_?repair|fix-?it|'

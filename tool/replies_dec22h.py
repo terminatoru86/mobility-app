@@ -30,16 +30,33 @@ def hou(a):
     elif G(a, 'LC_Class'): d = G(a, 'LC_Class').replace(' - LC', '')
     else: return
     return T(G(a, 'Full_Name')) or 'Houston bikeway', G(a, 'Description') or {'Off-Street': 'Shared-use path', 'Dedicated On-Street': 'Bike lane'}.get(d, 'Shared on-street bikeway')
-FC = {'BL': 'Bike lane', 'BBL': 'Buffered bike lane', 'PBL': 'Protected bike lane', 'SPL': 'Separated bike lane', 'SHRR': 'Shared lane (sharrows)', 'Sharrow': 'Shared lane (sharrows)', 'City BR': 'Signed bike route'}
+FC = {'BL': 'Bike lane', 'BBL': 'Buffered bike lane', 'PBL': 'Protected bike lane', 'SPL': 'Separated bike lane', 'SHRR': 'Shared lane (sharrows)', 'Sharrow': 'Shared lane (sharrows)', 'City BR': 'Signed bike route', 'SP': 'Shared-use path (sidepath)', 'ABL': 'Advisory bike lane'}
 jac = lambda a: (T(G(a, 'NAME')) or 'Jackson County trail', 'Mountain bike trail' if re.search('flow|mountain|mtb', G(a, 'FACILITYTYPE') + G(a, 'TrailType'), re.I) else 'Shared-use path') if (G(a, 'ROADCYCLE') == 'Yes' or G(a, 'MTBCYCLE') == 'Yes' or re.search('multi|bik', G(a, 'TrailType') + G(a, 'FACILITYTYPE'), re.I)) and G(a, 'MOTORCYCLE') != 'Yes' else None
 fix = lambda n, l: (lambda a: (n, l))
 nm = lambda k, d, l: (lambda a: (T(G(a, k)) or d, l))
 def fish(a):
-    if G(a, 'TYPE_') not in ('MUL_USE_TR', 'PATHWAY') or G(a, 'TRAIL_USE') == 'PED' or re.search('concrete.*4', G(a, 'SURF_TYPE'), re.I): return
-    return next((T(G(a, k)) for k in ('TRAIL_NAME', 'NAME', 'STREET', 'ROAD') if G(a, k)), 'Fishers multi-use trail'), 'Shared-use path'
+    if G(a, 'TYPE_') not in ('MUL_USE_TR', 'PATHWAY', 'BIC_TRAIL', 'BIC_LANE') or G(a, 'TRAIL_USE') == 'PED' or re.search('concrete.*4', G(a, 'SURF_TYPE'), re.I): return
+    return next((T(G(a, k)) for k in ('TRAIL_NAME', 'NAME', 'STREET', 'ROAD') if G(a, k)), 'Fishers multi-use trail'), 'Bike lane' if G(a, 'TYPE_') == 'BIC_LANE' else 'Shared-use path'
 WAU = {'SUP': 'Shared-use path', 'BL1': 'Bike lane', 'BL2': 'Bike lane', 'MSR': 'Marked shared roadway', 'MBT': 'Mountain bike trail', 'PS': 'Paved shoulder'}
 wau = lambda a: (G(a, 'Name') or 'Wausau area bikeway', WAU.get(G(a, 'Bike_Facility_1')) or 'Signed bike route') if G(a, 'Bike_Facility_1') in WAU or G(a, 'Signed_Bike_Route') == 'Y' else None
 SV = lambda who: f'{who} public GIS (map linked in the records reply), Dec 2026'
+# 22 Dec inspection: features to leave out although their layer calls them existing (planned, private, closed, not for bicycles)
+J1 = lambda a: json.dumps(a)
+BAD = {'pinellas_fl_gis': lambda a: 'PLANNED' in G(a, 'FACSUBCATEGORY').upper(),
+ 'ellensburg_wa_gis': lambda a: G(a, 'Type') in ('Future', 'Other') or G(a, 'Status') == 'Planned' or re.search('private', G(a, 'OWNER'), re.I) or re.search('^pedestrian', G(a, 'USERS'), re.I),
+ 'monett_mo': lambda a: 'future' in G(a, 'Comments').lower(),
+ 'loveland_co': lambda a: 'Proposed' in J1(a),
+ 'iron_belle_biking_mi': lambda a: re.search('undeveloped|proposed', G(a, 'seg_name') + G(a, 'descriptio'), re.I),
+ 'rio_grande_valley_tx': lambda a: 'PLANNED' in G(a, 'CONDITION').upper(),
+ 'fishers_in': lambda a: re.search('private|assn|propos|hse', G(a, 'TRAIL_OWNE'), re.I),
+ 'castle_pines_co': lambda a: re.search('assoc|hoa|llc|inc|private|homeowner|partners', G(a, 'Ownership'), re.I),
+ 'san_juan_capistrano_ca': lambda a: G(a, 'OWNER') == 'PVT',
+ 'carver_county_mn': lambda a: not re.search('regional trail|bike|hwy|highway|connector|lrt|parkway trail', G(a, 'Name'), re.I),
+ 'westchester_ny': lambda a: G(a, 'USES') in ('pedestrian', 'hiking'),
+ 'douglas_county_wa': lambda a: re.search('Douglas Creek|Japanese', G(a, 'TrailName')),
+ 'san_marcos_tx': lambda a: G(a, 'Facility') == 'None',
+ 'arlington_heights_il': lambda a: re.search('planned|removed', G(a, 'CLASSIF'), re.I) or G(a, 'ANNO_NAME') == 'Private'}
+NOT = re.compile(r'\b(proposed|planned|future|closed|undeveloped)\b|\bATV\b|Big Cypress Bend Boardwalk', re.I)
 # file, source, {layer: rule}, kind
 R = [
  ('florida_dep_trails', SV('Florida DEP Office of Greenways and Trails'), {'OGT/MapServer/3': f_fl}),
@@ -57,7 +74,7 @@ R = [
  ('jackson_county_or_trails', SV('Jackson County OR'), {'Trails_and_Paths': jac, 'OpenData/Transportation/MapServer/5': lambda a: (T(G(a, 'STREETNAME')) or 'Jackson County bikeway', {'On-Street': 'On-street bike route', 'Bike Lanes': 'Bike lane', '3 Foot Plus Shoulders': 'Paved shoulder', 'Multi Use Path': 'Shared-use path', 'Mountain Bike': 'Mountain bike trail', 'Sharrows': 'Shared lane (sharrows)'}.get(G(a, 'LANE_TYPE'), 'Shared lane')) if G(a, 'STAGE') == 'Complete' and 'Interstate' not in G(a, 'STREETNAME') else None}),
  ('fishers_in', SV('City of Fishers IN'), {'maps.fishers.in.us/arcgis/rest/services/Paths': fish, 'Trail_Routes/MapServer/0': lambda a: (next((G(a, k) for k in ('NAME', 'Name', 'ROUTE', 'Route') if G(a, k)), 'Fishers trail route'), 'Shared-use path')}),
  ('davis_county_ut', SV('Davis County UT'), {'TrailswithDescription': lambda a: (G(a, 'TrailName') or 'Davis County trail', 'Bike lane' if G(a, 'BikeLane') == 'Y' else 'Shared-use path' if G(a, 'TrailSurfaceType') in ('Asphalt', 'Concrete') else 'Multi-use trail') if G(a, 'TrailStatus') == 'Active' and G(a, 'BikingAllowed') == 'Y' and G(a, 'OffRoadVehiclesAllowed') != 'Y' else None}),
- ('fort_collins_co', SV('City of Fort Collins CO'), {'dLpFH5mwVvxSN4OE/arcgis/rest/services/BikeFacilities': lambda a: (T(G(a, 'STRNAME')) or 'Fort Collins bikeway', FC[G(a, 'EXISTINGFACILITY')]) if G(a, 'EXISTINGFACILITY') in FC and G(a, 'BUILTSTATUS') == 'BUILT' else None, 'dLpFH5mwVvxSN4OE/arcgis/rest/services/Trails': lambda a: (T(G(a, 'NAME')) if G(a, 'NAME') not in ('', 'NONE') else 'Fort Collins trail', 'Shared-use path' if G(a, 'SURFACE') == 'Hard' else 'Multi-use trail') if G(a, 'BIKEUSE') == 'Yes' else None,
+ ('fort_collins_co', SV('City of Fort Collins CO'), {'dLpFH5mwVvxSN4OE/arcgis/rest/services/BikeFacilities': lambda a: (T(G(a, 'STRNAME')) if G(a, 'STRNAME') and not G(a, 'STRNAME').startswith('None') else 'Fort Collins bikeway', FC[G(a, 'EXISTINGFACILITY')]) if G(a, 'EXISTINGFACILITY') in FC and G(a, 'BUILTSTATUS') == 'BUILT' else None, 'dLpFH5mwVvxSN4OE/arcgis/rest/services/Trails': lambda a: (T(G(a, 'NAME')) if G(a, 'NAME') not in ('', 'NONE') else 'Fort Collins trail', 'Shared-use path' if G(a, 'SURFACE') == 'Hard' else 'Multi-use trail') if G(a, 'BIKEUSE') == 'Yes' else None,
    'Trails_NotCity': lambda a: (T(G(a, 'NAME')) if G(a, 'NAME') not in ('', 'NONE') else 'Fort Collins area trail', 'Shared-use path' if G(a, 'SURFACE') == 'Hard' else 'Multi-use trail') if G(a, 'BIKEUSE') == 'Yes' else None}),
  ('san_marcos_tx', SV('City of San Marcos TX'), {'Bicycle_Facilities/FeatureServer/1': lambda a: (G(a, 'Location') or 'San Marcos bikeway', {'Sharrow': 'Shared lane (sharrows)', 'Dedicated Lane': 'Bike lane', 'Shared Use Path': 'Shared-use path', 'Dedicated and Buffered Lane': 'Buffered bike lane', 'Protected Lane': 'Protected bike lane'}.get(G(a, 'FacilityType'), 'Protected bike lane')) if G(a, 'FacilityType') not in ('', 'Conflict Zone', 'Other') else None,
    'Bicycle_Routes/FeatureServer/2': lambda a: (T(G(a, 'Location')) or 'San Marcos bike route', 'Shared-use path' if G(a, 'Type') in ('Off Road', 'Trail') else 'Paved shoulder' if G(a, 'Type') == 'Wide Shoulder' else 'On-street bike route'), 'Park_Trails/FeatureServer/5': lambda a: (G(a, 'NAME') or 'San Marcos park trail', 'Hike and bike trail') if 'Bike' in G(a, 'TYPE') and G(a, 'OPENSTATUS') != 'Closed' else None}),
@@ -98,6 +115,31 @@ R = [
  ('lakeway_tx', SV('City of Lakeway TX'), {'Multimodal_Network/FeatureServer/4': fix('Lakeway trail', 'Hike and bike trail')}),
 ]
 kmc = lambda l: sum(math.hypot((b[0] - a[0]) * 111.32 * math.cos(math.radians(a[1])), (b[1] - a[1]) * 110.57) for a, b in zip(l, l[1:]))
+class Grid:
+    """points of kept lines every ~8 m, in 0.0002 deg cells"""
+    def __init__(s): s.c = collections.defaultdict(list)
+    @staticmethod
+    def pts(l, step=.00008): n = max(3, int(l.length / step)); return [(p.x, p.y) for p in (l.interpolate(i / n, normalized=True) for i in range(n + 1))]
+    def add(s, l):
+        for x, y in Grid.pts(l): s.c[(int(x / .0002), int(y / .0002))].append((x, y))
+    def cover(s, l, r=.00011):
+        P = Grid.pts(l, .0002); h = 0
+        for x, y in P:
+            a, b = int(x / .0002), int(y / .0002); k = math.cos(math.radians(y))
+            h += any(((x - u) * k) ** 2 + (y - v) ** 2 < r * r for i in (-1, 0, 1) for j in (-1, 0, 1) for u, v in s.c.get((a + i, b + j), ()))
+        return h / len(P)
+def uniq(rows, other=()):
+    """longest first; a line >= 85 % within ~12 m of a longer one (or of another file of this run) is a duplicate"""
+    if not rows: return rows
+    bx = [r[2].bounds for r in rows]; B = (min(b[0] for b in bx), min(b[1] for b in bx), max(b[2] for b in bx), max(b[3] for b in bx)); g = Grid()
+    for l in other:
+        b = l.bounds
+        if b[0] < B[2] and b[2] > B[0] and b[1] < B[3] and b[3] > B[1]: g.add(l)
+    out = []
+    for r in sorted(rows, key=lambda r: -r[2].length):
+        if kmc(list(r[2].coords)) < .003 or g.cover(r[2]) >= .85: continue
+        out.append(r); g.add(r[2])
+    return out
 def lines():
     mine = {f for f, *_ in R}; cells = set()
     for x in LAY:
@@ -121,7 +163,8 @@ def lines():
             for a, g in x['F']:
                 try: v = fn(a)
                 except KeyError as e: miss[str(e)] += 1; continue
-                if not v or not g: continue
+                if not v or not g or NOT.search(v[0]) or (f in BAD and BAD[f](a)): continue
+                v = (v[0] if v[0].strip().lower() not in ('nan', 'none', '<null>', '') else 'Bikeway', v[1])
                 for p in g:
                     q = [c[:2] for c in p if isinstance(c[0], (int, float))]
                     if len(q) < 2: continue
@@ -131,6 +174,7 @@ def lines():
                     c = sum(any(T1.geometries[j].distance(z) < .0003 for j in T1.query(z.buffer(.0003))) for z in (l.interpolate((i + .5) / n, normalized=True) for i in range(n))) / n
                     if c >= .65: had += kmc(q); continue
                     rows.append((*v, l))
+        rows = uniq(rows, own2); own2 += [r[2] for r in rows]
         d = sum(kmc(list(r[2].coords)) for r in rows); tot += d; print(f, 'new', round(d, 1), 'had', round(had, 1), len(rows), collections.Counter(r[1] for r in rows).most_common(4), dict(miss) or '')
         if 'LINES' in sys.argv and d > .5: dump(f + '.json', f.replace('_', ''), rows, src)
     print('TOTAL new km', round(tot))
