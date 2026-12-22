@@ -72,7 +72,7 @@ def late22():
     S = 'City of Caseville MI records reply (addresses given by email), Dec 2026'
     geo2('6770 Pine Street', 'Caseville, MI', 'd22casevillemir', rack(S, 'Bike rack - Main Street Park (about 20 bikes)')); geo2('6474 Bayview Street', 'Caseville, MI', 'd22casevillemir', rack(S, 'Bike rack - Point Park, Breakwall (about 15 bikes)'))
     F = lambda n: [(f['properties'], sh(f['geometry'])) for f in json.load(open(N22 + f'jx/{n}.json'))['features'] if f.get('geometry')]
-    L = {'On-Street': 'On-street bike route', 'Off-Street': 'Multi-use path'}
+    L = {'On-Street': 'Signed bike route', 'Bike Lanes': 'Bike lane', 'Multi Use Path': 'Multi-use path', 'Mountain Bike': 'Mountain bike trail', '3 Foot Plus Shoulders': 'Paved shoulder', 'Sharrows': 'Shared lane', 'Shared Lane': 'Shared lane'}
     dump('jackson_county_or_bike.json', 'jacksonor', [((p.get('STREETNAME') or 'Bike route').strip() or 'Bike route', L.get(p.get('LANE_TYPE'), 'Bike route'), g) for p, g in F(5) if p.get('STAGE') == 'Complete'] + [(p['NAME'], 'Multi-use path', g) for p, g in F(6) if p.get('STAGE') == 'Complete'], 'Jackson County OR records reply (Bike Routes and Bear Creek Greenway open GIS), Dec 2026')
 if __name__ == '__main__':
     for f in ((late22,) if 'LATE' in sys.argv else (text22, osm22, gis22)): run(f)
