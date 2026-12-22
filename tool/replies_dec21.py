@@ -184,7 +184,16 @@ def pdf21():
     J = json.load(open(N21 + 'pdf_lines.json'))
     dump('forsyth_il_paths.json', 'forsythil', [('Forsyth multi-use path', 'Multi-use path', LineString(c)) for c in J['forsyth']], 'Village of Forsyth IL records reply (bikeways map PDF, traced), Dec 2026')
     dump('new_prague_mn_trails.json', 'newpraguemn', [('New Prague trail', 'Multi-use trail', LineString(c)) for c in J['newprague']], 'City of New Prague MN records reply (trails map PDF, traced), Dec 2026')
-if __name__ == '__main__' and 'PDF' in sys.argv: run(pdf21)
+def mankato21():
+    B = N21 + 'mank/'; S = 'City of Mankato MN records reply #26-3818 (GIS shapefiles), Dec 2026'
+    L = {'Dedicated Bike Ln': 'Bike lane', 'Advisory Bike Ln': 'Advisory bike lane', 'Share the Road': 'Signed bike route', 'Mountain Bike': 'Mountain bike trail', 'Off Street Trail': 'Multi-use trail', 'Trail': 'Multi-use trail'}
+    d = gpd.read_file(B + 'Trails.shp').to_crs(4326)
+    dump('mankato_mn_trails.json', 'mankatomn', [(r.Trail_Name or r.Trail_Syst or 'Mankato trail', L[r.Lane_Type], r.geometry) for r in d.itertuples() if r.geometry is not None and r.Lane_Type in L and (L[r.Lane_Type] != 'Multi-use trail' or r.Trail_Type in ('Paved', 'Bridge'))], S)
+    for r in gpd.read_file(B + 'BikeRacks_RepairStations.shp').to_crs(4326).itertuples():
+        P('mankatomn', r.TYPE, r.geometry.y, r.geometry.x, rack(S, 'Bike rack - City of Mankato') if r.TYPE == 'Bike Rack' else rep(S, 'Bike repair station - City of Mankato'))
+if __name__ == '__main__' and 'MANKATO' in sys.argv:
+    run(mankato21); print('points', len(pts), 'bad', bad, pts[:2]); print('added, dup', add_pts.add(pts, 12)); print(R.STAT)
+elif __name__ == '__main__' and 'PDF' in sys.argv: run(pdf21)
 elif __name__ == '__main__' and 'LATE' in sys.argv:
     run(late21); print('points', len(pts), 'bad', bad); print('added, dup', add_pts.add(pts, 12))
 elif __name__ == '__main__' and 'GIS' in sys.argv:
