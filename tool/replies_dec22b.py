@@ -45,6 +45,7 @@ def points():
     for i, r in enumerate(d.itertuples()): t = rack('City of Brunswick MD records reply (GIS)' + DEC, 'Bike rack - downtown Brunswick'); t['capacity_note'] = f'{r.Count} rack(s)'; P('brunswickmd', str(i), r.geometry.y, r.geometry.x, t)
     for i, (la, lo) in enumerate(json.load(open(N + 'pet_out.json'))['racks']): P('petalumaca', str(i), la, lo, rack('City of Petaluma CA records reply #26-1347 (Bicycle Facilities map, georeferenced)' + DEC, 'Bike rack'))
     for i, (la, lo) in enumerate(json.load(open(N + 'lg_out.json'))['R']): P('losgatosca', str(i), la, lo, rack('Town of Los Gatos CA records reply #26-595 (downtown rack map 2023, georeferenced)' + DEC, 'Bike rack - downtown Los Gatos'))
+    for i, (la, lo) in enumerate(json.load(open(N + 'pk_out.json'))): P('parkerco', str(i), la, lo, rack('Town of Parker CO records reply (Downtown Bicycle Racks map, georeferenced)' + DEC, 'Bike rack - downtown Parker'))
     t = json.load(open(D + 'mob_rows_text.json'))['492']['t']; t = t[:t.index('An Excel/CSV')]
     for i, (la, lo) in enumerate(re.findall(r'(41\.\d{4,}), ?(-82\.\d{4,})', t)): P('sanduskyoh', str(i), float(la), float(lo), rack('City of Sandusky OH records reply (coordinates given by email)' + DEC, 'Bike rack - downtown Sandusky'))
     # Berkeley IL: marks on an aerial, scaled between two street corners
