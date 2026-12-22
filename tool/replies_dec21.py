@@ -136,7 +136,28 @@ def miss21():
     dump('leelanau_sbht_mi.json', 'leelanaumi', [('Sleeping Bear Heritage Trail', 'Multi-use trail', g) for g in d.geometry], 'Leelanau County MI records reply (GIS), Dec 2026')
     d = gpd.read_file(AU + 'Bike/Yellowstone Kelly Heritage Trail.shp').to_crs(4326)
     dump('paradise_ca_ykht.json', 'paradiseca', [('Yellowstone Kelly Heritage Trail', 'Multi-use trail', g) for g in d.geometry], 'Town of Paradise CA records reply (GIS), Dec 2026')
-if __name__ == '__main__':
+def gis21():
+    G = N21 + 'gis/'; from shapely.geometry import shape as sh
+    def F(fn): return [(f['properties'], sh(f['geometry'])) for f in json.load(open(G + fn))['features'] if f.get('geometry')]
+    dump('anacortes_wa_bikelanes.json', 'anacorteswa', [((p.get('Location_Description') or 'Anacortes bike lane').split(' - ')[0], 'Bike lane', g) for p, g in F('06a574db3b.geojson') if p.get('Type') == 'Bike Lane'], 'City of Anacortes WA records reply (ArcGIS), Dec 2026')
+    dump('heber_city_ut_trails.json', 'heberut', [(p.get('NAME') or p.get('TRAILNAME') or p.get('Name') or 'Heber City trail', 'Mountain bike trail' if 'MTB' in str(p.get('TrailNotes')) else 'Multi-use trail', g) for p, g in F('9b18dbeae0.geojson') if p.get('STATUS') == 'ACT' and p.get('TRAILTYPE') in ('PVD', 'GRV') or (p.get('STATUS') == 'ACT' and 'MTB' in str(p.get('TrailNotes')))], 'Heber City UT records reply (trails ArcGIS), Dec 2026')
+    lab = {'SUP': 'Shared-use path', 'BL1': 'Bike lane', 'BL2': 'Bike lane', 'MSR': 'Signed bike route', 'MBT': 'Mountain bike trail', 'PS': 'Paved shoulder'}; S = 'City of Wausau WI records reply (Wausau MPO bike map GIS), Dec 2026'
+    dump('wausau_mpo_wi_bike.json', 'wausauwi', [(p.get('Name') or 'Wausau bikeway', lab.get(p.get('Bike_Facility_1')) or 'Signed bike route', g) for p, g in F('c73f4cfa6f.geojson') if p.get('Status') == 'C' and (p.get('Bike_Facility_1') in lab or p.get('Signed_Bike_Route') == 'Y') and p.get('Bike_Facility_1') != 'PS'], S)
+    for p, g in F('dacd41eda8.geojson'): P('wausauwi', p['Name'], g.y, g.x, rep(S, 'Bike repair station - ' + p['Name'].replace(' Fixation', '')))
+    S = 'Village of Irvington NY records reply - Westchester County trail system GIS, Dec 2026'
+    dump('westchester_ny_trails.json', 'westchesterny', [(p.get('NAME') or p.get('TRAILWAY') or p.get('Name') or 'Westchester trailway', 'Signed bike route' if p['STATUS'] == 'ROUTEXST' else 'Multi-use trail', g) for p, g in F('33444e3837.geojson') if p['STATUS'] in ('PATHEXST', 'ROUTEXST') and p.get('TYPE') != 'sidewalk' and p.get('USES') not in ('pedestrian', 'hiking')], S)
+    S = 'City of San Juan Capistrano CA records reply (bikeways & trails GIS), Dec 2026'
+    dump('san_juan_capistrano_ca_bike.json', 'sjccaca', [((p.get('NAME') or 'San Juan Capistrano bikeway').title(), {'Class 1': 'Bike path', 'Class 2': 'Bike lane', 'Class 3': 'Signed bike route'}[p['TYPE']], g) for p, g in F('6556b00230.geojson') if p['STATUS'] == 'ACT' and p.get('TYPE')] + [((p.get('NAME') or 'San Juan Capistrano trail').title(), 'Multi-use trail', g) for p, g in F('8ba239bdcf.geojson') if p['STATUS'] == 'ACT' and 'Bike' in str(p['MODE']) and p['OWNER'] != 'PVT'], S)
+    S = 'City of Edinburg TX records reply (hike & bike trails GIS), Dec 2026'
+    dump('edinburg_tx_bike.json', 'edinburgtx', [(p.get('NAME') or p.get('TRAIL_NAME') or 'Edinburg hike & bike', 'Bike lane' if p['PHASE'] == 'BIKE LANE' else 'Multi-use trail', g) for p, g in F('5593b843ed.geojson') if p['PHASE'] in ('EXISTING', 'BIKE LANE') and p['HB_TYPE'] in ('BOTH', 'BIKE')], S)
+    S = 'City of Fridley MN records reply (trails GIS), Dec 2026'
+    dump('fridley_mn_trails.json', 'fridleymn', [((p.get('name') or '').strip() or 'Fridley trail', 'Bike lane' if 'Bike Lane' in p['class'] else 'Multi-use trail', g) for p, g in F('0d97c06951.geojson') if p.get('status') == 'CURRENT' and p.get('class') and p['class'].strip() and p['class'] != 'Sidewalk'], S)
+    S = 'County of San Luis Obispo CA records reply (existing bikeways 2021 GIS), Dec 2026'
+    def cl(p): return 'Bike path' if p['ClassI'] == 'Existing' else 'Bike lane' if p['ClassII'] == 'Existing' else 'Signed bike route' if p['ClassIII'] == 'Existing' else None
+    dump('slo_county_ca_bikeways.json', 'slocountyca', [(str(p.get('FULLNAME') or p.get('BikeName') or 'SLO County bikeway').strip().title() or 'SLO County bikeway', cl(p), g) for p, g in F('871c22e4a7.geojson') if cl(p)], S)
+if __name__ == '__main__' and 'GIS' in sys.argv:
+    run(gis21); print('points', len(pts)); print('added, dup', add_pts.add(pts, 12))
+elif __name__ == '__main__':
     for f in (files21, miss21, addr21): run(f)
     print('points', len(pts), 'bad', len(bad)); [print('  -', b) for b in bad]
     print('added, dup', add_pts.add(pts, 12)); print(R.STAT)
