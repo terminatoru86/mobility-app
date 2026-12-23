@@ -17,7 +17,10 @@ R = {'chowchilla_ca': ('chow', 'City of Chowchilla CA records reply #26-140, exi
         (['N 11th St', 'S 11th St'], (-120.2732, 37.1124, -120.2626, 37.1211), BR), (['Kings Ave', 'W Kings Ave'], (-120.2723, 37.1147, -120.26187, 37.12292), BL),
         (['Santa Cruz Blvd', 'Santa Cruz Bvd'], (-120.29, 37.1127, -120.28, 37.1201), BL), (['Washington Rd'], (-120.2822, 37.112, -120.2741, 37.114), BL)]),
      'frankenmuth_mi': ('frank', 'City of Frankenmuth MI bicycle map (linked in the records reply), Dec 2026', [
-        (['W Genesee St', 'E Genesee St'], (-83.7548, 43.335, -83.7222, 43.337), 'Bike lane'), (['W Schleier St', 'E Schleier St'], (-83.7484, 43.339, -83.7400, 43.340), 'Bike lane'), (['Mayer Rd'], (-83.756, 43.329, -83.754, 43.336), 'Bike lane')])}
+        (['W Genesee St', 'E Genesee St'], (-83.7548, 43.335, -83.7222, 43.337), 'Bike lane'), (['W Schleier St', 'E Schleier St'], (-83.7484, 43.339, -83.7400, 43.340), 'Bike lane'), (['Mayer Rd'], (-83.756, 43.329, -83.754, 43.336), 'Bike lane')]),
+     'san_juan_island_wa': ('sji', 'Town of Friday Harbor WA records reply #2026-71, San Juan Island bike map brochure (roads with shoulders), Dec 2026', [
+        (['Roche Harbor Rd'], (-123.16, 48.54, -123.02, 48.62), 'Paved shoulder (3-4 ft)'), (['Beaverton Valley Rd'], (-123.11, 48.538, -123.036, 48.548), 'Paved shoulder (2-3 ft)'),
+        (['Cattle Point Rd'], (-123.04, 48.4857, -123.02, 48.5218), 'Paved shoulder (3-4 ft)')])}
 I = build(set(R))
 for k, (t, src, L) in R.items():
     O = []
