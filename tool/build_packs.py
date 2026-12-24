@@ -1050,7 +1050,7 @@ def fetch_cityfiles():
     plus bikerackmap.com racks not already in our data (data/bikerackmap.json, crowdsourced, linked to each entry)."""
     out = []
     import glob as _glob
-    files = [os.path.join(ROOT, 'data', n) for n in ('city_pts.json', 'public_maps.json', 'user_official.json', 'transit_bike_parking.json', 'bikerackmap.json',
+    files = [os.path.join(ROOT, 'data', n) for n in ('city_pts.json', 'public_maps.json', 'user_official.json', 'transit_bike_parking.json', 'city_bike_layers.json', 'bikerackmap.json',
                                                      os.path.join('vendors', 'points.json'))]
     files += sorted(_glob.glob(os.path.join(ROOT, 'data', 'gis_servers', 'pts_*.json')))
     seen = set()
