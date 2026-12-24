@@ -42,11 +42,6 @@ if W: json.dump(cur + new, open(P, 'w', encoding='utf-8'), ensure_ascii=False, s
 S = lambda n, o, p: f'https://services{n}.arcgis.com/{o}/arcgis/rest/services/{p}'
 v = lambda a, k: tidy(str(a.get(k) or '').strip())
 NO = re.compile(r'^(|unnamed.*|n/?a|none|other|null|unknown|<null>)$', re.I)
-def smc(a):
-    if v(a, 'Status') != 'Existing' or 'propos' in v(a, 'Notes').lower(): return
-    nm = next((v(a, k) for k in ('Name', 'NAME', 'Street', 'STREET', 'Facility', 'Road', 'Route') if not NO.match(v(a, k))), '')
-    nm = ' '.join(w.title() if w.isupper() and len(w) > 3 or w == 'road' else w for w in nm.split())
-    return nm, {'1': 'Shared-use path', '2': 'Bike lane', '3': 'Bike route', '4': 'Protected bike lane'}.get(v(a, 'Class'))
 def lht(a): return ('Lawrence Hopewell Trail', 'Shared-use path') if v(a, 'STATUS') == 'Exists' else None
 def ua(a):
     if v(a, 'Location') == 'Private Property' or NO.match(v(a, 'ParkName')): return
@@ -54,8 +49,8 @@ def ua(a):
 def osw(a):
     if v(a, 'STATUS') != 'Existing' or v(a, 'owner2') == 'Private' or v(a, 'SURFTYPE') not in ('Asphalt', 'Concrete', ''): return
     nm = v(a, 'NAME'); return (nm.title() if nm.isupper() else nm), 'Shared-use path'
-Q = [('san_mateo_county_ca_bikeways', S('', 'yq3FgOI44hYHAFVZ', 'Bikeways/FeatureServer/0'), 'San Mateo County CA bikeways GIS', smc),
-     ('lawrence_hopewell_trail_nj', S(7, '9X7x6JHUZ3h75xqm', 'Lawrence_Township_Trails_and_Open_Space_WFL1/FeatureServer/3'), 'Lawrence Township NJ trails and open space GIS', lht),
+# San Mateo County CA bikeways are left out: saved in 2026, but the content is the county's 2019 inventory
+Q = [('lawrence_hopewell_trail_nj', S(7, '9X7x6JHUZ3h75xqm', 'Lawrence_Township_Trails_and_Open_Space_WFL1/FeatureServer/3'), 'Lawrence Township NJ trails and open space GIS', lht),
      ('upper_arlington_oh_paths', S(5, 'ImL8oyfZuCxsvjaT', 'Path_and_Sidewalk_view/FeatureServer/1'), 'City of Upper Arlington OH shared-use paths GIS', ua),
      ('oswego_il_trails', S(2, 'wPXsncAEM5xyQ0jg', 'Oswego_Trails_and_Paths/FeatureServer/0'), 'Village of Oswego IL trails and paths GIS', osw)]
 cell = lambda a, b: (int(a / .0004), int(b / .0005))
