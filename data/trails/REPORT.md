@@ -1,17 +1,17 @@
-# Bike routes found (319821 routes, 1,742,640 km, file 84.7 MB)
+# Bike routes found (269285 routes, 1,357,303 km, file 77.6 MB)
 
-By source: {'Official layers': 314754, 'OpenStreetMap': 5067}
-By kind: {'motorcycle': 96305, 'bicycle': 221697, 'hiking': 475, 'mtb': 1344}
-OpenStreetMap network (ncn national, rcn regional, lcn local): {'-': 315258, 'lcn': 3537, 'rcn': 704, 'The Circuit Trails': 119, 'ncn': 42, 'US:IA:Scenic': 15, 'US:NY:Parkway:NYC': 11, 'lwn': 9}
-Longer than 10 km: 42719 · longer than 50 km: 50
+By source: {'Official layers': 259398, 'OpenStreetMap': 9887}
+By kind: {'motorcycle': 68151, 'bicycle': 198175, 'hiking': 475, 'mtb': 2484}
+OpenStreetMap network (ncn national, rcn regional, lcn local): {'-': 260678, 'lcn': 6834, 'rcn': 1261, 'The Circuit Trails': 119, 'ncn': 78, 'US:US:Historic': 18, 'US:CA:Scenic': 17, 'US:IA:Scenic': 15}
+Longer than 10 km: 31940 · longer than 50 km: 247
 
 ## Operators with the most routes
-- NFGMobile_Publisher: 208664
+- NFGMobile_Publisher: 110183
 - vwgeiser: 58623
-- USFSEnterpriseContent: 16132
+- -: 54919
+- USFSEnterpriseContent: 16130
 - kyraprasad14@ucla.edu_gisucla: 10728
-- USDA Forest Service: 8378
-- -: 7517
+- USDA Forest Service: 8702
 - hhaper_biohabitats: 878
 - Illinois DOT: 784
 - USFSRegion05: 687
@@ -22,39 +22,39 @@ Longer than 10 km: 42719 · longer than 50 km: 50
 - eespey@clemson.edu_Clemson: 493
 - City of Saint Paul MN: 274
 - City of Lawrence: 224
-- USFSRegion06: 216
 - mart6306@esri.com_EPN: 214
 - City of Rockford IL: 205
 - City of Chandler: 169
-- City of Portland: 165
+- City of Portland: 168
 - City of Virginia Beach: 144
 - City of Troy MI: 141
-- epd_llc4: 134
 - CoRR Public Works: 117
+- City of Bainbridge Island: 116
+- United States Forest Service: 95
 
 ## Longest routes
 - NC state bike route · 5910.95 km · City of Sanford NC records reply (city ArcGIS web map linked in the reply), Dec 2026 - NCDOT statewide bicycle routes · a/9b538a73e1d3
-- Tallahassee (bike lane) · 339.24 km · Tallahassee-Leon County GIS (Bike Tallahassee layers), via Leon County FL public records reply, Dec 2026 · a/027adcfdf0d6
-- The Loop (shared use path) · 272.7 km · Pima County · a/83e65e24144b
-- Tahoe Rim Trail · 147.84 km · Washoe County NV Community Services public records reply #26-3732 (Trails shapefile, bikes allowed), Dec 2026 · a/faf09e1b96a0
-- BABCOCK WEBB WILDLIFE MANAGEMENT AREA TRAIL · 147.14 km · Sumter County FL records reply (FL DEP Greenways & Trails + The Villages multimodal trails), Dec 2026 · a/1e3c798a9b52
-- Ankeny shared use path · 132.3 km · City of Ankeny · a/fe7601dc42be
-- Truckee Meadows Century (regional bike tour route) · 126.75 km · City of Reno / RTC Washoe / Washoe County public ArcGIS layers (Reno-Sparks bikeways, trails, racks), retrieved Dec 2026 · a/b95d0a4675d4
-- Columbia pathway · 117.7 km · Howard County MD PIA0003859 reply (2026 Existing Bike Facilities, signed routes), Dec 2026 · a/c570c1359930
-- The Villages recreational trail · 115.32 km · Sumter County FL records reply (FL DEP Greenways & Trails + The Villages multimodal trails), Dec 2026 · a/28e379f1eadc
-- Gillette city bike paths · 111.74 km · Campbell County WY / City of Gillette Bikepath Ownership Map (records reply #26-, NextRequest), georeferenced from PLSS section labels, Dec 2026 · a/5719ca12d83f
-- LAKE OKEECHOBEE SCENIC TRAIL · 110.26 km · Sumter County FL records reply (FL DEP Greenways & Trails + The Villages multimodal trails), Dec 2026 · a/71e19abb6909
-- FLORIDA KEYS OVERSEAS HERITAGE TRAIL · 104.85 km · Sumter County FL records reply (FL DEP Greenways & Trails + The Villages multimodal trails), Dec 2026 · a/08cd41be355f
-- Santa Clarita bike lane · 98.3 km · City of Santa Clarita · a/2bc8e2d30939
-- Beckwourth-Sierra Valley Loop (regional bike tour route) · 91.74 km · City of Reno / RTC Washoe / Washoe County public ArcGIS layers (Reno-Sparks bikeways, trails, racks), retrieved Dec 2026 · a/a50058cdb3f4
-- Truckee Meadows Metric Century (regional bike tour route) · 91.61 km · City of Reno / RTC Washoe / Washoe County public ArcGIS layers (Reno-Sparks bikeways, trails, racks), retrieved Dec 2026 · a/fb197d2fc598
-- Schuylkill River Trail (multi-use trail) · 88.37 km · Delaware Valley Regional Planning Commission (DVRPC) Circuit Trails public GIS layer, via City of Camden NJ OPRA reply, Dec 2026 · a/c59722755af8
-- V&T · 88.17 km · Washoe County NV Community Services public records reply #26-3732 (Trails shapefile, bikes allowed), Dec 2026 · a/e9a41c0bbdc1
-- Davis bike path · 87.17 km · City of Davis CA · a/440b9b994e4a
-- Escondido bikeway · 87.11 km · City of Escondido CA records reply (GIS), Dec 2026 · a/b46969744412
-- State Route 160 (bike route) · 86.74 km · Regional Transportation Commission of Southern Nevada bikeway layers (public ArcGIS, City of Las Vegas org), retrieved Dec 2026 · a/88ed5ccbecd5
-- Tallahassee (shared-use trail) · 85.86 km · Tallahassee-Leon County GIS (Bike Tallahassee layers), via Leon County FL public records reply, Dec 2026 · a/550ed77384e1
-- D&L Trail (multi-use trail) · 81.28 km · Delaware Valley Regional Planning Commission (DVRPC) Circuit Trails public GIS layer, via City of Camden NJ OPRA reply, Dec 2026 · a/6afd1b239515
-- EAST COAST GREENWAY · 80.26 km · Sumter County FL records reply (FL DEP Greenways & Trails + The Villages multimodal trails), Dec 2026 · a/cfca7548d739
-- Unnamed (local trail) · 77.9 km · Town of Erie · a/7e9220b792f1
-- Unnamed (bike lane) · 77.3 km · Town of Erie · a/4bf7d8fdcc11
+- Bay Area bikeway · 2136.27 km · MTC Regional Bike Facilities, San Francisco Bay Area (official map layer for places that sent only pictures), Dec 2026 · a/ca89664e9351
+- Ohio state bike route · 2019.89 km · Ohio DOT State and US Bike Routes (linked in the records replies), Dec 2026 · a/f3073a2a711e
+- Bay Area bikeway · 1592.76 km · MTC Regional Bike Facilities, San Francisco Bay Area (official map layer for places that sent only pictures), Dec 2026 · a/02d8a91aa920
+- Maricopa region bikeway · 1502.68 km · Maricopa Association of Governments bikeways (existing), public GIS layer, Dec 2026 · a/654ebc3c0771
+- Denver region bikeway · 1275.43 km · DRCOG Denver region bicycle facility inventory (linked in the records replies), Dec 2026 · a/8c73e1a71ab9
+- Ohio state bike route · 1166.11 km · Ohio DOT State and US Bike Routes (linked in the records replies), Dec 2026 · a/08c4b93eca65
+- Mississippi River Trail (US Bike Route 45) · 863.92 km · Mississippi River Trail bikeway, Minnesota DOT (linked in the records replies), Dec 2026 · a/181d0287cf6b
+- Bay Area bikeway · 839.52 km · MTC Regional Bike Facilities, San Francisco Bay Area (official map layer for places that sent only pictures), Dec 2026 · a/6ae1f2642a71
+- Central Ohio bikeway · 834.31 km · MORPC Central Ohio bikeways (linked in the records replies), Dec 2026 · a/e3c64ac368bc
+- US Bike Route 76 · 656.88 km · Kentucky Transportation Cabinet US Bike Routes (AASHTO approved) (map linked in the records reply), Dec 2026 · a/d117195c0256
+- Massachusetts bikeway · 635.38 km · MassGIS public GIS (Bike Trails: MassDOT / DCR inventory, mainly 2020), read Dec 2026 · a/f8715a7b4e89
+- Utah trail · 627.39 km · Utah Geospatial Resource Center trails and pathways (bikes allowed), public GIS layer, Dec 2026 · a/ad3201b3e9b3
+- BicyclePA Route Y · 610.21 km · PennDOT BicyclePA routes (linked in the records replies), Dec 2026 · a/dda41b5f6e98
+- Mississippi River Trail · 608.62 km · Illinois DOT Bicycle Facility Inventory System (existing), Dec 2026 · a/a424d0c4d0b9
+- BicyclePA Route V · 597.22 km · PennDOT BicyclePA routes (linked in the records replies), Dec 2026 · a/f485c010d867
+- State Bicycle Route 5 · 588.95 km · GBNRTC and New York State DOT public GIS (map linked in the records reply), Dec 2026 · a/a21eb45aa240
+- BicyclePA Route S · 587.46 km · PennDOT BicyclePA routes (linked in the records replies), Dec 2026 · a/ebeb497ca5a8
+- BicyclePA Route J · 544.85 km · PennDOT BicyclePA routes (linked in the records replies), Dec 2026 · a/177920689c64
+- Slo County Bikeway · 456.6 km · County of San Luis Obispo CA records reply (existing bikeways 2021 GIS), Dec 2026 · a/ffc763bb7c7d
+- Maricopa region bikeway · 424.11 km · Maricopa Association of Governments bikeways (existing), public GIS layer, Dec 2026 · a/c0ae1283e791
+- Route 66 Trail · 403.45 km · Illinois DOT Bicycle Facility Inventory System (existing), Dec 2026 · a/e8cc8b2d266a
+- Slo County Bikeway · 396.04 km · County of San Luis Obispo CA records reply (existing bikeways 2021 GIS), Dec 2026 · a/5ede42f60197
+- BicyclePA Route L · 365.03 km · PennDOT BicyclePA routes (linked in the records replies), Dec 2026 · a/67bfe29dee7c
+- West Michigan shared-use path · 363.63 km · Grand Region Bicycle Map GIS, improved shared-use paths, 2017, Dec 2026 · a/6a1c2baedf27
