@@ -1,0 +1,731 @@
+[
+{
+"url": "https://services2.arcgis.com/2t1927381mhTgWNC/arcgis/rest/services/BusStopsWAmenities/FeatureServer/0",
+"agency": "Valley Metro (Phoenix area)",
+"date": "2026",
+"place": "a bus stop",
+"name": [
+"stop_name"
+],
+"racks": "BikeRacks"
+},
+{
+"url": "https://services2.arcgis.com/2t1927381mhTgWNC/arcgis/rest/services/ParkAndRides/FeatureServer/0",
+"agency": "Valley Metro (Phoenix area)",
+"date": "2026",
+"place": "a park and ride lot",
+"name": [
+"NAME"
+],
+"racks": "BIKE_RACKS",
+"lockers": "BIKE_LOCKERS"
+},
+{
+"url": "https://services2.arcgis.com/2t1927381mhTgWNC/arcgis/rest/services/TransitCenters/FeatureServer/0",
+"agency": "Valley Metro (Phoenix area)",
+"date": "2026",
+"place": "a transit center",
+"name": [
+"NAME"
+],
+"racks": "BIKE_RACKS",
+"lockers": "BIKE_LOCKERS"
+},
+{
+"url": "https://services.arcgis.com/8Pc9XBTAsYuxx9Ny/arcgis/rest/services/HASTUS_BusStopIntegrationView/FeatureServer/0",
+"agency": "Miami-Dade Transit",
+"date": "2026",
+"place": "a bus stop",
+"name": [],
+"racks": "BikeRack"
+},
+{
+"url": "https://services3.arcgis.com/KXwuAPdDGpfowjTM/arcgis/rest/services/RTD_Bus_Stop_Inventory_April2026_DashboardShapefile/FeatureServer/97",
+"agency": "RTD Denver",
+"date": "2026",
+"place": "a bus stop",
+"name": [
+"stop_name"
+],
+"rack": "bike_rack_exists",
+"locker": "bike_locker_exists"
+},
+{
+"url": "https://services1.arcgis.com/ax8q5nupPQI9QhYz/arcgis/rest/services/RTDParkNRides/FeatureServer/0",
+"agency": "RTD Denver",
+"date": "2025",
+"place": "a park and ride lot",
+"name": [
+"NAME"
+],
+"racks": "RACKS",
+"lockers": "LOCKERS"
+},
+{
+"url": "https://services1.arcgis.com/ceiitspzDAHrdGO1/arcgis/rest/services/PATI_Bus_Stops/FeatureServer/0",
+"agency": "MBTA (Boston)",
+"date": "2024",
+"place": "a bus stop",
+"name": [
+"Stop_Name"
+],
+"racks": "BikeRks17"
+},
+{
+"url": "https://services3.arcgis.com/544gNI3xxlFIWuTc/arcgis/rest/services/PRT_Public_System_Map_2502_draft/FeatureServer/3",
+"agency": "Pittsburgh Regional Transit",
+"date": "2025",
+"place": "a bus stop",
+"name": [
+"stop_name"
+],
+"rack": "bike_parking"
+},
+{
+"url": "https://services3.arcgis.com/MV5wh5WkCMqlwISp/arcgis/rest/services/Park_N_Ride_2026/FeatureServer/0",
+"agency": "Pittsburgh Regional Transit",
+"date": "2026",
+"place": "a park and ride lot",
+"name": [
+"NAME"
+],
+"where": "NB_BIKE_RK in ('OS','Both')",
+"all": "rack"
+},
+{
+"url": "https://services2.arcgis.com/rp0R3ANPwsAdELpS/arcgis/rest/services/Bus_Stops_LYNX/FeatureServer/0",
+"agency": "LYNX (Orlando)",
+"date": "2026",
+"place": "a bus stop",
+"name": [
+"BSName"
+],
+"where": "BSBikeRack not in ('NO','REM')",
+"all": "rack"
+},
+{
+"url": "https://services.arcgis.com/JMAJrTsHNLrSsWf5/arcgis/rest/services/BCTBusStops/FeatureServer/0",
+"agency": "Broward County Transit",
+"date": "2026",
+"place": "a bus stop",
+"name": [
+"MAIN_STREET",
+"CROSS_STREET"
+],
+"rack": "BIKE_RACK",
+"sep": " & "
+},
+{
+"url": "https://services1.arcgis.com/O1JpcwDW8sjYuddV/arcgis/rest/services/OMD_TRANSIT/FeatureServer/10",
+"agency": "Florida DOT District 4",
+"date": "2026",
+"place": "a park and ride lot",
+"name": [
+"LotName"
+],
+"spaces": "Bike_Racks",
+"lockers": "Bike_Locke"
+},
+{
+"url": "https://services5.arcgis.com/qVN2o0aio8BMbwcJ/arcgis/rest/services/IndyGo_Stops_2025/FeatureServer/0",
+"agency": "IndyGo (Indianapolis)",
+"date": "2025",
+"place": "a bus stop",
+"name": [
+"StopName"
+],
+"racks": "BIKERACK"
+},
+{
+"url": "https://services.arcgis.com/0L95CJ0VTaxqcmED/arcgis/rest/services/EXTERNAL_cmta_stops/FeatureServer/0",
+"agency": "CapMetro (Austin)",
+"date": "2026",
+"place": "a bus stop",
+"name": [
+"STOP_NAME"
+],
+"racks": "BIKERACKS"
+},
+{
+"url": "https://gis.tucsonaz.gov/arcgis/rest/services/PublicMaps/OpenData_Transportation/MapServer/22",
+"agency": "Sun Tran (Tucson)",
+"date": "read Dec 2026",
+"place": "a bus stop",
+"name": [
+"StopName"
+],
+"rack": "Bicycle"
+},
+{
+"url": "https://services.arcgis.com/apTfC6SUmnNfnxuF/arcgis/rest/services/HART_Bus_Stops_and_Routes/FeatureServer/22",
+"agency": "HART (Tampa)",
+"date": "2026",
+"place": "a bus stop",
+"name": [
+"StopName"
+],
+"rack": "BikeRack"
+},
+{
+"url": "https://services2.arcgis.com/fBDXdj7Zh91YF2mv/arcgis/rest/services/Bus_Stops_March_2024/FeatureServer/3",
+"agency": "Pierce Transit",
+"date": "2026",
+"place": "a bus stop",
+"name": [
+"Description"
+],
+"rack": "Bike",
+"lockers": "Lockers"
+},
+{
+"url": "https://services5.arcgis.com/KRZxyJi482BGLdV5/arcgis/rest/services/Michigan_Transit_by_Frequency_Categories_WFL1/FeatureServer/31",
+"agency": "The Rapid (Grand Rapids)",
+"date": "2025",
+"place": "a bus stop",
+"name": [],
+"rack": "BIKE_RACK"
+},
+{
+"url": "https://services2.arcgis.com/LvWGAAhHwbCJ2GMP/arcgis/rest/services/CGBusStops/FeatureServer/0",
+"agency": "LeeTran (Lee County FL)",
+"date": "2026",
+"place": "a bus stop",
+"name": [
+"STOP_NAME",
+"ADJ_ADDRS"
+],
+"rack": "BIKE_RACK",
+"first": 1
+},
+{
+"url": "https://services.arcgis.com/v400IkDOw1ad7Yad/arcgis/rest/services/GoRaleigh_BusStops/FeatureServer/0",
+"agency": "GoRaleigh",
+"date": "2026",
+"place": "a bus stop",
+"name": [
+"Stop_Name"
+],
+"rack": "Bike_Rack"
+},
+{
+"url": "https://services3.arcgis.com/7E6uTfISmLMYgQCQ/arcgis/rest/services/GoTriangle_Stop_Inventory_View_Only/FeatureServer/0",
+"agency": "GoTriangle",
+"date": "2022",
+"place": "a bus stop",
+"name": [
+"STOP_NAME"
+],
+"spaces": "BIKE_PARKING_QTY"
+},
+{
+"url": "https://ags3.scgov.net/server/rest/services/Hosted/BusStops/FeatureServer/0",
+"agency": "Breeze Transit (Sarasota County)",
+"date": "2026",
+"place": "a bus stop",
+"name": [
+"stopname"
+],
+"rack": "bicycle"
+},
+{
+"url": "https://services8.arcgis.com/4AbFCPEwC6QfhAmd/arcgis/rest/services/Bus_Stop_Inventory_ArcGIS/FeatureServer/0",
+"agency": "Ben Franklin Transit",
+"date": "2026",
+"place": "a bus stop",
+"name": [
+"Cross_Streets"
+],
+"rack": "Bike_Rack"
+},
+{
+"url": "https://services8.arcgis.com/3bloE123Alx3yLoC/arcgis/rest/services/GTA_Stops_Symbolized/FeatureServer/0",
+"agency": "Greensboro Transit",
+"date": "2025",
+"place": "a bus stop",
+"name": [
+"Stop_Name"
+],
+"rack": "Bike_Parking_Presence_SV"
+},
+{
+"url": "https://services3.arcgis.com/0UEH6aSHSRlnunGR/arcgis/rest/services/Greater_Portland_Transit_Stop_Inventory/FeatureServer/0",
+"agency": "Greater Portland Transit (Maine)",
+"date": "2026",
+"place": "a bus stop",
+"name": [],
+"rack": "Bicycle_parking"
+},
+{
+"url": "https://services3.arcgis.com/7E6uTfISmLMYgQCQ/arcgis/rest/services/GoDurham_2022_Bus_Stop_Inventory_Stop_Layer/FeatureServer/0",
+"agency": "GoDurham",
+"date": "2025",
+"place": "a bus stop",
+"name": [
+"stop_name"
+],
+"spaces": "Bike_Parking_QTY"
+},
+{
+"url": "https://services8.arcgis.com/Z2xA0uholphAEYD6/arcgis/rest/services/Bus_Stop_Inventory/FeatureServer/0",
+"agency": "Valley Regional Transit (Boise)",
+"date": "2026",
+"place": "a bus stop",
+"name": [
+"StopName"
+],
+"where": "BikeRack_Pres in ('VRT Bike Rack','Non VRT Bike Rack','VRT Bike Locker')",
+"text": "BikeRack_Pres"
+},
+{
+"url": "https://services.arcgis.com/ptvDyBs1KkcwzQNJ/arcgis/rest/services/SM_Amenities_Layer_Repair/FeatureServer/0",
+"agency": "StarMetro (Tallahassee)",
+"date": "2026",
+"place": "a bus stop",
+"name": [
+"Stop_Location"
+],
+"rack": "Bike_Rack"
+},
+{
+"url": "https://services.arcgis.com/04HiymDgLlsbhaV4/arcgis/rest/services/Polk_TPO__I4_Intermodal_Station_WFL1/FeatureServer/40",
+"agency": "Citrus Connection (Polk County FL)",
+"date": "2026",
+"place": "a bus stop",
+"name": [
+"Stop_Place"
+],
+"rack": "Bike_Rack_"
+},
+{
+"url": "https://gis.ashevillenc.gov/server/rest/services/Transportation/ARTBusStops/FeatureServer/12",
+"agency": "Asheville Rides Transit",
+"date": "read Dec 2026",
+"place": "a bus stop",
+"name": [
+"stop_name"
+],
+"rack": "bike_rack"
+},
+{
+"url": "https://services1.arcgis.com/WvwdtVyp14hinaBs/arcgis/rest/services/CRTransLoc_FY26/FeatureServer/0",
+"agency": "Cedar Rapids Transit",
+"date": "2026",
+"place": "a bus stop",
+"name": [
+"Stop"
+],
+"rack": "BikeRack"
+},
+{
+"url": "https://services8.arcgis.com/4Qs9wEfI8KmaednV/arcgis/rest/services/LinkTransit_ActiveStops/FeatureServer/0",
+"agency": "Link Transit (Wenatchee)",
+"date": "2024",
+"place": "a bus stop",
+"name": [
+"Description"
+],
+"rack": "Bike_racks"
+},
+{
+"url": "https://gis-portal.townofchapelhill.org/server/rest/services/OpenData/Bus_Stops/MapServer/0",
+"agency": "Chapel Hill Transit",
+"date": "read Dec 2026",
+"place": "a bus stop",
+"name": [
+"NAME"
+],
+"rack": "BICYCLE",
+"spaces": "BIKE_SPACE"
+},
+{
+"url": "https://services.arcgis.com/8O9UlSTnqjKptoda/arcgis/rest/services/Current_Bus_Stops_for_Interactive_Routes_app/FeatureServer/0",
+"agency": "Lawrence Transit (Kansas)",
+"date": "2026",
+"place": "a bus stop",
+"name": [
+"StopName"
+],
+"rack": "BikeRack",
+"locker": "BikeLocker"
+},
+{
+"url": "https://ccgis.commuterconnections.org/arcgis/rest/services/ParkAndRideForWeb/MapServer/1",
+"agency": "Commuter Connections (Washington DC region)",
+"date": "read Dec 2026",
+"place": "a park and ride lot",
+"name": [
+"NAME"
+],
+"text": "BIKE",
+"where": "BIKE<>'No Bike Facilities'"
+},
+{
+"url": "https://services7.arcgis.com/TuQ8KXxdnKZCJwrs/arcgis/rest/services/PCTPA_BusStopInventory/FeatureServer/0",
+"agency": "Placer County transit",
+"date": "2026",
+"place": "a bus stop",
+"name": [
+"Stop_Name"
+],
+"rack": "Bike_Rack_Locker"
+},
+{
+"url": "https://caltrans-gis.dot.ca.gov/arcgis/rest/services/CHhighway/Park_and_Ride/FeatureServer/0",
+"agency": "Caltrans",
+"date": "read Dec 2026",
+"place": "a park and ride lot",
+"name": [
+"ADDRESS"
+],
+"lockers": "F__OF_BIKE_LOCKERS"
+},
+{
+"url": "https://services1.arcgis.com/Cx6nu3bxRHgwsm05/arcgis/rest/services/CCRTA_bus_stops_Apr_4_2024/FeatureServer/0",
+"agency": "Cape Cod RTA",
+"date": "2025",
+"place": "a bus stop",
+"name": [
+"StopName"
+],
+"rack": "BikeRack"
+},
+{
+"url": "https://services3.arcgis.com/VOmdmHdlm9oTPX9a/arcgis/rest/services/GoCOMO_Bus_Stop_Evaluation_Matrix/FeatureServer/0",
+"agency": "Go COMO (Columbia MO)",
+"date": "2026",
+"place": "a bus stop",
+"name": [
+"Location"
+],
+"rack": "Bike_Rack_"
+},
+{
+"url": "https://arcgis.metc.state.mn.us/server/rest/services/EnterpriseLibrary/ParkAndRideLotsTransitCenters/MapServer/0",
+"agency": "Metro Transit (Twin Cities)",
+"date": "read Dec 2026",
+"place": "a park and ride lot",
+"name": [
+"Name"
+],
+"rack": "BikeRacks",
+"locker": "BikeLocker"
+},
+{
+"url": "https://services1.arcgis.com/FCaUeJ5SOVtImake/arcgis/rest/services/CTDOTParkAndRideView/FeatureServer/1",
+"agency": "CTDOT",
+"date": "2024",
+"place": "a park and ride lot",
+"name": [
+"Location"
+],
+"rack": "BikeRack"
+},
+{
+"url": "https://services2.arcgis.com/9U43PSoL47wawX5S/arcgis/rest/services/Regional_Rail_Stations/FeatureServer/0",
+"agency": "SEPTA (Philadelphia)",
+"date": "2021",
+"place": "a rail station",
+"name": [
+"Station_Name"
+],
+"racks": "Number_of_Bike_Racks"
+},
+{
+"url": "https://services.arcgis.com/Ej0PsM5Aw677QF1W/arcgis/rest/services/BIKE_LOCKERS_POINT_714/FeatureServer/0",
+"agency": "King County Metro / Sound Transit",
+"date": "2026",
+"place": "a transit center",
+"name": [
+"NAME"
+],
+"where": "BICYCLE_STORAGE_TYPE in ('Leased Lockers','Bike Cage')",
+"text": "BICYCLE_STORAGE_TYPE"
+},
+{
+"url": "https://services1.arcgis.com/NXmBVyW5TaiCXqFs/arcgis/rest/services/Vermont_Park_and_Ride_Locations/FeatureServer/0",
+"agency": "Vermont AOT",
+"date": "2026",
+"place": "a park and ride lot",
+"name": [
+"TOWN",
+"STREET_ADDRESS"
+],
+"rack": "BIKE_RACK",
+"sep": ", "
+},
+{
+"url": "https://dotmaps.wi.gov/arcgis/rest/services/agohub/PARK_AND_RIDE/MapServer/0",
+"agency": "WisDOT",
+"date": "read Dec 2026",
+"place": "a park and ride lot",
+"name": [
+"LOT_NM"
+],
+"rack": "BIKE_PRKG"
+},
+{
+"url": "https://services.arcgis.com/njFNhDsUCentVYJW/arcgis/rest/services/MDOT_SHA_Park_and_Rides_(VUEWorks)/FeatureServer/1",
+"agency": "MDOT SHA (Maryland)",
+"date": "2026",
+"place": "a park and ride lot",
+"name": [
+"COMMON_NAME"
+],
+"racks": "BIKE_RACK_COUNT"
+},
+{
+"url": "https://services.sacog.org/hosting/rest/services/Transportation/SACOG_Park_And_Ride/FeatureServer/0",
+"agency": "SACOG (Sacramento region)",
+"date": "read Dec 2026",
+"place": "a park and ride lot",
+"name": [
+"NAME"
+],
+"lockers": "BIKELOCK",
+"locker": "BIKE_LKR"
+},
+{
+"url": "https://services1.arcgis.com/r6QlyAADl0kfhp1m/arcgis/rest/services/Transit_Hosted/FeatureServer/2",
+"agency": "SacRT (Sacramento)",
+"date": "2022",
+"place": "a rail station",
+"name": [
+"NAME"
+],
+"lockers": "BIKELOCK_"
+},
+{
+"url": "https://services9.arcgis.com/kWAoOMJRyyb8Bfdz/arcgis/rest/services/MassDOT_ParkAndRide/FeatureServer/0",
+"agency": "MassDOT",
+"date": "2018",
+"place": "a park and ride lot",
+"name": [
+"LOCATION"
+],
+"rack": "BIKE_RACKS"
+},
+{
+"url": "https://services9.arcgis.com/kWAoOMJRyyb8Bfdz/arcgis/rest/services/NHParkAndRide/FeatureServer/0",
+"agency": "NHDOT",
+"date": "2019",
+"place": "a park and ride lot",
+"name": [
+"Name"
+],
+"rack": "BikeRack"
+},
+{
+"url": "https://services1.arcgis.com/HG80xaIVT1z1OdO5/arcgis/rest/services/BikeParking/FeatureServer/6",
+"agency": "MTS / NCTD (San Diego)",
+"date": "2024",
+"place": "a transit station",
+"name": [
+"Site_Name"
+],
+"all": "lockers",
+"lockers": "Total_Spaces"
+},
+{
+"url": "https://gis.maine.gov/mapservices/rest/services/dot/MaineDOT_OpenData/MapServer/8",
+"agency": "MaineDOT",
+"date": "read Dec 2026",
+"place": "a park and ride lot",
+"name": [
+"location"
+],
+"rack": "bike_spaces"
+},
+{
+"url": "https://services.arcgis.com/KyHocfrV03yGHWhy/arcgis/rest/services/D11_ParkandRide_AGO/FeatureServer/3",
+"agency": "Caltrans District 11",
+"date": "2026",
+"place": "a park and ride lot",
+"name": [
+"NAME"
+],
+"text": "BIKE_LOCKE",
+"where": "BIKE_LOCKE<>'None available'"
+},
+{
+"url": "https://services8.arcgis.com/TNoJFjk1LsD45Juj/arcgis/rest/services/app_bike_facilities_WFL1/FeatureServer/3",
+"agency": "LA Metro",
+"date": "2024",
+"place": "a rail station",
+"name": [
+"public_name"
+],
+"all": "lockers"
+},
+{
+"url": "https://services8.arcgis.com/TNoJFjk1LsD45Juj/arcgis/rest/services/app_bike_facilities_WFL1/FeatureServer/371",
+"agency": "LA Metro",
+"date": "2024",
+"place": "a busway station",
+"name": [
+"public_name"
+],
+"all": "lockers"
+},
+{
+"url": "https://services8.arcgis.com/TNoJFjk1LsD45Juj/arcgis/rest/services/app_bike_facilities_WFL1/FeatureServer/191",
+"agency": "LA Metro",
+"date": "2024",
+"place": "a busway station",
+"name": [
+"public_name"
+],
+"all": "lockers"
+},
+{
+"url": "https://services2.arcgis.com/9rTo9NcUHIKASKwi/arcgis/rest/services/ParkAndRide/FeatureServer/0",
+"agency": "ACHD Commuteride (Boise)",
+"date": "2026",
+"place": "a park and ride lot",
+"name": [
+"StopName_S"
+],
+"locker": "Bike_Locke"
+},
+{
+"url": "https://services5.arcgis.com/p8QKnlioaN3sruqA/arcgis/rest/services/METRO_transit_layers/FeatureServer/2",
+"agency": "Houston METRO",
+"date": "2026",
+"place": "a park and ride lot",
+"name": [
+"NAME1"
+],
+"rack": "BIKERACK"
+},
+{
+"url": "https://services5.arcgis.com/p8QKnlioaN3sruqA/arcgis/rest/services/METRO_transit_layers/FeatureServer/1",
+"agency": "Houston METRO",
+"date": "2026",
+"place": "a transit center",
+"name": [
+"NAME1"
+],
+"rack": "BIKERACK"
+},
+{
+"url": "https://meckgis.mecklenburgcountync.gov/server/rest/services/CATSLynxBlueLineStations/FeatureServer/0",
+"agency": "CATS LYNX Blue Line (Charlotte)",
+"date": "read Dec 2026",
+"place": "a rail station",
+"name": [
+"name"
+],
+"rack": "bikerack",
+"locker": "bikelocker"
+},
+{
+"url": "https://enterprise.firstmap.delaware.gov/arcgis/rest/services/Transportation/DE_Multimodal/FeatureServer/23",
+"agency": "DelDOT / DART First State",
+"date": "read Dec 2026",
+"place": "a park and ride lot",
+"name": [
+"NAME"
+],
+"locker": "BIKELOCKER"
+},
+{
+"url": "https://services7.arcgis.com/acUiOt0qxC8BlCCx/arcgis/rest/services/Bike_Lockers/FeatureServer/0",
+"agency": "Fresno transit",
+"date": "2025",
+"place": "a transit center",
+"name": [
+"Name"
+],
+"all": "lockers"
+},
+{
+"url": "https://services.arcgis.com/3PDwyTturHqnGCu0/arcgis/rest/services/BusStopsBikeLockers_WM/FeatureServer/0",
+"agency": "Spokane Transit",
+"date": "read Dec 2026",
+"place": "a bus stop",
+"name": [
+"StopName"
+],
+"all": "lockers"
+},
+{
+"url": "https://services3.arcgis.com/6LvtIYUSMXW8Tb6o/arcgis/rest/services/Parking_Survey_2019_Final/FeatureServer/1",
+"agency": "Metra (Chicago region)",
+"date": "2019",
+"place": "a rail station",
+"name": [
+"STATION"
+],
+"all": "rack",
+"spaces": "CAPACITY"
+},
+{
+"url": "https://services2.arcgis.com/ZV8Mb62EedSw2aTU/arcgis/rest/services/Metro_Bus_Stop_Assessment_View/FeatureServer/0",
+"agency": "Metro Transit (St. Louis)",
+"date": "2025",
+"place": "a bus stop",
+"name": [
+"stop_desc"
+],
+"rack": "Bike_racks"
+},
+{
+"url": "https://services6.arcgis.com/OJGcIM7FCHPGXaog/arcgis/rest/services/UpdatedMasterBusStop/FeatureServer/0",
+"agency": "Omnitrans (San Bernardino)",
+"date": "2026",
+"place": "a bus stop",
+"name": [
+"StopName"
+],
+"rack": "BicycleRack"
+},
+{
+"url": "https://services1.arcgis.com/P5Mv5GY5S66M8Z1Q/arcgis/rest/services/Park_and_Ride/FeatureServer/0",
+"agency": "Sonoma County (SCTA)",
+"date": "2025",
+"place": "a park and ride lot",
+"name": [
+"lot_name"
+],
+"rack": "bikes"
+},
+{
+"url": "https://services6.arcgis.com/OlJkQnf39yF1a7pM/arcgis/rest/services/Community_BusStops/FeatureServer/0",
+"agency": "Pembroke Pines FL",
+"date": "2026",
+"place": "a bus stop",
+"name": [
+"STOP_NAME"
+],
+"rack": "BIKERACK"
+},
+{
+"url": "https://services.arcgis.com/yygmGNIVQrHqSELP/arcgis/rest/services/Public_View_of_Bus_Stop_Inventory_2025/FeatureServer/0",
+"agency": "SLO Transit (San Luis Obispo)",
+"date": "2025",
+"place": "a bus stop",
+"name": [
+"stop_name"
+],
+"rack": "bike_rack"
+},
+{
+"url": "https://services.arcgis.com/p5v98VHDX9Atv3l7/arcgis/rest/services/VDOT_Park_And_Ride_Public_View/FeatureServer/0",
+"agency": "VDOT",
+"date": "read Dec 2026",
+"place": "a park and ride lot",
+"name": [
+"Lot_Name"
+],
+"spaces": "Bicycle_Sp"
+},
+{
+"url": "https://services3.arcgis.com/9qXdejD95RJW2c9F/arcgis/rest/services/CDTA_Field_Assessment_Stops_20220921/FeatureServer/0",
+"agency": "CDTA (Albany NY)",
+"date": "2023",
+"place": "a bus stop",
+"name": [
+"stop_name"
+],
+"rack": "BIKE_RACK"
+}
+]

@@ -742,10 +742,15 @@ def fetch_mapillary(boxes=None, budget_min=75):
 def fetch_mbta():
     """MBTA (Boston) 'Pedal & Park' cages and bike racks at stations, from the MBTA V3 API (no key needed)."""
     out = []
-    j = json.loads(http('https://api-v3.mbta.com/facilities?filter%5Btype%5D=BIKE_STORAGE&page%5Blimit%5D=2000'))
+    j = json.loads(http('https://api-v3.mbta.com/facilities?filter%5Btype%5D=BIKE_STORAGE&page%5Blimit%5D=2000&include=stop'))
+    # most station racks have no point of their own: they get the point of their station
+    stops = {s.get('id'): s.get('attributes') or {} for s in j.get('included') or [] if s.get('type') == 'stop'}
     for f in j.get('data', []):
         a = f.get('attributes') or {}
         lat, lon = a.get('latitude'), a.get('longitude')
+        if lat is None or lon is None:
+            st = stops.get(((((f.get('relationships') or {}).get('stop') or {}).get('data')) or {}).get('id')) or {}
+            lat, lon = st.get('latitude'), st.get('longitude')
         if lat is None or lon is None:
             continue
         props = {p.get('name'): p.get('value') for p in a.get('properties') or []}
@@ -754,10 +759,13 @@ def fetch_mbta():
         cap = props.get('capacity')
         if cap:
             tags['capacity'] = str(cap)
-        if props.get('enclosed') in (1, '1', True) or 'Pedal' in (a.get('long_name') or ''):
+        # secured = a locked Pedal & Park cage (Bike CharlieCard); enclosed alone = racks under a roof, open to all
+        if str(props.get('secured')) == '1' or 'Pedal' in (a.get('long_name') or ''):
             tags.update({'covered': 'yes', 'bicycle_parking': 'shed', 'access': 'customers'})
         else:
             tags['bicycle_parking'] = 'stands'
+            if str(props.get('enclosed')) == '1':
+                tags['covered'] = 'yes'
         out.append([f"mbta/{f.get('id')}", round(float(lat), 6), round(float(lon), 6), tags])
     return out
 
@@ -1042,7 +1050,7 @@ def fetch_cityfiles():
     plus bikerackmap.com racks not already in our data (data/bikerackmap.json, crowdsourced, linked to each entry)."""
     out = []
     import glob as _glob
-    files = [os.path.join(ROOT, 'data', n) for n in ('city_pts.json', 'public_maps.json', 'user_official.json', 'bikerackmap.json',
+    files = [os.path.join(ROOT, 'data', n) for n in ('city_pts.json', 'public_maps.json', 'user_official.json', 'transit_bike_parking.json', 'bikerackmap.json',
                                                      os.path.join('vendors', 'points.json'))]
     files += sorted(_glob.glob(os.path.join(ROOT, 'data', 'gis_servers', 'pts_*.json')))
     seen = set()
