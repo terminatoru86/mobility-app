@@ -243,7 +243,7 @@
   "key": "ago-061855984c",
   "label": "Bicycle Racks (Active) · Transportation_SeattleCityGIS",
   "url": "https://services.arcgis.com/ZOyb2t4B0UYuYNYH/arcgis/rest/services/Bicycle_Racks_(Active)/FeatureServer/0",
-  "places": 3825
+  "places": 3833
  },
  {
   "key": "ago-d3d41bc948",
@@ -369,7 +369,7 @@
   "key": "ago-34933d2e74",
   "label": "Bike Parking (Public) · Parking_Publisher",
   "url": "https://services.arcgis.com/0L95CJ0VTaxqcmED/arcgis/rest/services/Bike_Parking_VL/FeatureServer/0",
-  "places": 1377
+  "places": 1382
  },
  {
   "key": "ago-d50df06120",
@@ -1062,6 +1062,12 @@
   "places": 257
  },
  {
+  "key": "ago-61ce867cd5",
+  "label": "Bike Racks · BurlingtonOpenData",
+  "url": "https://maps.burlingtonvt.gov/arcgis/rest/services/Bike_Racks/MapServer/0",
+  "places": 255
+ },
+ {
   "key": "ago-2677e454be",
   "label": "Transportation_Bike Racks · sustainability_uok",
   "url": "https://services.arcgis.com/3xOwF6p0r7IHIjfn/arcgis/rest/services/Transportation_Bike_Racks/FeatureServer/0",
@@ -1278,10 +1284,10 @@
   "places": 211
  },
  {
-  "key": "ago-220da7e7e1",
-  "label": "ScooterCorrals · Multimodal_01",
-  "url": "https://services1.arcgis.com/5ly0cVV70qsN8Soc/arcgis/rest/services/ScooterCorrals1/FeatureServer/0",
-  "places": 205
+  "key": "ago-1ef753d333",
+  "label": "Bike Rack Repair Share Locations · michael.slee@oakville.ca_ExploreOakville",
+  "url": "https://maps.oakville.ca/oakgis/rest/services/NeoGIS/BikeRackShareRepair/FeatureServer/0",
+  "places": 206
  },
  {
   "key": "ago-220da7e7e1",
@@ -2214,15 +2220,15 @@
   "places": 69
  },
  {
-  "key": "ago-efdda51168",
-  "label": "Bike Repair Station222 · xchen2268@wisc.edu_UW_Mad",
-  "url": "https://services.arcgis.com/HRPe58bUyBqyyiCt/arcgis/rest/services/Bike_Repair_Station222/FeatureServer/0",
-  "places": 69
- },
- {
   "key": "ago-03bcda44dc",
   "label": "Bike Repair Station Version 2 · lee2275@wisc.edu_UW_Mad",
   "url": "https://services.arcgis.com/HRPe58bUyBqyyiCt/arcgis/rest/services/Bike_Repair_Station_Version_2/FeatureServer/0",
+  "places": 69
+ },
+ {
+  "key": "ago-efdda51168",
+  "label": "Bike Repair Station222 · xchen2268@wisc.edu_UW_Mad",
+  "url": "https://services.arcgis.com/HRPe58bUyBqyyiCt/arcgis/rest/services/Bike_Repair_Station222/FeatureServer/0",
   "places": 69
  },
  {
@@ -2250,9 +2256,9 @@
   "places": 69
  },
  {
-  "key": "ago-c3425514dd",
-  "label": "Bike Repair Station 123 · cthao44@wisc.edu_UW_Mad",
-  "url": "https://services.arcgis.com/HRPe58bUyBqyyiCt/arcgis/rest/services/Bike_Repair_Station_123/FeatureServer/0",
+  "key": "ago-c6540bcdfd",
+  "label": "Bike Repair Station UWMad · smwells3@wisc.edu_UW_Mad",
+  "url": "https://services.arcgis.com/HRPe58bUyBqyyiCt/arcgis/rest/services/Bike_Repair_Station_UWMad/FeatureServer/0",
   "places": 69
  },
  {
@@ -2262,9 +2268,9 @@
   "places": 69
  },
  {
-  "key": "ago-c6540bcdfd",
-  "label": "Bike Repair Station UWMad · smwells3@wisc.edu_UW_Mad",
-  "url": "https://services.arcgis.com/HRPe58bUyBqyyiCt/arcgis/rest/services/Bike_Repair_Station_UWMad/FeatureServer/0",
+  "key": "ago-c3425514dd",
+  "label": "Bike Repair Station 123 · cthao44@wisc.edu_UW_Mad",
+  "url": "https://services.arcgis.com/HRPe58bUyBqyyiCt/arcgis/rest/services/Bike_Repair_Station_123/FeatureServer/0",
   "places": 69
  },
  {
@@ -2340,9 +2346,9 @@
   "places": 69
  },
  {
-  "key": "ago-0a6a9b5d96",
-  "label": "Bike Repair Madison · eilundin@wisc.edu_UW_Mad",
-  "url": "https://services.arcgis.com/HRPe58bUyBqyyiCt/arcgis/rest/services/Bike_Repair_Madison/FeatureServer/0",
+  "key": "ago-519396d7ee",
+  "label": "Bike Repair Station Abby B · behailu@wisc.edu_UW_Mad",
+  "url": "https://services.arcgis.com/HRPe58bUyBqyyiCt/arcgis/rest/services/Bike_Repair_Station_Abby_B/FeatureServer/0",
   "places": 69
  },
  {
@@ -2352,9 +2358,9 @@
   "places": 69
  },
  {
-  "key": "ago-519396d7ee",
-  "label": "Bike Repair Station Abby B · behailu@wisc.edu_UW_Mad",
-  "url": "https://services.arcgis.com/HRPe58bUyBqyyiCt/arcgis/rest/services/Bike_Repair_Station_Abby_B/FeatureServer/0",
+  "key": "ago-0a6a9b5d96",
+  "label": "Bike Repair Madison · eilundin@wisc.edu_UW_Mad",
+  "url": "https://services.arcgis.com/HRPe58bUyBqyyiCt/arcgis/rest/services/Bike_Repair_Madison/FeatureServer/0",
   "places": 69
  },
  {
@@ -2853,6 +2859,12 @@
   "key": "ago-827b89ebea",
   "label": "Pocatello Campus Bike racks · GIS4ISU",
   "url": "https://services1.arcgis.com/z5tlnpYHokW9isdE/arcgis/rest/services/Pocatello_Campus_Bike_racks/FeatureServer/0",
+  "places": 49
+ },
+ {
+  "key": "ago-cac7ff73cd",
+  "label": "Connectivity · GIS_Admin_TI",
+  "url": "https://services7.arcgis.com/HZJeRdkWfUYMPJ0A/arcgis/rest/services/Connectivity/FeatureServer/0",
   "places": 49
  },
  {
@@ -3375,6 +3387,12 @@
   "key": "ago-66ee2dd7e6",
   "label": "UVIC BIKE PARKING · rubyforde_UVGeog",
   "url": "https://services2.arcgis.com/qRqOFxxnwUHOSocZ/arcgis/rest/services/UVIC_BIKE_PARKING/FeatureServer/0",
+  "places": 28
+ },
+ {
+  "key": "ago-f5a5aa267d",
+  "label": "CRD Bike Repair Stations · SouthVancouverIslandProsperityProject",
+  "url": "https://mapservices.crd.bc.ca/arcgis/rest/services/BikeRepairStations/MapServer/0",
   "places": 28
  },
  {
@@ -4866,6 +4884,12 @@
   "places": 6
  },
  {
+  "key": "ago-3fa4de5fd6",
+  "label": "Art Bike Racks Feature Layer · WoodlandsGIS",
+  "url": "https://tharcgis1.thewoodlands-tx.gov/arcgis/rest/services/ART_BIKE_RACKS/FeatureServer/0",
+  "places": 6
+ },
+ {
   "key": "ago-450b0db223",
   "label": "POI · may.kao",
   "url": "https://services1.arcgis.com/Ps0xUhK5N3PQT26Q/arcgis/rest/services/POI/FeatureServer/1",
@@ -5718,6 +5742,12 @@
   "places": 1
  },
  {
+  "key": "ago-020c15b389",
+  "label": "Bike Rack Repair Share Locations · michael.slee@oakville.ca_ExploreOakville",
+  "url": "https://maps.oakville.ca/oakgis/rest/services/NeoGIS/BikeRackShareRepair/FeatureServer/2",
+  "places": 1
+ },
+ {
   "key": "ago-a952642426",
   "label": "Amenities view layer · smccarr_GIS_SIUE",
   "url": "https://services6.arcgis.com/cTN21LBmBblWOxdb/arcgis/rest/services/Amenities_view_layer/FeatureServer/10",
@@ -5919,12 +5949,6 @@
   "key": "ago-f4b531d8b9",
   "label": "Bike Parking_HazelMebius · pts01_MTI",
   "url": "https://services3.arcgis.com/AHzFLn9sXC9O27Is/arcgis/rest/services/Bike_Parking_HazelMebius/FeatureServer/0",
-  "places": 1
- },
- {
-  "key": "ago-d5ac6561f4",
-  "label": "Bike Parking Stefanie · stefaniewenker_Selkirk",
-  "url": "https://services2.arcgis.com/Atlhpf089cGUuFTD/arcgis/rest/services/Bike_Parking_Stefanie/FeatureServer/0",
   "places": 1
  },
  {
