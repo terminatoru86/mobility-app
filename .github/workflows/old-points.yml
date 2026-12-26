@@ -1,0 +1,26 @@
+name: Street photos of points with old city data
+on:
+  push:
+    branches: [old-points]
+permissions:
+  contents: read
+jobs:
+  photos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: old-points
+          sparse-checkout: |
+            tool/old_points_photos.py
+            data/old_points.json
+          sparse-checkout-cone-mode: false
+      - run: pip install -q pillow && python3 tool/old_points_photos.py
+        env:
+          MAPILLARY_TOKEN: ${{ secrets.MAPILLARY_TOKEN }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: old-points
+          path: old_points
+          retention-days: 2
