@@ -93,6 +93,7 @@ def met(a):
     return nm, k
 def stp(a): return re.sub(r'\bReg\b', 'Regional', s_(a, 'NAME', 'Label')), m(a, 'ExistingBikewayType', {'Off Road Separated Bicycle Lane': SP, 'On Road Bicycle Lane': BL, 'On Road Shared Lane': SL, 'On Road Paved Shoulder': PS, 'On Road Bicycle Boulevard': BV, 'On Road Separated Bicycle Lane': PB})
 def ank(a): return s_(a, 'NAME'), 'Mountain bike trail' if s_(a, 'TYPE') == 'SINGLE TRACK' else SP if s_(a, 'TYPE') == 'REGIONAL TRAIL' and s_(a, 'SURFACE').lower() == 'hard' else None
+def osm(a): return re.sub(r'^\W+.*|\s*\([\d.]+ ?mi\)$', '', s_(a, 'name').split(';')[0].replace('Acess', 'Access')), a.get('k')
 def san(a): return s_(a, 'road_name'), None if s_(a, 'road_name').upper().startswith('PRIVATE') or 'walkpath' in s_(a, 'road_name').lower() else m(a, 'class_name', {'Bike Lane': BL, 'Bike Route': BR, 'Multi-Use Path': SP, 'Separated Bikeway': PB, 'Bike Boulevard': BV})
 Q = [('san_francisco_bay_trail_gis', 'baytrail', 'San Francisco Bay Trail GIS (MTC)', bay), ('san_diego_region_ca_sandag', 'sandag', 'SANDAG San Diego region bikeways GIS', san),
      ('sacramento_region_ca_sacog', 'sacog', 'SACOG Sacramento region existing bikeways GIS', sac), ('portland_region_or_metro', 'ormetro', 'Oregon Metro (RLIS) bike routes GIS', orm),
@@ -104,6 +105,7 @@ Q = [('san_francisco_bay_trail_gis', 'baytrail', 'San Francisco Bay Trail GIS (M
      ('washington_dc_region_nctn', 'nctn', 'MWCOG National Capital Trail Network (existing) GIS', nca), ('northeast_florida_tpo_paved_trails', 'nfl', 'North Florida TPO paved trail network 2026 (existing) GIS', nfl),
      ('buffalo_region_ny_greenways', 'buffalo', 'GBNRTC Buffalo-Niagara existing off-road greenway trails GIS', buf), ('palm_beach_county_fl_tpa_2025', 'palm', 'Palm Beach TPA existing bicycle facilities (2025) GIS', pal),
      ('twin_cities_mn_metro_council', 'metc', 'Metro Collaborative Trails and Bikeways, Twin Cities MN (open trails, 2026) GIS', met), ('saint_paul_mn_existing_bikeways', 'stpaul', 'City of Saint Paul MN existing bikeways (2026) GIS', stp), ('anoka_county_mn_trails', 'anoka', 'Anoka County MN existing trails GIS', ank),
+     ('chicago_region_il_osm_paths', 'osmchi', 'OpenStreetMap contributors, bike paths of the Chicago region', osm),
      # collected before 2025
      ('chicago_region_il_cmap_inventory', 'cmap', 'CMAP Bikeway Inventory, facilities marked existing in local plans (up to 2020), GIS', cma), ('puget_sound_wa_psrc', 'psrc', 'PSRC Puget Sound on-road bike facilities (2023) GIS', psr),
      ('philadelphia_region_dvrpc_trails', 'dvrpc', 'DVRPC Philadelphia region multi-use trails (checked 2020-2024) GIS', dvr), ('boise_region_id_compass', 'compass', 'COMPASS Ada and Canyon County ID pathways GIS', com),
@@ -190,6 +192,7 @@ def clean(n):
     for a, b in (('Sideapth', 'Sidepath'), ('Rdige', 'Ridge'), ('Bicylcle', 'Bicycle'), ('Suface', 'Surface'), ('Hoolow', 'Hollow'), ('Draiin', 'Drain'), ('Brdige', 'Bridge')): n = n.replace(a, b)
     n = re.sub(r'\s*-\s*Existing.*$', '', n).rstrip('. '); n = re.sub(r"(?<=[a-z])'S\b", "'s", re.sub(r'\bLbj\b', 'LBJ', n)); n = re.sub(r'(?i)\b(path|trail)( path)+$', r'\1', n)
     n = re.sub(r'\b(State (Hwy|Highway|Rd|Road|Route|Rte)|St Highway|SR) (?=\d)', 'SR ', n); n = re.sub(r'\bUS (Hwy|Highway) (?=\d)', 'US ', n)
+    n = re.sub(r'\b(Co Rd|County Road|Co (Trunk )?(Hwy|Highway)|Cty (Hwy|Highway)|County (Hwy|Highway)|CR)[ -]+(?=[\dA-Z]+\b)', 'County Rd ', n)
     return re.sub(r'\bHwy (\d)', r'Highway \1', n).strip(' ,-')
 km = lambda l: float(np.hypot(*(np.diff(np.asarray(l, float), axis=0) * [R, R * math.cos(math.radians(l[0][0]))]).T).sum()) / 1000
 STORE = None; SN = []
@@ -222,7 +225,7 @@ class Map:
     """named things of OpenStreetMap in the area of one layer"""
     def __init__(s, slug, kx):
         s.kx = kx; s.K = {}
-        for kind, F in (OSM.get(slug) or {}).items():
+        for kind, F in (OSM.get(slug) or OSM.get(slug.replace('_osm_paths', '_cmap_inventory')) or {}).items():
             G, N = [], []
             for nm, c in F:
                 a = [(c[i + 1] * kx, c[i] * R) for i in range(0, len(c), 2)]
@@ -270,7 +273,7 @@ def place(M, I, l, k):
     if off:
         for kind, tail in (('park', ' path'), ('area', ' path')):
             t = M.inside(w, kind)
-            if t: return t + tail
+            if t: return t + (' Park' if kind == 'park' and ' ' not in t else '') + tail
         t = M.along(w, 'water', 120, False)
         if t: return t + ' path'
         t = M.inside(w, 'home')
@@ -306,6 +309,25 @@ def snap_street(I, l, nm):
         if st(N[j]) == st(nm):
             c = G[j].intersection(b); o += [np.asarray(q.coords) / [kx, 1] * [I.kx, 1] for q in (getattr(c, 'geoms', None) or [c]) if q.geom_type == 'LineString' and q.length > 40]
     return o if sum(LineString(q).length for q in o) >= .6 * a.length else []
+HW = re.compile(r'(?:\b(?:St|IL) )?(?<!Old )(?<!Historic )(?<!Bike )(?<!Bicycle )(?<!County )(?<!Co )\b(Highway|Hwy|Route|Rte|State Hwy|State Road|State Route|US|SR|US-|SR-) ?(\d{1,3}[A-Z]?)\b(?!/|th|st|nd|rd)')
+HWC = {}
+def highway(nm, l):
+    """one name for a numbered road: US 89, SR 12 or I-15, as the Census street map has it beside the line"""
+    nm = re.sub(r'\b(Co Rd|County Road|County Rd|Co Hwy|County Hwy|County Highway|Cr|CR)[ -]+(?=\d)', 'County Rd ', nm)
+    m_ = HW.search(nm)
+    if not m_ or m_[1].startswith('US') or re.search(r'\b(Mountain|Coast) (Highway|Hwy)', nm) or re.search(r'\bTrail\b|Greenway', nm): return nm
+    f = county(l); t = f and roads(f)
+    if not t: return nm
+    if (f, m_[2]) not in HWC:
+        kx, N, G, T = t; g = [(j, k) for j, n in enumerate(N) for k, q in (('US ', r'^(US Hwy|US Highway) '), ('I-', r'^I-'), ('SR ', r'^State (Hwy|Rte|Rd|Route) ')) if re.match(q + m_[2] + r'\b', n)]
+        HWC[f, m_[2]] = (kx, [(k, G[j]) for j, k in g])
+    kx, g = HWC[f, m_[2]]; P = [Point(q[1] * kx, q[0] * R) for q in l[::max(1, len(l) // 6)]]; b = collections.defaultdict(lambda: 1e9)
+    for k, q in g: b[k] = min(b[k], sorted(q.distance(p) for p in P)[len(P) // 2])
+    if not b or min(b.values()) > 400:
+        if f[:2] != '49': return nm
+        k = 'US ' if m_[2] in ('6', '40', '50', '89', '89A', '91', '163', '189', '191', '491') else 'SR '  # Utah: its US routes; the other numbers are state routes
+    else: k = min(b, key=b.get)
+    return nm[:m_.start()] + k + m_[2] + nm[m_.end():]
 def runs(ok, w):
     """stretches of the line that are really missing: at least 120 m, small gaps bridged"""
     st = np.r_[0, np.cumsum(np.hypot(*np.diff(w, axis=0).T))]; o = []; i = 0
@@ -320,7 +342,7 @@ def runs(ok, w):
         i = j + 1
     return o
 rep = []; ADDED = []
-for slug, raw, src, fn in Q:
+for slug, raw, src, fn in sorted(Q, key=lambda q: q[1] == 'osmchi'):
     if ONLY and slug not in ONLY and raw not in ONLY: continue
     X = json.load(open(f'{RAW}/{raw}.json')); n = collections.Counter(); C = []
     for x in X:
@@ -348,7 +370,7 @@ for slug, raw, src, fn in Q:
     I.build(); G = collections.defaultdict(list); kn = collections.Counter()
     M = Map(slug, I.kx); back = lambda w: [(round(y / R, 5), round(x / I.kx, 5)) for x, y in w]
     for nm, k, l in sorted(C, key=lambda c: (c[1] in (PS, BR, SL), -km(c[2]))):
-        auto = False; w = I.walk(I.xy(l)); d = km(l); kn['all'] += d; off = k in (SP, TR) or 'Mountain' in k
+        auto = False; nm = highway(nm, l) if nm else nm; w = I.walk(I.xy(l)); d = km(l); kn['all'] += d; off = k in (SP, TR) or 'Mountain' in k
         ok = I.frac(w); f = ok.mean()
         if f >= .65 and (d < .3 or not runs(ok, w)): n['have it'] += 1; kn['have'] += d; continue
         if nm and bad(nm): n['private / walking'] += 1; kn['private / walking'] += d; continue
@@ -364,7 +386,7 @@ for slug, raw, src, fn in Q:
             continue
         if not nm or re.fullmatch(r'[\W\d]*[A-Za-z]?', nm) and not re.fullmatch(r'\d{2,5} [NSEW]', nm):
             auto = True; t = street(l, off)
-            if t: nm = clean(t) + (' path' if off else ''); n['street name'] += 1
+            if t: nm = highway(clean(t), l) + (' path' if off else ''); n['street name'] += 1
             else:
                 NEED.append([slug, 'name', l]); t = place(M, I, l, k)
                 if not t: n['no name'] += 1; kn['no name'] += d; continue
@@ -382,7 +404,7 @@ for slug, raw, src, fn in Q:
             n['cut'] += 1; kn['cut away'] += d - sum(map(km, L_))
         for y, l_ in zip(parts, L_):
             if auto and len(l_) != len(l):  # a piece is named after what it joins itself
-                t = street(l_, off); t = clean(t) + (' path' if off else '') if t else clean(place(M, I, l_, k))
+                t = street(l_, off); t = highway(clean(t), l_) + (' path' if off else '') if t else clean(place(M, I, l_, k))
                 if not t or bad(t): n['no name'] += 1; kn['no name'] += km(l_); continue
                 nm = t
             I.S[(nm, 'path' if off else 'street')].append(y); I.add(y); G[(nm, k)].append(l_); n['new'] += 1; kn['new'] += km(l_)
@@ -392,7 +414,7 @@ for slug, raw, src, fn in Q:
         for g in groups(L):
             d = sum(map(km, g))
             if d < .1 or d >= 50 and k in (PS, BR): n['too short / town to town'] += 1; continue
-            out.append({'id': 'a/' + hashlib.md5(f'{slug}|{nm}|{k}|{g[0][0]}'.encode()).hexdigest()[:12], 'name': nm, 'ref': None, 'kind': 'mtb' if k == 'Mountain bike trail' else 'bicycle', 'network': None, 'operator': None, 'km': round(d, 2), 'tags': {'bike_facility': k}, 'source': f'{src} (public layer), Dec 2026', 'url': None, 'lines': [[c for q in l for c in q] for l in g]}); ADDED += [(z, nm) for z in g]
+            out.append({'id': 'a/' + hashlib.md5(f'{slug}|{nm}|{k}|{g[0][0]}'.encode()).hexdigest()[:12], 'name': nm, 'ref': None, 'kind': 'mtb' if k == 'Mountain bike trail' else 'bicycle', 'network': None, 'operator': None, 'km': round(d, 2), 'tags': {'bike_facility': k}, 'source': 'OpenStreetMap' if raw == 'osmchi' else f'{src} (public layer), Dec 2026', 'url': None, 'lines': [[c for q in l for c in q] for l in g]}); ADDED += [(z, nm) for z in g]
     assert len({r['id'] for r in out}) == len(out)
     T = round(sum(r['km'] for r in out), 1); rep.append([slug, src, len(X), len(out), T, {k: round(v) for k, v in kn.items()}])
     print(slug, len(X), dict(n), {k: round(v) for k, v in kn.items()}, '-> routes', len(out), 'km', T, dict(collections.Counter(r['tags']['bike_facility'] for r in out)), [(r['name'], r['km']) for r in sorted(out, key=lambda r: -r['km'])[:7]], flush=True)

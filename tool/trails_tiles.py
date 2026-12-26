@@ -157,6 +157,77 @@ def sights_along(segs, grid, most=12):
     return [[x[2], x[3], x[4], x[5], x[6], x[7]] for x in keep]
 
 
+class ForestRules:
+    """National Forest trails closed to bicycles, all year or in a season (data/forest_bike_rules.json.gz, from the Forest Service register)."""
+
+    def __init__(self):
+        try:
+            import numpy, scipy.spatial  # noqa: F401
+        except ImportError:
+            import subprocess
+            subprocess.run([sys.executable, '-m', 'pip', 'install', '-q', 'numpy', 'scipy'], check=True)
+        import numpy as np
+        from scipy.spatial import cKDTree
+        self.np = np
+        j = json.load(gzip.open(os.path.join(ROOT, 'data', 'forest_bike_rules.json.gz')))
+        self.closed = cKDTree(np.concatenate([self.xyz(self.pts(l)) for l in j['closed']]))
+        S = [(t, self.xyz(self.pts(l))) for t, l in j['season']]
+        self.season = cKDTree(np.concatenate([w for _, w in S]))
+        self.text = [t for t, w in S for _ in w]
+
+    def pts(self, flat, step=25):
+        np = self.np
+        a = np.asarray(flat, float).reshape(-1, 2)
+        d = np.hypot(np.diff(a[:, 0]), np.diff(a[:, 1]) * math.cos(math.radians(a[0][0]))) * 111320
+        c = np.r_[0, np.cumsum(d)]
+        if c[-1] == 0:
+            return a[:1]
+        t = np.linspace(0, c[-1], max(2, int(c[-1] / step) + 1))
+        return np.c_[np.interp(t, c, a[:, 0]), np.interp(t, c, a[:, 1])]
+
+    def xyz(self, a):
+        np = self.np
+        la, lo = np.radians(a[:, 0]), np.radians(a[:, 1])
+        return np.c_[np.cos(la) * np.cos(lo), np.cos(la) * np.sin(lo), np.sin(la)] * 6371000
+
+    def apply(self, lines):
+        """(lines a bicycle may ride, season text or None); no lines = closed to bicycles"""
+        np = self.np
+        W = [self.pts(l) for l in lines]
+        X = np.concatenate([self.xyz(w) for w in W])
+        shut = np.isfinite(self.closed.query(X, distance_upper_bound=30)[0])
+        d, k = self.season.query(X, distance_upper_bound=30)
+        ok, c, text = np.isfinite(d) & ~shut, {}, None
+        if ok.sum() >= .6 * max(1, (~shut).sum()):
+            for i in k[ok]:
+                c[self.text[i]] = c.get(self.text[i], 0) + 1
+            text = max(c, key=c.get) if c else None
+        if shut.mean() >= .7:
+            return [], None
+        if shut.mean() >= .3:  # only a part is closed: the rest stays, in pieces of 300 m or more
+            keep, at = [], 0
+            for w in W:
+                m, at = shut[at:at + len(w)], at + len(w)
+                i = 0
+                while i < len(w):
+                    j = i
+                    while j + 1 < len(w) and m[j + 1] == m[i]:
+                        j += 1
+                    if not m[i] and (j - i) * 25 >= 300:
+                        keep.append([round(float(v), 5) for q in w[i:j + 1] for v in q])
+                    i = j + 1
+            return keep, text
+        return lines, text
+
+
+ROAD = re.compile(r'\b(road|rd|street|st|avenue|ave|highway|hwy|drive|lane|fr|fsr) ?#?\d*$|\b(forest service road|fs road|jeep road) ?\d*', re.I)  # a road beside a closed trail is not the trail
+
+
+def km_of(lines):
+    return sum(math.hypot(l[i + 2] - l[i], (l[i + 3] - l[i + 1]) * math.cos(math.radians(l[i]))) * 111.32
+               for l in lines for i in range(0, len(l) - 2, 2))
+
+
 def main():
     parts = sorted(glob.glob(os.path.join(ROOT, 'data', 'trails', 'trails*.json.gz')))  # the list is saved in parts under 100 MB
     out_dir = os.path.join(ROOT, 'data', 'trails', 'tiles')
@@ -180,6 +251,7 @@ def main():
             n_extra += 1
         print(f'{os.path.basename(extra_f)}: {n_extra} routes added')
     sight_grid = load_sights()
+    rules = ForestRules()
     seen, tiles, left = set(), {}, {'code name': 0, 'twice': 0, 'no line': 0}
     for r in routes:
         name = (r.get('name') or '').strip()
@@ -193,6 +265,18 @@ def main():
         if not lines:
             left['no line'] += 1
             continue
+        if r.get('kind') in (None, 'bicycle', 'mtb') and not ROAD.search(name):
+            n0 = lines
+            lines, season = rules.apply(lines)
+            if not lines:
+                left['closed to bicycles (Forest Service)'] = left.get('closed to bicycles (Forest Service)', 0) + 1
+                continue
+            if lines is not n0:
+                left['closed part cut'] = left.get('closed part cut', 0) + 1
+                r = {**r, 'km': round(km_of(lines), 1)}
+            if season:
+                name = f'{name} ({season})'
+                left['season in the name'] = left.get('season in the name', 0) + 1
         key = (name.lower(), round(r.get('km') or 0), round(lines[0][0], 2), round(lines[0][1], 2))
         if key in seen:
             left['twice'] += 1
