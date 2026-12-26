@@ -26,8 +26,6 @@ def main(out, files):
             if r['id'] in seen or banned(r):
                 continue
             seen.add(r['id'])
-            if 'unauthorized' in (r.get('source') or '').lower():
-                continue
             twin = hash((r.get('name'), r.get('kind'), json.dumps(r.get('lines'))))  # the same line published in two copies of a layer
             if twin in twins:
                 continue

@@ -25,6 +25,7 @@ K = 0.75  # longitude squeeze at US latitudes
 # not for riders: canoe / kayak / water trails, horses, snowmobiles, skis, walking-only names
 NOT_RIDE = re.compile(r'\b(canoe|kayak|paddl\w*|water\s*trail|portage|equestrian|bridle|horse\s*(trail|path|camp|loop|mapseg)|horse/|/horse|snowmobile|ski\s*trail|nordic|'
                       r'snowshoe|nature\s*walk|walking\s*(trail|path|tour)|hiking\s*only|foot\s*path|interpretive\s*walk)\b', re.I)
+STREET = re.compile(r'^(path|bikeway) (from|off) |\b(canoe|kayak|bridle)\b.*\b(rd|road|st|street|ave|avenue|dr|drive|ln|lane|pkwy|parkway|blvd|way|ct|cir)( [nsew]{1,2})?( path)?$', re.I)  # 'Old Canoe Creek Rd' is a street
 CODE = re.compile(r'^(?!\d{2,5} [NSEW]$)(nfst|nfsr|fsr|fs|nf|tr|trail|route|rte)?[\s#._-]*[\d\W]*[a-z]?$', re.I)
 
 
@@ -185,7 +186,7 @@ def main():
         if not name or CODE.match(name):
             left['code name'] += 1
             continue
-        if NOT_RIDE.search(name):
+        if NOT_RIDE.search(name) and not STREET.search(name):
             left['not for riders'] = left.get('not for riders', 0) + 1
             continue
         lines = [l for l in r.get('lines') or [] if len(l) >= 4]

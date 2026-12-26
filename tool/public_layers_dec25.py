@@ -1,7 +1,8 @@
 """25 Dec 2026: bike paths and lanes that regional planning agencies, counties and one state publish themselves (2025-2026),
 and older ones (paths stay where they were built: the owner's rule of 25 Dec; only places and points from 2014 or earlier wait for a confirmation).
 Each line is laid over what the app already has: a line that is at least 65% within 25 m of a known route is not added again.
-A line without a name gets the name of the Census street it runs along (TIGER roads); with no street along it, it is left out.
+A line without a name gets the name of the Census street it runs along (TIGER roads); with no street along it, from the map (OpenStreetMap): the named path under it, the park,
+the creek or the neighbourhood it lies in, or the two streets it joins (OSM=<file made by the NEED pass>). Lines that are only partly known are cut: only the missing stretches are added.
 Planned, closed, sidewalk-only and unsigned "shared roadway" lines are left out. -> data/trails_user/<slug>.json, bike work stations -> data/city_bike_layers.json
     RAW=<folder with the downloaded layers> TRAILS=<trails.json.gz> PATHS=<paths.json.gz> TMP=<folder> python3 tool/public_layers_dec25.py [WRITE] [slug ...]"""
 import json, sys, os, glob, gzip, math, re, hashlib, collections, subprocess, warnings; warnings.filterwarnings('ignore')
@@ -15,7 +16,8 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); U = os.path.
 W = 'WRITE' in sys.argv; ONLY = [a for a in sys.argv[1:] if a != 'WRITE']; RAW, TMP = E['RAW'], E['TMP']
 SP, BL, BB, PB, SL, BR, BV, PS, TR = 'Shared-use path', 'Bike lane', 'Buffered bike lane', 'Separated bikeway', 'Shared lane (sharrows)', 'Signed bike route', 'Bicycle boulevard', 'Paved shoulder', 'Trail open to bicycles'
 PRIV = re.compile(r'\bprivate|homeowner|\bh\.?o\.?a\b|condominium|\bapartments?\b', re.I); FOOT = re.compile(r'walking|\bwalk trail|jogging|sidewalk|pedestrian|interpretive', re.I)
-def bad(nm): return bool(PRIV.search(nm) or FOOT.search(nm) and not re.search(r'\bbike|bicycle|cycl', nm, re.I))
+NOPLACE = re.compile(r'future|propos|planned|eas\w*ment|holding|propert(y|ies)|county land|well site|^playground|^wetlands?$|^community (center|pavilion)|addition$|^pavilion|detention|drainage|\bgas\b|corrido$', re.I)
+def bad(nm): return bool(re.search(r'\b(future|proposed|planned)\b', nm, re.I) or PRIV.search(nm) or FOOT.search(nm) and not re.search(r'\bbike|bicycle|cycl', nm, re.I))
 s_ = lambda a, *K: next((v for v in (re.sub(r'\s+', ' ', str(a.get(k) or '')).strip() for k in K) if v and v.lower() not in ('none', 'no name', 'unknown', 'n/a', 'trail', 'path', 'null', 'unnamed', 'bike/ped only path', 'regional')), '')
 GENERIC = {'bike/ped only path', 'regional', 'empty', 'unkown', 'various', 'offstreet', 'multi-use path', 'bike path', 'paved path', 'sidepath', 'shared use path', 'shared-use path', 'off road trail', 'ramp', 'alley', 'bridge', 'service rd', 'unnamed trail', 'unnamed rd', 'unnamed access rd', 'private rd', 'private dy', 'dual commuter routes', 'yellow', 'vos', 'w5', 'spd', 'tp trail', 'recreational trail', 'connector', 'multi-use path connector', 'multiuse path', 'ped bridge', 'bike/ped bridge', 'access road', 'state hwy', 'state rd', 'the flight stairs', 'existing', 'trail', 'path'}  # words that are not a name
 def m(a, k, T): return T.get(re.sub(r'\s+', ' ', str(a.get(k) or '')).strip())
@@ -79,8 +81,18 @@ def cma(a):
     if s_(a, 'EXISTINGRO').startswith('Unsigned') or re.search('propos|potential', src + ' ' + s_(a, 'COMMENT1') + ' ' + s_(a, 'COMMENT2') + ' ' + s_(a, 'TYPE'), re.I) or s_(a, 'AGENCY1').lower() == 'private' or 'sidewalk' in (s_(a, 'COMMENT1') + s_(a, 'COMMENT2') + s_(a, 'SURFACE')).lower(): return '', None
     if not k and s_(a, 'BIKING').upper().startswith('Y'): k = TR
     if not k and ('Naperville_2008' in P or 'RecreationRoutes' in P and re.search('path|trail', s_(a, 'FACNAME'), re.I)): k = SP
-    f = s_(a, 'FACNAME') or ('' if 'Greenway' in s_(a, 'TRAIL_NAME') else s_(a, 'TRAIL_NAME')) or (s_(a, 'PRESERVE_NAME') + ' trail' if s_(a, 'PRESERVE_NAME') else ''); f = '' if re.search(r'walking|existing|planned|^(bike )?(path|route|trail)s?$', f, re.I) else f
+    f = s_(a, 'FACNAME') or (s_(a, 'NAME') if k in (SP, TR) and not re.search(r'bike paths$|^US-|\d{3}', s_(a, 'NAME'), re.I) else '') or ('' if 'Greenway' in s_(a, 'TRAIL_NAME') else s_(a, 'TRAIL_NAME')) or (s_(a, 'PRESERVE_NAME') + ' trail' if s_(a, 'PRESERVE_NAME') else ''); f = '' if re.search(r'walking|existing|planned|^(bike )?(path|route|trail)s?$', f, re.I) else f
     return (f or s_(a, 'STNAME') if k == SP else s_(a, 'STNAME') or f), k
+def met(a):
+    if s_(a, 'TRLSTATUS')[:4] != 'Open' or s_(a, 'MOTOR_USE') == 'Motorized Allowed' or s_(a, 'OWNERTYPE') == '99' or s_(a, 'PRVTE_SYS') == 'Yes' or 'private' in s_(a, 'AGENCYNAME').lower() or s_(a, 'SURFACETYP') == 'Snow': return '', None
+    nm = next((v for v in (s_(a, k) for k in ('TRAILNAME', 'TRLSYSNAME', 'SHAREDNAME')) if v and not re.match(r'not named|no name|bridge \d|unknown|local connector|winter', v, re.I)), '')
+    u = s_(a, 'SUMMER_USE'); k = {'Multi-Use Trail': SP, 'Separated-Use Trail': SP, 'Bike-Only Trail': SP, 'Bike/Pedestrian Bridge': SP, 'Bike/Pedestrian Tunnel': SP, 'Sharrow/Shared Lane': SL, 'Bikeable Shoulder': PS, 'Standard Bike Lane': BL, 'Contraflow Bike Lane': BL, 'Advisory Bike Lane': BL,
+         'Shared Bike/Bus Lane': SL, 'Buffered Bike Lane': BB, 'Cycle Track': PB, 'Mountain Bike': 'Mountain bike trail', 'Bike Boulevard': BV, 'Signed Bike Route': BR}.get(u)
+    if not k and u in ('', 'Unknown', 'Not Specified', 'Facility Type TBD') and s_(a, 'SURFACETYP') not in ('Snow', 'Water', 'Chunk Wood') and s_(a, 'WINTER_USE') not in ('Cross-Country Ski', 'Snowshoe', 'Snowmobile', 'Dog Sled/Skijoring'): k = 'ASK'  # no use given: kept only where the 2nd inventory has a bikeway
+    if k == SP and s_(a, 'SURFACETYP') in ('Native', 'Limestone', 'Imported Material'): k = TR
+    return nm, k
+def stp(a): return re.sub(r'\bReg\b', 'Regional', s_(a, 'NAME', 'Label')), m(a, 'ExistingBikewayType', {'Off Road Separated Bicycle Lane': SP, 'On Road Bicycle Lane': BL, 'On Road Shared Lane': SL, 'On Road Paved Shoulder': PS, 'On Road Bicycle Boulevard': BV, 'On Road Separated Bicycle Lane': PB})
+def ank(a): return s_(a, 'NAME'), 'Mountain bike trail' if s_(a, 'TYPE') == 'SINGLE TRACK' else SP if s_(a, 'TYPE') == 'REGIONAL TRAIL' and s_(a, 'SURFACE').lower() == 'hard' else None
 def san(a): return s_(a, 'road_name'), None if s_(a, 'road_name').upper().startswith('PRIVATE') or 'walkpath' in s_(a, 'road_name').lower() else m(a, 'class_name', {'Bike Lane': BL, 'Bike Route': BR, 'Multi-Use Path': SP, 'Separated Bikeway': PB, 'Bike Boulevard': BV})
 Q = [('san_francisco_bay_trail_gis', 'baytrail', 'San Francisco Bay Trail GIS (MTC)', bay), ('san_diego_region_ca_sandag', 'sandag', 'SANDAG San Diego region bikeways GIS', san),
      ('sacramento_region_ca_sacog', 'sacog', 'SACOG Sacramento region existing bikeways GIS', sac), ('portland_region_or_metro', 'ormetro', 'Oregon Metro (RLIS) bike routes GIS', orm),
@@ -91,6 +103,7 @@ Q = [('san_francisco_bay_trail_gis', 'baytrail', 'San Francisco Bay Trail GIS (M
      ('spokane_region_wa_srtc', 'srtc', 'SRTC Spokane regional bike map 2026 GIS', srt), ('orlando_region_fl_metroplan', 'metroplan', 'MetroPlan Orlando bike lanes GIS', orl),
      ('washington_dc_region_nctn', 'nctn', 'MWCOG National Capital Trail Network (existing) GIS', nca), ('northeast_florida_tpo_paved_trails', 'nfl', 'North Florida TPO paved trail network 2026 (existing) GIS', nfl),
      ('buffalo_region_ny_greenways', 'buffalo', 'GBNRTC Buffalo-Niagara existing off-road greenway trails GIS', buf), ('palm_beach_county_fl_tpa_2025', 'palm', 'Palm Beach TPA existing bicycle facilities (2025) GIS', pal),
+     ('twin_cities_mn_metro_council', 'metc', 'Metro Collaborative Trails and Bikeways, Twin Cities MN (open trails, 2026) GIS', met), ('saint_paul_mn_existing_bikeways', 'stpaul', 'City of Saint Paul MN existing bikeways (2026) GIS', stp), ('anoka_county_mn_trails', 'anoka', 'Anoka County MN existing trails GIS', ank),
      # collected before 2025
      ('chicago_region_il_cmap_inventory', 'cmap', 'CMAP Bikeway Inventory, facilities marked existing in local plans (up to 2020), GIS', cma), ('puget_sound_wa_psrc', 'psrc', 'PSRC Puget Sound on-road bike facilities (2023) GIS', psr),
      ('philadelphia_region_dvrpc_trails', 'dvrpc', 'DVRPC Philadelphia region multi-use trails (checked 2020-2024) GIS', dvr), ('boise_region_id_compass', 'compass', 'COMPASS Ada and Canyon County ID pathways GIS', com),
@@ -124,11 +137,11 @@ class Known:
         ok = np.zeros(len(w), bool)
         for t in [s.t, s.t2] + ([cKDTree(np.concatenate(s.new[-(len(s.new) % 50):]))] if len(s.new) % 50 else []):
             if t is not None and not ok.all(): ok |= s.cover(t, w, 25)
-        return ok.mean()
-    def named(s, nm, w):
+        return ok
+    def named(s, nm, w, rad=100):
         """the same trail name (paths: within 100 m, streets: within 45 m of a new one) = the same thing drawn twice"""
         k = key(nm); t = s.N.get(k)
-        return False if not t else s.cover(cKDTree(np.concatenate(t)), w, 100).mean() >= .65
+        return np.zeros(len(w), bool) if not t else s.cover(cKDTree(np.concatenate(t)), w, rad)
     def add(s, w):
         s.new.append(w)
         if len(s.new) % 50 == 0: s.t2 = cKDTree(np.concatenate(s.new))
@@ -173,8 +186,10 @@ def clean(n):
     for a, b in (('Py', 'Pkwy'), ('Wy(?!\')', 'Way'), ('Hy', 'Hwy'), ('Bkwy', 'Bikeway'), ('Dy', 'Driveway')): n = re.sub(r'\b' + a + r'\b', b, n)
     n = re.sub(r'(?<=[a-z] )(Cr|Ra|Tl)$', lambda x: {'Cr': 'Cir', 'Ra': 'Ramp', 'Tl': 'Trail'}[x[0]], n); n = re.sub(r'\bMc([a-z])', lambda x: 'Mc' + x[1].upper(), n); n = re.sub(r"(?<=[a-z])'S\b", "'s", n)
     n = re.sub(r'\b([Ss][Rr]|[Cc][Rr])-(\d+)', lambda x: x[1].upper() + ' ' + x[2], n); n = re.sub(r'\b(Ucsd|Ntc|Ksp|Ewu|Uofu|Spd)\b', lambda x: x[0].upper(), n); n = re.sub(r'\b[A-Z]{4,}\b', lambda x: x[0] if x[0] in ('UCSD', 'UNLV', 'YMCA', 'CSUS', 'WSDOT', 'WAMPO', 'SRTS') else x[0].capitalize(), n)
+    n = re.sub(r'\bTrl( path)?$', 'Trail', n)
     for a, b in (('Sideapth', 'Sidepath'), ('Rdige', 'Ridge'), ('Bicylcle', 'Bicycle'), ('Suface', 'Surface'), ('Hoolow', 'Hollow'), ('Draiin', 'Drain'), ('Brdige', 'Bridge')): n = n.replace(a, b)
     n = re.sub(r'\s*-\s*Existing.*$', '', n).rstrip('. '); n = re.sub(r"(?<=[a-z])'S\b", "'s", re.sub(r'\bLbj\b', 'LBJ', n)); n = re.sub(r'(?i)\b(path|trail)( path)+$', r'\1', n)
+    n = re.sub(r'\b(State (Hwy|Highway|Rd|Road|Route|Rte)|St Highway|SR) (?=\d)', 'SR ', n); n = re.sub(r'\bUS (Hwy|Highway) (?=\d)', 'US ', n)
     return re.sub(r'\bHwy (\d)', r'Highway \1', n).strip(' ,-')
 km = lambda l: float(np.hypot(*(np.diff(np.asarray(l, float), axis=0) * [R, R * math.cos(math.radians(l[0][0]))]).T).sum()) / 1000
 STORE = None; SN = []
@@ -201,6 +216,109 @@ def groups(L, gap=1500):
     A = np.concatenate(P); own = np.repeat(range(len(L)), 3)
     for i, j in cKDTree(A).query_pairs(gap): par[f(own[i])] = f(own[j])
     G = collections.defaultdict(list); [G[f(i)].append(l) for i, l in enumerate(L)]; return list(G.values())
+OSM = json.load(open(E['OSM'])) if E.get('OSM') and os.path.exists(E['OSM']) else {}
+NEED = []  # lines without a name (first pass): the areas to ask OpenStreetMap about
+class Map:
+    """named things of OpenStreetMap in the area of one layer"""
+    def __init__(s, slug, kx):
+        s.kx = kx; s.K = {}
+        for kind, F in (OSM.get(slug) or {}).items():
+            G, N = [], []
+            for nm, c in F:
+                a = [(c[i + 1] * kx, c[i] * R) for i in range(0, len(c), 2)]
+                try:
+                    from shapely.geometry import Polygon
+                    g = LineString(a) if kind in ('path', 'anypath', 'water', 'way') else Polygon(a).buffer(0)
+                    if not g.is_empty: G.append(g); N.append(nm)
+                except Exception: pass
+            if G: s.K[kind] = (N, G, STRtree(G))
+    def along(s, w, kind, r, para=True):
+        if kind not in s.K: return ''
+        N, G, T = s.K[kind]; c = collections.Counter()
+        for i, z in enumerate(w):
+            d = w[min(i + 1, len(w) - 1)] - w[max(i - 1, 0)]; n = np.hypot(*d); P = Point(z); best = {}
+            for j in T.query(P.buffer(r)):
+                g = G[j]; dd = g.distance(P)
+                if dd > r: continue
+                if para:
+                    q = g.project(P); a, b = g.interpolate(max(q - 5, 0)), g.interpolate(min(q + 5, g.length)); e = np.array([b.x - a.x, b.y - a.y]); m_ = np.hypot(*e)
+                    if not (m_ and n and abs(d @ e) / n / m_ > .8): continue
+                best[N[j]] = min(best.get(N[j], 1e9), dd)
+            if best: c[min(best, key=best.get)] += 1
+        n = c.most_common(1); return n[0][0] if n and n[0][1] >= .6 * len(w) else ''
+    def inside(s, w, kind):
+        if kind not in s.K: return ''
+        N, G, T = s.K[kind]; c = collections.Counter(); ar = {}
+        for z in w:
+            P = Point(z)
+            for j in T.query(P):
+                if G[j].contains(P): c[N[j]] += 1; ar[N[j]] = min(ar.get(N[j], 1e18), G[j].area)
+        ok = [n for n, k in c.items() if k >= .6 * len(w) and not NOPLACE.search(n)]
+        return re.sub(r'\s*(\([^)]*\)|#?\d+)\s*$', '', min(ok, key=ar.get)).strip() if ok else ''
+def ends(l):
+    """streets at the two ends of the line (within 90 m; not the same street)"""
+    o = []
+    for q in (l[0], l[-1]):
+        f = county([q]); t = f and roads(f)
+        if not t: o.append(''); continue
+        kx, N, G, T = t; P = Point(q[1] * kx, q[0] * R); best = min(((G[j].distance(P), N[j]) for j in T.query(P.buffer(90)) if not re.match(r'(I-|Unnamed|Alley|Ramp|Private|Service)', N[j])), default=(99, ''))
+        o.append(clean(best[1]) if best[0] <= 90 else '')
+    return o
+def place(M, I, l, k):
+    w = I.walk(I.xy(l), 25); off = k in (SP, TR) or 'Mountain' in k; t = M.along(w, 'path', 25) if off else M.along(w, 'way', 25)
+    if t: return t
+    if off:
+        for kind, tail in (('park', ' path'), ('area', ' path')):
+            t = M.inside(w, kind)
+            if t: return t + tail
+        t = M.along(w, 'water', 120, False)
+        if t: return t + ' path'
+        t = M.inside(w, 'home')
+        if t: return t + ' neighborhood path'
+    a, b = ends(l); what = 'Path' if off else 'Bikeway'
+    bare = lambda x: re.sub(r'^[NSEW]{1,2} ', '', x)
+    if a and b and bare(a) != bare(b): return f'{what} from {a} to {b}' if a < b else f'{what} from {b} to {a}'
+    return f'{what} off {a or b}' if a or b else ''
+def snap(M, I, w, nm):
+    """a rough sketch of a plan: the real path of the map that runs within 150 m of it (same direction), for at least 60% of its length"""
+    if 'path' not in M.K and 'anypath' not in M.K: return []
+    g = LineString(w).buffer(150); o = []
+    for kind in ('path', 'anypath'):
+        if kind not in M.K: continue
+        N, G, T = M.K[kind]
+        for j in T.query(g):
+            c = G[j].intersection(g)
+            for q in (getattr(c, 'geoms', None) or [c]):
+                if q.geom_type == 'LineString' and q.length > 60:
+                    e, L = np.asarray(q.coords), LineString(w); a, b = L.project(Point(e[0])), L.project(Point(e[-1]))
+                    if abs(b - a) > .7 * q.length: o.append((min(a, b), max(a, b), e))
+    o.sort(key=lambda x: x[0] - x[1]); used, t = [], []
+    for a, b, e in o:
+        if all(min(b, d) - max(a, c) < .3 * (b - a) for c, d in used): used.append((a, b)); t.append(e)
+    return t if sum(b - a for a, b in used) >= .6 * LineString(w).length else []
+def snap_street(I, l, nm):
+    """a sketched line with a street's name: the street itself"""
+    st = lambda x: re.sub(r'\b(north|south|east|west|n|s|e|w|street|st|avenue|ave|road|rd|drive|dr|boulevard|blvd|parkway|pkwy|lane|ln|bike|route)\b|[^a-z0-9]', '', x.lower().replace('.', ' '))
+    f = county(l); t = f and roads(f)
+    if not t or not re.search(r'\b(st|ave|rd|street|avenue|road|dr|blvd|pkwy|ln)\b', nm, re.I) or len(st(nm)) < 3: return []
+    kx, N, G, T = t; a = LineString([(q[1] * kx, q[0] * R) for q in l]); b = a.buffer(150); o = []
+    for j in T.query(b):
+        if st(N[j]) == st(nm):
+            c = G[j].intersection(b); o += [np.asarray(q.coords) / [kx, 1] * [I.kx, 1] for q in (getattr(c, 'geoms', None) or [c]) if q.geom_type == 'LineString' and q.length > 40]
+    return o if sum(LineString(q).length for q in o) >= .6 * a.length else []
+def runs(ok, w):
+    """stretches of the line that are really missing: at least 120 m, small gaps bridged"""
+    st = np.r_[0, np.cumsum(np.hypot(*np.diff(w, axis=0).T))]; o = []; i = 0
+    while i < len(w):
+        if ok[i]: i += 1; continue
+        j = i
+        while j + 1 < len(w):
+            nx = next((q for q in range(j + 1, len(w)) if not ok[q]), None)
+            if nx is None or nx > j + 1 and st[nx] - st[j] > 60: break
+            j = nx
+        if st[j] - st[i] >= 120: o.append((i, j))
+        i = j + 1
+    return o
 rep = []; ADDED = []
 for slug, raw, src, fn in Q:
     if ONLY and slug not in ONLY and raw not in ONLY: continue
@@ -211,6 +329,16 @@ for slug, raw, src, fn in Q:
         for l in lines(x.get('geometry')):
             if km(l) >= .015: C.append((clean(nm) if nm and nm.lower().strip() not in GENERIC and not re.match(r'(?i)noname|internal trail|unmarked|unnamed', nm) else '', k, l))
     if not C: print(slug, 'nothing usable'); continue
+    if raw == 'metc':
+        kx = R * math.cos(math.radians(45)); xy = lambda l: Known.walk(np.asarray(l, float)[:, ::-1] * [kx, R])
+        T2 = cKDTree(np.concatenate([xy(l) for x in json.load(open(f'{RAW}/metbike.json')) for l in lines(x.get('geometry')) if s_(x['attributes'], 'PROPOSED') == 'N' and 'Trail' in s_(x['attributes'], 'TYPE') and 'Non-paved' not in s_(x['attributes'], 'TYPE')])); D = []
+        for nm, k, l in C:
+            if k == 'ASK':
+                w = xy(l)
+                if Known.cover(T2, w, 14).mean() < .65: n['no bike use given'] += 1; continue
+                k = SP
+            D.append((nm, k, l))
+        C = D
     a = np.concatenate([np.asarray(c[2]) for c in C]); b = [*(a.min(0) - .01), *(a.max(0) + .01)]; I = Known((b[0] + b[2]) / 2)
     for q, qn in near(b) + [(z, zn) for z, zn in ADDED if b[0] < z[0][0] < b[2] and b[1] < z[0][1] < b[3]]:
         w = I.walk(I.xy(q)); w = w[(w[:, 1] > b[0] * R) & (w[:, 1] < b[2] * R) & (w[:, 0] > b[1] * I.kx) & (w[:, 0] < b[3] * I.kx)]
@@ -218,22 +346,49 @@ for slug, raw, src, fn in Q:
             I.A.append(w)
             if len(key(qn)) > 2: I.N[key(qn)].append(w)
     I.build(); G = collections.defaultdict(list); kn = collections.Counter()
+    M = Map(slug, I.kx); back = lambda w: [(round(y / R, 5), round(x / I.kx, 5)) for x, y in w]
     for nm, k, l in sorted(C, key=lambda c: (c[1] in (PS, BR, SL), -km(c[2]))):
-        w = I.walk(I.xy(l)); d = km(l); kn['all'] += d
-        if I.frac(w) >= .65: n['have it'] += 1; kn['have'] += d; continue
+        auto = False; w = I.walk(I.xy(l)); d = km(l); kn['all'] += d; off = k in (SP, TR) or 'Mountain' in k
+        ok = I.frac(w); f = ok.mean()
+        if f >= .65 and (d < .3 or not runs(ok, w)): n['have it'] += 1; kn['have'] += d; continue
         if nm and bad(nm): n['private / walking'] += 1; kn['private / walking'] += d; continue
-        if raw == 'cmap' and np.hypot(*np.diff(I.xy(l), axis=0).T).max() > 800 and not street(l, True): n['rough sketch'] += 1; kn['rough sketch'] += d; continue
+        if raw == 'cmap' and np.hypot(*np.diff(I.xy(l), axis=0).T).max() > 800 and not street(l, True):
+            NEED.append([slug, 'sketch', l])
+            if len(key(nm)) > 2 and I.named(nm, w, 200).mean() >= .65: n['same trail nearby'] += 1; kn['same trail nearby'] += d; continue
+            t = snap_street(I, l, nm) or snap(M, I, w, nm)
+            if not t: n['rough sketch'] += 1; kn['rough sketch'] += d; continue
+            for z in t:
+                z = I.walk(z); o = I.frac(z)
+                for a_, b_ in runs(o, z) if o.any() else [(0, len(z) - 1)]:
+                    y = z[a_:b_ + 1]; n['sketch put on the map'] += 1; kn['sketch put on the map'] += km(back(y)); I.add(y); G[(nm or clean(place(M, I, back(y), k)) or '', k)].append(back(y))
+            continue
         if not nm or re.fullmatch(r'[\W\d]*[A-Za-z]?', nm) and not re.fullmatch(r'\d{2,5} [NSEW]', nm):
-            t = street(l, k in (SP, TR))
-            if not t: n['no name'] += 1; kn['no name'] += d; continue
-            nm = clean(t) + (' path' if k in (SP, TR) else ''); n['street name'] += 1
-        elif k in (SP, TR) and re.search(r'\b(St|Ave|Rd|Blvd|Dr|Pkwy|Ln|Way|Pl|Ct|Cir|Highway \d+|Hwy|Street|Road|Avenue|Drive|Parkway|Boulevard)( [NSEW]{1,2})?$', nm): nm += ' path'
-        if k in (SP, TR) and len(key(nm)) > 2 and I.named(nm, w): n['same trail nearby'] += 1; kn['same trail nearby'] += d; continue
-        z = I.S.get((nm, 'path' if k in (SP, TR) else 'street'))
-        if z and I.cover(cKDTree(np.concatenate(z)), w, 45).mean() >= .65: n['other side'] += 1; kn['other side'] += d; continue
-        I.S[(nm, 'path' if k in (SP, TR) else 'street')].append(w); I.add(w); G[(nm, k)].append(l); n['new'] += 1; kn['new'] += d
+            auto = True; t = street(l, off)
+            if t: nm = clean(t) + (' path' if off else ''); n['street name'] += 1
+            else:
+                NEED.append([slug, 'name', l]); t = place(M, I, l, k)
+                if not t: n['no name'] += 1; kn['no name'] += d; continue
+                nm = clean(t); n['map name'] += 1; kn['map name'] += d
+                if bad(nm): n['private / walking'] += 1; continue
+        elif off and re.search(r'\b(St|Ave|Rd|Blvd|Dr|Pkwy|Ln|Way|Pl|Ct|Cir|SR \d+|US \d+|Highway \d+|Hwy|Street|Road|Avenue|Drive|Parkway|Boulevard)( [NSEW]{1,2})?$', nm): nm += ' path'
+        same = I.named(nm, w, 100 if off else 45) if len(key(nm)) > 2 and not nm.startswith(('Path ', 'Bikeway ')) else np.zeros(len(w), bool)
+        z = I.S.get((nm, 'path' if off else 'street'))
+        if z: same = same | I.cover(cKDTree(np.concatenate(z)), w, 45)
+        ok = ok | same
+        if ok.mean() < .1 or d < .12 and ok.mean() < .65: parts = [w]; L_ = [l]
+        else:
+            parts = [w[a_:b_ + 1] for a_, b_ in runs(ok, w)]; L_ = [back(y) for y in parts]
+            if not parts: n['same trail nearby'] += 1; kn['same trail nearby'] += d; continue
+            n['cut'] += 1; kn['cut away'] += d - sum(map(km, L_))
+        for y, l_ in zip(parts, L_):
+            if auto and len(l_) != len(l):  # a piece is named after what it joins itself
+                t = street(l_, off); t = clean(t) + (' path' if off else '') if t else clean(place(M, I, l_, k))
+                if not t or bad(t): n['no name'] += 1; kn['no name'] += km(l_); continue
+                nm = t
+            I.S[(nm, 'path' if off else 'street')].append(y); I.add(y); G[(nm, k)].append(l_); n['new'] += 1; kn['new'] += km(l_)
     out = []
     for (nm, k), L in sorted(G.items()):
+        if not nm: n['no name'] += len(L); continue
         for g in groups(L):
             d = sum(map(km, g))
             if d < .1 or d >= 50 and k in (PS, BR): n['too short / town to town'] += 1; continue
@@ -241,8 +396,10 @@ for slug, raw, src, fn in Q:
     assert len({r['id'] for r in out}) == len(out)
     T = round(sum(r['km'] for r in out), 1); rep.append([slug, src, len(X), len(out), T, {k: round(v) for k, v in kn.items()}])
     print(slug, len(X), dict(n), {k: round(v) for k, v in kn.items()}, '-> routes', len(out), 'km', T, dict(collections.Counter(r['tags']['bike_facility'] for r in out)), [(r['name'], r['km']) for r in sorted(out, key=lambda r: -r['km'])[:7]], flush=True)
+    if W and T <= .5 and os.path.exists(f'{U}/{slug}.json'): os.remove(f'{U}/{slug}.json')
     if W and T > .5: json.dump(out, open(f'{U}/{slug}.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
 json.dump(rep, open(TMP + '/rep.json', 'w'))
+if E.get('NEED'): json.dump(NEED, open(E['NEED'], 'w'))
 # --- bike racks of the University of Illinois campus (2017-2018, status active)
 if E.get('PACKS') and (not ONLY or 'champracks' in ONLY):
     P = os.path.join(ROOT, 'data', 'city_bike_layers.json'); cur = json.load(open(P, encoding='utf-8')); ids = {r[0] for r in cur}; have = []; n = collections.Counter(); new = []; who = 'University of Illinois'

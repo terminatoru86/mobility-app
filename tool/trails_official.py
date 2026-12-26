@@ -272,7 +272,7 @@ def discover(minutes=60):
             for it in j.get('results', []):
                 url = (it.get('url') or '').rstrip('/')
                 title = it.get('title') or ''
-                if not url or url in seen or LAYER_BAD.search(title) or time.time() > end:
+                if not url or url in seen or LAYER_BAD.search(re.sub(r'unauthori[sz]ed', '', title, flags=re.I)) or time.time() > end:
                     continue
                 seen.add(url)
                 try:
