@@ -27,7 +27,7 @@ def one(p):
     for e in get('https://graph.mapillary.com/images?' + q).get('data') or []:
         if (e.get('captured_at') or 0) < SINCE: continue
         g = (e.get('computed_geometry') or e.get('geometry') or {}).get('coordinates'); h = e.get('computed_compass_angle', e.get('compass_angle'))
-        if g and h is not None: total += 1; C.append((g[1], g[0], h, e['captured_at'] / 1000, bool(e.get('is_pano')), e.get('thumb_original_url') if e.get('is_pano') else e.get('thumb_2048_url'), 'mapillary', e['id']))
+        if g and h is not None: total += 1; C.append((g[1], g[0], h, e['captured_at'] / 1000, bool(e.get('is_pano')), (e.get('thumb_original_url') if e.get('is_pano') else None) or e.get('thumb_2048_url') or e.get('thumb_original_url'), 'mapillary', e['id']))
     q = urllib.parse.urlencode({'access_token': TOK, 'bbox': box(la, lo, 45), 'fields': 'id,object_value,geometry,first_seen_at,last_seen_at', 'object_values': 'object--bike-rack', 'limit': 100})
     for e in get('https://graph.mapillary.com/map_features?' + q).get('data') or []:
         g = e['geometry']['coordinates']; feats.append([round(rel(la, lo, g[1], g[0])[0], 1), g[1], g[0], str(e.get('first_seen_at')), str(e.get('last_seen_at')), e['id']])
@@ -40,7 +40,7 @@ def one(p):
     S = []
     for c in C:
         d, b = rel(c[0], c[1], la, lo); off = (b - c[2] + 180) % 360 - 180
-        if d > 40 or d < 1.5 or not c[4] and abs(off) > 48: continue
+        if not c[5] or d > 40 or d < 1.5 or not c[4] and abs(off) > 48: continue
         S.append((abs(d - 9) + (0 if c[4] else abs(off) * .25) - (c[3] - 1.64e9) / 3.15e7 * 1.5, d, off, c))
     S.sort(key=lambda s: s[0]); K = []
     for s in S:
