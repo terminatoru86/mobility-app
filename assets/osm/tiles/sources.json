@@ -984,6 +984,12 @@
   "places": 281
  },
  {
+  "key": "ago-cebc501ffa",
+  "label": "Parking_Transportation · USF_CFRE_GIS",
+  "url": "https://gis.usf.edu/fmserver/rest/services/Campus_Transportation/Parking_Transportation/MapServer/18",
+  "places": 275
+ },
+ {
   "key": "ago-de406af214",
   "label": "MIT Bike Infrastructure · nrburns",
   "url": "https://services5.arcgis.com/FXrk7QY7CN707pF1/arcgis/rest/services/Bike_Infrastructure/FeatureServer/1",
@@ -2202,15 +2208,15 @@
   "places": 69
  },
  {
-  "key": "ago-03bcda44dc",
-  "label": "Bike Repair Station Version 2 · lee2275@wisc.edu_UW_Mad",
-  "url": "https://services.arcgis.com/HRPe58bUyBqyyiCt/arcgis/rest/services/Bike_Repair_Station_Version_2/FeatureServer/0",
-  "places": 69
- },
- {
   "key": "ago-efdda51168",
   "label": "Bike Repair Station222 · xchen2268@wisc.edu_UW_Mad",
   "url": "https://services.arcgis.com/HRPe58bUyBqyyiCt/arcgis/rest/services/Bike_Repair_Station222/FeatureServer/0",
+  "places": 69
+ },
+ {
+  "key": "ago-03bcda44dc",
+  "label": "Bike Repair Station Version 2 · lee2275@wisc.edu_UW_Mad",
+  "url": "https://services.arcgis.com/HRPe58bUyBqyyiCt/arcgis/rest/services/Bike_Repair_Station_Version_2/FeatureServer/0",
   "places": 69
  },
  {
@@ -2244,15 +2250,15 @@
   "places": 69
  },
  {
-  "key": "ago-c6540bcdfd",
-  "label": "Bike Repair Station UWMad · smwells3@wisc.edu_UW_Mad",
-  "url": "https://services.arcgis.com/HRPe58bUyBqyyiCt/arcgis/rest/services/Bike_Repair_Station_UWMad/FeatureServer/0",
-  "places": 69
- },
- {
   "key": "ago-700cba12de",
   "label": "Bike repair station 4 · sminge@wisc.edu_UW_Mad",
   "url": "https://services.arcgis.com/HRPe58bUyBqyyiCt/arcgis/rest/services/Bike_repair_station_4/FeatureServer/0",
+  "places": 69
+ },
+ {
+  "key": "ago-c6540bcdfd",
+  "label": "Bike Repair Station UWMad · smwells3@wisc.edu_UW_Mad",
+  "url": "https://services.arcgis.com/HRPe58bUyBqyyiCt/arcgis/rest/services/Bike_Repair_Station_UWMad/FeatureServer/0",
   "places": 69
  },
  {
@@ -2334,15 +2340,15 @@
   "places": 69
  },
  {
-  "key": "ago-519396d7ee",
-  "label": "Bike Repair Station Abby B · behailu@wisc.edu_UW_Mad",
-  "url": "https://services.arcgis.com/HRPe58bUyBqyyiCt/arcgis/rest/services/Bike_Repair_Station_Abby_B/FeatureServer/0",
-  "places": 69
- },
- {
   "key": "ago-201747ae5d",
   "label": "Bike Repair · rimoss@wisc.edu_UW_Mad",
   "url": "https://services.arcgis.com/HRPe58bUyBqyyiCt/arcgis/rest/services/Bike_Repair/FeatureServer/0",
+  "places": 69
+ },
+ {
+  "key": "ago-519396d7ee",
+  "label": "Bike Repair Station Abby B · behailu@wisc.edu_UW_Mad",
+  "url": "https://services.arcgis.com/HRPe58bUyBqyyiCt/arcgis/rest/services/Bike_Repair_Station_Abby_B/FeatureServer/0",
   "places": 69
  },
  {
@@ -3072,6 +3078,12 @@
   "places": 38
  },
  {
+  "key": "ago-ede11f6405",
+  "label": "BikeRepair_Public_Viewing · gisadmin@trpd",
+  "url": "https://gis.trpdmn.org/traditional/rest/services/BikeRepair_Public_Viewing/MapServer/0",
+  "places": 38
+ },
+ {
   "key": "ago-2cc9e08cbb",
   "label": "Sync Enabled Bike Rack · sidneygis",
   "url": "https://services5.arcgis.com/MNn7A6yzK94Hggl3/arcgis/rest/services/Sync_Enabled_Bike_Rack/FeatureServer/0",
@@ -3232,6 +3244,12 @@
   "label": "Bicycle Racks view · sbuzaleski_elgis",
   "url": "https://services7.arcgis.com/833h6XYEsfI2T0wc/arcgis/rest/services/Bicycle_Racks_view/FeatureServer/0",
   "places": 32
+ },
+ {
+  "key": "ago-9165ce2acc",
+  "label": "Parking_Transportation · USF_CFRE_GIS",
+  "url": "https://gis.usf.edu/fmserver/rest/services/Campus_Transportation/Parking_Transportation/MapServer/5",
+  "places": 31
  },
  {
   "key": "ago-235f31ddb7",
