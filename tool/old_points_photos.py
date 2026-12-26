@@ -5,13 +5,16 @@ import io, json, math, os, re, threading, time, urllib.parse, urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from PIL import Image
 TOK = os.environ.get('MAPILLARY_TOKEN') or re.search(r"kMapillaryToken = '([^']+)'", open('lib/data/mapillary.dart', encoding='utf-8').read()).group(1); PX = threading.Lock(); SINCE = 1640995200000
+KV = [0]
 def get(u, raw=False):
+    kv = 'openstreetcam.org/2.0' in u
+    if kv and KV[0] >= 3: return {}
     for a in range(2):
         try:
-            b = urllib.request.urlopen(urllib.request.Request(u, headers={'User-Agent': 'MOBIlity/1.0'}), timeout=60).read()
+            b = urllib.request.urlopen(urllib.request.Request(u, headers={'User-Agent': 'MOBIlity/1.0'}), timeout=8 if kv else 60).read()
             return b if raw else json.loads(b)
         except Exception as e:
-            err = str(e); time.sleep(3 + 12 * ('429' in err))
+            KV[0] += kv; err = str(e); time.sleep(3 + 12 * ('429' in err))
     print('failed', u.split('access_token')[0][:120], err); return b'' if raw else {}
 def rel(la, lo, a, b):
     y, x = (a - la) * 111320, (b - lo) * 111320 * math.cos(math.radians(la))
