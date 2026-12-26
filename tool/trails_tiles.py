@@ -10,6 +10,7 @@ Each piece is a list of routes: [id, name, kind, km, operator, from, to, website
 The same route published twice (same name, length and start) is kept once; routes named only with a code
 (\"Nfst-2925720\", \"10\") are left out: a rider can't tell what they are.
 """
+import glob
 import gzip
 import json
 import math
@@ -24,7 +25,7 @@ K = 0.75  # longitude squeeze at US latitudes
 # not for riders: canoe / kayak / water trails, horses, snowmobiles, skis, walking-only names
 NOT_RIDE = re.compile(r'\b(canoe|kayak|paddl\w*|water\s*trail|portage|equestrian|bridle|horse\s*(trail|path|camp|loop|mapseg)|horse/|/horse|snowmobile|ski\s*trail|nordic|'
                       r'snowshoe|nature\s*walk|walking\s*(trail|path|tour)|hiking\s*only|foot\s*path|interpretive\s*walk)\b', re.I)
-CODE = re.compile(r'^(nfst|nfsr|fsr|fs|nf|tr|trail|route|rte)?[\s#._-]*[\d\W]*[a-z]?$', re.I)
+CODE = re.compile(r'^(?!\d{2,5} [NSEW]$)(nfst|nfsr|fsr|fs|nf|tr|trail|route|rte)?[\s#._-]*[\d\W]*[a-z]?$', re.I)
 
 
 def dp(pts, eps=EPS):
@@ -156,9 +157,9 @@ def sights_along(segs, grid, most=12):
 
 
 def main():
-    src = os.path.join(ROOT, 'data', 'trails', 'trails.json.gz')
+    parts = sorted(glob.glob(os.path.join(ROOT, 'data', 'trails', 'trails*.json.gz')))  # the list is saved in parts under 100 MB
     out_dir = os.path.join(ROOT, 'data', 'trails', 'tiles')
-    routes = json.load(gzip.open(src))
+    routes = [r for f in parts for r in json.load(gzip.open(f))]
     # + the named bike paths along the water (tool/waterfront.py), unless the same route is already there
     for extra_f in (os.path.join(ROOT, 'data', 'waterfront_paths.json'), os.path.join(ROOT, 'data', 'trails', 'paths.json.gz'),
                     os.path.join(ROOT, 'data', 'trails', 'city_routes.json')):

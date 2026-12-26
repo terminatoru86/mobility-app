@@ -4,6 +4,7 @@
     python3 tool/trails_merge.py out_dir file1.json file2.json ...
 """
 import collections
+import glob
 import gzip
 import json
 import os
@@ -29,10 +30,18 @@ def main(out, files):
             recs.append(r)
     recs.sort(key=lambda r: r['id'])
     os.makedirs(out, exist_ok=True)
-    text = json.dumps(recs, separators=(',', ':'), ensure_ascii=False)
-    with open(os.path.join(out, 'trails.json.gz'), 'wb') as f:
-        f.write(gzip.compress(text.encode('utf-8'), compresslevel=9, mtime=0))
-    size = os.path.getsize(os.path.join(out, 'trails.json.gz')) / 1e6
+    # GitHub refuses files over 100 MB: the list is saved in parts (trails.json.gz, trails_2.json.gz, ...)
+    for f in glob.glob(os.path.join(out, 'trails*.json.gz')):
+        os.remove(f)
+    size, part, i, n = 0, 1, 0, 100000
+    while i < len(recs) or part == 1:
+        text = json.dumps(recs[i:i + n], separators=(',', ':'), ensure_ascii=False)
+        blob = gzip.compress(text.encode('utf-8'), compresslevel=9, mtime=0)
+        if len(blob) > 80e6 and n > 1000:
+            n //= 2
+            continue
+        open(os.path.join(out, 'trails.json.gz' if part == 1 else f'trails_{part}.json.gz'), 'wb').write(blob)
+        size, part, i = size + len(blob) / 1e6, part + 1, i + n
     by_src = collections.Counter('OpenStreetMap' if r['source'] == 'OpenStreetMap' else 'Official layers' for r in recs)
     by_net = collections.Counter(r.get('network') or '-' for r in recs)
     by_kind = collections.Counter(r.get('kind') for r in recs)
