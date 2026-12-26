@@ -171,6 +171,7 @@ class ForestRules:
         self.np = np
         j = json.load(gzip.open(os.path.join(ROOT, 'data', 'forest_bike_rules.json.gz')))
         self.closed = cKDTree(np.concatenate([self.xyz(self.pts(l)) for l in j['closed']]))
+        self.unbuilt = cKDTree(np.concatenate([self.xyz(self.pts(l)) for l in j['unbuilt']]))  # stretches of a trail still to be built
         S = [(t, self.xyz(self.pts(l))) for t, l in j['season']]
         self.season = cKDTree(np.concatenate([w for _, w in S]))
         self.text = [t for t, w in S for _ in w]
@@ -196,6 +197,9 @@ class ForestRules:
         W = [self.pts(l) for l in lines]
         X = np.concatenate([self.xyz(w) for w in W])
         shut = np.isfinite(self.closed.query(X, distance_upper_bound=30)[0])
+        soon = np.isfinite(self.unbuilt.query(X, distance_upper_bound=30)[0])
+        soon = soon.sum() > 10 and soon  # 250 m or more
+        shut = shut | soon
         d, k = self.season.query(X, distance_upper_bound=30)
         ok, c, text = np.isfinite(d) & ~shut, {}, None
         if ok.sum() >= .6 * max(1, (~shut).sum()):
@@ -204,7 +208,7 @@ class ForestRules:
             text = max(c, key=c.get) if c else None
         if shut.mean() >= .7:
             return [], None
-        if shut.mean() >= .3:  # only a part is closed: the rest stays, in pieces of 300 m or more
+        if shut.mean() >= .3 or np.any(soon):  # only a part is closed: the rest stays, in pieces of 300 m or more
             keep, at = [], 0
             for w in W:
                 m, at = shut[at:at + len(w)], at + len(w)
