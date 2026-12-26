@@ -1,14 +1,14 @@
-# Bike routes found (269285 routes, 1,357,303 km, file 77.6 MB)
+# Bike routes found (386249 routes, 1,945,681 km, file 109.0 MB)
 
-By source: {'Official layers': 259398, 'OpenStreetMap': 9887}
-By kind: {'motorcycle': 68151, 'bicycle': 198175, 'hiking': 475, 'mtb': 2484}
-OpenStreetMap network (ncn national, rcn regional, lcn local): {'-': 260678, 'lcn': 6834, 'rcn': 1261, 'The Circuit Trails': 119, 'ncn': 78, 'US:US:Historic': 18, 'US:CA:Scenic': 17, 'US:IA:Scenic': 15}
-Longer than 10 km: 31940 · longer than 50 km: 247
+By source: {'Official layers': 376411, 'OpenStreetMap': 9838}
+By kind: {'motorcycle': 97784, 'bicycle': 285501, 'hiking': 475, 'mtb': 2489}
+OpenStreetMap network (ncn national, rcn regional, lcn local): {'-': 377692, 'lcn': 6785, 'rcn': 1260, 'The Circuit Trails': 119, 'ncn': 78, 'US:US:Historic': 18, 'US:CA:Scenic': 17, 'US:IA:Scenic': 15}
+Longer than 10 km: 46313 · longer than 50 km: 247
 
 ## Operators with the most routes
-- NFGMobile_Publisher: 110183
+- NFGMobile_Publisher: 212287
+- -: 69316
 - vwgeiser: 58623
-- -: 54919
 - USFSEnterpriseContent: 16130
 - kyraprasad14@ucla.edu_gisucla: 10728
 - USDA Forest Service: 8702
@@ -22,15 +22,15 @@ Longer than 10 km: 31940 · longer than 50 km: 247
 - eespey@clemson.edu_Clemson: 493
 - City of Saint Paul MN: 274
 - City of Lawrence: 224
+- USFSRegion06: 216
 - mart6306@esri.com_EPN: 214
 - City of Rockford IL: 205
 - City of Chandler: 169
 - City of Portland: 168
 - City of Virginia Beach: 144
 - City of Troy MI: 141
+- epd_llc4: 134
 - CoRR Public Works: 117
-- City of Bainbridge Island: 116
-- United States Forest Service: 95
 
 ## Longest routes
 - NC state bike route · 5910.95 km · City of Sanford NC records reply (city ArcGIS web map linked in the reply), Dec 2026 - NCDOT statewide bicycle routes · a/9b538a73e1d3
