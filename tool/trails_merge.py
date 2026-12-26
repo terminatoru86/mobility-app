@@ -20,12 +20,18 @@ def banned(r):
 
 
 def main(out, files):
-    recs, seen = [], set()
+    recs, seen, twins = [], set(), set()
     for f in files:
         for r in json.load(open(f, encoding='utf-8')):
             if r['id'] in seen or banned(r):
                 continue
             seen.add(r['id'])
+            if 'unauthorized' in (r.get('source') or '').lower():
+                continue
+            twin = hash((r.get('name'), r.get('kind'), json.dumps(r.get('lines'))))  # the same line published in two copies of a layer
+            if twin in twins:
+                continue
+            twins.add(twin)
             r.setdefault('source', 'OpenStreetMap')
             recs.append(r)
     recs.sort(key=lambda r: r['id'])

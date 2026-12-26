@@ -31,7 +31,7 @@ TERMS = ['"national park" trails', '"national forest" trails', 'NPS trails', 'fo
 LAYER_OK = re.compile(r'trail|greenway|bikeway|bike\s*(path|route|tour|lane|loop|way)|shared[\s-]*use|multi-?use|rail[\s-]*trail|cycle|bicycle|mtb|tour|'
                       r'heritage|historic\s*(route|byway)|byway|'
                       r'motorcycle|motorbike|dirt\s*bike|ohv|off-?highway|scenic\s*byway', re.I)
-LAYER_BAD = re.compile(r'propos|planned|plan\b|future|closed|abandon|survey|count|demand|crash|heat|study|draft|\btests?\b|copy|'
+LAYER_BAD = re.compile(r'unauthori[sz]ed|propos|planned|plan\b|future|closed|abandon|survey|count|demand|crash|heat|study|draft|\btests?\b|copy|'
                        r'sample|training|demo|trailhead|parking|sign|bridge|access\s*point|restroom|campground|'
                        r'histor\w*\s*(sites?|districts?|buildings?|landmarks?|propert\w*|markers?|structures?|places?)|'
                        r'horse|equestrian|ski|snow|water|paddle|canoe', re.I)
