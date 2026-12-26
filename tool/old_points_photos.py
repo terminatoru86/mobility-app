@@ -1,17 +1,17 @@
 #!/usr/bin/env python3
 """Street photos from 2022 on around points whose city data is from 2014 or older, cut toward the point, to look by eye whether the rack is still there.
 Mapillary and Panoramax only (open licences). Result: old_points/<n>_<k>.jpg + old_points/list.json (a run artifact, not kept in the repository)."""
-import io, json, math, os, urllib.parse, urllib.request
+import io, json, math, os, re, threading, time, urllib.parse, urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from PIL import Image
-TOK = os.environ['MAPILLARY_TOKEN']; SINCE = 1640995200000
+TOK = os.environ.get('MAPILLARY_TOKEN') or re.search(r"kMapillaryToken = '([^']+)'", open('lib/data/mapillary.dart', encoding='utf-8').read()).group(1); PX = threading.Lock(); SINCE = 1640995200000
 def get(u, raw=False):
     for a in range(3):
         try:
             b = urllib.request.urlopen(urllib.request.Request(u, headers={'User-Agent': 'MOBIlity/1.0'}), timeout=60).read()
             return b if raw else json.loads(b)
         except Exception as e:
-            err = str(e)
+            err = str(e); time.sleep(3 + 12 * ('429' in err))
     print('failed', u.split('access_token')[0][:120], err); return b'' if raw else {}
 def rel(la, lo, a, b):
     y, x = (a - la) * 111320, (b - lo) * 111320 * math.cos(math.radians(la))
@@ -32,7 +32,8 @@ def one(p):
     for e in get('https://graph.mapillary.com/map_features?' + q).get('data') or []:
         g = e['geometry']['coordinates']; feats.append([round(rel(la, lo, g[1], g[0])[0], 1), g[1], g[0], str(e.get('first_seen_at')), str(e.get('last_seen_at')), e['id']])
     import datetime
-    for f in get(f'https://api.panoramax.xyz/api/search?bbox={box(la, lo, 45)}&limit=100&datetime=2022-01-01T00:00:00Z/..').get('features') or []:
+    with PX: time.sleep(1.2); J = get(f'https://api.panoramax.xyz/api/search?bbox={box(la, lo, 45)}&limit=100&datetime=2022-01-01T00:00:00Z/..').get('features') or []
+    for f in J:
         P = f['properties']; g = f['geometry']['coordinates']; h = P.get('view:azimuth'); A = f['assets']; fov = (P.get('pers:interior_orientation') or {}).get('field_of_view') or 0
         if h is None or P['datetime'] < '2022': continue
         total += 1; t = datetime.datetime.fromisoformat(P['datetime'].replace('Z', '+00:00')).timestamp(); C.append((g[1], g[0], h, t, fov >= 300, A['hd' if fov >= 300 else 'sd']['href'], 'panoramax', f['id']))

@@ -15,6 +15,7 @@ jobs:
           sparse-checkout: |
             tool/old_points_photos.py
             data/old_points.json
+            lib/data/mapillary.dart
           sparse-checkout-cone-mode: false
       - run: pip install -q pillow && python3 tool/old_points_photos.py
         env:
