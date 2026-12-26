@@ -1,36 +1,36 @@
-# Bike routes found (386249 routes, 1,945,681 km, file 109.0 MB)
+# Bike routes found (189156 routes, 911,484 km, file 62.4 MB)
 
-By source: {'Official layers': 376411, 'OpenStreetMap': 9838}
-By kind: {'motorcycle': 97784, 'bicycle': 285501, 'hiking': 475, 'mtb': 2489}
-OpenStreetMap network (ncn national, rcn regional, lcn local): {'-': 377692, 'lcn': 6785, 'rcn': 1260, 'The Circuit Trails': 119, 'ncn': 78, 'US:US:Historic': 18, 'US:CA:Scenic': 17, 'US:IA:Scenic': 15}
-Longer than 10 km: 46313 · longer than 50 km: 247
+By source: {'Official layers': 178261, 'OpenStreetMap': 10895}
+By kind: {'motorcycle': 33356, 'bicycle': 152826, 'hiking': 475, 'mtb': 2499}
+OpenStreetMap network (ncn national, rcn regional, lcn local): {'-': 180601, 'lcn': 6785, 'rcn': 1260, 'The Circuit Trails': 119, 'ncn': 78, 'US:US:Historic': 17, 'US:CA:Scenic': 17, 'US:IA:Scenic': 15}
+Longer than 10 km: 22293 · longer than 50 km: 246
 
 ## Operators with the most routes
-- NFGMobile_Publisher: 212287
-- -: 69316
-- vwgeiser: 58623
-- USFSEnterpriseContent: 16130
-- kyraprasad14@ucla.edu_gisucla: 10728
+- -: 73031
+- NFGMobile_Publisher: 57432
+- vwgeiser: 28062
+- kyraprasad14@ucla.edu_gisucla: 9833
 - USDA Forest Service: 8702
-- hhaper_biohabitats: 878
+- USFSEnterpriseContent: 2551
 - Illinois DOT: 784
-- USFSRegion05: 687
+- hhaper_biohabitats: 713
 - Florida DOT: 646
+- USFSRegion05: 618
 - City of Kansas City MO: 564
 - Kansas DOT: 526
-- Metro East Park and Recreation District: 524
-- eespey@clemson.edu_Clemson: 493
+- Metro East Park and Recreation District: 523
+- eespey@clemson.edu_Clemson: 389
 - City of Saint Paul MN: 274
 - City of Lawrence: 224
-- USFSRegion06: 216
-- mart6306@esri.com_EPN: 214
+- mart6306@esri.com_EPN: 211
 - City of Rockford IL: 205
 - City of Chandler: 169
 - City of Portland: 168
 - City of Virginia Beach: 144
 - City of Troy MI: 141
-- epd_llc4: 134
 - CoRR Public Works: 117
+- City of Bainbridge Island: 116
+- United States Forest Service: 95
 
 ## Longest routes
 - NC state bike route · 5910.95 km · City of Sanford NC records reply (city ArcGIS web map linked in the reply), Dec 2026 - NCDOT statewide bicycle routes · a/9b538a73e1d3
