@@ -1,0 +1,24 @@
+name: Cut the bike routes again (no new download)
+# Only the last step of "Bike routes": data/trails + data/trails_osm -> data/trails/tiles
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  tiles:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python3 tool/trails_tiles.py
+      - name: Save in the repository
+        run: |
+          git config user.name "mobility-data-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A data/trails
+          if git diff --cached --quiet; then echo "No changes"; exit 0; fi
+          git commit -m "Bike routes $(date -u +%Y-%m-%d)"
+          git pull --rebase -X theirs
+          git push

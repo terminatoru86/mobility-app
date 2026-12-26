@@ -254,6 +254,13 @@ def main():
             routes.append(r)
             n_extra += 1
         print(f'{os.path.basename(extra_f)}: {n_extra} routes added')
+    # + the OpenStreetMap paths without a name there, named after the street or park beside them (tool/osm_unnamed_paths.py, already without copies)
+    ids = {r['id'] for r in routes}
+    for f in sorted(glob.glob(os.path.join(ROOT, 'data', 'trails_osm', '*.json.gz'))):
+        L = [r for r in json.load(gzip.open(f)) if r['id'] not in ids]
+        ids.update(r['id'] for r in L)
+        routes += L
+        print(f'{os.path.basename(f)}: {len(L)} routes added')
     sight_grid = load_sights()
     rules = ForestRules()
     seen, tiles, left = set(), {}, {'code name': 0, 'twice': 0, 'no line': 0}

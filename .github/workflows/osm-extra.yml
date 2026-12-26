@@ -1,0 +1,45 @@
+name: OpenStreetMap paths without a name
+# Every path in the US where bicycles are allowed and that has no name in OpenStreetMap, minus what the app already has.
+# Alaska and Hawaii (us-pacific) are left out.
+# -> data/trails_osm/<region>.json.gz, read by tool/trails_tiles.py. Also the rider places noted as a detail of another place.
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  region:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      max-parallel: 3
+      matrix:
+        region: [us-midwest, us-northeast, us-south, us-west]
+    steps:
+      - uses: actions/checkout@v4
+      - name: Tools
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq osmium-tool
+          pip install osmium numpy scipy shapely
+      - name: Download the extract
+        run: bash tool/get_extract.sh "${{ matrix.region }}" region.osm.pbf
+      - name: Cut
+        run: |
+          osmium tags-filter region.osm.pbf w/highway=cycleway,path,footway,bridleway,pedestrian,track,primary,secondary,tertiary,residential,unclassified,living_street,trunk \
+            w/leisure=park,nature_reserve,recreation_ground,common,garden w/landuse=recreation_ground,forest w/amenity=university,college,school \
+            w/boundary=protected_area,national_park w/waterway=river,stream,canal -o near.osm.pbf
+          osmium tags-filter region.osm.pbf nwr/capacity:motorcycle nwr/parking_space=motorcycle nwr/bicycle_parking nwr/capacity:bicycle nwr/compressed_air \
+            nwr/service:bicycle:pump nwr/service:bicycle:repair nwr/service:bicycle:retail -o points.osm.pbf
+          rm region.osm.pbf
+          python3 tool/osm_extract.py points.osm.pbf points.json
+      - name: Paths
+        run: python3 tool/osm_unnamed_paths.py near.osm.pbf "${{ matrix.region }}.json.gz" "${{ matrix.region }}.txt"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: osmx-${{ matrix.region }}
+          path: |
+            ${{ matrix.region }}.json.gz
+            ${{ matrix.region }}.txt
+            points.json
+          retention-days: 5

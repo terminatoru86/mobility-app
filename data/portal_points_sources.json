@@ -1,0 +1,2864 @@
+[
+[
+"DCM Beach and Waterfront Access",
+"DCM_Beach_and_Waterfront_Access",
+[
+"New Hanover",
+"NC"
+],
+"2026-11",
+165,
+172,
+"https://services2.arcgis.com/kCu40SDxsCGcuUWO/arcgis/rest/services/DCM_Beach_and_Waterfront_Access/FeatureServer/0"
+],
+[
+"Parks Amenities",
+"Parks Amenities",
+[
+"Multnomah",
+"OR"
+],
+"2026-05",
+134,
+661,
+"https://www.portlandmaps.com/od/rest/services/COP_OpenData_Environment/MapServer/1291"
+],
+[
+"pard amenity points",
+"PARD_ADMIN.pard_amenity_points",
+[
+"Travis",
+"TX"
+],
+"2026-12",
+116,
+531,
+"https://services.arcgis.com/0L95CJ0VTaxqcmED/arcgis/rest/services/pard_amenity_points/FeatureServer/0"
+],
+[
+"Asset Points - Enhanced",
+"Asset Points",
+[
+"Montgomery",
+"MD"
+],
+"2026-12",
+108,
+148,
+"https://services1.arcgis.com/HbzrdBZjOwNHp70P/arcgis/rest/services/Assets_Pt/FeatureServer/0"
+],
+[
+"MCATBUSSTOPS",
+"MCATBusStops",
+[
+"Manatee",
+"FL"
+],
+"2026-12",
+100,
+151,
+"https://services1.arcgis.com/t03WDvnSR7gSDOB2/arcgis/rest/services/MCATBUSSTOPS/FeatureServer/0"
+],
+[
+"Colliers Trail Amenities Updated",
+"Bike Parking",
+[
+"Montgomery",
+"NY"
+],
+"2026-06",
+86,
+114,
+"https://services6.arcgis.com/DmQy2NS38tchd4fs/arcgis/rest/services/Colliers_Trail_Amenities_Updated/FeatureServer/25"
+],
+[
+"Park Amenities",
+"Amenities Points",
+[
+"Minnehaha",
+"SD"
+],
+"2025-04",
+86,
+117,
+"https://gis.siouxfalls.gov/arcgis/rest/services/Data/Park/MapServer/3"
+],
+[
+"Orlando Trails Inventory view",
+"Furnishings_and_Facilities",
+[
+"Orange",
+"FL"
+],
+"2026-01",
+77,
+111,
+"https://services1.arcgis.com/NbEF7l0gBsrypoec/arcgis/rest/services/Orlando_Trails_Inventory_View2/FeatureServer/1"
+],
+[
+"04 Central Valley District Base Layers",
+"DPR Structures",
+[
+"San Diego",
+"CA"
+],
+"2026-04",
+73,
+99,
+"https://services2.arcgis.com/AhxrK3F6WM8ECvDi/arcgis/rest/services/DPR_Base_Layers/FeatureServer/15"
+],
+[
+"Parking Inventory AGOL WFL1",
+"MTA_Facility_PublicPt",
+[
+"Baltimore",
+"MD"
+],
+"2024-08",
+71,
+74,
+"https://services.arcgis.com/njFNhDsUCentVYJW/arcgis/rest/services/Parking_Inventory_AGOL_WFL1/FeatureServer/0"
+],
+[
+"Assets FAV view",
+"Assets - Point",
+[
+"San Francisco",
+"CA"
+],
+"2026-12",
+63,
+148,
+"https://services.arcgis.com/Zs2aNLFN00jrS4gG/arcgis/rest/services/Assets_FAV_view/FeatureServer/0"
+],
+[
+"Raleigh Parks Parking Features",
+"ParkingFeatures",
+[
+"Wake",
+"NC"
+],
+"2026-11",
+61,
+85,
+"https://services.arcgis.com/v400IkDOw1ad7Yad/arcgis/rest/services/Parking_Features/FeatureServer/4"
+],
+[
+"Bus Stops, Valley Metro - Maricopa County, Arizona (2020)",
+"Valley_Metro_Bus_Stops_2020",
+[
+"Maricopa",
+"AZ"
+],
+"2021-02",
+54,
+834,
+"https://services3.arcgis.com/0OPQIK59PJJqLK0A/arcgis/rest/services/Valley_Metro_Bus_Stops_2020/FeatureServer/0"
+],
+[
+"GPI Trail Amenities Field Collections",
+"GPI Trail Amenities Field Collections",
+[
+"Onondaga",
+"NY"
+],
+"2024-11",
+46,
+126,
+"https://services6.arcgis.com/DmQy2NS38tchd4fs/arcgis/rest/services/GPI_Trail_Amenities_Field_Collections/FeatureServer/0"
+],
+[
+"Trail Amenities",
+"Bike_ParkingSPFLD",
+[
+"Sangamon",
+"IL"
+],
+"2018-01",
+45,
+63,
+"https://services.arcgis.com/XqG0RpqsNfIBGGb2/arcgis/rest/services/Trail_Amenities/FeatureServer/0"
+],
+[
+"Valley Metro Bus Stops",
+"BusStops",
+[
+"Maricopa",
+"AZ"
+],
+"2026-10",
+44,
+789,
+"https://services2.arcgis.com/2t1927381mhTgWNC/arcgis/rest/services/BusStopsWAmenities/FeatureServer/0"
+],
+[
+"Recreational Amenities Points",
+"Recreational Amenities (Points)",
+[
+"Alexandria",
+"VA"
+],
+"2025-07",
+44,
+222,
+"https://services2.arcgis.com/ChYV69FhfjwkvRmy/arcgis/rest/services/Recreational_Amenities__Points/FeatureServer/75"
+],
+[
+"Potomac Heritage National Scenic Trail of Northern Virginia",
+"Amenities",
+[
+"Loudoun",
+"VA"
+],
+"2026-12",
+40,
+59,
+"https://services5.arcgis.com/6MUPhDX27Ne3DNOw/arcgis/rest/services/PHNST_Northern_Virginia_WFL1/FeatureServer/27"
+],
+[
+"Sunset Beach",
+"BikeRack",
+[
+"Pinellas",
+"FL"
+],
+"2022-03",
+35,
+37,
+"https://services7.arcgis.com/HZJeRdkWfUYMPJ0A/arcgis/rest/services/Sunset_Beach/FeatureServer/1"
+],
+[
+"Park Features",
+"PRK.bprd_park_features_public",
+[
+"Suffolk",
+"MA"
+],
+"2026-07",
+32,
+198,
+"https://gisportal.boston.gov/arcgis/rest/services/BaseServices/Park_Features/FeatureServer/0"
+],
+[
+"ParkSymbols",
+"Park Amenities",
+[
+"Washtenaw",
+"MI"
+],
+"2026-02",
+31,
+60,
+"https://utility.arcgis.com/usrsvcs/servers/56bf4ff391e74c69a16f4005b27ee65f/rest/services/ParkSymbols/FeatureServer/0"
+],
+[
+"ParkAssetsPublic",
+"Park Asset Points",
+[
+"Maricopa",
+"AZ"
+],
+"2026-12",
+30,
+56,
+"https://gis.peoriaaz.gov/arcgis/rest/services/CD/ParkAssetsPublic/FeatureServer/37"
+],
+[
+"Louisville Loop - All Assets view",
+"Louisville Loop Assets",
+[
+"Jefferson",
+"KY"
+],
+"2026-12",
+29,
+40,
+"https://services1.arcgis.com/79kfd2K6fskCAkyg/arcgis/rest/services/Louisville_Loop_-_All_Assets_view/FeatureServer/2"
+],
+[
+"ParkAmenities",
+"Amenities",
+[
+"Potter",
+"TX"
+],
+"2026-12",
+29,
+29,
+"https://gismaps.amarillo.gov/services/rest/services/ParkAmenities/FeatureServer/0"
+],
+[
+"Park Rec Features",
+"Assets",
+[
+"Brunswick",
+"NC"
+],
+"2024-07",
+28,
+30,
+"https://services1.arcgis.com/W6gamXPYQeLXrdAd/arcgis/rest/services/Park_Rec_Features/FeatureServer/1"
+],
+[
+"NOLA Park Assets",
+"BikeAmenities",
+[
+"Orleans",
+"LA"
+],
+"2023-02",
+28,
+75,
+"https://services.arcgis.com/S0bgWxbY97XvuH2I/arcgis/rest/services/NOLA_Park_Assets/FeatureServer/7"
+],
+[
+"Parks Assets Point",
+"Parks Assets Point",
+[
+"Pitkin",
+"CO"
+],
+"2026-12",
+27,
+59,
+"https://maps.cityofaspen.com/server/rest/services/Parks/Parks/FeatureServer/0"
+],
+[
+"Field Fall 2026",
+"Amenity Conditions",
+[
+"Osceola",
+"FL"
+],
+"2026-11",
+26,
+117,
+"https://services1.arcgis.com/9lDFdeC4JIBgML6L/arcgis/rest/services/Field_Fall_2026/FeatureServer/5"
+],
+[
+"HASTUS Bus Stop Integration View",
+"CountyMunicipalBusStops",
+[
+"Miami-Dade",
+"FL"
+],
+"2026-12",
+25,
+414,
+"https://services.arcgis.com/8Pc9XBTAsYuxx9Ny/arcgis/rest/services/HASTUS_BusStopIntegrationView/FeatureServer/0"
+],
+[
+"Dynamic InventoryUpdated WFL1",
+"Park Amenities and Elements",
+[
+"Lake",
+"IL"
+],
+"2026-12",
+25,
+37,
+"https://services3.arcgis.com/yJTqrsr0BUQxI5ov/arcgis/rest/services/Dynamic_InventoryUpdated_WFL1/FeatureServer/0"
+],
+[
+"Park Amenities and Structures view",
+"Park Amenities",
+[
+"Utah",
+"UT"
+],
+"2026-12",
+24,
+25,
+"https://services1.arcgis.com/OZXOaoaD8hmdOtqR/arcgis/rest/services/Park_Amenities_and_Structures_view/FeatureServer/1787"
+],
+[
+"Dragonfly updated 2/5/2020",
+"Icons",
+[
+"Muscogee",
+"GA"
+],
+"2020-02",
+24,
+49,
+"https://services.arcgis.com/hx7ewO9cjIO35Kwi/arcgis/rest/services/dragonfly_2new_WFL1/FeatureServer/0"
+],
+[
+"BaseLayers",
+"Parking Facilities",
+[
+"Broomfield",
+"CO"
+],
+"2025-08",
+23,
+69,
+"https://services1.arcgis.com/ax8q5nupPQI9QhYz/arcgis/rest/services/BaseLayers/FeatureServer/2"
+],
+[
+"PAR Parks Grapevine",
+"PAR_BikeRacks",
+[
+"Tarrant",
+"TX"
+],
+"2025-07",
+23,
+33,
+"https://services7.arcgis.com/gUkrD6mFuUJSAIM4/arcgis/rest/services/COGGIS_gdb/FeatureServer/14"
+],
+[
+"Public Furnishing Inventory 28 October 2026 WFL1",
+"Furnishings",
+[
+"Cuyahoga",
+"OH"
+],
+"2026-10",
+22,
+26,
+"https://services7.arcgis.com/MHb9dCg53RNJJTk0/arcgis/rest/services/Public_Furnishing_Inventory_28_October_2026_WFL1/FeatureServer/0"
+],
+[
+"MARC Map 1 7 26 WFL1",
+"Public Space Amenity Points",
+[
+"Monroe",
+"NY"
+],
+"2026-01",
+22,
+28,
+"https://services7.arcgis.com/I8IHoAEh43b81JIw/arcgis/rest/services/MARC_Map_1_7_26_WFL1/FeatureServer/1"
+],
+[
+"Park Facilities",
+"Park Facilities",
+[
+"Oklahoma",
+"OK"
+],
+"2026-10",
+20,
+53,
+"https://utility.arcgis.com/usrsvcs/servers/ceaabc8e606c4bf2ba0c4442b48455a8/rest/services/OpenData/Recreation_Parks/FeatureServer/0"
+],
+[
+"ParkFeatures",
+"ParkFeatures",
+[
+"Mecklenburg",
+"NC"
+],
+"2025-04",
+20,
+48,
+"https://services8.arcgis.com/gjGdvVTLGZvsJP8O/arcgis/rest/services/ParkFeatures/FeatureServer/0"
+],
+[
+"Colliers Trail Amenities Updated",
+"Bike Repair Station",
+[
+"Montgomery",
+"NY"
+],
+"2026-01",
+18,
+34,
+"https://services6.arcgis.com/DmQy2NS38tchd4fs/arcgis/rest/services/Colliers_Trail_Amenities_Updated/FeatureServer/23"
+],
+[
+"Parker Trails Map Rebuild WFL1",
+"Bike Rack",
+[
+"Douglas",
+"CO"
+],
+"2026-08",
+17,
+44,
+"https://services6.arcgis.com/gJ4Ua6egqE4IMu3C/arcgis/rest/services/Parker_Trails_Map_Rebuild_WFL1/FeatureServer/2"
+],
+[
+"Park Assets",
+"Park Assets",
+[
+"Collin",
+"TX"
+],
+"2024-11",
+17,
+22,
+"https://gismaps.cityofallen.org/arcgis/rest/services/Parks/Park_Assets/FeatureServer/0"
+],
+[
+"Amenities",
+"Amenities",
+[
+"Snohomish",
+"WA"
+],
+"2026-12",
+16,
+18,
+"https://services3.arcgis.com/nPsPH23NWoWmXQgb/arcgis/rest/services/Amenities/FeatureServer/0"
+],
+[
+"PNR Infra OLD",
+"PR_BikeRacks",
+[
+"Grand Forks",
+"ND"
+],
+"2026-12",
+16,
+18,
+"https://utility.arcgis.com/usrsvcs/servers/ae8dab8e8fb44334885d8bdc79020aa5/rest/services/Applications/PNR_Infrastructure/FeatureServer/5"
+],
+[
+"Bike Facilities and Projects Summer 2026 WFL1",
+"City-Owned Bicycle Parking",
+[
+"Alameda",
+"CA"
+],
+"2026-08",
+16,
+2128,
+"https://services.arcgis.com/9tC74aDHuml0x5Yz/arcgis/rest/services/Bike_Facilities_and_Projects_Summer_2026_WFL1/FeatureServer/5"
+],
+[
+"Park Ped Assets",
+"Ped_Parks_Assets",
+[
+"Milwaukee",
+"WI"
+],
+"2026-06",
+16,
+72,
+"https://services5.arcgis.com/gyXZ0hXCxDXxFxHi/arcgis/rest/services/Park_Ped_Assets/FeatureServer/0"
+],
+[
+"Existing Trail Data View Only",
+"Trail_Amenities_Existing",
+[
+"Hendricks",
+"IN"
+],
+"2026-05",
+15,
+15,
+"https://services6.arcgis.com/3ejT7DEfNyzKXZBD/arcgis/rest/services/Existing_Trail_Data_View_Only/FeatureServer/3"
+],
+[
+"Park Amenities VIEW ONLY",
+"Park Amenities",
+[
+"St. Croix",
+"WI"
+],
+"2026-12",
+14,
+16,
+"https://services6.arcgis.com/TFtx6bOGNPmmMFUa/arcgis/rest/services/Park_Amenities_VIEW_ONLY/FeatureServer/0"
+],
+[
+"General Site Furnishings 1",
+"General Site Furnishings",
+[
+"Fayette",
+"KY"
+],
+"2026-10",
+14,
+15,
+"https://services2.arcgis.com/pv8L164R3aia7Xuq/arcgis/rest/services/General_Site_Furnishings_1/FeatureServer/0"
+],
+[
+"Trail Amenities HPB",
+"HPB Amenity Assets",
+[
+"Harris",
+"TX"
+],
+"2026-09",
+14,
+30,
+"https://services6.arcgis.com/Xv3JMHA0Kl8GN3tJ/arcgis/rest/services/Trail_Amenities_HPB/FeatureServer/1"
+],
+[
+"Parks",
+"Park_Pts",
+[
+"Marion",
+"OR"
+],
+"2025-04",
+14,
+15,
+"https://services3.arcgis.com/hrGHbYKdjpN9Dagg/arcgis/rest/services/Parks/FeatureServer/3"
+],
+[
+"Park Assets View",
+"Park_Asset_Points",
+[
+"Douglas",
+"CO"
+],
+"2020-06",
+14,
+20,
+"https://services.arcgis.com/seTexOicoRXDvRsJ/arcgis/rest/services/Park_Assets_View/FeatureServer/0"
+],
+[
+"Park Infrastructure",
+"Park Infrastructure",
+[
+"DeKalb",
+"GA"
+],
+"2026-08",
+13,
+16,
+"https://maps.brookhavenga.gov/arcgis/rest/services/Park_Infrastructure/MapServer/0"
+],
+[
+"VLayer Athletics Items View Only",
+"Amenities Point",
+[
+"Cook",
+"IL"
+],
+"2026-12",
+12,
+25,
+"https://services3.arcgis.com/CAVd1kbwVzUpwdNu/arcgis/rest/services/VLayer_Athletics_Items_View_Only/FeatureServer/0"
+],
+[
+"Canalway Trail Points - Trail Amenities (Public View)",
+"Trail Amenities",
+[
+"Herkimer",
+"NY"
+],
+"2026-11",
+12,
+14,
+"https://services8.arcgis.com/n04kfJI3iJERUht5/arcgis/rest/services/Canalway_Trail_Points_3_view/FeatureServer/0"
+],
+[
+"Park Amenities",
+"Park Amenities",
+[
+"El Dorado",
+"CA"
+],
+"2026-03",
+12,
+12,
+"https://services8.arcgis.com/orBGhdEq17Wqn6JD/arcgis/rest/services/Park_Amenities/FeatureServer/0"
+],
+[
+"BaseLayers",
+"RTD Shelters",
+[
+"Broomfield",
+"CO"
+],
+"2025-08",
+12,
+35,
+"https://services1.arcgis.com/ax8q5nupPQI9QhYz/arcgis/rest/services/BaseLayers/FeatureServer/4"
+],
+[
+"BusStops byPattern",
+"byLine_LYNX_DBO_BusStops",
+[
+"Orange",
+"FL"
+],
+"2026-12",
+11,
+216,
+"https://services2.arcgis.com/rp0R3ANPwsAdELpS/arcgis/rest/services/BusStops_byPattern/FeatureServer/0"
+],
+[
+"DLNHC Trail Application Data (Public)",
+"Trailheads",
+[
+"Bucks",
+"PA"
+],
+"2026-11",
+11,
+12,
+"https://services2.arcgis.com/msvwBSym92cmf7k2/arcgis/rest/services/DLNHC_Trail_Application_Data_(Public)/FeatureServer/1"
+],
+[
+"Park Features and Event Lots",
+"Park Features",
+[
+"Wakulla",
+"FL"
+],
+"2026-08",
+11,
+12,
+"https://services9.arcgis.com/vAltLjtfYIJc7pDt/arcgis/rest/services/Park_Features_and_Event_Lots/FeatureServer/0"
+],
+[
+"Park and Pathway Amentities",
+"Bike Parking",
+[
+"Sedgwick",
+"KS"
+],
+"2025-08",
+11,
+14,
+"https://services6.arcgis.com/xAh4NsLbP9wYczQ6/arcgis/rest/services/Park_and_Pathway_Amentities/FeatureServer/1"
+],
+[
+"Park Signs and Furniture",
+"Park Furniture ",
+[
+"Cook",
+"IL"
+],
+"2020-03",
+11,
+16,
+"https://services6.arcgis.com/Ro9epYX5XbNu18JY/arcgis/rest/services/Park_Signs_and_Furniture/FeatureServer/1"
+],
+[
+"BCPOS Amenities (Public)",
+"Amenities",
+[
+"Boulder",
+"CO"
+],
+"2026-12",
+10,
+20,
+"https://amsagsprod1-bouldercounty.msappproxy.net/server/rest/services/POS/genAmenitiesPublic/FeatureServer/0"
+],
+[
+"Park Assets (Public View)",
+"Park Assets",
+[
+"Loudoun",
+"VA"
+],
+"2026-12",
+10,
+22,
+"https://services1.arcgis.com/MxjRokvPm7bjslyR/arcgis/rest/services/ParkAssets_view/FeatureServer/0"
+],
+[
+"King County Parks Facility Location and Information",
+"Parks Facilities in King County",
+[
+"King",
+"WA"
+],
+"2026-10",
+10,
+25,
+"https://services.arcgis.com/Ej0PsM5Aw677QF1W/arcgis/rest/services/PARK_FACILITY_POINT_231/FeatureServer/0"
+],
+[
+"Ocoee PRTMP Inventory Group - view",
+"Furnishings",
+[
+"Orange",
+"FL"
+],
+"2026-10",
+10,
+11,
+"https://services1.arcgis.com/NbEF7l0gBsrypoec/arcgis/rest/services/Ocoee_PRTMP_Inventory_Group_-_view/FeatureServer/4"
+],
+[
+"Park Facilities",
+"ParkFacilities_",
+[
+"Dorchester",
+"SC"
+],
+"2025-06",
+10,
+12,
+"https://services8.arcgis.com/0zSnoqwLCR3i1Yfw/arcgis/rest/services/Park_Facilities/FeatureServer/7"
+],
+[
+"City of Bridgeport: Bike Shelter Locations 2025",
+"Bike-Rack-Data",
+null,
+"2025-01",
+10,
+10,
+"https://services6.arcgis.com/OW4xtrE9QlSWSIuq/arcgis/rest/services/Public_Facilities_Field_Map/FeatureServer/0"
+],
+[
+"Park Infrastructure v6 WFL1",
+"Park_Infrastructure",
+[
+"San Mateo",
+"CA"
+],
+"2022-08",
+10,
+17,
+"https://services3.arcgis.com/GNfQzqBlylJyDTAC/arcgis/rest/services/Park_Infrastructure_v6_WFL1/FeatureServer/0"
+],
+[
+"Parks layers public",
+"park_amenity_point",
+[
+"Snohomish",
+"WA"
+],
+"2026-12",
+9,
+20,
+"https://services2.arcgis.com/W2b0jYHWnOivta60/arcgis/rest/services/Parks_layers_public/FeatureServer/8"
+],
+[
+"Raleigh Parks Asset Inventory",
+"Raleigh Parks Assets",
+[
+"Wake",
+"NC"
+],
+"2026-12",
+9,
+16,
+"https://services.arcgis.com/v400IkDOw1ad7Yad/arcgis/rest/services/Raleigh_Park_Assets_(new)/FeatureServer/0"
+],
+[
+"County Parks Public",
+"Park Amenities",
+[
+"Glynn",
+"GA"
+],
+"2026-09",
+9,
+9,
+"https://gis-web.glynncounty-ga.gov/gis-server/rest/services/OpenGov_Cartograph_Public/County_Parks_Public/FeatureServer/0"
+],
+[
+"Park Amenities",
+"Park Amenities",
+[
+"Hennepin",
+"MN"
+],
+"2026-06",
+9,
+14,
+"https://gis.goldenvalleymn.gov/server/rest/services/GoldenMap/Golden_Park_Assets/FeatureServer/611"
+],
+[
+"ParkInventory View",
+"ParksInventoryPoints",
+[
+"Seminole",
+"FL"
+],
+"2026-04",
+9,
+38,
+"https://services3.arcgis.com/n4VF6lyYfB5kizho/arcgis/rest/services/ParkInventory_View/FeatureServer/0"
+],
+[
+"Campus Amenities",
+"CampusAmenities_Export",
+[
+"San Mateo",
+"CA"
+],
+"2026-03",
+9,
+13,
+"https://services.arcgis.com/yq3FgOI44hYHAFVZ/arcgis/rest/services/Campus_Amenities/FeatureServer/0"
+],
+[
+"Bus Stop",
+"Bus Stop",
+[
+"Maricopa",
+"AZ"
+],
+"2025-08",
+9,
+789,
+"https://services.arcgis.com/0QB75Q6EFmAW1o24/arcgis/rest/services/Bus_Stop/FeatureServer/0"
+],
+[
+"Viewer Facilities Parks",
+"Park Amenities",
+[
+"Franklin",
+"WA"
+],
+"2024-10",
+9,
+11,
+"https://services5.arcgis.com/Mrjxd32WJFxUIHrM/arcgis/rest/services/Viewer_Facilities_Parks/FeatureServer/3"
+],
+[
+"City Parks Point",
+"CityParks_Pt",
+[
+"Humboldt",
+"CA"
+],
+"2023-06",
+9,
+9,
+"https://services7.arcgis.com/jU4YVDLdY8n9WFKw/arcgis/rest/services/City_Parks_Point/FeatureServer/0"
+],
+[
+"ParkInventoryMap",
+"pBicycleRack",
+[
+"San Luis Obispo",
+"CA"
+],
+"2018-02",
+9,
+36,
+"https://services1.arcgis.com/0j6vZbECadDEXdAS/arcgis/rest/services/ParkInventoryMap/FeatureServer/16"
+],
+[
+"Publication Park Amenities (Points)",
+"Points Collector",
+[
+"Lake",
+"FL"
+],
+"2026-12",
+8,
+15,
+"https://services1.arcgis.com/7LNyA2emK1umjjot/arcgis/rest/services/Park_Amenities/FeatureServer/1"
+],
+[
+"PARKS Features Cartegraph PROD view",
+"Park_Amenities",
+[
+"Cobb",
+"GA"
+],
+"2026-12",
+8,
+9,
+"https://services.arcgis.com/HYLRafMc4Ux6DA8c/arcgis/rest/services/PARKS_Features_Cartegraph_PROD_view/FeatureServer/1"
+],
+[
+"Trail and Sidewalk Appurtenances public",
+"Trail_Sidewalk_Attributes",
+[
+"Nevada",
+"CA"
+],
+"2026-11",
+8,
+8,
+"https://services5.arcgis.com/i75zh9vlhYUpqwjr/arcgis/rest/services/Trail_and_Sidewalk_Appurtenances_public/FeatureServer/0"
+],
+[
+"Parks and Recreation",
+"Park Amenities",
+[
+"Sacramento",
+"CA"
+],
+"2026-11",
+8,
+13,
+"https://services1.arcgis.com/5NARefyPVtAeuJPU/arcgis/rest/services/Parks_and_Recreation/FeatureServer/3"
+],
+[
+"Recreation Amenities",
+"RecreationAmenities",
+[
+"Polk",
+"WI"
+],
+"2026-10",
+8,
+10,
+"https://services8.arcgis.com/2RIFco0Rk0YlWKga/arcgis/rest/services/RecreationAmenities_gdb/FeatureServer/0"
+],
+[
+"R200823 00 JAXDIA Parks Inventory Field Data (View Layer)",
+"Furnishings",
+[
+"Duval",
+"FL"
+],
+"2020-12",
+8,
+11,
+"https://services1.arcgis.com/NbEF7l0gBsrypoec/arcgis/rest/services/R200823_00_JAXDIA_Parks_Inventory_Field_Data_(View_Layer)/FeatureServer/4"
+],
+[
+"Facilities Feature Layer (Hosted, View) - Bike Ped Amenities",
+"Facilities",
+[
+"DuPage",
+"IL"
+],
+"2026-12",
+7,
+49,
+"https://services5.arcgis.com/jmdi6ffhe45GMz1s/arcgis/rest/services/Facilities_3_view/FeatureServer/100"
+],
+[
+"Greenspace Map AGOL view",
+"GIS.L0DBO_Bike_Rack",
+[
+"Bristol",
+"MA"
+],
+"2026-11",
+7,
+145,
+"https://services2.arcgis.com/n2knWtl5p0fT9O6L/arcgis/rest/services/Greenspace_Map_AGOL_view/FeatureServer/11"
+],
+[
+"Campus Map Points 2026 PUBLIC (view)",
+"Campus Map Points 2026",
+[
+"Los Angeles",
+"CA"
+],
+"2026-11",
+7,
+8,
+"https://services7.arcgis.com/ffy1QvCbgGDG2ZGG/arcgis/rest/services/Campus_Map_Points_2026_PUBLIC_(view)/FeatureServer/0"
+],
+[
+"Parks Layer (For Web Map and Dashboard)",
+"Park Features",
+[
+"Broward",
+"FL"
+],
+"2026-07",
+7,
+22,
+"https://services1.arcgis.com/yJ4j7ns7W6juha0m/arcgis/rest/services/Parks_2021_Web_Map_WFL1/FeatureServer/0"
+],
+[
+"Winter Park Parks Inventory view",
+"Furnishings",
+[
+"Orange",
+"FL"
+],
+"2026-03",
+7,
+10,
+"https://services1.arcgis.com/NbEF7l0gBsrypoec/arcgis/rest/services/Winter_Park_Parks_Inventory_view/FeatureServer/4"
+],
+[
+"greenway amenities",
+"Greenway Trailheads",
+[
+"Wayne",
+"IN"
+],
+"2026-02",
+7,
+11,
+"https://services.arcgis.com/VyRjdyMziYNF5Bwe/arcgis/rest/services/greenway_amenities/FeatureServer/3"
+],
+[
+"Bike Facilities Points",
+"Bike Facilities",
+[
+"Arlington",
+"VA"
+],
+"2025-12",
+7,
+8,
+"https://arlgis.arlingtonva.us/arcgis/rest/services/Open_Data/od_Bike_Facilities_Points/FeatureServer/0"
+],
+[
+"Healthy parks All Amenities",
+"P4HPP_All Amenities",
+[
+"Harris",
+"TX"
+],
+"2025-09",
+7,
+14,
+"https://services.arcgis.com/su8ic9KbA7PYVxPS/arcgis/rest/services/Healthy_parks_All_Amenities/FeatureServer/0"
+],
+[
+"SiteFurnishing",
+"SiteFurnishing",
+[
+"King",
+"WA"
+],
+"2021-10",
+7,
+18,
+"https://services3.arcgis.com/AME2ELqJ7UG0JjrU/arcgis/rest/services/SiteFurnishing/FeatureServer/0"
+],
+[
+"County Park Amenities",
+"Layer",
+[
+"Williams",
+"OH"
+],
+"2026-12",
+6,
+6,
+"https://services8.arcgis.com/KG1citvUsI75VegT/arcgis/rest/services/County_Park_Amenities/FeatureServer/0"
+],
+[
+"Park Features",
+"Park Features",
+[
+"Anoka",
+"MN"
+],
+"2026-11",
+6,
+8,
+"https://services8.arcgis.com/Rwqd0r7s4J7a5XvL/arcgis/rest/services/Park_Features/FeatureServer/0"
+],
+[
+"ADA Bus Stops Final(view)",
+"ADA_Bus_Stops",
+[
+"Douglas",
+"WA"
+],
+"2026-10",
+6,
+6,
+"https://services8.arcgis.com/4Qs9wEfI8KmaednV/arcgis/rest/services/ADA_Bus_Stops_Final(view)/FeatureServer/0"
+],
+[
+"Park Inventory",
+"Park_Inventory",
+[
+"Montgomery",
+"PA"
+],
+"2026-10",
+6,
+6,
+"https://services2.arcgis.com/b1ixAfZlGa0SKuLS/arcgis/rest/services/Park_Inventory/FeatureServer/0"
+],
+[
+"ParkAssetPoint",
+"ParkAssetPoint",
+[
+"El Paso",
+"CO"
+],
+"2026-08",
+6,
+6,
+"https://services.arcgis.com/pgpW6qJ4VMq85bSI/arcgis/rest/services/ParkAssetPoint/FeatureServer/22"
+],
+[
+"Park Amenities",
+"Amenities",
+[
+"Itasca",
+"MN"
+],
+"2026-07",
+6,
+6,
+"https://services1.arcgis.com/QpUPx5I2vGblB0mq/arcgis/rest/services/Park_Amenities/FeatureServer/0"
+],
+[
+"Edgewater Parks Infrastructure View",
+"Park Equipment Inventory",
+[
+"Volusia",
+"FL"
+],
+"2026-07",
+6,
+6,
+"https://services2.arcgis.com/xZwXnY96uEdldZnm/arcgis/rest/services/Edgewater_Parks_Infrastructure_View/FeatureServer/0"
+],
+[
+"ParkAmenities",
+"ParkAmenities",
+[
+"San Diego",
+"CA"
+],
+"2025-06",
+6,
+11,
+"https://services1.arcgis.com/gfqnHW0cukOmzj88/arcgis/rest/services/ParkAmenities/FeatureServer/0"
+],
+[
+"Trailheads Join view",
+"Trailheads_Join_view",
+[
+"Hamilton",
+"IN"
+],
+"2024-10",
+6,
+10,
+"https://services5.arcgis.com/beYj0ONLvCt8qxHA/arcgis/rest/services/Trailheads_Join_view/FeatureServer/0"
+],
+[
+"Radford Tourism",
+"Park_Assets",
+[
+"Radford",
+"VA"
+],
+"2023-08",
+6,
+7,
+"https://services2.arcgis.com/uBVNRnvxMutOfx4V/arcgis/rest/services/Radford_Tourism/FeatureServer/10"
+],
+[
+"D&L Trailheads V2",
+"D_L_Trailheads",
+[
+"Northampton",
+"PA"
+],
+"2022-06",
+6,
+10,
+"https://services2.arcgis.com/msvwBSym92cmf7k2/arcgis/rest/services/DL_Trailheads_V2/FeatureServer/0"
+],
+[
+"Park Assets pt HFS",
+"Park Amenities",
+[
+"Indian River",
+"FL"
+],
+"2019-05",
+6,
+7,
+"https://services9.arcgis.com/M0DpVhTwTZ42jNsw/arcgis/rest/services/Park_Assets_pt_HFS/FeatureServer/0"
+],
+[
+"MU Sidewalks",
+"COMO Connect Stops",
+[
+"Boone",
+"MO"
+],
+"2019-02",
+6,
+6,
+"https://services9.arcgis.com/vKUT5uaS4GmIDSaU/arcgis/rest/services/MU_Sidewalks/FeatureServer/0"
+],
+[
+"Audubon Assets – Vendor View",
+"BikeRacks",
+[
+"Montgomery",
+"TX"
+],
+"2026-12",
+5,
+5,
+"https://services1.arcgis.com/QoRIHE24lezkXmDS/arcgis/rest/services/Audubon_Assets_–_Vendor_View/FeatureServer/1"
+],
+[
+"City of Canton Parks Inventory (view)",
+"City of Canton Parks' Inventory",
+[
+"Cherokee",
+"GA"
+],
+"2025-10",
+5,
+5,
+"https://services6.arcgis.com/dpaY3zboICQILFY5/arcgis/rest/services/City_of_Canton_Parks_Inventory_(view)/FeatureServer/0"
+],
+[
+"Michigan Transit by Frequency Categories WFL1",
+"Grand Rapids Bus Stops",
+[
+"Kent",
+"MI"
+],
+"2025-08",
+5,
+71,
+"https://services5.arcgis.com/KRZxyJi482BGLdV5/arcgis/rest/services/Michigan_Transit_by_Frequency_Categories_WFL1/FeatureServer/31"
+],
+[
+"Park Asset Management (view)",
+"Park Furniture",
+[
+"Bladen",
+"NC"
+],
+"2025-06",
+5,
+5,
+"https://services3.arcgis.com/WHjw3CrURMxrOV54/arcgis/rest/services/Park_Asset_Management_(view)/FeatureServer/2"
+],
+[
+"Bike Racks gdb",
+"Existing_Bike_Racks",
+[
+"Oklahoma",
+"OK"
+],
+"2024-12",
+5,
+188,
+"https://services5.arcgis.com/2mOVdIcRtNH2JsSF/arcgis/rest/services/Bike_Racks_gdb/FeatureServer/0"
+],
+[
+"Commons Amenities Points",
+"CommonsFeat_Point",
+[
+"Tompkins",
+"NY"
+],
+"2024-09",
+5,
+8,
+"https://services5.arcgis.com/R1JbITZvSQHJsl5r/arcgis/rest/services/Commons_Amenities_Points/FeatureServer/0"
+],
+[
+"Parks Infrastructure",
+"Parks_Infrastructure_(Feature_Layer)",
+[
+"Solano",
+"CA"
+],
+"2023-05",
+5,
+5,
+"https://services5.arcgis.com/eclQh1J6mUFYeV4m/arcgis/rest/services/Parks_Infrastructure_(Feature_Layer)/FeatureServer/0"
+],
+[
+"AOL MonsterHelpDay",
+"Amenities",
+[
+"Loudoun",
+"VA"
+],
+"2016-02",
+5,
+15,
+"https://services1.arcgis.com/MxjRokvPm7bjslyR/arcgis/rest/services/AOL_MonsterHelpDay/FeatureServer/0"
+],
+[
+"Parks Hosted View Layer",
+"Park Amenities",
+[
+"Montezuma",
+"CO"
+],
+"2026-12",
+4,
+4,
+"https://services7.arcgis.com/EdCSxfzvszlwn3hy/arcgis/rest/services/Parks_and_Rec_Assets_EAM_Integration_view/FeatureServer/1"
+],
+[
+"OPENGOV PARKS",
+"PRK_Amenities",
+[
+"Essex",
+"MA"
+],
+"2026-12",
+4,
+4,
+"https://services1.arcgis.com/IVwtHDf2UjOF6PcX/arcgis/rest/services/OPENGOV_PARKS/FeatureServer/4"
+],
+[
+"Park Features",
+"Park_Features_PRD",
+[
+"Clark",
+"NV"
+],
+"2026-12",
+4,
+31,
+"https://services1.arcgis.com/F1v0ufATbBQScMtY/arcgis/rest/services/Park_Features_PRD/FeatureServer/4"
+],
+[
+"NY State Parks Facilities",
+"Facility",
+[
+"Niagara",
+"NY"
+],
+"2026-12",
+4,
+10,
+"https://services.arcgis.com/1xFZPtKn1wKC6POA/arcgis/rest/services/NY_State_Park_Facilities/FeatureServer/0"
+],
+[
+"Trail Segments Public View",
+"Trail Points",
+[
+"Hamilton",
+"IN"
+],
+"2026-11",
+4,
+5,
+"https://services5.arcgis.com/beYj0ONLvCt8qxHA/arcgis/rest/services/Trail_Segments_Public_View/FeatureServer/17"
+],
+[
+"Greater Portland Transit Stop Inventory",
+"Transit_stop_inventory_01_2023",
+[
+"Cumberland",
+"ME"
+],
+"2026-09",
+4,
+37,
+"https://services3.arcgis.com/0UEH6aSHSRlnunGR/arcgis/rest/services/Greater_Portland_Transit_Stop_Inventory/FeatureServer/0"
+],
+[
+"Bus Stop Locations 2 view",
+"Bus_Stops_Data",
+[
+"Summit",
+"UT"
+],
+"2026-08",
+4,
+4,
+"https://services1.arcgis.com/wmY050uFnMPcgSCc/arcgis/rest/services/Bus_Stop_Locations_2_view/FeatureServer/0"
+],
+[
+"Parks Publication Feature Service",
+"Recreation",
+[
+"Winnebago",
+"WI"
+],
+"2026-07",
+4,
+6,
+"https://gis.ci.oshkosh.wi.us/server/rest/services/Parks_Publication/FeatureServer/4"
+],
+[
+"Pedestrian Inventory JB Lab",
+"BikeParking",
+[
+"Multnomah",
+"OR"
+],
+"2026-07",
+4,
+6,
+"https://services8.arcgis.com/tblHe99qQFMcNzpC/arcgis/rest/services/Pedestrian_Inventory_JB_Lab/FeatureServer/4"
+],
+[
+"AllBikeParking 2026 Merge",
+"AllBikeParking_2026_Merge",
+[
+"Thurston",
+"WA"
+],
+"2026-05",
+4,
+228,
+"https://services3.arcgis.com/0IbpLwS460cn4psv/arcgis/rest/services/AllBikeParking_2026_Merge/FeatureServer/0"
+],
+[
+"Active Transportation Points of Concern",
+"Field Notes (Points)",
+[
+"Franklin",
+"OH"
+],
+"2026-05",
+4,
+4,
+"https://services6.arcgis.com/PVrqnRx8k1Ldjgw0/arcgis/rest/services/Active_Transportation_Points_of_Concern/FeatureServer/0"
+],
+[
+"Central Texas Interfaith School Parks WFL1",
+"pard_amenity_points",
+[
+"Travis",
+"TX"
+],
+"2026-05",
+4,
+483,
+"https://services1.arcgis.com/4ZKi1B1zTblbwgWB/arcgis/rest/services/Central_Texas_Interfaith_School_Parks_WFL1/FeatureServer/8"
+],
+[
+"Horry County Public Beach Access Points",
+"Beach Access",
+[
+"Horry",
+"SC"
+],
+"2026-03",
+4,
+4,
+"https://services1.arcgis.com/If0JkGr8ABreBTuS/arcgis/rest/services/Beach_Access/FeatureServer/0"
+],
+[
+"Ft Gratiot Trail Point of Interest view",
+"Point_of_Interest",
+[
+"St. Clair",
+"MI"
+],
+"2025-09",
+4,
+4,
+"https://services.arcgis.com/edGXqVKidagzAIPB/arcgis/rest/services/Ft_Gratiot_Trail_Point_of_Interest_view/FeatureServer/0"
+],
+[
+"Bike Pumps 2025",
+"Bike_Pumps_2025",
+[
+"Alameda",
+"CA"
+],
+"2025-06",
+4,
+4,
+"https://services2.arcgis.com/3X7VMY0UAVT63A6d/arcgis/rest/services/Bike_Pumps_2025/FeatureServer/0"
+],
+[
+"FIELDDATACOLLECTION TrailAttributes view",
+"FIELDDATACOLLECTION_TrailAttributes",
+[
+"Nevada",
+"CA"
+],
+"2025-01",
+4,
+5,
+"https://services5.arcgis.com/i75zh9vlhYUpqwjr/arcgis/rest/services/FIELDDATACOLLECTION_TrailAttributes_view/FeatureServer/0"
+],
+[
+"Amenity Conditions",
+"Amenity_Conditions",
+[
+"Osceola",
+"FL"
+],
+"2024-05",
+4,
+132,
+"https://services1.arcgis.com/9lDFdeC4JIBgML6L/arcgis/rest/services/Amenity_Conditions/FeatureServer/6"
+],
+[
+"SiouxFallsRec",
+"City_of_Sioux_Falls_Park_Amenities_Points",
+[
+"Minnehaha",
+"SD"
+],
+"2018-08",
+4,
+15,
+"https://services1.arcgis.com/0MSEUqKaxRlEPj5g/arcgis/rest/services/SiouxFallsRec/FeatureServer/0"
+],
+[
+"CartegraphP2 PARD",
+"KyleGIS.DBO.PARD_Amenities",
+[
+"Hays",
+"TX"
+],
+"2026-12",
+3,
+3,
+"https://services5.arcgis.com/Zhdeglqfvv6JnrnU/arcgis/rest/services/CartegraphP2_PARD/FeatureServer/20"
+],
+[
+"Public Bike Racks",
+"Public Bike Racks",
+[
+"District of Columbia",
+"DC"
+],
+"2026-12",
+3,
+4900,
+"https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Transportation_Bikes_Trails_WebMercator/MapServer/168"
+],
+[
+"TrailsMV POIs pv",
+"Trail POIs",
+[
+"Dukes",
+"MA"
+],
+"2026-12",
+3,
+3,
+"https://services1.arcgis.com/FNsEJ848HT5uDOHD/arcgis/rest/services/TrailsMV_POIs_pv/FeatureServer/0"
+],
+[
+"Regional Parks and Grounds Assets - Public",
+"Furniture",
+[
+"Leon",
+"FL"
+],
+"2026-12",
+3,
+11,
+"https://services.arcgis.com/ptvDyBs1KkcwzQNJ/arcgis/rest/services/ParksGroundsAssets_Public_View/FeatureServer/5"
+],
+[
+"Park Amenities",
+"Park Facility Point",
+[
+"Oakland",
+"MI"
+],
+"2026-12",
+3,
+11,
+"https://services1.arcgis.com/jwbgoAzqzCbiJmg4/arcgis/rest/services/Park_Amenities/FeatureServer/1"
+],
+[
+"Headwaters Mapping Project",
+"GENERIC POINT",
+[
+"Gallatin",
+"MT"
+],
+"2026-11",
+3,
+3,
+"https://services.arcgis.com/9ecg2KpMLcsUv1Oh/arcgis/rest/services/Headwaters_Mapping1/FeatureServer/10"
+],
+[
+"Park Pilot MorseCleanup",
+"Park Points",
+[
+"Sacramento",
+"CA"
+],
+"2026-10",
+3,
+3,
+"https://services2.arcgis.com/kC7o6Onzcn1qsIwk/arcgis/rest/services/Park_Pilot_MorseCleanup/FeatureServer/0"
+],
+[
+"Parks Data Collection Map WFL1 view",
+"ParkAmenities",
+[
+"Tompkins",
+"NY"
+],
+"2026-09",
+3,
+3,
+"https://services8.arcgis.com/JG64FGxuIG5sXu4M/arcgis/rest/services/Parks_Data_Collection_Map_WFL1_view/FeatureServer/1"
+],
+[
+"SCCPRD Points of Interest",
+"Points Of Interest",
+[
+"Santa Clara",
+"CA"
+],
+"2026-07",
+3,
+3,
+"https://services1.arcgis.com/4QPaqCJqF1UIaPbN/arcgis/rest/services/SCCPRD_Points_of_Interest/FeatureServer/0"
+],
+[
+"Swan River Trail Public view",
+"Trail Amenity",
+[
+"Flathead",
+"MT"
+],
+"2026-05",
+3,
+3,
+"https://services2.arcgis.com/9VThdKqd59Liss4d/arcgis/rest/services/Swan_River_Trail_Public_view/FeatureServer/0"
+],
+[
+"Trail Amenities",
+"Trail_Amenities",
+[
+"Barnstable",
+"MA"
+],
+"2025-09",
+3,
+36,
+"https://services1.arcgis.com/Cx6nu3bxRHgwsm05/arcgis/rest/services/Trail_Amenities/FeatureServer/0"
+],
+[
+"Current FLTFI Parking Areas",
+"FLTFI_Parking_Merge_25ALL",
+[
+"Lander",
+"NV"
+],
+"2025-08",
+3,
+3,
+"https://services3.arcgis.com/9Ij3DUv1U3250Rno/arcgis/rest/services/Current_FLTFI_Parking_Areas/FeatureServer/0"
+],
+[
+"Campus Map   Parking   Transportation WFL1",
+"Bike Racks",
+[
+"Grafton",
+"NH"
+],
+"2024-11",
+3,
+211,
+"https://services1.arcgis.com/ajkPMiuiqxF9xEgP/arcgis/rest/services/Campus_Map___Parking___Transportation_20241101_WFL1/FeatureServer/5"
+],
+[
+"PavedTrailAmenities Digitized",
+"Paved Trail Amenities (Digitized)",
+[
+"Larimer",
+"CO"
+],
+"2024-04",
+3,
+3,
+"https://services5.arcgis.com/gJAeEJVykiKW6D8d/arcgis/rest/services/PavedTrailAmenities_Digitized/FeatureServer/0"
+],
+[
+"Bicycle Facilities Points",
+"Existing_Facilities_Pnts",
+[
+"Middlesex",
+"MA"
+],
+"2022-12",
+3,
+5,
+"https://services1.arcgis.com/VLhaRwzp3uCQMr7y/arcgis/rest/services/Existing_Facilities_Pnts/FeatureServer/0"
+],
+[
+"County Trail Locations HFS",
+"County Trail Locations",
+[
+"Indian River",
+"FL"
+],
+"2019-06",
+3,
+3,
+"https://services9.arcgis.com/M0DpVhTwTZ42jNsw/arcgis/rest/services/County_Trail_Locations_HFS/FeatureServer/0"
+],
+[
+"MongovenData",
+"Sign",
+[
+"Lee",
+"FL"
+],
+"2019-02",
+3,
+3,
+"https://services2.arcgis.com/LvWGAAhHwbCJ2GMP/arcgis/rest/services/MongovenData/FeatureServer/9"
+],
+[
+"CMP",
+"Park_maintenance_records",
+[
+"Eagle",
+"CO"
+],
+"2019-01",
+3,
+3,
+"https://services9.arcgis.com/DhOZUUIlu9kWvKjX/arcgis/rest/services/CMP/FeatureServer/3"
+],
+[
+"Campsite Amenities",
+"Campsite Amenities",
+[
+"Greene",
+"NY"
+],
+"2026-12",
+2,
+2,
+"https://services6.arcgis.com/DZHaqZm9cxOD4CWM/arcgis/rest/services/Campsite_Amenities/FeatureServer/0"
+],
+[
+"ParkAssets Collector",
+"Park Asset",
+[
+"Hillsborough",
+"NH"
+],
+"2026-12",
+2,
+2,
+"https://services1.arcgis.com/WwJAqA4K2ienzdKW/arcgis/rest/services/ParkAssets_Collector/FeatureServer/1"
+],
+[
+"Park Amenities - Parks Grounds Assets",
+"Furniture",
+[
+"Forsyth",
+"GA"
+],
+"2026-12",
+2,
+2,
+"https://services2.arcgis.com/StQaZGYzUARPnrpL/arcgis/rest/services/Park_Amenities_-_Parks_Grounds_Assets/FeatureServer/0"
+],
+[
+"PNR Infra OLD",
+"Parking Point",
+[
+"Pembina",
+"ND"
+],
+"2026-12",
+2,
+2,
+"https://utility.arcgis.com/usrsvcs/servers/ae8dab8e8fb44334885d8bdc79020aa5/rest/services/Applications/PNR_Infrastructure/FeatureServer/3"
+],
+[
+"DNRReferenceAssetsOPENDATA",
+"DNR Managed Recreation Amenity",
+[
+"Muskegon",
+"MI"
+],
+"2026-12",
+2,
+4,
+"https://services3.arcgis.com/Jdnp1TjADvSDxMAX/arcgis/rest/services/DNRReferenceAssetsOPENDATA/FeatureServer/7"
+],
+[
+"Parks and Forestry view",
+"Park Element Service",
+[
+"Buena Vista",
+"IA"
+],
+"2026-11",
+2,
+2,
+"https://services2.arcgis.com/8xg0ntvPHd0DEjki/arcgis/rest/services/Parks_and_Forestry_New_view2/FeatureServer/3"
+],
+[
+"VT Rail Trails Points of Interest",
+"VT Rail Trails Points of Interest",
+[
+"Franklin",
+"VT"
+],
+"2026-11",
+2,
+2,
+"https://services1.arcgis.com/NXmBVyW5TaiCXqFs/arcgis/rest/services/VT_Rail_Trails_Points_of_Interest/FeatureServer/1"
+],
+[
+"Parks Features Updates",
+"Parks_Features_Updates",
+[
+"San Mateo",
+"CA"
+],
+"2026-09",
+2,
+9,
+"https://services5.arcgis.com/inY93B27l4TSbT7h/arcgis/rest/services/Parks_Features_Updates/FeatureServer/0"
+],
+[
+"Park Points",
+"Park_Points",
+[
+"Anne Arundel",
+"MD"
+],
+"2026-09",
+2,
+43,
+"https://services2.arcgis.com/nUoGCkM6W8Wqdvvh/arcgis/rest/services/Park_Points/FeatureServer/0"
+],
+[
+"Trailheads",
+"Trailheads",
+[
+"Hamilton",
+"IN"
+],
+"2026-08",
+2,
+4,
+"https://maps.fishers.in.us/arcgis/rest/services/Trailheads/MapServer/0"
+],
+[
+"Broward County Transit Bus Stops",
+"BCTBusStops",
+[
+"Broward",
+"FL"
+],
+"2026-06",
+2,
+183,
+"https://services.arcgis.com/JMAJrTsHNLrSsWf5/arcgis/rest/services/BCTBusStops/FeatureServer/0"
+],
+[
+"WF City Beach Public view",
+"Generic Point",
+[
+"Flathead",
+"MT"
+],
+"2026-05",
+2,
+2,
+"https://services2.arcgis.com/9VThdKqd59Liss4d/arcgis/rest/services/WF_City_Beach_Public_view/FeatureServer/7"
+],
+[
+"Indoor Points of Interest",
+"IndoorPtsofInterest_Export",
+[
+"San Mateo",
+"CA"
+],
+"2026-02",
+2,
+3,
+"https://services.arcgis.com/yq3FgOI44hYHAFVZ/arcgis/rest/services/Indoor_Points_of_Interest/FeatureServer/0"
+],
+[
+"REDW Facility Assets Ae",
+"FACILITY_RelatedFeatures_pt_AttachmentsRemoved",
+[
+"Humboldt",
+"CA"
+],
+"2026-01",
+2,
+3,
+"https://services1.arcgis.com/fBc8EJBxQRMcHlei/arcgis/rest/services/REDW_Facility_Assets/FeatureServer/0"
+],
+[
+"ParkAssets",
+"Bike Amenity - Point",
+[
+"Henderson",
+"NC"
+],
+"2025-11",
+2,
+9,
+"https://services1.arcgis.com/UTZTmZoX2rsa9yFA/arcgis/rest/services/ParkAssets/FeatureServer/6"
+],
+[
+"Park Amenities Map WFL1",
+"MCGIS.Park_Features",
+[
+"Cerro Gordo",
+"IA"
+],
+"2025-10",
+2,
+3,
+"https://services1.arcgis.com/84FpxbPitJq31AWu/arcgis/rest/services/Park_Amenities_Map_WFL1/FeatureServer/1"
+],
+[
+"Park and Pathway Amentities",
+"Bike Repair Station",
+[
+"Sedgwick",
+"KS"
+],
+"2025-08",
+2,
+3,
+"https://services6.arcgis.com/xAh4NsLbP9wYczQ6/arcgis/rest/services/Park_and_Pathway_Amentities/FeatureServer/0"
+],
+[
+"SCPAC trailmap collection WFL1",
+"Bike_rack",
+[
+"Lancaster",
+"NE"
+],
+"2025-08",
+2,
+2,
+"https://services1.arcgis.com/lDFzr3JyGEn5Eymu/arcgis/rest/services/SCPAC_trailmap_collection_WFL1/FeatureServer/11"
+],
+[
+"SWIPCO Trails",
+"Bike Repair Station",
+[
+"Cass",
+"IA"
+],
+"2025-05",
+2,
+2,
+"https://services5.arcgis.com/T0vnAlOZ8Vo0IKph/arcgis/rest/services/SWIPCO_Trails_WFL1/FeatureServer/6"
+],
+[
+"Bike Shelter 2025",
+"Bike Shelter",
+[
+"Middlesex",
+"MA"
+],
+"2025-05",
+2,
+3,
+"https://services2.arcgis.com/tzEm6xoZwL8UEMn8/arcgis/rest/services/Bike_Shelter_2025/FeatureServer/0"
+],
+[
+"Multi Use Path Parks Master Amenities Map WFL1",
+"Bike Rack",
+[
+"Pender",
+"NC"
+],
+"2024-10",
+2,
+3,
+"https://services6.arcgis.com/KLa10rDcOHoT7bwk/arcgis/rest/services/Multi_Use_Path_Parks_Master_Amenities_Map_WFL1/FeatureServer/41"
+],
+[
+"FINAL AMEN MERGED WFL1",
+"Bike Tools",
+[
+"Hamilton",
+"TN"
+],
+"2024-06",
+2,
+2,
+"https://services.arcgis.com/UnTXoPXBYERF0OH6/arcgis/rest/services/FINAL_AMEN_MERGED_WFL1/FeatureServer/23"
+],
+[
+"Tuckahoe State Park Points of Interest",
+"Tuckahoe_Points_Print",
+[
+"Caroline",
+"MD"
+],
+"2024-04",
+2,
+2,
+"https://services2.arcgis.com/utBig56dGaw25bwu/arcgis/rest/services/Tuckahoe_Points_of_Interest/FeatureServer/29"
+],
+[
+"NJ State Park Points of Interest",
+"NJ_State_Park_Points_of_Interest",
+[
+"Sussex",
+"NJ"
+],
+"2022-11",
+2,
+2,
+"https://services8.arcgis.com/CBiB2HwHGXUi8D4Y/arcgis/rest/services/NJ_State_Park_Points_of_Interest/FeatureServer/0"
+],
+[
+"ParksFurnishing",
+"Bike Rack",
+[
+"Tarrant",
+"TX"
+],
+"2022-05",
+2,
+52,
+"https://gis2.arlingtontx.gov/agsext2/rest/services/Parks/ParksFurnishing/MapServer/2"
+],
+[
+"GoRaleigh Bus Stops",
+"Stops",
+[
+"Wake",
+"NC"
+],
+"2020-09",
+2,
+8,
+"https://services.arcgis.com/v400IkDOw1ad7Yad/arcgis/rest/services/GoRaleighBusStops/FeatureServer/0"
+],
+[
+"Campus - Ogden Campus Map 2020",
+"SDE.Bike_Racks19",
+[
+"Weber",
+"UT"
+],
+"2020-01",
+2,
+44,
+"https://services1.arcgis.com/wmQz6y3UQDFVJyfF/arcgis/rest/services/CampusMap2020_WFL1/FeatureServer/6"
+],
+[
+"Foothills Trail Amenities",
+"Foothills Trail - Amenities",
+[
+"Pierce",
+"WA"
+],
+"2019-09",
+2,
+12,
+"https://services2.arcgis.com/1UvBaQ5y1ubjUPmd/arcgis/rest/services/Foothills_Trail_Amenities/FeatureServer/0"
+],
+[
+"ParkAmenities",
+"Amenities",
+[
+"Loudoun",
+"VA"
+],
+"2019-02",
+2,
+7,
+"https://services1.arcgis.com/MxjRokvPm7bjslyR/arcgis/rest/services/ParkAmenities/FeatureServer/0"
+],
+[
+"Tennessee State Parks Public Recreation Assets",
+"Recreation Assets",
+[
+"Dickson",
+"TN"
+],
+"2026-12",
+1,
+1,
+"https://services5.arcgis.com/bPacKTm9cauMXVfn/arcgis/rest/services/TN_State_Parks_Recreation_Assets_(Public_View)/FeatureServer/0"
+],
+[
+"Bike Map Points",
+"Bike Map Points",
+[
+"Multnomah",
+"OR"
+],
+"2026-12",
+1,
+1,
+"https://www.portlandmaps.com/od/rest/services/COP_OpenData_Transportation/MapServer/1418"
+],
+[
+"LeeTran Bus Stops (Cartegraph)",
+"CGBusStops",
+[
+"Lee",
+"FL"
+],
+"2026-12",
+1,
+114,
+"https://services2.arcgis.com/LvWGAAhHwbCJ2GMP/arcgis/rest/services/CGBusStops/FeatureServer/0"
+],
+[
+"SPD Public Amenities Layer",
+"PointFeatures",
+[
+"Cook",
+"IL"
+],
+"2026-12",
+1,
+34,
+"https://services9.arcgis.com/Q5kcfn5xt6PHBFbF/arcgis/rest/services/SPD_Public_Amenities_Layer/FeatureServer/0"
+],
+[
+"Trail Amenities",
+"Trails_Amenities",
+[
+"Bremer",
+"IA"
+],
+"2026-12",
+1,
+1,
+"https://services.arcgis.com/8lRhdTsQyJpO52F1/arcgis/rest/services/Trail_Amenities_View/FeatureServer/0"
+],
+[
+"BTWDPOINTS2",
+"BTWDPOINTS2",
+[
+"Larimer",
+"CO"
+],
+"2026-12",
+1,
+1,
+"https://services1.arcgis.com/dLpFH5mwVvxSN4OE/arcgis/rest/services/BTWDPOINTS2/FeatureServer/0"
+],
+[
+"NY State Parks Facilities ParksApp View",
+"Facility",
+[
+"Onondaga",
+"NY"
+],
+"2026-12",
+1,
+1,
+"https://services.arcgis.com/1xFZPtKn1wKC6POA/arcgis/rest/services/NY_State_Parks_Facilities_ParksApp_View/FeatureServer/0"
+],
+[
+"Park Assets View",
+"Northglenn_Assets",
+[
+"Adams",
+"CO"
+],
+"2026-12",
+1,
+22,
+"https://services7.arcgis.com/JeS0Sns8Qnvm0GB9/arcgis/rest/services/Park_Assets_View/FeatureServer/0"
+],
+[
+"LocalParks",
+"Local Park Inventory",
+[
+"Fairfax",
+"VA"
+],
+"2026-12",
+1,
+1,
+"https://services1.arcgis.com/PxUNqSbaWFvFgHnJ/arcgis/rest/services/LocalParks/FeatureServer/0"
+],
+[
+"Bike Racks",
+"Bike Racks",
+[
+"St. Louis",
+"MO"
+],
+"2026-12",
+1,
+180,
+"https://services5.arcgis.com/ye41g2AjcwMwCt9y/arcgis/rest/services/Bike_Racks/FeatureServer/39"
+],
+[
+"Updated Parks Inventory ",
+"Updated Parks Inventory ",
+[
+"DeKalb",
+"GA"
+],
+"2026-12",
+1,
+1,
+"https://services6.arcgis.com/SoTK00Zs8aX8VVG4/arcgis/rest/services/Updated_Parks_Inventory_/FeatureServer/0"
+],
+[
+"Transit Access to Parks Near Seattle University 4 WFL1",
+"KingCountyBusS_JSONToFe_Clip",
+[
+"King",
+"WA"
+],
+"2026-12",
+1,
+1,
+"https://services5.arcgis.com/RaOCFLqeDC4J8rZe/arcgis/rest/services/Transit_Access_to_Parks_Near_Seattle_University_4_WFL1/FeatureServer/14"
+],
+[
+"Park Amenities",
+"Park_Amenities",
+[
+"Madison",
+"IL"
+],
+"2026-11",
+1,
+1,
+"https://services7.arcgis.com/s8poYNjk231mfH3e/arcgis/rest/services/Park_Amenities/FeatureServer/0"
+],
+[
+"Trail Amenities",
+"Trail_Features_Amenities",
+[
+"Vanderburgh",
+"IN"
+],
+"2026-11",
+1,
+2,
+"https://services7.arcgis.com/F23JEjBP5dPdLOVZ/arcgis/rest/services/Trail_Features_Amenities/FeatureServer/0"
+],
+[
+"Tucson bus stops WFL1",
+"Stops_Unshelter_ExportFeatures",
+[
+"Pima",
+"AZ"
+],
+"2026-11",
+1,
+1,
+"https://services1.arcgis.com/Ezk9fcjSUkeadg6u/arcgis/rest/services/Tucson_bus_stops_WFL1/FeatureServer/1"
+],
+[
+"Park Features Wilson",
+"Objects",
+[
+"Windham",
+"VT"
+],
+"2026-11",
+1,
+1,
+"https://services3.arcgis.com/nV0HyP5uKL48nAKr/arcgis/rest/services/Park_Features_Wilson_new/FeatureServer/0"
+],
+[
+"Bike Racks (Public)",
+"Bike Racks",
+[
+"Franklin",
+"OH"
+],
+"2026-10",
+1,
+102,
+"https://services.arcgis.com/OrM4sGBhxpl5PoQe/arcgis/rest/services/Bike_Racks_(Public)/FeatureServer/24"
+],
+[
+"ParksGroundsAssets public view Enterprise",
+"Furniture",
+[
+"Washoe",
+"NV"
+],
+"2026-10",
+1,
+1,
+"https://citymaps.reno.gov/server/rest/services/Hosted/ParksGroundsAssets_public_view/FeatureServer/0"
+],
+[
+"Park Amenities",
+"Park_Amenities",
+[
+"Ontario",
+"NY"
+],
+"2026-09",
+1,
+1,
+"https://services1.arcgis.com/4ZdJfkWE583IARCX/arcgis/rest/services/Park_Amenities/FeatureServer/0"
+],
+[
+"Parks And Grounds Assets view",
+"Furniture",
+[
+"Coconino",
+"AZ"
+],
+"2026-09",
+1,
+1,
+"https://services.arcgis.com/nwMhqPmlv3dUTwxd/arcgis/rest/services/Parks_And_Grounds_Assets_view/FeatureServer/0"
+],
+[
+"DEEP Trails Set",
+"Trail Interest",
+[
+"Northeastern Connecticut",
+"CT"
+],
+"2026-09",
+1,
+2,
+"https://services1.arcgis.com/FjPcSmEFuDYlIdKC/arcgis/rest/services/DEEP_Trails_Set/FeatureServer/2"
+],
+[
+"City of Gallup Parks WFL1",
+"PARK_FEATURES_ONLY",
+[
+"McKinley",
+"NM"
+],
+"2026-08",
+1,
+1,
+"https://services7.arcgis.com/hdYa3Y1uJyFc7VUo/arcgis/rest/services/City_of_Gallup_Parks_WFL1/FeatureServer/1"
+],
+[
+"Park Features",
+"Point Layer",
+[
+"Huron",
+"MI"
+],
+"2026-08",
+1,
+1,
+"https://services5.arcgis.com/VLNRSjNptnA6FSK6/arcgis/rest/services/Park_Features/FeatureServer/0"
+],
+[
+"Stoughton Parks and Trails Map 1 WFL1",
+"Points of Interest",
+[
+"Dane",
+"WI"
+],
+"2026-08",
+1,
+1,
+"https://services7.arcgis.com/iZIPdzAfqdnP9vrA/arcgis/rest/services/Stoughton_Parks_and_Trails_Map_1_WFL1/FeatureServer/5"
+],
+[
+"Park Amenities (view)",
+"ParkAmenities",
+[
+"Jefferson",
+"WI"
+],
+"2026-07",
+1,
+3,
+"https://services2.arcgis.com/PTmtRZYLJhcUn6o9/arcgis/rest/services/Park_Amenities_(view)/FeatureServer/0"
+],
+[
+"Parks Data",
+"Facility_Points",
+[
+"Fauquier",
+"VA"
+],
+"2026-07",
+1,
+1,
+"https://services.arcgis.com/oAoeYJ1kqmAwcEC2/arcgis/rest/services/Parks_Data/FeatureServer/0"
+],
+[
+"Park Points AJH",
+"Park_Points",
+[
+"Coconino",
+"AZ"
+],
+"2026-05",
+1,
+2,
+"https://services.arcgis.com/u2lwe9zFvnPuAwZs/arcgis/rest/services/Park_Points_AJH/FeatureServer/0"
+],
+[
+"Parks",
+"Bike Fix Station",
+[
+"Eaton",
+"MI"
+],
+"2026-04",
+1,
+3,
+"https://maps.deltami.gov/arcgis/rest/services/GeneralLayers/Parks/MapServer/6"
+],
+[
+"San Diego Coastal Park Points",
+"Point Layer",
+[
+"San Diego",
+"CA"
+],
+"2026-03",
+1,
+1,
+"https://services6.arcgis.com/AZvnIky2AKQNH37M/arcgis/rest/services/San_Diego_Coastal_Park_Points/FeatureServer/0"
+],
+[
+"Bike Parking Campus Map",
+"Bike Parking Campus Map",
+[
+"Gallatin",
+"MT"
+],
+"2026-03",
+1,
+86,
+"https://services3.arcgis.com/wFMTmfA0r0EYbLS3/arcgis/rest/services/Bike_Parking_Campus_Map/FeatureServer/2"
+],
+[
+"Colliers Trail Amenities Updated",
+"Restroom",
+[
+"Montgomery",
+"NY"
+],
+"2026-01",
+1,
+1,
+"https://services6.arcgis.com/DmQy2NS38tchd4fs/arcgis/rest/services/Colliers_Trail_Amenities_Updated/FeatureServer/6"
+],
+[
+"Colliers Trail Amenities Updated",
+"Picnic Area",
+[
+"Montgomery",
+"NY"
+],
+"2026-01",
+1,
+1,
+"https://services6.arcgis.com/DmQy2NS38tchd4fs/arcgis/rest/services/Colliers_Trail_Amenities_Updated/FeatureServer/9"
+],
+[
+"Park Assets Inventory Public",
+"park_assets_inventory",
+[
+"Onslow",
+"NC"
+],
+"2025-12",
+1,
+1,
+"https://services7.arcgis.com/RLKshC6KfXm2kCVy/arcgis/rest/services/Park_Assets_Inventory_Public/FeatureServer/0"
+],
+[
+"2022 06 23 Web Map WFL1",
+"Existing Bike Rack",
+[
+"Cook",
+"IL"
+],
+"2025-11",
+1,
+164,
+"https://services.arcgis.com/ppFhFO7kjyIF441C/arcgis/rest/services/2022_06_23_Web_Map_WFL1/FeatureServer/395"
+],
+[
+"Fremont Parks edited WFL1",
+"Site Facilities",
+[
+"Dodge",
+"NE"
+],
+"2025-11",
+1,
+7,
+"https://services5.arcgis.com/6VKlIQXg1rgWny7H/arcgis/rest/services/Fremont_Parks_edited_WFL1/FeatureServer/0"
+],
+[
+"park2386",
+"Parks.DBO.prkPnts",
+[
+"Cass",
+"MO"
+],
+"2025-10",
+1,
+1,
+"https://services5.arcgis.com/Xl0cAd6WMhA7fHTz/arcgis/rest/services/park2386/FeatureServer/2"
+],
+[
+"Bench Trash view",
+"Bench",
+[
+"St. Lucie",
+"FL"
+],
+"2025-09",
+1,
+3,
+"https://services1.arcgis.com/YdUP5V6WwzeG8T8r/arcgis/rest/services/Bench_Trash_view/FeatureServer/1"
+],
+[
+"StarMetro BusStops wAmenities",
+"StarMetro_BusStops_wAmenities",
+[
+"Leon",
+"FL"
+],
+"2025-06",
+1,
+20,
+"https://services.arcgis.com/ptvDyBs1KkcwzQNJ/arcgis/rest/services/StarMetro_BusStops_wAmenities/FeatureServer/0"
+],
+[
+"Town of Surf City Multi Use Segment Map WFL1",
+"Bike Pumps",
+[
+"Pender",
+"NC"
+],
+"2025-06",
+1,
+1,
+"https://services6.arcgis.com/KLa10rDcOHoT7bwk/arcgis/rest/services/Town_of_Surf_City_Multi_Use_Segment_Map_WFL1/FeatureServer/34"
+],
+[
+"Site Amenity POC Centricity",
+"Site Amenity",
+[
+"Imperial",
+"CA"
+],
+"2025-03",
+1,
+1,
+"https://services.arcgis.com/bEKhSp1aaZUzdR5k/arcgis/rest/services/Site_Amenity_POC_Centricity/FeatureServer/0"
+],
+[
+"Beaches FeatureToPoint",
+"Beaches_FeatureToPoint",
+[
+"Los Angeles",
+"CA"
+],
+"2025-02",
+1,
+1,
+"https://services2.arcgis.com/AhxrK3F6WM8ECvDi/arcgis/rest/services/Beaches_FeatureToPoint/FeatureServer/0"
+],
+[
+"FIELDDATACOLLECTION TrailAttributes",
+"FIELDDATACOLLECTION_TrailAttributes",
+[
+"Nevada",
+"CA"
+],
+"2025-01",
+1,
+10,
+"https://services5.arcgis.com/i75zh9vlhYUpqwjr/arcgis/rest/services/FIELDDATACOLLECTION_TrailAttributes/FeatureServer/0"
+],
+[
+"DC Trail Ranger Amenity Points",
+"DC Trail Ranger Amenity Points",
+[
+"District of Columbia",
+"DC"
+],
+"2025-01",
+1,
+5,
+"https://services8.arcgis.com/3bloE123Alx3yLoC/arcgis/rest/services/DC_Trail_Ranger_Amenity_Points/FeatureServer/18"
+],
+[
+"Recreation Features",
+"Recreation Points",
+[
+"Wood",
+"WI"
+],
+"2025-01",
+1,
+1,
+"https://services2.arcgis.com/kTzzDJBaecBOZCjk/arcgis/rest/services/Recreation_Features/FeatureServer/0"
+],
+[
+"CoL Amenities Points 3 view",
+"CoL Amenities Points",
+[
+"Lubbock",
+"TX"
+],
+"2025-01",
+1,
+1,
+"https://services2.arcgis.com/eYXun6c1pgy8Qpta/arcgis/rest/services/CoL_Amenities_Points_3_view/FeatureServer/0"
+],
+[
+"VASQ Signage Tracking 2023 view",
+"VASQ_ParkAmenityPOI",
+[
+"Los Angeles",
+"CA"
+],
+"2024-09",
+1,
+1,
+"https://services.arcgis.com/RmCCgQtiZLDCtblq/arcgis/rest/services/VASQ_Signage_Tracking_2023_view/FeatureServer/1"
+],
+[
+"Community fisheries",
+"CommunityFisheries_May2021",
+[
+"Carbon",
+"UT"
+],
+"2024-09",
+1,
+1,
+"https://services.arcgis.com/ZzrwjTRez6FJiOq4/arcgis/rest/services/Community_fisheries/FeatureServer/0"
+],
+[
+"PVD AssetEssentials",
+"Parking Signs",
+[
+"Providence",
+"RI"
+],
+"2024-08",
+1,
+1,
+"https://services6.arcgis.com/wv9mHoqblhTsnqdG/arcgis/rest/services/PVD_AssetEssentials/FeatureServer/23"
+],
+[
+"Park Amenities",
+"PARK_AMENITY",
+[
+"Loudoun",
+"VA"
+],
+"2024-03",
+1,
+4,
+"https://services1.arcgis.com/7owdfh5mgjEgbCSM/arcgis/rest/services/PARK_AMENITY/FeatureServer/60"
+],
+[
+"Cityworks",
+"BeachAccess",
+null,
+"2024-02",
+1,
+1,
+"https://services7.arcgis.com/HZJeRdkWfUYMPJ0A/arcgis/rest/services/Cityworks/FeatureServer/2"
+],
+[
+"Bike Racks",
+"Bike_Racks",
+[
+"Cook",
+"IL"
+],
+"2023-11",
+1,
+89,
+"https://services7.arcgis.com/DbKiZP6rBmETqLvl/arcgis/rest/services/Bike_Racks/FeatureServer/0"
+],
+[
+"Bike Rack Inventory (Public)",
+"Campus Furniture",
+[
+"Lee",
+"AL"
+],
+"2023-07",
+1,
+437,
+"https://services7.arcgis.com/fHhTAPFKh5BpOeRI/arcgis/rest/services/CampusFurniture_(Public)/FeatureServer/0"
+],
+[
+"Bike Infrastructure 2021 View",
+"Bike_Racks_view",
+[
+"Suffolk",
+"MA"
+],
+"2022-09",
+1,
+83,
+"https://services5.arcgis.com/S8KZ4xiwVgqpYP63/arcgis/rest/services/Bike_Infrastructure_2021_View/FeatureServer/0"
+],
+[
+"Bike Infrastructure 2021 View",
+"Bike_Repair_Station_view",
+[
+"Suffolk",
+"MA"
+],
+"2022-09",
+1,
+4,
+"https://services5.arcgis.com/S8KZ4xiwVgqpYP63/arcgis/rest/services/Bike_Infrastructure_2021_View/FeatureServer/2"
+],
+[
+"BikeParkingInventory public Thru2021",
+"Bike_Racks",
+[
+"Windham",
+"VT"
+],
+"2022-02",
+1,
+18,
+"https://services2.arcgis.com/3xVssd0FD416APnB/arcgis/rest/services/BikeParking_public_Thru2020/FeatureServer/0"
+],
+[
+"AOL MonsterHelpDay",
+"POI",
+[
+"Loudoun",
+"VA"
+],
+"2021-10",
+1,
+1,
+"https://services1.arcgis.com/MxjRokvPm7bjslyR/arcgis/rest/services/AOL_MonsterHelpDay/FeatureServer/1"
+],
+[
+"Parks Inventory Points View Layer",
+"Inventory and Maintenance Points",
+[
+"Mesa",
+"CO"
+],
+"2021-05",
+1,
+1,
+"https://services8.arcgis.com/EHbirLYcjMmLybPA/arcgis/rest/services/Parks_Inventory_Points_View_Layer/FeatureServer/0"
+],
+[
+"COS PARK SHELTERS {VIEW}",
+"Shelters",
+[
+"Erie",
+"OH"
+],
+"2021-05",
+1,
+1,
+"https://services3.arcgis.com/r00vmm8eIzAwdHlO/arcgis/rest/services/Park_Shelters_View/FeatureServer/0"
+],
+[
+"Bike station 2020",
+"Bike_Repair_Stations",
+[
+"Dane",
+"WI"
+],
+"2020-07",
+1,
+2,
+"https://services3.arcgis.com/Vo7Ou0VLS8DJGJTA/arcgis/rest/services/Bike_station_2020/FeatureServer/0"
+],
+[
+"Violet Cury Nature Preserve Trails Features and Amenities1 WFL1",
+"Feature Photos",
+[
+"Hillsborough",
+"FL"
+],
+"2020-05",
+1,
+1,
+"https://services1.arcgis.com/sQOueNHZBxRJjRN3/arcgis/rest/services/Violet_Cury_Nature_Preserve_Trails_Features_and_Amenities1_WFL1/FeatureServer/1"
+]
+]
