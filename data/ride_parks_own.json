@@ -122,6 +122,19 @@
     "operator": "City of Balcones Heights",
     "source": "Records reply, Dec 2026"
    }
+  ],
+  [
+   "own/holbrook-az-hunt-park-skatepark",
+   34.90608,
+   -110.1523,
+   {
+    "name": "Holbrook Skate Park",
+    "ride": "Skatepark",
+    "in_park": "Hunt Park",
+    "street": "Hunt Park Rd",
+    "operator": "City of Holbrook",
+    "source": "Records reply, Dec 2026: bicycles and scooters allowed; position is the park"
+   }
   ]
  ]
 }
