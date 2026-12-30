@@ -55,6 +55,20 @@
     "operator": "City of Beatrice, NE",
     "source": "Records reply, Dec 2026"
    }
+  ],
+  [
+   "own/hardwick-vt-atkins-field-pump-track",
+   44.5065,
+   -72.37317,
+   {
+    "name": "Atkins Field Pump Track",
+    "ride": "Pump track",
+    "in_park": "Atkins Field",
+    "fee": "no",
+    "bikes": "yes",
+    "operator": "Center for an Agricultural Economy",
+    "source": "Town of Hardwick VT records reply, Dec 2026"
+   }
   ]
  ]
 }
