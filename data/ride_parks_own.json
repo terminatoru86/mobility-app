@@ -82,6 +82,46 @@
     "operator": "Village of Sebewaing",
     "source": "Village of Sebewaing MI records reply (position from the park, not surveyed), Dec 2026"
    }
+  ],
+  [
+   "own/centerville-mn-lamotte-skatepark",
+   45.158387,
+   -93.059269,
+   {
+    "name": "Skate park, Laurie LaMotte Memorial Park",
+    "ride": "Skatepark",
+    "in_park": "Laurie LaMotte Memorial Park",
+    "bikes": "yes",
+    "hours": "seasonal",
+    "operator": "City of Centerville MN",
+    "source": "Records reply, Dec 2026"
+   }
+  ],
+  [
+   "own/dorr-mi-north-park-skatepark",
+   42.726488,
+   -85.729813,
+   {
+    "name": "Dorr Skate Park",
+    "ride": "Skatepark",
+    "in_park": "North Park",
+    "street": "142nd Ave",
+    "operator": "Dorr Township",
+    "source": "Records reply, Dec 2026"
+   }
+  ],
+  [
+   "own/balcones-heights-tx-rogiers-skatepark",
+   29.48608,
+   -98.552734,
+   {
+    "name": "Rogiers Park skate park",
+    "ride": "Skatepark",
+    "in_park": "Rogiers Park",
+    "street": "209 Pleasant Dr",
+    "operator": "City of Balcones Heights",
+    "source": "Records reply, Dec 2026"
+   }
   ]
  ]
 }
