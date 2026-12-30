@@ -181,6 +181,7 @@ def find(town, q):
         time.sleep(1.1); j = get('https://nominatim.openstreetmap.org/search?' + urllib.parse.urlencode(dict(q=q + ', ' + town, format='json', limit=3, addressdetails=1, countrycodes='us')))
         for m in j or []:
             if m['class'] in ('highway', 'boundary', 'place') and m['type'] not in ('house',): continue
+            if (m.get('address') or {}).get('ISO3166-2-lvl4', 'US-' + town[-2:]) != 'US-' + town[-2:]: continue   # same name in another state
             r = (float(m['lat']), float(m['lon']), m['class'] + '/' + m['type'] + ' ' + m['display_name'][:110]); break
     cache[k] = r; json.dump(cache, open(C, 'w')); return r
 u = json.load(open(ROOT + '/data/user_official.json')); g = collections.defaultdict(list)
