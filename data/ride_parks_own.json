@@ -1,7 +1,60 @@
-{"about": "Places to ride added by hand, when no open source has them (checked against the manager's own page). Kept first, so the sources fill in around them.",
+{
+ "about": "Places to ride added by hand, when no open source has them (checked against the manager's own page). Kept first, so the sources fill in around them.",
  "places": [
-  ["own/big-marsh-pump-track", 41.685374, -87.591318, {"name": "Big Marsh Pump Track", "ride": "Pump track", "in_park": "Big Marsh Park",
-   "street": "11559 S Stony Island Ave", "website": "https://www.chicagoparkdistrict.com/parks-facilities/big-marsh-bike-park",
-   "fee": "no", "hours": "dawn to dusk", "surface": "asphalt", "bikes": "yes", "scooters": "yes",
-   "operator": "Chicago Park District · Friends of Big Marsh", "source": "Chicago Park District"}]
- ]}
+  [
+   "own/big-marsh-pump-track",
+   41.685374,
+   -87.591318,
+   {
+    "name": "Big Marsh Pump Track",
+    "ride": "Pump track",
+    "in_park": "Big Marsh Park",
+    "street": "11559 S Stony Island Ave",
+    "website": "https://www.chicagoparkdistrict.com/parks-facilities/big-marsh-bike-park",
+    "fee": "no",
+    "hours": "dawn to dusk",
+    "surface": "asphalt",
+    "bikes": "yes",
+    "scooters": "yes",
+    "operator": "Chicago Park District · Friends of Big Marsh",
+    "source": "Chicago Park District"
+   }
+  ],
+  [
+   "own/lockport-il-skate-bike-park",
+   41.57855,
+   -88.05749,
+   {
+    "name": "Skate and Bike Park",
+    "ride": "Skatepark",
+    "street": "1826 S Jefferson St",
+    "operator": "Lockport Township Park District",
+    "source": "Records reply, Dec 2026"
+   }
+  ],
+  [
+   "own/pittsfield-vt-pump-track",
+   43.77073,
+   -72.81255,
+   {
+    "name": "Pittsfield Pump Track",
+    "ride": "Pump track",
+    "street": "Behind 40 Village Green",
+    "operator": "Town of Pittsfield, VT",
+    "source": "Records reply, Dec 2026"
+   }
+  ],
+  [
+   "own/beatrice-ne-pump-track",
+   40.26526,
+   -96.72114,
+   {
+    "name": "Beatrice Pump Track",
+    "ride": "Pump track",
+    "street": "102 S 24th St",
+    "operator": "City of Beatrice, NE",
+    "source": "Records reply, Dec 2026"
+   }
+  ]
+ ]
+}
