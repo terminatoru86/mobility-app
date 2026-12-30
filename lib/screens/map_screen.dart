@@ -17,7 +17,6 @@ import '../data/routing.dart';
 import '../data/shop_owner.dart';
 import '../data/store.dart';
 import '../data/weather.dart';
-import '../data/zones.dart';
 import '../theme.dart';
 import '../widgets/class_note.dart';
 import '../widgets/cluster.dart';
@@ -162,62 +161,7 @@ class MapScreenState extends State<MapScreen> {
 
   /// Called while the map moves: the pins are recalculated only when the view
   /// leaves the area already prepared (the visible map plus half of it on each side).
-  // ── map areas: outside the rider's areas the map is locked ──
-  bool _locked = false;
-  String? _lockName;
-  LatLng? _lockAt;
-  Timer? _lockTimer;
-
-  void _checkLock(LatLng center) {
-    final st = Store.i;
-    final locked = st.zones.isNotEmpty && !st.unlockedAt(center);
-    if (locked == _locked && (!locked || _lockAt != null && const Distance()(_lockAt!, center) < 30000)) return;
-    setState(() {
-      _locked = locked;
-      _lockAt = locked ? center : null;
-      if (!locked) _lockName = null;
-    });
-    if (locked) {
-      _lockTimer?.cancel();
-      _lockTimer = Timer(const Duration(milliseconds: 600), () async {
-        final n = await cityName(center);
-        if (mounted && _lockAt == center) setState(() => _lockName = n);
-      });
-    }
-  }
-
-  /// The first two places where the rider really is become the free areas.
-  Future<void> _claimZone(LatLng gps) async {
-    final st = Store.i;
-    await st.ledgerReady.timeout(const Duration(seconds: 12), onTimeout: () {}); // the phone's record first
-    if (st.unlockedAt(gps) || !st.canClaimFree) return;
-    final n = await cityName(gps) ?? 'My area';
-    if (st.claimFreeZone(gps, n) && mounted) {
-      setState(() => _merged = _allCache = null);
-      try {
-        _checkLock(_map.camera.center);
-      } catch (_) {}
-    }
-  }
-
-  Future<void> _unlockHere(LatLng at, String? name) async {
-    final n = name ?? await cityName(at) ?? 'This area';
-    if (!mounted) return;
-    final ok = await showUnlockSheet(context, n);
-    if (ok == true) {
-      Store.i.buyZone(at, n);
-      setState(() {
-        _locked = false;
-        _lockAt = null;
-        _merged = _allCache = null;
-      });
-      _loadOpenData(at);
-      _loadVisible();
-    }
-  }
-
   void _watchArea(MapCamera cam) {
-    _checkLock(cam.center);
     final v = cam.visibleBounds;
     final a = _area;
     if (a != null && a.contains(v.southWest) && a.contains(v.northEast)) return;
@@ -241,7 +185,6 @@ class MapScreenState extends State<MapScreen> {
     statusFilter.removeListener(_statusChanged);
     _shareTimer?.cancel();
     _pieceTimer?.cancel();
-    _lockTimer?.cancel();
     _ringTimer?.cancel();
     _areaTimer?.cancel();
     _pinClock?.cancel();
@@ -261,35 +204,27 @@ class MapScreenState extends State<MapScreen> {
   DateTime _lastPiece = DateTime(2000);
   Timer? _pieceTimer;
 
-  /// Every place within 100 miles (the rider's areas): loaded quietly, piece by piece, nearest first.
+  /// Every place within 100 miles of the rider: loaded quietly, piece by piece, nearest first.
   Future<void> _loadRegion() async {
-    final st = Store.i;
-    final centers = st.zones.where((z) => z.active).map((z) => z.center).toList();
-    if (centers.isEmpty) centers.add(userPos);
-    const d = Distance();
-    centers.sort((a, b) => d(userPos, a).compareTo(d(userPos, b)));
-    for (final c in centers) {
+    if (!mounted) return;
+    final c = userPos;
+    Basemap.i.ensure(c); // the offline street map around the rider
+    await _osm.loadRegion(c, 100, () {
+      // redraw at most every 2.5 s while pieces arrive
       if (!mounted) return;
-      Basemap.i.ensure(c); // each of the rider's areas gets its offline street map
-      await _osm.loadRegion(c, MapZone.radiusMiles.toDouble(), () {
-        // redraw at most every 2.5 s while pieces arrive
+      final since = DateTime.now().difference(_lastPiece).inMilliseconds;
+      _pieceTimer?.cancel();
+      _pieceTimer = Timer(Duration(milliseconds: since > 2500 ? 0 : 2500 - since), () {
         if (!mounted) return;
-        final since = DateTime.now().difference(_lastPiece).inMilliseconds;
-        _pieceTimer?.cancel();
-        _pieceTimer = Timer(Duration(milliseconds: since > 2500 ? 0 : 2500 - since), () {
-          if (!mounted) return;
-          _lastPiece = DateTime.now();
-          setState(() => _merged = _allCache = null);
-        });
+        _lastPiece = DateTime.now();
+        setState(() => _merged = _allCache = null);
       });
-    }
+    });
   }
-
 
   /// Official racks of the city around [at] and the share systems of that city.
   Future<void> _loadOpenData(LatLng at) async {
     if (_openBusy || !mounted) return;
-    if (Store.i.zones.isNotEmpty && !Store.i.unlockedAt(at)) return; // locked area: nothing is loaded
     _openBusy = true;
     try {
       await _osm.packIndex(); // city lists already in the packs are not downloaded again
@@ -382,12 +317,10 @@ class MapScreenState extends State<MapScreen> {
       setState(() => _noGps = true);
       _map.move(userPos, 16.2);
       Basemap.i.ensure(userPos); // no GPS: the map of the area where the map opens
-      _claimZone(userPos); // no GPS: the area where the map opens
       return;
     }
     userPos = pos;
     _ringCenter = pos;
-    _claimZone(pos);
     Basemap.i.ensure(pos); // first time after install: our street map, 100 miles around, kept on the phone
     _osm.refreshDistances().then((_) {
       if (mounted) setState(() => _merged = _allCache = null);
@@ -406,7 +339,6 @@ class MapScreenState extends State<MapScreen> {
   /// Trip: choose the route, then GO for the GPS guidance.
   /// To a shared bike or scooter you walk: a simple screen, no turn-by-turn.
   Future<void> _walkTo(Place p) async {
-    if (Store.i.zones.isNotEmpty && !Store.i.unlockedAt(p.pos)) return _unlockHere(p.pos, null);
     const d = Distance();
     final around = [
       for (final o in _all)
@@ -424,7 +356,6 @@ class MapScreenState extends State<MapScreen> {
   }
 
   Future<void> _trip(Place p) async {
-    if (Store.i.zones.isNotEmpty && !Store.i.unlockedAt(p.pos)) return _unlockHere(p.pos, null);
     await startTrip(
       context,
       to: p.pos,
@@ -722,7 +653,6 @@ class MapScreenState extends State<MapScreen> {
 
   Future<void> _tripToDest() async {
     final d = _dest!;
-    if (Store.i.zones.isNotEmpty && !Store.i.unlockedAt(d.pos)) return _unlockHere(d.pos, null);
     await startTrip(
       context,
       to: d.pos,
@@ -814,7 +744,6 @@ class MapScreenState extends State<MapScreen> {
       cam = null; // map not ready yet
     }
     if (cam == null) return;
-    if (Store.i.zones.isNotEmpty && !Store.i.unlockedAt(cam.center)) return; // locked area
     // always the whole ring (so every place inside it is there), plus the screen when zoomed in
     final rc = _ringCenter ?? cam.center;
     final rLat = kRingMiles * 1.609 / 111.2, rLng = rLat / math.cos(rc.latitude * math.pi / 180);
@@ -945,7 +874,7 @@ class MapScreenState extends State<MapScreen> {
     final all = _all;
     // signed in / vehicle chosen later (e.g. a bike): the start filters follow, until the rider changes them
     if (!_filtersTouched && widget.state.myVehicle != _filtersFor) _defaultFilters();
-    final key = (identityHashCode(all), _filterKey, statusFilter.value, _selected, _zoom, _area, Store.i.zones.length,
+    final key = (identityHashCode(all), _filterKey, statusFilter.value, _selected, _zoom, _area,
         _ringCenter ?? userPos);
     if (_markerCache != null && key == _markerKey) return _markerCache!;
     _markerKey = key;
@@ -1005,18 +934,6 @@ class MapScreenState extends State<MapScreen> {
       _screen = null;
     }
     final a = _area;
-    final st = Store.i;
-    // quick flat-earth test against the rider's areas (thousands of places, a few areas)
-    final zs = [for (final z in st.zones.where((z) => z.active)) z.center];
-    bool inZone(LatLng p) {
-      for (final c in zs) {
-        final dy = (p.latitude - c.latitude) * 111.2;
-        final dx = (p.longitude - c.longitude) * 111.2 * math.cos(c.latitude * math.pi / 180);
-        if (dx * dx + dy * dy <= 160.9 * 160.9) return true;
-      }
-      return false;
-    }
-
     // only what is on the screen (and a margin around it): not the whole 100 miles every time
     final view = _inView();
     final pins = view
@@ -1024,8 +941,7 @@ class MapScreenState extends State<MapScreen> {
             (_picked.isEmpty || _picked.contains(p.type.chip)) &&
             p.fitsVehicle(widget.state.myVehicle, ShopPages.i.cached(p.id)?.sellsVehicles) &&
             (statusFilter.value == null || p.shownStatus == statusFilter.value || p.id == _selected) &&
-            (a == null || a.contains(p.pos)) &&
-            (st.zones.isEmpty || inZone(p.pos)))
+            (a == null || a.contains(p.pos)))
         .toList();
     final markers = <Marker>[];
     final dots = <Place>[];
@@ -1178,8 +1094,7 @@ class MapScreenState extends State<MapScreen> {
                 !(_onDemand(p.type) && !_picked.contains(p.type.chip)) &&
                 (!_picked.contains(p.type.chip) ||
                     (statusFilter.value != null && p.shownStatus != statusFilter.value && p.id != _selected)) &&
-                (a == null || a.contains(p.pos)) &&
-                (st.zones.isEmpty || inZone(p.pos)))
+                (a == null || a.contains(p.pos)))
             .toList();
     thinOut(others, 5, 600);
     _dotPlaces = [...dots, ...others];
@@ -1416,18 +1331,6 @@ class MapScreenState extends State<MapScreen> {
                 child: const RingLabel(text: '6 mi'),
               ),
             ]),
-          if (_zoom < 9)
-            CircleLayer(circles: [
-              for (final z in store.zones.where((z) => z.active))
-                CircleMarker(
-                  point: z.center,
-                  radius: MapZone.radiusMeters,
-                  useRadiusInMeter: true,
-                  color: (z.paid ? AppColors.yellow : AppColors.blue).withValues(alpha: 0.07),
-                  borderColor: z.paid ? AppColors.yellowDark : AppColors.blue,
-                  borderStrokeWidth: 1.5,
-                ),
-            ]),
           Builder(builder: (_) {
             _markers(); // makes sure the dots are up to date
             return CircleLayer(circles: _dotCache);
@@ -1559,17 +1462,6 @@ class MapScreenState extends State<MapScreen> {
             const SizedBox(height: kEdge),
             _sosButton(),
           ]),
-        ),
-      if (_locked)
-        Positioned(
-          left: 12,
-          right: 12,
-          bottom: 92,
-          child: LockedAreaCard(
-            name: _lockName,
-            freeNames: [for (final z in store.zones.where((z) => z.active)) z.name],
-            onUnlock: () => _unlockHere(_lockAt ?? userPos, _lockName),
-          ),
         ),
       if (store.incomingSos != null && _dest == null)
         Positioned(

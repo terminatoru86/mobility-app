@@ -1,11 +1,9 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:mobility/data/device_ledger.dart';
 import 'package:mobility/data/fixit_help.dart';
 import 'package:mobility/data/osm.dart';
 import 'package:mobility/data/places.dart';
 import 'package:mobility/data/shop_owner.dart';
 import 'package:mobility/data/site_hours.dart';
-import 'package:mobility/data/zones.dart';
 import 'package:mobility/widgets/sheet_parts.dart';
 import 'package:latlong2/latlong.dart';
 import 'package:shared_preferences/shared_preferences.dart';
@@ -151,15 +149,6 @@ void main() {
     });
   });
 
-  group('Free map areas belong to the phone', () {
-    test('the phone record survives a round trip', () {
-      final r = LedgerRecord([MapZone('Madison, WI', const LatLng(43.07, -89.4), added: DateTime(2026, 9, 1))], DateTime(2026, 10, 1), 2);
-      final back = LedgerRecord.fromJson(r.toJson());
-      expect(back.freeEver, 2);
-      expect(back.zones.single.name, 'Madison, WI');
-      expect(back.lastMove, DateTime(2026, 10, 1));
-    });
-  });
   group('Racks side by side', () {
     Place rack(String id, double lat, double lng, Status st, String? n) => Place(
         id: id, type: PlaceType.rack, address: 'x', pos: LatLng(lat, lng), status: st, count: n, distance: '', etaMin: const {});

@@ -246,7 +246,6 @@ class _ExploreViewState extends State<ExploreView> {
   }
 
   Future<void> _load() async {
-    await TrailPass.i.load();
     final l = await Trails.i.near(userPos);
     if (mounted) setState(() => _all = l);
   }
@@ -286,7 +285,6 @@ class _ExploreViewState extends State<ExploreView> {
           ),
         ]),
       ),
-      Padding(padding: const EdgeInsets.fromLTRB(16, 6, 16, 2), child: _FreeDots(left: TrailPass.i.freeLeft)),
       Expanded(
         child: all == null
             ? const Center(child: CircularProgressIndicator())
@@ -308,12 +306,6 @@ class _ExploreViewState extends State<ExploreView> {
   }
 
   Widget _card(Trail t) {
-    final owned = TrailPass.i.owns(t.id);
-    final badge = owned
-        ? _Badge('Yours', AppColors.greenTint, AppColors.greenDark)
-        : TrailPass.i.freeLeft > 0
-            ? _Badge('Free', AppColors.greenTint, AppColors.greenDark)
-            : _Badge(TrailPass.price, AppColors.yellowTint, AppColors.yellowDark);
     return Padding(
       padding: const EdgeInsets.only(bottom: 8),
       child: Material(
@@ -321,10 +313,7 @@ class _ExploreViewState extends State<ExploreView> {
         borderRadius: BorderRadius.circular(18),
         child: InkWell(
           borderRadius: BorderRadius.circular(18),
-          onTap: () async {
-            await Navigator.of(context).push(MaterialPageRoute(builder: (_) => ExploreDetail(trail: t)));
-            if (mounted) setState(() {}); // free routes left may have changed
-          },
+          onTap: () => Navigator.of(context).push(MaterialPageRoute(builder: (_) => ExploreDetail(trail: t))),
           child: Padding(
             padding: const EdgeInsets.all(11),
             child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
@@ -349,53 +338,12 @@ class _ExploreViewState extends State<ExploreView> {
                           style: const TextStyle(color: AppColors.grey, fontSize: 11.5)),
                   ]),
                 ),
-                badge,
               ]),
             ]),
           ),
         ),
       ),
     );
-  }
-}
-
-class _Badge extends StatelessWidget {
-  final String text;
-  final Color bg, fg;
-  const _Badge(this.text, this.bg, this.fg);
-  @override
-  Widget build(BuildContext context) => Container(
-        padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 4),
-        decoration: BoxDecoration(color: bg, borderRadius: BorderRadius.circular(12)),
-        child: Text(text, style: TextStyle(color: fg, fontWeight: FontWeight.w800, fontSize: 12)),
-      );
-}
-
-/// "Free routes ●●○○○○○○○○ 8 left": full = used, empty = still free.
-class _FreeDots extends StatelessWidget {
-  final int left;
-  const _FreeDots({required this.left});
-  @override
-  Widget build(BuildContext context) {
-    final used = TrailPass.freeCount - left;
-    return Row(children: [
-      const Text('Free routes', style: TextStyle(color: AppColors.soft, fontWeight: FontWeight.w700, fontSize: 12)),
-      const SizedBox(width: 10),
-      for (int i = 0; i < TrailPass.freeCount; i++)
-        Container(
-          width: 9,
-          height: 9,
-          margin: const EdgeInsets.only(right: 3),
-          decoration: BoxDecoration(
-            shape: BoxShape.circle,
-            color: i < used ? AppColors.greenDark : null,
-            border: i < used ? null : Border.all(color: AppColors.grey, width: 1.5),
-          ),
-        ),
-      const Spacer(),
-      Text(left == 0 ? 'all used' : '$left left',
-          style: const TextStyle(color: AppColors.soft, fontWeight: FontWeight.w700, fontSize: 12)),
-    ]);
   }
 }
 
@@ -563,59 +511,10 @@ class _ExploreDetailState extends State<ExploreDetail> {
     ));
   }
 
-  Future<void> _main() async {
-    final t = widget.trail;
-    final pass = TrailPass.i;
-    if (pass.owns(t.id) || await pass.takeFree(t.id)) {
-      await _go();
-      return;
-    }
-    if (!mounted) return;
-    final ok = await showModalBottomSheet<bool>(
-      context: context,
-      backgroundColor: Colors.white,
-      shape: const RoundedRectangleBorder(borderRadius: BorderRadius.vertical(top: Radius.circular(22))),
-      builder: (c) => SafeArea(
-        child: Padding(
-          padding: const EdgeInsets.fromLTRB(20, 18, 20, 16),
-          child: Column(mainAxisSize: MainAxisSize.min, crossAxisAlignment: CrossAxisAlignment.stretch, children: [
-            Text('Unlock ${t.name}', style: const TextStyle(fontSize: 19, fontWeight: FontWeight.w900)),
-            const SizedBox(height: 6),
-            const Text('Your 10 free routes are used. This route stays yours after you pay, and appears in Saved.',
-                style: TextStyle(color: AppColors.soft)),
-            const SizedBox(height: 14),
-            FilledButton(
-              onPressed: () => Navigator.pop(c, true),
-              style: FilledButton.styleFrom(backgroundColor: AppColors.blue, minimumSize: const Size.fromHeight(48)),
-              child: const Text('Pay ${TrailPass.price}', style: TextStyle(fontWeight: FontWeight.w900)),
-            ),
-          ]),
-        ),
-      ),
-    );
-    if (ok != true) return;
-    await pass.buy(t.id);
-    _saveRoute();
-    await _go();
-  }
-
-  void _saveRoute() {
-    final t = widget.trail;
-    if (Store.i.savedRoutes.any((s) => s.name == t.name)) return;
-    Store.i.saveRoute(SavedRoute(t.name, t.start, t.end, t.km * 1000, t.minutes * 60));
-  }
-
   @override
   Widget build(BuildContext context) {
     final t = widget.trail;
-    final pass = TrailPass.i;
-    final owned = pass.owns(t.id);
     final web = t.website == null ? null : Uri.tryParse(t.website!.startsWith('http') ? t.website! : 'https://${t.website}');
-    final note = owned
-        ? null
-        : pass.freeLeft > 0
-            ? ('Uses 1 of your 10 free routes · ${pass.freeLeft} left', AppColors.greenDark)
-            : ('Your 10 free routes are used', AppColors.yellowDark);
     return Scaffold(
       backgroundColor: AppColors.paper,
       body: Stack(children: [
@@ -698,10 +597,6 @@ class _ExploreDetailState extends State<ExploreDetail> {
                     style: TextStyle(color: web == null ? AppColors.grey : AppColors.blue, fontSize: 12),
                   ),
                 ),
-              if (note != null) ...[
-                const SizedBox(height: 4),
-                Text(note.$1, style: TextStyle(color: note.$2, fontWeight: FontWeight.w700, fontSize: 12.5)),
-              ],
               if (t.sights.isNotEmpty) ...[const SizedBox(height: 4), _alongTheWay(t)],
               if (_problem != null) Text(_problem!, style: const TextStyle(color: AppColors.redDark)),
               const SizedBox(height: 10),
@@ -710,15 +605,12 @@ class _ExploreDetailState extends State<ExploreDetail> {
                 const SizedBox(width: 8),
                 Expanded(
                   child: FilledButton.icon(
-                    onPressed: _busy ? null : _main,
+                    onPressed: _busy ? null : _go,
                     style: FilledButton.styleFrom(backgroundColor: AppColors.blue, minimumSize: const Size.fromHeight(48)),
                     icon: _busy
                         ? const SizedBox(width: 16, height: 16, child: CircularProgressIndicator(strokeWidth: 2, color: Colors.white))
-                        : (owned || pass.freeLeft > 0 ? const Icon(Icons.navigation) : const SizedBox.shrink()),
-                    label: Text(
-                      owned ? 'GO' : (pass.freeLeft > 0 ? 'GO · free route' : 'Unlock for ${TrailPass.price}'),
-                      style: const TextStyle(fontWeight: FontWeight.w900),
-                    ),
+                        : const Icon(Icons.navigation),
+                    label: const Text('GO', style: TextStyle(fontWeight: FontWeight.w900)),
                   ),
                 ),
               ]),

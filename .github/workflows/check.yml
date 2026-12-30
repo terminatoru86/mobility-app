@@ -1,0 +1,26 @@
+name: Check the app code
+
+# Runs by itself when the app code changes: finds code errors and runs the tests. Makes no files.
+on:
+  workflow_dispatch:
+  push:
+    branches: [master]
+    paths: ['lib/**', 'test/**', 'pubspec.yaml', '.github/workflows/check.yml']
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+      - run: flutter pub get
+      - name: Analyze
+        run: |
+          flutter analyze --no-fatal-infos --no-fatal-warnings | tee out.txt || { grep -E '^ *error' out.txt | head -20 | sed 's/^/::error::/'; exit 1; }
+          grep -E 'unused|warning' out.txt | head -10 | sed 's/^/::notice::/' || true
+      - run: flutter test test
