@@ -69,6 +69,19 @@
     "operator": "Center for an Agricultural Economy",
     "source": "Town of Hardwick VT records reply, Dec 2026"
    }
+  ],
+  [
+   "own/sebewaing-mi-bmx-track",
+   43.72813,
+   -83.45167,
+   {
+    "name": "Sebewaing BMX Track",
+    "ride": "BMX track",
+    "in_park": "South Park",
+    "bikes": "yes",
+    "operator": "Village of Sebewaing",
+    "source": "Village of Sebewaing MI records reply (position from the park, not surveyed), Dec 2026"
+   }
   ]
  ]
 }

@@ -22,4 +22,4 @@ c = ad('2400 Reedy Rd, Reading, PA 19608'); q = json.load(urllib.request.urlopen
 if a and c:
     from shapely.geometry import Point
     b = (min(a[0], c[0]) - .01, min(a[1], c[1]) - .01, max(a[0], c[0]) + .01, max(a[1], c[1]) + .01); m = linemerge(roads(b, 'Reedy Rd')) ; m = [m] if m.geom_type == 'LineString' else list(m.geoms); m = min(m, key=lambda l: l.distance(Point(a[:2])) + l.distance(Point(c[:2])))
-    z = sorted((m.project(Point(a[:2])), m.project(Point(c[:2])))); L = list(substring(m, *z).coords); print('Reedy Road', round(km(L), 2), 'km'); go('spring_twp_berks_pa', 'Spring Township (Berks County) PA', [('Reedy Road', BL, L)])
+    z = sorted((m.project(Point(a[:2])), m.project(Point(c[:2])))); p, q = m.project(Point(c[:2])), m.project(Point(a[:2])); L = list(substring(m, *sorted((p, p + math.copysign(700 / 95000, q - p)))).coords)   # the picture shows 700 m; print('Reedy Road', round(km(L), 2), 'km'); go('spring_twp_berks_pa', 'Spring Township (Berks County) PA', [('Reedy Road', BL, L)])
