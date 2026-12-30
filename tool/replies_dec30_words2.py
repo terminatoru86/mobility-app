@@ -25,8 +25,6 @@ Mount Pleasant, MI|F|331 N Main St|Bike repair station, Island Park||City of Mt.
 Mount Pleasant, MI|F|101 N Main St|Bike repair station, Town Center||City of Mt. Pleasant
 Modesto, CA|B|11th Street & J Street|Bike corral, 11th and J Street||City of Modesto
 Red Bank, NJ|F|90 Monmouth St|Bike repair station, 90 Monmouth St||Borough of Red Bank
-Lake City, IA|B|Lake City Public Library|Bike rack, Lake City library||City of Lake City
-Lake City, IA|B|Maple Grove Park|Bike rack, Maple Grove Park and Campground||City of Lake City
 Mount Ayr, IA|B|109 W Madison St|Bike rack, Ringgold County Courthouse||Ringgold County
 Deer Lodge, MT|B|409 Missouri Ave|Bike rack, Powell County Courthouse||Powell County
 Ventura, CA|B|1901 Spinnaker Dr|Bike rack, Channel Islands National Park Visitor Center||National Park Service
