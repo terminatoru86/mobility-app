@@ -381,7 +381,7 @@ def discover_arcgis(known, budget_min=25):
                     layers.append({'key': 'ago-' + hashlib.md5(lurl.encode()).hexdigest()[:10], 'arcgis': lurl,
                                    'socrata': None, 'hubItem': None, 'layer': 0, 'where': None,
                                    'amenity': amenity_for(name + ' ' + title),
-                                   'label': f"{title} · {it.get('owner', '')}".strip(' ·')[:90]})
+                                   'label': f"{title} · {re.sub(r'\S+@', '', it.get('owner') or '')}".strip(' ·')[:90]})
             if len(j.get('results', [])) < 100:
                 break
             time.sleep(1)
