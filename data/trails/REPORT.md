@@ -1,17 +1,18 @@
-# Bike routes found (189156 routes, 911,484 km, file 62.4 MB)
+# Bike routes found (201013 routes, 956,088 km, file 66.1 MB)
 
-By source: {'Official layers': 178261, 'OpenStreetMap': 10895}
-By kind: {'motorcycle': 33356, 'bicycle': 152826, 'hiking': 475, 'mtb': 2499}
-OpenStreetMap network (ncn national, rcn regional, lcn local): {'-': 180601, 'lcn': 6785, 'rcn': 1260, 'The Circuit Trails': 119, 'ncn': 78, 'US:US:Historic': 17, 'US:CA:Scenic': 17, 'US:IA:Scenic': 15}
-Longer than 10 km: 22293 · longer than 50 km: 246
+By source: {'Official layers': 190114, 'OpenStreetMap': 10899}
+By kind: {'motorcycle': 34109, 'bicycle': 163928, 'hiking': 475, 'mtb': 2501}
+OpenStreetMap network (ncn national, rcn regional, lcn local): {'-': 192456, 'lcn': 6786, 'rcn': 1261, 'The Circuit Trails': 119, 'ncn': 78, 'US:US:Historic': 17, 'US:CA:Scenic': 17, 'US:IA:Scenic': 15}
+Longer than 10 km: 23517 · longer than 50 km: 276
 
 ## Operators with the most routes
-- -: 73031
-- NFGMobile_Publisher: 57432
+- -: 81022
+- NFGMobile_Publisher: 57434
 - vwgeiser: 28062
 - kyraprasad14@ucla.edu_gisucla: 9833
 - USDA Forest Service: 8702
-- USFSEnterpriseContent: 2551
+- esri_devlabs: 3207
+- USFSEnterpriseContent: 2565
 - Illinois DOT: 784
 - hhaper_biohabitats: 713
 - Florida DOT: 646
@@ -27,10 +28,9 @@ Longer than 10 km: 22293 · longer than 50 km: 246
 - City of Chandler: 169
 - City of Portland: 168
 - City of Virginia Beach: 144
+- agrygo_GarCo: 144
 - City of Troy MI: 141
-- CoRR Public Works: 117
-- City of Bainbridge Island: 116
-- United States Forest Service: 95
+- epd_llc4: 133
 
 ## Longest routes
 - NC state bike route · 5910.95 km · City of Sanford NC records reply (city ArcGIS web map linked in the reply), Dec 2026 - NCDOT statewide bicycle routes · a/9b538a73e1d3
@@ -46,6 +46,7 @@ Longer than 10 km: 22293 · longer than 50 km: 246
 - US Bike Route 76 · 656.88 km · Kentucky Transportation Cabinet US Bike Routes (AASHTO approved) (map linked in the records reply), Dec 2026 · a/d117195c0256
 - Massachusetts bikeway · 635.38 km · MassGIS public GIS (Bike Trails: MassDOT / DCR inventory, mainly 2020), read Dec 2026 · a/f8715a7b4e89
 - Utah trail · 627.39 km · Utah Geospatial Resource Center trails and pathways (bikes allowed), public GIS layer, Dec 2026 · a/ad3201b3e9b3
+- East Coast Greenway · 618.65 km · East Coast Greenway Route NC (2025), NCDOT (public map linked in a records reply), Dec 2026 · a/f55a33f965ad
 - BicyclePA Route Y · 610.21 km · PennDOT BicyclePA routes (linked in the records replies), Dec 2026 · a/dda41b5f6e98
 - Mississippi River Trail · 608.62 km · Illinois DOT Bicycle Facility Inventory System (existing), Dec 2026 · a/a424d0c4d0b9
 - BicyclePA Route V · 597.22 km · PennDOT BicyclePA routes (linked in the records replies), Dec 2026 · a/f485c010d867
@@ -57,4 +58,3 @@ Longer than 10 km: 22293 · longer than 50 km: 246
 - Route 66 Trail · 403.45 km · Illinois DOT Bicycle Facility Inventory System (existing), Dec 2026 · a/e8cc8b2d266a
 - Slo County Bikeway · 396.04 km · County of San Luis Obispo CA records reply (existing bikeways 2021 GIS), Dec 2026 · a/5ede42f60197
 - BicyclePA Route L · 365.03 km · PennDOT BicyclePA routes (linked in the records replies), Dec 2026 · a/67bfe29dee7c
-- West Michigan shared-use path · 363.63 km · Grand Region Bicycle Map GIS, improved shared-use paths, 2017, Dec 2026 · a/6a1c2baedf27
