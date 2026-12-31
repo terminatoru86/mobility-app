@@ -71,9 +71,10 @@ jobs:
             official_layers.txt
           retention-days: 2
 
+  # only when every part is there: a missing region would drop its routes from the app
   merge:
     needs: [osm, official]
-    if: ${{ !cancelled() && (needs.osm.result == 'success' || needs.official.result == 'success') }}
+    if: ${{ !cancelled() && needs.osm.result == 'success' && needs.official.result == 'success' }}
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
