@@ -1,12 +1,12 @@
-# Bike routes found (201061 routes, 956,341 km, file 66.1 MB)
+# Bike routes found (202616 routes, 958,870 km, file 66.4 MB)
 
-By source: {'Official layers': 190162, 'OpenStreetMap': 10899}
-By kind: {'motorcycle': 34109, 'bicycle': 163976, 'hiking': 475, 'mtb': 2501}
-OpenStreetMap network (ncn national, rcn regional, lcn local): {'-': 192504, 'lcn': 6786, 'rcn': 1261, 'The Circuit Trails': 119, 'ncn': 78, 'US:US:Historic': 17, 'US:CA:Scenic': 17, 'US:IA:Scenic': 15}
-Longer than 10 km: 23524 · longer than 50 km: 277
+By source: {'Official layers': 191717, 'OpenStreetMap': 10899}
+By kind: {'motorcycle': 34109, 'bicycle': 165531, 'hiking': 475, 'mtb': 2501}
+OpenStreetMap network (ncn national, rcn regional, lcn local): {'-': 194059, 'lcn': 6786, 'rcn': 1261, 'The Circuit Trails': 119, 'ncn': 78, 'US:US:Historic': 17, 'US:CA:Scenic': 17, 'US:IA:Scenic': 15}
+Longer than 10 km: 23568 · longer than 50 km: 280
 
 ## Operators with the most routes
-- -: 81070
+- -: 82625
 - NFGMobile_Publisher: 57434
 - vwgeiser: 28062
 - kyraprasad14@ucla.edu_gisucla: 9833
