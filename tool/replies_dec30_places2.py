@@ -1,4 +1,4 @@
-"""30 Dec 2026: Coconut Creek FL, list of racks and repair stations by park (records release PRR-2026-1467).  python3 -I tool/replies_dec30_places2.py [write]"""
+"""30 Dec 2026: Coconut Creek FL, list of racks and repair stations by park (records release PRR-2026-1467); places offices named in words: Kirkland WA libraries, San Miguel County CO, Potterville MI (rack coming in spring 2027).  python3 -I tool/replies_dec30_places2.py [write]"""
 import collections, hashlib, json, math, os, sys, time, urllib.parse, urllib.request
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); W = 'write' in sys.argv
 B, F, M = 'bicycle_parking', 'bicycle_repair_station', 'motorcycle_parking'
@@ -6,6 +6,9 @@ L = [  # kind, what to look up, name, operator, spaces ('' = not told)
  (B, '9 E North St, Lititz, PA', None, None, None)] and []
 def add(town, op, rows): L.extend((k, q if q.endswith(town) else q + ', ' + town, n, op, s) for k, q, n, s in rows)
 add('Coconut Creek, FL', 'City of Coconut Creek', [(B, '4870 NW 6th St', 'Bike rack, Coco Point Park', ''), (B, '1100 Lyons Rd', 'Bike racks, Coconut Creek Community Center', ''), (F, '1100 Lyons Rd', 'Bike repair station, Coconut Creek Community Center', ''), (B, '900 NW 43rd Ave', 'Bike rack, Donaldson Park / Rowe Activity Center', ''), (B, '4715 NW 30th St', 'Bike racks, George S. Gerber Memorial Park', ''), (B, '5555 Regency Lakes Blvd', 'Bike rack, Lakeside Park', ''), (B, '4966 NW 10th St', 'Bike rack, Lakewood Park', ''), (B, '4455 Sol Press Blvd', 'Bike rack, Coconut Creek Recreation Complex', ''), (F, '4455 Sol Press Blvd', 'Bike repair station, Coconut Creek Recreation Complex', ''), (B, '5005 NW 39th Ave', 'Bike racks, Sabal Pines Park', ''), (F, '5005 NW 39th Ave', 'Bike repair station, Sabal Pines Park', ''), (B, '346 Sunshine Dr', 'Bike rack, Sunshine Drive Park', ''), (B, '700 Lyons Rd', 'Bike racks, Windmill Park', ''), (F, '700 Lyons Rd', 'Bike repair station, Windmill Park', ''), (B, '4800 W Copans Rd', 'Bike racks, Coconut Creek Government Center', '')])
+add('Kirkland, WA', 'City of Kirkland', [(F, '308 Kirkland Ave', 'Bike repair station, Kirkland Library main entrance', ''), (F, '12315 NE 143rd St', 'Bike repair station, Kingsgate Library main entrance', '')])
+add('Placerville, CO', 'San Miguel County', [(B, 'Down Valley Park', 'Bike rack, Down Valley Park', '')])
+add('Potterville, MI', 'City of Potterville', [(B, 'Lake Alliance Park', 'Bike rack, Lake Alliance Park (opening soon, spring 2027)', '')])
 UA = {'User-Agent': 'MOBIlity-app/1.0 (public map data import)'}
 def get(u):
     for t in range(3):
