@@ -232,6 +232,22 @@ def km_of(lines):
                for l in lines for i in range(0, len(l) - 2, 2))
 
 
+def dense(lines):
+    for l in lines:
+        for i in range(0, len(l) - 3, 2):
+            a, b, c, d = l[i:i + 4]
+            n = max(1, int(max(abs(c - a), abs(d - b)) / 0.0004))
+            for k in range(n):
+                yield a + (c - a) * k / n, b + (d - b) * k / n
+
+
+def covered_km(lines, others):
+    cells = {(int(a / 0.0006), int(b / 0.0008)) for ls in others for a, b in dense(ls)}
+    pts = [(int(a / 0.0006), int(b / 0.0008)) for a, b in dense(lines)]
+    hit = sum(any((x + i, y + j) in cells for i in (-1, 0, 1) for j in (-1, 0, 1)) for x, y in pts)
+    return km_of(lines) * hit / max(1, len(pts))
+
+
 def main():
     parts = sorted(glob.glob(os.path.join(ROOT, 'data', 'trails', 'trails*.json.gz')))  # the list is saved in parts under 100 MB
     out_dir = os.path.join(ROOT, 'data', 'trails', 'tiles')
@@ -244,12 +260,13 @@ def main():
         have = {}
         for r in routes:
             if r.get('lines') and r.get('name'):
-                have.setdefault(re.sub(r'[^a-z0-9]', '', r['name'].lower()), []).append(r['lines'][0][:2])
+                have.setdefault(re.sub(r'[^a-z0-9]', '', r['name'].lower()), []).append(r['lines'])
         n_extra = 0
         for r in json.load(gzip.open(extra_f) if extra_f.endswith('.gz') else open(extra_f)):
             starts = have.get(re.sub(r'[^a-z0-9]', '', r['name'].lower()), [])
             p0 = r['lines'][0][:2]
-            if any(abs(a - p0[0]) < 0.05 and abs(b - p0[1]) < 0.07 for a, b in starts):
+            near = [ls for ls in starts if abs(ls[0][0] - p0[0]) < 0.05 and abs(ls[0][1] - p0[1]) < 0.07]
+            if near and (km_of(r['lines']) < 0.8 or km_of(r['lines']) - covered_km(r['lines'], near) < 0.8):  # the same path; a short piece with the same name does not hide a longer trail
                 continue
             routes.append(r)
             n_extra += 1
