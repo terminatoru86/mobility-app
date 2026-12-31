@@ -57,3 +57,23 @@ nm = next((c for c in d.columns if c.upper() in ('NAME', 'TRAILNAME', 'STREET', 
 go('san_angelo_tx_trails', 'City of San Angelo TX GIS (records release, existing bike trails), Dec 2026', [((s_(x.get(nm)).title() if nm and s_(x.get(nm)) not in ('', 'None', 'nan') else 'San Angelo bike trail'), MU, l) for x in d.to_dict('records') for l in ln(x['geometry'])])
 m = gpd.read_file('/home/claude/audit/x/8275ee/Mariposa_County_ATP_Data_Export.gdb', layer='Proposed_Bike_Facilities').to_crs(4326); m = m[m.Notes.astype(str).str.contains('Phase III funded')]
 go('mariposa_ca_soon', 'Mariposa County CA records reply (ATP data: funded, to be completed within a year), Dec 2026', [('Mariposa Creek Parkway (under construction)', MU, l) for g in m.geometry for l in ln(g)])
+_m = open('tool/replies_dec30_maps.py').read(); exec(_m[_m.index('def roads'):_m.index('def cross')])
+b = (-81.862, 28.545, -81.80, 28.572); P = []
+def clip(p, x0, y0, x1, y1, one=False):
+    u = unary_union([q.intersection(box(x0, y0, x1, y1)) for q in roads(b, p)]); g = [l for l in (u.geoms if hasattr(u, 'geoms') else [u]) if l.geom_type == 'LineString' and l.length > 1e-5]
+    g = linemerge(g) if len(g) > 1 else g[0]; g = list(g.geoms) if hasattr(g, 'geoms') else [g]
+    if one: top = max(g, key=lambda l: l.interpolate(.5, normalized=True).y); g = [top]
+    return [('South Lake Trail, Phase IIIB (under construction, spring 2027)', MU, [(c[0], c[1]) for c in l.coords]) for l in g]
+P += clip('State Rd 50', -81.8454, 28.55, -81.8262, 28.565, True) + clip('Co Rd 565A', -81.8263, 28.5578, -81.8183, 28.566)
+go('groveland_fl_soon', 'City of Groveland FL records reply (FDOT 422570-3, drawn along SR 50 and CR 565A), Dec 2026', P)
+# Mission TX: map of the Recreational Trails Connectivity Project, fitted on four street crossings (north up)
+exec(_m[_m.index('def cross'):_m.index('# --- St. Joseph')])
+import numpy as np, math
+b = (-98.345, 26.165, -98.26, 26.225); C = [((482, 128), '%Conway', '%I- 2'), ((893, 128), '%Bryan R', '%I- 2'), ((1511, 125), '%Shary', '%I- 2')]
+Z = [(p, cross(b, s, t)) for p, s, t in C]; Z = [z for z in Z if z[1]]; k = math.cos(math.radians(26.2))
+A = np.array([[x, y, 1, 0] for (x, y), _ in Z] + [[-y, x, 0, 1] for (x, y), _ in Z], float); B = np.array([c[0] * k for _, c in Z] + [c[1] for _, c in Z]); q = np.linalg.lstsq(np.array([[x, y, 1, 0] for (x, y), _ in Z] + [[-y, x, 0, 1] for (x, y), _ in Z], float), B, rcond=None)[0]
+T_ = lambda x, y: ((q[0] * x + q[1] * y + q[2]) / k, -q[0] * y + q[1] * x + q[3])
+print('Mission fit', [(p, round(math.hypot((T_(*p)[0] - c[0]) * k, T_(*p)[1] - c[1]) * 111000)) for p, c in Z], 'm; scale m/px', round(math.hypot(q[0], q[1]) * 111000, 2))
+R1 = [(66, 480), (125, 489), (165, 500), (240, 510), (320, 517), (350, 511), (400, 489), (455, 460), (482, 457), (510, 457), (530, 478), (600, 497), (748, 530), (790, 535), (845, 527), (860, 513), (905, 502), (935, 510), (965, 530), (1070, 552), (1120, 553), (1165, 576), (1425, 578), (1490, 610), (1540, 617), (1560, 625), (1716, 625)]
+go('mission_tx_soon', 'City of Mission TX records reply (Hidalgo County Pct 2 Recreational Trails Connectivity Project map), Dec 2026', [('Mission Connectivity Trail (under construction)', MU, [T_(*p) for p in R1])])
+print([tuple(round(v, 5) for v in T_(*p)[::-1]) for p in (R1[0], R1[8], R1[16], R1[-1])])
