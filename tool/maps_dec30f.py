@@ -13,7 +13,7 @@ def rows(f, layer=None, crs=None):
         a = {k: ('' if v is None or v != v else str(v).strip()) for k, v in r.items() if k != 'geometry'}
         for g in getattr(r.geometry, 'geoms', [r.geometry]) if r.geometry is not None else []: yield a, g
 xy = lambda g: [(c[0], c[1]) for c in g.coords]
-MV = 'mv/Albis #2026-248/'
+MV = 'mv/r2026-248/'
 for a, g in rows('la/mobility.gdb', 'parking_lots'):
     if a['Motorcycle'] not in ('', '0') and 'PUBLIC' in a['TYPE']:
         c = g.representative_point(); n = a['name'].replace(' lot', '').strip()
