@@ -110,4 +110,4 @@ jobs:
           if git diff --cached --quiet; then echo "No changes"; exit 0; fi
           git commit -m "Bike routes $(date -u +%Y-%m-%d)"
           git pull --rebase -X theirs
-          git push
+          for i in 1 2 3 4 5 6; do git push && exit 0; sleep 5; git pull --rebase -X theirs; done; exit 1
