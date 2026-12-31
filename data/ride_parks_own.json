@@ -135,6 +135,106 @@
     "operator": "City of Holbrook",
     "source": "Records reply, Dec 2026: bicycles and scooters allowed; position is the park"
    }
+  ],
+  [
+   "own/bike-park-robin-groff-memorial-park-moab-ut",
+   38.57027,
+   -109.548457,
+   {
+    "name": "Bike park, Robin Groff Memorial Park",
+    "ride": "Bike park",
+    "source": "Moab records reply, Dec 2026"
+   }
+  ],
+  [
+   "own/skatepark-plum-grove-park-rolling-meadows-il",
+   42.068163,
+   -88.029302,
+   {
+    "name": "Skatepark, Plum Grove Park",
+    "ride": "Skatepark",
+    "source": "Rolling Meadows records reply, Dec 2026"
+   }
+  ],
+  [
+   "own/skatepark-centennial-park-salina-ks",
+   38.826419,
+   -97.632411,
+   {
+    "name": "Skatepark, Centennial Park",
+    "ride": "Skatepark",
+    "source": "Salina records reply, Dec 2026"
+   }
+  ],
+  [
+   "own/skatepark-don-bragg-sports-complex-taylorville-il",
+   39.546806,
+   -89.318876,
+   {
+    "name": "Skatepark, Don Bragg Sports Complex",
+    "ride": "Skatepark",
+    "source": "Taylorville records reply, Dec 2026"
+   }
+  ],
+  [
+   "own/skatepark-377-bridge-street-vernonia-or",
+   45.858366,
+   -123.190563,
+   {
+    "name": "Skatepark, 377 Bridge Street",
+    "ride": "Skatepark",
+    "source": "Vernonia records reply, Dec 2026"
+   }
+  ],
+  [
+   "own/skatepark-summerlakes-park-warrenville-il",
+   41.828408,
+   -88.211706,
+   {
+    "name": "Skatepark, Summerlakes Park",
+    "ride": "Skatepark",
+    "source": "Warrenville records reply, Dec 2026"
+   }
+  ],
+  [
+   "own/skatepark-tri-township-park-troy-il",
+   38.730764,
+   -89.896703,
+   {
+    "name": "Skatepark, Tri-Township Park",
+    "ride": "Skatepark",
+    "source": "Troy records reply, Dec 2026"
+   }
+  ],
+  [
+   "own/sapwi-trails-bike-park-thousand-oaks-ca",
+   34.210609,
+   -118.830405,
+   {
+    "name": "Sapwi Trails Bike Park",
+    "ride": "Bike park",
+    "source": "Thousand Oaks records reply, Dec 2026"
+   }
+  ],
+  [
+   "own/oak-mountain-bike-park-speculator-ny",
+   43.512614,
+   -74.358763,
+   {
+    "name": "Oak Mountain Bike Park",
+    "ride": "Bike park",
+    "source": "Speculator records reply, Dec 2026"
+   }
+  ],
+  [
+   "own/pump-track-dryer-road-park-victor-ny",
+   42.97229,
+   -77.43953,
+   {
+    "name": "Pump track, Dryer Road Park",
+    "ride": "Pump track",
+    "source": "Victor records reply, Dec 2026"
+   }
   ]
  ]
 }
