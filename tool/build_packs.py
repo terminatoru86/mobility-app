@@ -1459,6 +1459,11 @@ def main():
                         kept_city += 1
         print(f'City racks kept from the last build, layers without an answer: {kept_city}', flush=True)
     stage(f'4/6 city sources added: {sum(len(d) for d in tiles.values())} places')
+    # places an office told us in writing no longer exist (id: reason)
+    gone_file = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'data', 'removed_places.json')
+    if os.path.exists(gone_file):
+        gone = json.load(open(gone_file, encoding='utf-8'))
+        print('places removed at the written word of an office:', sum(1 for d in tiles.values() for k in gone if d.pop(k, None)), flush=True)
     priv_files = [x.split('=', 1)[1] for x in sys.argv if x.startswith('--private-json=')]
     n_areas, n_priv = mark_private(tiles, priv_files) if priv_files else (0, 0)
     print(f'private areas: {n_areas}, racks on private property: {n_priv}', flush=True)
