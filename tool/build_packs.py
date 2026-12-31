@@ -1444,6 +1444,20 @@ def main():
             print(f"City {src['key']}: {add_city}", flush=True)
         except Exception as err:
             print(f"City {src['key']} failed: {err}", flush=True)
+    if not refresh and not args and os.path.isdir(OUT):
+        # a city layer that did not answer this time (server down, moved): its racks from the last build stay
+        got_keys, kept_city = set(cities), 0
+        for name in os.listdir(OUT):
+            m = re.match(r't_(-?\d+)_(-?\d+)\.json\.gz$', name)
+            if not m:
+                continue
+            for r in json.loads(gzip.decompress(open(os.path.join(OUT, name), 'rb').read())):
+                if r[0].startswith('city/') and r[0].split('/')[1] not in got_keys:
+                    d = tiles.setdefault((int(m.group(1)), int(m.group(2))), {})
+                    if r[0] not in d:
+                        d[r[0]] = r
+                        kept_city += 1
+        print(f'City racks kept from the last build, layers without an answer: {kept_city}', flush=True)
     stage(f'4/6 city sources added: {sum(len(d) for d in tiles.values())} places')
     priv_files = [x.split('=', 1)[1] for x in sys.argv if x.startswith('--private-json=')]
     n_areas, n_priv = mark_private(tiles, priv_files) if priv_files else (0, 0)
