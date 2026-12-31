@@ -55,5 +55,10 @@ run('yuba_county_ca', 'Yuba County CA Bikeway Master Plan, existing bikeways, 20
     ('Lindhurst Ave', BL, '%Lindhurst Ave', '%Beale Rd', '%Erle Rd'), ('Olivehurst Ave', BL, '%Olivehurst Ave', '7th Ave', '%McGowan Pkwy'), ('River Oaks Blvd', BL, '%River Oaks Blvd', '%Plumas Lake Blvd', '%Feather River Blvd'), ('Edgewater Cir', BL, '%Edgewater Cir', '%Erle Rd', '%Riverbank Dr'), ('Simpson Ln', BL, '%Simpson Ln', '%Davis Rd', '%Hammonton Smartville%'),
     ('Loma Rica Rd', BL, '%Loma Rica Rd', '%Smith Rd', '%Virginia Rd')])
 f = lambda x, y: tuple(float(v) for v in np.array([x, y, 1]) @ np.array([[7.696860916139445e-05, 1.422149525167932e-06], [1.799187515231682e-06, -6.0634914100684444e-05], [-122.73294443047715, 38.3526060952646]]))   # fitted to the Census streets, median 3 m
-CT = {(.98, .66, .09): ('Cotati bike lane', BL), (.9, .29, .29): ('Cotati bike route', RT), (.0, .55, .6): ('Cotati multi-use path', MU), (.73, .42, .8): ('Cotati separated bikeway', 'Protected bike lane')}
+CT = {(.98, .66, .09): ('Cotati and Rohnert Park bike lane', BL), (.9, .29, .29): ('Cotati and Rohnert Park bike route', RT), (.0, .55, .6): ('Cotati and Rohnert Park multi-use path', MU), (.73, .42, .8): ('Cotati and Rohnert Park separated bikeway', 'Protected bike lane')}
 go('cotati_ca', 'SCTA Countywide Active Transportation Plan, City of Cotati, July 2024, existing bikeways (records release), Dec 2026', vec('/home/claude/nr2/pdf/cotati.pdf', 14, lambda c, w, d, r, t: CT.get(c) if .9 < w < 1.2 and not (r.y0 > 545 and r.x1 < 180) else None, f))
+b = (-122.60, 47.17, -122.48, 47.26)
+run('university_place_wa', 'City of University Place WA Comprehensive Plan, figure 6-7, November 2024, streets with bike lanes (records release R000265-121526), Dec 2026', b, [
+    ('Bridgeport Way W', BL, '%Bridgeport Way%', '%19th St%', '%Cirque Dr%'), ('Grandview Dr W', BL, '%Grandview Dr%', '%19th St%', '%64th St%'), ('67th Ave W', BL, '%67th Ave%', '%Regents Blvd', '%Bridgeport Way%'),
+    ('27th St W', BL, '%27th St%', '%Grandview Dr%', '%67th Ave%'), ('35th St W', BL, '%35th St%', '%Bridgeport Way%', '%67th Ave%'), ('40th St W', BL, '%40th St%', '%Olympic%', '%67th Ave%'),
+    ('Cirque Dr W', BL, '%Cirque Dr%', '%Grandview Dr%', '%Orchard St%')])

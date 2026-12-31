@@ -36,3 +36,11 @@ go('edmonds_wa', 'City of Edmonds WA Transportation Element GIS, existing bike r
 y = gpd.read_file(GQ + 'yak/bicycle.shp').to_crs(4326)
 for _, r in y.iterrows(): print('yakima', [round(v, 3) for v in r.geometry.bounds], round(r['LENGTH'] / 5280, 1), 'mi')
 go('yakima_county_wa', 'Yakima County WA pathways GIS (records release Y039486-122226), Dec 2026', L_(y, lambda r: ('Lower Yakima Valley Pathway' if r.geometry.centroid.y < 46.45 else 'Cowiche Canyon Trail' if r.geometry.bounds[2] < -120.6 else 'Yakima Greenway', MU)))
+# Lake Forest CA park racks (portal release R004990-121826)
+F_ = gpd.read_file(GQ + 'lf/ParkPoint_ExportFeatures.shp').to_crs(4326)
+for _, r in F_.iterrows():
+    if r['Status'] != 'Active': continue
+    m = re.match(r'(\d+)-Loop', str(r['Size'])); t = {'amenity': 'bicycle_parking', 'bicycle_parking': 'stands', 'name': 'Bike rack, ' + str(r['Location']), 'operator': 'City of Lake Forest', 'access': 'yes', 'source': 'City of Lake Forest CA park racks GIS (records release R004990-121826), Dec 2026'}
+    if m: t['description'] = m[1] + ' loops'
+    point(r.geometry.y, r.geometry.x, t)
+addpts()
