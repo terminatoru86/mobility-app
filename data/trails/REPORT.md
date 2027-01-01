@@ -1,12 +1,12 @@
-# Bike routes found (202615 routes, 958,869 km, file 66.4 MB)
+# Bike routes found (217035 routes, 983,463 km, file 70.0 MB)
 
-By source: {'Official layers': 191716, 'OpenStreetMap': 10899}
-By kind: {'motorcycle': 34109, 'bicycle': 165530, 'hiking': 475, 'mtb': 2501}
-OpenStreetMap network (ncn national, rcn regional, lcn local): {'-': 194058, 'lcn': 6786, 'rcn': 1261, 'The Circuit Trails': 119, 'ncn': 78, 'US:US:Historic': 17, 'US:CA:Scenic': 17, 'US:IA:Scenic': 15}
-Longer than 10 km: 23568 · longer than 50 km: 280
+By source: {'Official layers': 206136, 'OpenStreetMap': 10899}
+By kind: {'motorcycle': 34109, 'bicycle': 179950, 'hiking': 475, 'mtb': 2501}
+OpenStreetMap network (ncn national, rcn regional, lcn local): {'-': 208478, 'lcn': 6786, 'rcn': 1261, 'The Circuit Trails': 119, 'ncn': 78, 'US:US:Historic': 17, 'US:CA:Scenic': 17, 'US:IA:Scenic': 15}
+Longer than 10 km: 23871 · longer than 50 km: 319
 
 ## Operators with the most routes
-- -: 82624
+- -: 97044
 - NFGMobile_Publisher: 57434
 - vwgeiser: 28062
 - kyraprasad14@ucla.edu_gisucla: 9833
@@ -43,6 +43,7 @@ Longer than 10 km: 23568 · longer than 50 km: 280
 - Mississippi River Trail (US Bike Route 45) · 863.92 km · Mississippi River Trail bikeway, Minnesota DOT (linked in the records replies), Dec 2026 · a/181d0287cf6b
 - Bay Area bikeway · 839.52 km · MTC Regional Bike Facilities, San Francisco Bay Area (official map layer for places that sent only pictures), Dec 2026 · a/6ae1f2642a71
 - Central Ohio bikeway · 834.31 km · MORPC Central Ohio bikeways (linked in the records replies), Dec 2026 · a/e3c64ac368bc
+- State Bike Route 17 · 779.47 km · New York State, NY (public map linked in a records reply), Dec 2026 · a/a1ec6a2d72da
 - US Bike Route 76 · 656.88 km · Kentucky Transportation Cabinet US Bike Routes (AASHTO approved) (map linked in the records reply), Dec 2026 · a/d117195c0256
 - Massachusetts bikeway · 635.38 km · MassGIS public GIS (Bike Trails: MassDOT / DCR inventory, mainly 2020), read Dec 2026 · a/f8715a7b4e89
 - Utah trail · 627.39 km · Utah Geospatial Resource Center trails and pathways (bikes allowed), public GIS layer, Dec 2026 · a/ad3201b3e9b3
@@ -53,8 +54,7 @@ Longer than 10 km: 23568 · longer than 50 km: 280
 - State Bicycle Route 5 · 588.95 km · GBNRTC and New York State DOT public GIS (map linked in the records reply), Dec 2026 · a/a21eb45aa240
 - BicyclePA Route S · 587.46 km · PennDOT BicyclePA routes (linked in the records replies), Dec 2026 · a/ebeb497ca5a8
 - BicyclePA Route J · 544.85 km · PennDOT BicyclePA routes (linked in the records replies), Dec 2026 · a/177920689c64
+- State Bike Route 11 · 499.57 km · New York State, NY (public map linked in a records reply), Dec 2026 · a/93d57d1d28c7
 - Slo County Bikeway · 456.6 km · County of San Luis Obispo CA records reply (existing bikeways 2021 GIS), Dec 2026 · a/ffc763bb7c7d
+- State Bike Route 9 · 425.55 km · New York State, NY (public map linked in a records reply), Dec 2026 · a/abf080b26f86
 - Maricopa region bikeway · 424.11 km · Maricopa Association of Governments bikeways (existing), public GIS layer, Dec 2026 · a/c0ae1283e791
-- Route 66 Trail · 403.45 km · Illinois DOT Bicycle Facility Inventory System (existing), Dec 2026 · a/e8cc8b2d266a
-- Slo County Bikeway · 396.04 km · County of San Luis Obispo CA records reply (existing bikeways 2021 GIS), Dec 2026 · a/5ede42f60197
-- BicyclePA Route L · 365.03 km · PennDOT BicyclePA routes (linked in the records replies), Dec 2026 · a/67bfe29dee7c
