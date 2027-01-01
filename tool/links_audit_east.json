@@ -137,7 +137,7 @@
 "kind": "Shared-use path",
 "where": "str(p.get('USE_')) in('1','3','MULTIPURPOSE','BICYCLE')",
 "name": "(' '.join(w.capitalize() for w in str(p.get('ADJACENT_ROAD') or '').split())+' path') if str(p.get('ADJACENT_ROAD') or '').strip() else None",
-"file": "glynn_ga",
+"file": "glynn_ga_map",
 "source": "Glynn County, GA public map (link in a records reply), Dec 2026",
 "url": "https://services.arcgis.com/5iWzb1srkjPDXmpL/arcgis/rest/services/TRAILS/FeatureServer/0"
 },
@@ -834,7 +834,7 @@
 "where": "str(p.get('CLASSIF')).startswith('Existing')",
 "name": "(str(p.get('ANNO_NAME')).strip() if str(p.get('ANNO_NAME') or '').strip().lower() not in ('', 'none', 'null', '<null>', 'n/a', '0', 'unknown', '-1', 'unnamed') else None)",
 "kind_expr": "'Shared-use path' if 'Off-Street' in str(p.get('CLASSIF')) else ('Bike lane' if 'bike lane' in str(p.get('BasicFacTy')).lower() else 'Bike route')",
-"file": "arlington_heights_il",
+"file": "arlington_heights_il_map",
 "source": "Village of Arlington Heights, IL public map (link in a records reply), Dec 2026",
 "url": "https://ags.gisconsortium.org/arcgis/rest/services/VAH/AGOL_VAH_Project/MapServer/3"
 },
@@ -911,7 +911,7 @@
 "kind": "Shared-use path",
 "where": "p.get('BIKEWAYTYPE')=='SHAREDUSEDPATH' and p.get('LIFECYCLESTATUS')=='ACTIVE' and p.get('MAINTAINED')!='PRIVATE'",
 "name": "(str(p.get('NAME')).strip() if str(p.get('NAME') or '').strip().lower() not in ('', 'none', 'null', '<null>', 'n/a', '0', 'unknown', '-1', 'unnamed') else None)",
-"file": "carol_stream_il",
+"file": "carol_stream_il_map",
 "source": "Village of Carol Stream, IL public map (link in a records reply), Dec 2026",
 "url": "https://gis.carolstream.org/server/rest/services/AGOLProject/AGOL_VCS_Project_StandardLayers/MapServer/50"
 },

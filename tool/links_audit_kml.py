@@ -23,7 +23,7 @@ go('hanover_nh_loops', 'Hanover NH Bike-Walk Committee', [({'There': 'Wheelock S
 go('east_grand_rapids_mi', 'City of East Grand Rapids MI trails map', [(n if 'rail' in n else 'Reeds Lake Trail', MU, c) for f, n, d, c, L in K('1Bba0LpsgnpcyLouY2d5aSmS6GK-x5lQv', 'Reeds Lake Trail') if L])
 for a, nm in (('1WgOJfFmZ-GTvHCInmaXFJ8b9F6Q0zX0C', 'Neal Smith Trail'), ('1crpqvkF9mwqbRtLhvEToqu2DagxN1lwM', 'Waveland Trail'), ('1WZiORMF03qbnRBm_TmeowT6UEU6sEAKt', 'John Pat Dorrian Trail')): go('des_moines_' + nm.split()[0].lower(), 'City of Des Moines IA', [(nm, MU, c) for f, n, d, c, L in K(a) if L])
 B_ = {'Off Road Trail': MU, 'Sidepath': 'Side path', 'Local Road Route': RT, 'Local Road Bike Route': RT, 'Busy Road Route': RT}
-go('bridge_to_bay_mi', 'Bridge to Bay Trail MI', [('Bridge to Bay Trail', B_[n.replace('Alternate - ', '').strip()], c) for f, n, d, c, L in K('1vcprF0MswPNrjuGpxHGP1fgZRPDclVl6', 'Bikeways') if L and n.strip() in B_])
+go('bridge_to_bay_mi_map', 'Bridge to Bay Trail MI', [('Bridge to Bay Trail', B_[n.replace('Alternate - ', '').strip()], c) for f, n, d, c, L in K('1vcprF0MswPNrjuGpxHGP1fgZRPDclVl6', 'Bikeways') if L and n.strip() in B_])
 def pt(i, folder, kind, name, src):
     for f, n, d, c, L in K(i, folder):
         if not L: P(c[0][1], c[0][0], kind(f, n), name(f, n), src + ' (map linked in a records reply), Dec 2026')
