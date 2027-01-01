@@ -608,8 +608,8 @@
 {
 "h": "27f6738a55ca",
 "kind": "Mountain bike trail",
-"where": "str(p.get('Biking')).startswith('Biking') and p.get('TrailUseCategory')!='Motorized' and p.get('TrailApprovalStatus') not in('Bandit Illegal Trail','Proposed RTP','Proposed') and not str(p.get('OpenClosedStatusNonmotor')).startswith('Closed') and not any(k in str(p.get('TrailNamePrimary')) for k in('Motorcycle','MCCCT','ORV'))",
-"name": "next((str(v).strip() for v in (p.get('TrailNamePrimary'),p.get('BikingName'),p.get('RailGradeName'),p.get('HikingName')) if str(v or '').strip() not in('','-1','-2','None','Unspecified') and str(v)[:3] not in('UP ','LP ')),None)",
+"where": "str(p.get('Biking')).startswith('Biking') and p.get('TrailUseCategory')!='Motorized' and p.get('TrailApprovalStatus') not in('Bandit Illegal Trail','Proposed RTP','Proposed') and not str(p.get('OpenClosedStatusNonmotor')).startswith('Closed') and not any(k in str(p.get('TrailNamePrimary')) for k in('Motorcycle','MCCCT','ORV')) and str(p.get('ORVRoute')) in ('No','None') and str(p.get('ATVTrail')) in ('No','None') and str(p.get('Motorcycle')) in ('No','None') and p.get('SpecialRestrictionType')!='No Bikes'",
+"name": "(lambda n: n and (n + ' (temporarily closed)' if str(p.get('OpenClosedStatusNonmotor')).startswith('Temporarily Closed') else n))(next((str(v).strip() for v in (p.get('TrailNamePrimary'),p.get('BikingName'),p.get('RailGradeName'),p.get('HikingName')) if str(v or '').strip() not in('','-1','-2','None','Unspecified') and str(v)[:3] not in('UP ','LP ')),None))",
 "kind_expr": "'Shared-use path' if p.get('SurfaceType') in('Asphalt','Concrete','Crushed Limestone') else 'Mountain bike trail'",
 "file": "dnr_biking_mi",
 "source": "Michigan DNR, MI public map (link in a records reply), Dec 2026",
@@ -815,7 +815,8 @@
 "kind_expr": "'Bike lane' if 'Bike Lane' in str(p.get('STATUS')) else 'Shared-use path'",
 "file": "northwest_in",
 "source": "NIRPC (northwest Indiana), IN public map (link in a records reply), Dec 2026",
-"url": "https://services2.arcgis.com/PpbvckyUgaYqseNQ/arcgis/rest/services/Regional_Trails_12_22/FeatureServer/0"
+"url": "https://services2.arcgis.com/PpbvckyUgaYqseNQ/arcgis/rest/services/Regional_Trails_12_22/FeatureServer/0",
+"planned": "'Planned' in str(p.get('STATUSSIMP'))"
 },
 {
 "h": "71891eb74176",
@@ -1003,11 +1004,12 @@
 {
 "h": "1fce762c4815",
 "kind": "Mountain bike trail",
-"where": "p.get('BIKE')=='Y' and p.get('ASSET') not in('SNOWMOBILE TRAIL','FOOT TRAIL') and p.get('ATV')!='Y'",
+"where": "p.get('BIKE')=='Y' and p.get('ASSET') not in('SNOWMOBILE TRAIL','FOOT TRAIL') and p.get('ATV')!='Y' and not re.search('closed to public|private land|private owners|private row|legal status|private rights|disputed', str(p.get('DESCRIP')), re.I)",
 "name": "' '.join(w.capitalize() for w in str(p.get('FACILITY') or '').split()).replace(' Wma',' Wildlife Management Area')+(' - '+' '.join(w.capitalize() for w in str(p.get('NAME') or '').split()) if str(p.get('NAME') or '').strip() not in('','-99','None') and not any(k in str(p.get('NAME')).upper() for k in('SNOWMOBILE','UNNAMED')) else ' trail') if str(p.get('FACILITY') or '').strip() not in('','-99') else None",
 "file": "dec_lands_ny",
 "source": "New York State DEC, NY public map (link in a records reply), Dec 2026",
-"url": "https://services1.arcgis.com/1bO0c7PxQdsGidPK/arcgis/rest/services/DEC_roadstrails/FeatureServer/0"
+"url": "https://services1.arcgis.com/1bO0c7PxQdsGidPK/arcgis/rest/services/DEC_roadstrails/FeatureServer/0",
+"kind_expr": "'Bike route' if p.get('MOTORV') in ('Y','M') else 'Mountain bike trail'"
 },
 {
 "h": "33444e383753",

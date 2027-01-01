@@ -359,7 +359,7 @@
 {
 "h": "315e9915aa94",
 "kind": "Shared-use path",
-"where": "True",
+"where": "(True) and 'long term' not in str(p).lower()",
 "name": "(lambda s: None if s.lower() in ('','none','null','<null>','n/a','na','unk','unknown','unnamed','untitled path','no name','trail','path','trails','paths','multiuse','multi-use','connector','connector path','connector trail','trail connector','access','shared use path','sidewalk','sidewalks','link','name unknown','unnamed trail','not applicable','not applicable or unknown','x','private','road','bike lane','tbd','future trail','other','spur','park path','city trail','internal trail','bike path','future','proposed','proposed trail','new trail','0','1','future development','future trail connection','\"d\"') or len(s)<3 or s.isdigit() or s.upper().startswith('NONE-') or any(x in s.lower() for x in ('unnamed','unknown','water trail','private r','private d',' track','future unnamed','walking trail','walking path','nature walk','equestrian')) else (' '.join((w if (any(c.isdigit() for c in w) and '-' in w) or w.strip('()') in ('NE','NW','SE','SW','US','SR','FM','SH','CR','CTH','STH','CSAH','II','III','BNSF','UPRR','YMCA','CSU','CU','ROW') else w.lower() if w[:1].isdigit() else w.capitalize()) for w in s.split()) if s.isupper() else ' '.join(s.split())))(str(str(p.get('Name') or '').replace('Carpenter Road Trail Long View','Carpenter Road Trail') or '').strip())",
 "planned": "True",
 "file": "fort_collins_planned_co",
@@ -756,7 +756,7 @@
 {
 "h": "da0c2df57bb5",
 "kind": "Mountain bike trail",
-"where": "str(p.get('Usage_Type')).lower().startswith('multi') and str(p.get('closed')).upper()!='YES'",
+"where": "str(p.get('Usage_Type')).lower().startswith('multi') and str(p.get('closed')).upper()!='YES' and str(p.get('bicycles')).upper()!='NO'",
 "name": "(lambda s: None if s.lower() in ('','none','null','<null>','n/a','na','unk','unknown','unnamed','untitled path','no name','trail','path','trails','paths','multiuse','multi-use','connector','connector path','connector trail','trail connector','access','shared use path','sidewalk','sidewalks','link','name unknown','unnamed trail','not applicable','not applicable or unknown','x','private','road','bike lane','tbd','future trail','other','spur','park path','city trail','internal trail','bike path','future','proposed','proposed trail','new trail','0','1','future development','future trail connection','\"d\"') or len(s)<3 or s.isdigit() or s.upper().startswith('NONE-') or any(x in s.lower() for x in ('unnamed','unknown','water trail','private r','private d',' track','future unnamed','walking trail','walking path','nature walk','equestrian')) else (' '.join((w if (any(c.isdigit() for c in w) and '-' in w) or w.strip('()') in ('NE','NW','SE','SW','US','SR','FM','SH','CR','CTH','STH','CSAH','II','III','BNSF','UPRR','YMCA','CSU','CU','ROW') else w.lower() if w[:1].isdigit() else w.capitalize()) for w in s.split()) if s.isupper() else ' '.join(s.split())))(str(p.get('Trail_Name') or '').strip())",
 "file": "riverside_county_parks_ca",
 "source": "Riverside County Regional Park & Open-Space District, CA public map (link in a records reply), Dec 2026",
@@ -830,7 +830,8 @@
 "kind_expr": "'Bike route' if 'Bicycle Route' in str(p.get('Route_Type')) else 'Shared-use path'",
 "file": "caracara_trails_tx",
 "source": "Caracara Trails (Lower Rio Grande Valley), TX public map (link in a records reply), Dec 2026",
-"url": "https://services.arcgis.com/9jVNibD2ashjVuH1/arcgis/rest/services/Caracara_Trails_Map/FeatureServer/0"
+"url": "https://services.arcgis.com/9jVNibD2ashjVuH1/arcgis/rest/services/Caracara_Trails_Map/FeatureServer/0",
+"planned": "'PLANNED' in str(p.get('CONDITION')) or 'Planned' in str(p.get('LRGV_STATUS'))"
 },
 {
 "h": "1abb80023fe3",
