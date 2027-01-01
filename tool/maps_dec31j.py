@@ -1,8 +1,8 @@
 """31 Dec 2026, every office reply since 19 Nov read a second time by two readers, with 300 attachments that had never been opened: places and routes they found missing
-(tool/replies_dec31_reread_A.json and _B.json; positions checked against town and ZIP), and the skateparks for the BMX map.   python3 tool/maps_dec31j.py <folder> A|B [write]"""
+(tool/replies_dec31_reread_A.json and _B.json; positions checked against town and ZIP), and the skateparks for the BMX map.   python3 tool/maps_dec31j.py <folder> A|B|D [write]"""
 import sys, os
 _s = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'maps_dec31h.py')).read(); exec(_s[_s.index('import sys, os'):_s.index("NP = 'Position")])
-NP = 'Position from the address or the place name, not surveyed'; HF = 'A' if 'A' in sys.argv else 'B'; J_ = json.load(open(f'tool/replies_dec31_reread_{HF}.json')); parks = []
+NP = 'Position from the address or the place name, not surveyed'; HF = next((a for a in ('A', 'B', 'D') if a in sys.argv), 'B'); J_ = json.load(open(f'tool/replies_dec31_reread_{HF}.json')); parks = []
 for k, n, a, b, c, how, sure, s in J_['points']:
     x = {} if how == 'coordinates' else {'note': NP}
     c = str(c) if str(c).isdigit() and int(c) > 0 else None
