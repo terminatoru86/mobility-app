@@ -1,28 +1,32 @@
-# Places to ride (BMX page): 11608
+# Places to ride (BMX page): 12049
 
-By kind: {'Skatepark': 10385, 'BMX track': 531, 'Bike park': 437, 'Pump track': 160, 'Velodrome': 34, 'Dirt jumps': 26, 'Skills park': 35}
+By kind: {'Skatepark': 10576, 'BMX track': 609, 'Bike park': 542, 'Pump track': 212, 'Velodrome': 30, 'Dirt jumps': 28, 'Skills park': 52}
 
-By source: {'Overture Maps': 9899, 'Foursquare OS Places': 2658, 'OpenStreetMap': 1299, 'Records reply, Dec 2026': 6, 'High Springs records reply, Dec 2026': 1, 'Thousand Oaks records reply, Dec 2026': 1, 'Records reply, Dec 2026: bicycles and scooters allowed; position is the park': 1, 'El Reno records reply, Dec 2026': 1, 'Moab records reply, Dec 2026': 1, 'Troy records reply, Dec 2026': 1, 'Cripple Creek records reply, Dec 2026': 1, 'Salina records reply, Dec 2026': 1, 'Taylorville records reply, Dec 2026': 1, 'Estes Park records reply, Dec 2026': 1, 'Blue Lake records reply, Dec 2026': 1, 'Chicago Park District': 1, 'Warrenville records reply, Dec 2026': 1, 'Des Plaines records reply, Dec 2026': 1, 'Rolling Meadows records reply, Dec 2026': 1, 'Talent records reply, Dec 2026': 1, 'Belchertown records reply, Dec 2026': 1, 'Belvidere records reply, Dec 2026': 1, 'Hubbardston records reply, Dec 2026': 1, 'Victor records reply, Dec 2026': 1, 'Speculator records reply, Dec 2026': 1, 'Village of Sebewaing MI records reply (position from the park, not surveyed), Dec 2026': 1, 'Town of Hardwick VT records reply, Dec 2026': 1, 'Vernonia records reply, Dec 2026': 1, 'Anaconda records reply, Dec 2026': 1}
+By source: {'Overture Maps': 9900, 'Foursquare OS Places': 2653, 'OpenStreetMap': 2244, 'Records reply, Dec 2026': 6, 'High Springs records reply, Dec 2026': 1, 'Thousand Oaks records reply, Dec 2026': 1, 'Records reply, Dec 2026: bicycles and scooters allowed; position is the park': 1, 'El Reno records reply, Dec 2026': 1, 'Moab records reply, Dec 2026': 1, 'Webster Groves records reply, Dec 2026': 1, 'Troy records reply, Dec 2026': 1, 'Cripple Creek records reply, Dec 2026': 1, 'Salina records reply, Dec 2026': 1, 'Taylorville records reply, Dec 2026': 1, 'Spanish Fork records reply, Dec 2026': 1, 'Lebanon records reply, Dec 2026': 1, 'Estes Park records reply, Dec 2026': 1, 'Blue Lake records reply, Dec 2026': 1, 'Chicago Park District': 1, 'Warrenville records reply, Dec 2026': 1, 'Des Plaines records reply, Dec 2026': 1, 'Rolling Meadows records reply, Dec 2026': 1, 'Talent records reply, Dec 2026': 1, 'Belchertown records reply, Dec 2026': 1, 'Belvidere records reply, Dec 2026': 1, 'Hubbardston records reply, Dec 2026': 1, 'Victor records reply, Dec 2026': 1, 'Speculator records reply, Dec 2026': 1, 'Village of Sebewaing MI records reply (position from the park, not surveyed), Dec 2026': 1, 'La Crosse records reply, Dec 2026': 1, 'Town of Hardwick VT records reply, Dec 2026': 1, 'Williamsburg records reply, Dec 2026': 1, 'Vernonia records reply, Dec 2026': 1, 'Anaconda records reply, Dec 2026': 1, 'Bismarck records reply, Dec 2026': 1, 'Biwabik records reply, Dec 2026': 1}
 
-With a phone: 6618 · with a website: 6865
+With a phone: 6629 · with a website: 6915
 
 ## The Garden (check)
-- ["ovt/ce412258-47b0-4758-a1f6-fcb9c30925db", 41.942011, -87.693565, {"name": "The Garden Chicago Dirt Jumps", "ride": "Dirt jumps", "phone": "+17732483966", "website": "http://www.thegardenjumps.com/", "street": "3400 N Rockwell St", "source": "Overture Maps · Foursquare OS Places"}]
+- ["way/206336703", 41.942306, -87.693891, {"name": "The Garden - Chicago Dirt Jumps", "ride": "Dirt jumps", "street": "3400 North Rockwell Street", "lit": "no", "surface": "dirt", "bikes": "yes", "source": "OpenStreetMap · Overture Maps · Foursquare OS Places", "in_park": "Richard Clark Park", "phone": "+17732483966", "website": "http://www.thegardenjumps.com/"}]
 
 ## Around Chicago
 - William G. Stratton State Park · Skatepark · Overture Maps
 - Gebhard Woods State Park · Skatepark · Overture Maps
 - Heidecke Lake State Fish and Wildlife Area · Skatepark · Overture Maps
+- West Side skate Park · Skatepark · OpenStreetMap
 - Des Plaines State Fish and Wildlife Area · Skatepark · Overture Maps
 - Crown Point Skate Park · Skatepark · Overture Maps
 - Channahon State Park · Skatepark · Overture Maps
 - Indiana Dunes State Park · Skatepark · Overture Maps
 - Country View Skatepark · Skatepark · Overture Maps
+- Flounder & Friends Skatepark · Skatepark · OpenStreetMap
 - Dyer Skatepark · Skatepark · Overture Maps
+- Schererville Skate Park · Skatepark · OpenStreetMap
 - Indiana Dunes State Park · Skatepark · Overture Maps
+- Hobart Skate Park · Skatepark · OpenStreetMap
 - Inwood Skate Park · Skatepark · Overture Maps
 - Frankfort Skate Park · Skatepark · Overture Maps · Foursquare OS Places
-- Steelwheels Indoor BMX · BMX track · Overture Maps · Foursquare OS Places
+- Steelwheels Indoor BMX · BMX track · OpenStreetMap · Overture Maps · Foursquare OS Places
 - Munster Skate Park · Skatepark · Overture Maps · Foursquare OS Places
 - Krush Skatepark · Skatepark · Foursquare OS Places
 - Xtreme Scene Skate Park · Skatepark · Overture Maps · Foursquare OS Places
@@ -31,13 +35,13 @@ With a phone: 6618 · with a website: 6865
 - Indiana Dunes State Park · Skatepark · Overture Maps
 - Thornton Skate Park · Skatepark · Overture Maps
 - Lansing Skate Park · Skatepark · Overture Maps · Foursquare OS Places
-- Skate and Bike Park · Skatepark · Records reply, Dec 2026
+- Skate and Bike Park · Skatepark · Records reply, Dec 2026 · OpenStreetMap
 - Hessvile Skatepark · Skatepark · Overture Maps · Foursquare OS Places
 - Extreme Skate Park · Skatepark · Overture Maps · Foursquare OS Places
-- Imagination Glen BMX · BMX track · Overture Maps · Foursquare OS Places
+- Imagination Glen BMX · BMX track · OpenStreetMap · Overture Maps · Foursquare OS Places
 - Plainfield Skate Park · Skatepark · Overture Maps
 - Renwick Community Park Complex · Skatepark · Foursquare OS Places
-- Grinding Edge Skate Park · Skatepark · Overture Maps · Foursquare OS Places
+- Centennial park skate park · Skatepark · OpenStreetMap · Overture Maps · Foursquare OS Places
 - Romeoville Skatepark · Skatepark · Overture Maps
 - Pulaski Skatepark · Skatepark · Foursquare OS Places
 - Indiana State Park-Lake Michigan · Skatepark · Overture Maps
@@ -45,53 +49,62 @@ With a phone: 6618 · with a website: 6865
 - Indiana Dunes State Park Beach · Skatepark · Overture Maps
 - William W. Powers State Recreation Area · Skatepark · Overture Maps
 - Prairie Point Skatepark · Skatepark · Foursquare OS Places
-- Alsip Skate Park · Skatepark · Foursquare OS Places
+- Mary J Lynch Skate Park · Skatepark · OpenStreetMap · Foursquare OS Places
+- (no name) · BMX track · OpenStreetMap
 - Big Marsh Pump Track · Pump track · Chicago Park District
+- Tot Track · Bike park · OpenStreetMap
+- Big Marsh Bike Park · Bike park · OpenStreetMap
 - Indiana Dunes State Park · Skatepark · Overture Maps
 - Frontier Skatepark · Skatepark · Overture Maps · Foursquare OS Places
+- Indian Boundary Skate Park · Skatepark · OpenStreetMap
 - Michigan City Skate Park · Skatepark · Overture Maps · Foursquare OS Places
 - Wheatlands Skate Park · Skatepark · Overture Maps
 - Kasey Meadow - Hickory Hills Park District · Skatepark · Foursquare OS Places
 - Worthbrook Skate Park · Skatepark · Overture Maps · Foursquare OS Places
 - Oak Lawn Skatepark · Skatepark · Overture Maps · Foursquare OS Places
 - Aurora Skate Center · Skatepark · Foursquare OS Places
-- Phillips Park Skatepark · Skatepark · Overture Maps
+- Phillips Park Skate Park · Skatepark · OpenStreetMap · Overture Maps
 - Naperville Skatepark · Skatepark · Overture Maps · Foursquare OS Places
+- Bellerive Park Skate Park · Skatepark · OpenStreetMap
 - Twin lakes skate park · Skatepark · Overture Maps
 - Summit Skate Park · Skatepark · Foursquare OS Places
 - Bellerive Park · Skatepark · Foursquare OS Places
+- Veeck Park Skate Park · Skatepark · OpenStreetMap
 - Memorial Park (LGP) · Skatepark · Foursquare OS Places
+- Skate Park · Skatepark · OpenStreetMap
 - Skatepark, Summerlakes Park · Skatepark · Warrenville records reply, Dec 2026
-- Burnham Park Skate Park · Skatepark · Overture Maps
-- Piotrowski Skate Park · Skatepark · Overture Maps
-- Little Village Skate Plaza · Skatepark · Foursquare OS Places
+- 31st Street Skate Park · Skatepark · OpenStreetMap · Overture Maps
+- Little Village Skate Plaza · Skatepark · OpenStreetMap · Overture Maps · Foursquare OS Places
+- Guillermo Pua Jr. Skate Park · Skatepark · OpenStreetMap
 - Batavia Skate Park · Skatepark · Overture Maps · Foursquare OS Places
 - Clark Island Recreation Area · Skatepark · Foursquare OS Places
+- (no name) · BMX track · OpenStreetMap
 - Phillips Park Skatepark · Skatepark · Overture Maps
 - Kriz Park · Skatepark · Overture Maps · Foursquare OS Places
 - Glen Ellyn Skatepark · Skatepark · Overture Maps
 - Clocktower Mini Golf and Skate Park · Skatepark · Overture Maps · Foursquare OS Places
-- Grant Skate Park · Skatepark · Overture Maps · Foursquare OS Places
+- Grant Skate Park · Skatepark · OpenStreetMap · Overture Maps · Foursquare OS Places
 - Geneva Skate Park · Skatepark · Foursquare OS Places
 - Forest Park Skatepark · Skatepark · Overture Maps · Foursquare OS Places
 - Grant Park Skate Park · Skatepark · Overture Maps
-- Elmhurst Skate Park · Skatepark · Overture Maps · Foursquare OS Places
+- York Commons Skate Park · Skatepark · OpenStreetMap · Overture Maps · Foursquare OS Places
+- Ben Allison Bike Park · Bike park · OpenStreetMap
 - Oak Park Skateboard Park · Skatepark · Foursquare OS Places
-- Villa Park Skatepark · Skatepark · Overture Maps · Foursquare OS Places
+- Villa Park Skate Park · Skatepark · OpenStreetMap · Overture Maps · Foursquare OS Places
 - Saint Charles Skate Park · Skatepark · Overture Maps
 - St. Mary's Skate Park · Skatepark · Overture Maps
 - La Bodega · Skatepark · Foursquare OS Places
 - 606 Slappy Curbs · Skatepark · Foursquare OS Places
-- Elmwood Park Skate Park · Skatepark · Overture Maps · Foursquare OS Places
+- Skate Park and Hockey Rink · Skatepark · OpenStreetMap · Overture Maps · Foursquare OS Places
 - North Park Deming Tunnel · Skatepark · Overture Maps · Foursquare OS Places
-- Logan Blvd. Skate Park · Skatepark · Overture Maps · Foursquare OS Places
-- The Garden Chicago Dirt Jumps · Dirt jumps · Overture Maps · Foursquare OS Places
+- Logan Boulevard Skate Park · Skatepark · OpenStreetMap · Overture Maps · Foursquare OS Places
+- The Garden - Chicago Dirt Jumps · Dirt jumps · OpenStreetMap · Overture Maps · Foursquare OS Places
 - Burnham Skatepark · Skatepark · Foursquare OS Places
 - Skate Park · Skatepark · Overture Maps
 - Schiller Skatepark · Skatepark · Foursquare OS Places
 - Sk8 Chicago · Skatepark · Foursquare OS Places
 - Little Ripper Skateboarding · Skatepark · Overture Maps
-- Wilson Skate Park · Skatepark · Overture Maps · Foursquare OS Places
+- Wilson Skate Park · Skatepark · OpenStreetMap · Overture Maps · Foursquare OS Places
 - Tri-County State Park Visitor's Center · Skatepark · Overture Maps
 - Bartlett Skate Park · Skatepark · Overture Maps
 - James Pate Philip State Park · Skatepark · Overture Maps
@@ -99,9 +112,9 @@ With a phone: 6618 · with a website: 6865
 - Stowell-Peddy Park · Skatepark · Foursquare OS Places
 - Saw Wee Kee Mountain Bike Park · Bike park · Overture Maps
 - Warren Dunes: Michigan State Park · Skatepark · Overture Maps
-- Audubon Skate Park · Skatepark · Overture Maps · Foursquare OS Places
+- Audubon Skate Park · Skatepark · OpenStreetMap · Overture Maps · Foursquare OS Places
 - Park Ridge skatepark · Skatepark · Overture Maps · Foursquare OS Places
-- The Hill BMX Elgin · BMX track · Overture Maps · Foursquare OS Places
+- The Hill BMX Elgin · BMX track · OpenStreetMap · Overture Maps · Foursquare OS Places
 - Nancy Wroblewski Skate Park · Skatepark · Overture Maps · Foursquare OS Places
 - Sunny Hill Skate Park · Skatepark · Overture Maps
 - Schaumburg Skatepark · Skatepark · Overture Maps
@@ -113,32 +126,38 @@ With a phone: 6618 · with a website: 6865
 - Niles Skatepark · Skatepark · Foursquare OS Places
 - Evanston Skate Park · Skatepark · Foursquare OS Places
 - Skatepark, Plum Grove Park · Skatepark · Rolling Meadows records reply, Dec 2026
+- Swenson Park Skate Park · Skatepark · OpenStreetMap
 - Wilmette Skatepark · Skatepark · Foursquare OS Places
 - GLENVIEW skateboard PARK · Skatepark · Overture Maps · Foursquare OS Places
+- Community Park West Skate Park · Skatepark · OpenStreetMap
 - Cambridge Lakes Skate Park · Skatepark · Foursquare OS Places
 - Skate Park · Skatepark · Foursquare OS Places
 - Euclid Skatepark · Skatepark · Overture Maps
 - Margreth Riemer Reservoir · Skatepark · Foursquare OS Places
 - Northbrook Skatepark · Skatepark · Overture Maps · Foursquare OS Places
+- Northbook Skate Park · Skatepark · OpenStreetMap
 - Northbrook Velodrome · Velodrome · Overture Maps · Foursquare OS Places
-- Keith Andres Bike Park · Bike park · Overture Maps
+- Andres Bike Park · Bike park · OpenStreetMap · Overture Maps
 - Jewett Park · Skatepark · Foursquare OS Places
 - Deerfield Skate Park · Skatepark · Overture Maps
-- BG Skate Park · Skatepark · Foursquare OS Places
+- Skate Park · Skatepark · OpenStreetMap · Foursquare OS Places
 - Sunset Woods Skatepark · Skatepark · Overture Maps · Foursquare OS Places
 - Richard Taylor Skate Park · Skatepark · Overture Maps
+- Skate Park · Skatepark · OpenStreetMap
 - Warp Skatepark · Skatepark · Overture Maps
 - Vernon Hills Skate Park · Skatepark · Overture Maps · Foursquare OS Places
+- Skate Park · Skatepark · OpenStreetMap
 - The Pitch Bikepark · Bike park · Overture Maps · Foursquare OS Places
 - Asylum Skatepark · Skatepark · Overture Maps · Foursquare OS Places
 - Moraine Hills State Park · Skatepark · Overture Maps
 - McHenry Zone Skate Park · Skatepark · Overture Maps · Foursquare OS Places
+- Morrison Skate Park · Skatepark · OpenStreetMap
 - Asylum Skate Park · Skatepark · Overture Maps
-- Daniel Barry Skate Park · Skatepark · Overture Maps
+- Grayslake Skate Park · Skatepark · OpenStreetMap · Overture Maps
 - Friends of Volo Bog · Skatepark · Overture Maps
 - Warren Township Park · Skatepark · Foursquare OS Places
-- Waukegan Skate Park · Skatepark · Overture Maps · Foursquare OS Places
-- Waukegan Bmx · BMX track · Overture Maps · Foursquare OS Places
+- Waukegan Skate Park · Skatepark · OpenStreetMap · Overture Maps · Foursquare OS Places
+- Waukegan BMX Track · BMX track · OpenStreetMap · Overture Maps · Foursquare OS Places
 - Illinois Beach State Park · Skatepark · Overture Maps
 - Glacier Park · Skatepark · Foursquare OS Places
 - Adeline Jay Geo-Karis Illinois Beach State Park · Skatepark · Overture Maps
