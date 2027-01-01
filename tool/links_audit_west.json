@@ -1,0 +1,1083 @@
+[
+{
+"h": "7c0c00c3b553",
+"kind": "Shared-use path",
+"where": "p.get('STATUS')=='OPEN' and str(p.get('BIKE')) in ('Y','Yes') and str(p.get('MAINT_ORG')) not in ('NPS','USFS')",
+"name": "(lambda s: None if s.lower() in ('','none','null','<null>','n/a','na','unk','unknown','unnamed','untitled path','no name','trail','path','trails','paths','multiuse','multi-use','connector','connector path','connector trail','trail connector','access','shared use path','sidewalk','sidewalks','link','name unknown','unnamed trail','not applicable','not applicable or unknown','x','private','road','bike lane','tbd','future trail','other','spur','park path','city trail','internal trail','bike path','future','proposed','proposed trail','new trail','0','1','future development','future trail connection','\"d\"') or len(s)<3 or s.isdigit() or s.upper().startswith('NONE-') or any(x in s.lower() for x in ('unnamed','unknown','water trail','private r','private d',' track','future unnamed','walking trail','walking path','nature walk','equestrian')) else (' '.join((w if (any(c.isdigit() for c in w) and '-' in w) or w.strip('()') in ('NE','NW','SE','SW','US','SR','FM','SH','CR','CTH','STH','CSAH','II','III','BNSF','UPRR','YMCA','CSU','CU','ROW') else w.lower() if w[:1].isdigit() else w.capitalize()) for w in s.split()) if s.isupper() else ' '.join(s.split())))(str(p.get('NAME') or '').strip())",
+"kind_expr": "'Shared-use path' if p.get('SURFACE')=='HARD' else 'Mountain bike trail'",
+"planned": "p.get('STATUS')=='PLANNED'",
+"file": "pima_trails_az",
+"source": "Pima County, AZ public map (link in a records reply), Dec 2026",
+"url": "https://gisdata.pima.gov/arcgis1/rest/services/GISOpenData/Community2/MapServer/7"
+},
+{
+"h": "6c99660344eb",
+"kind": "Bike route",
+"where": "p.get('NAME_BKWAY') and not str(p.get('BIKERTE_DS')).startswith('Planned')",
+"name": "(lambda s: None if s.lower() in ('','none','null','<null>','n/a','na','unk','unknown','unnamed','untitled path','no name','trail','path','trails','paths','multiuse','multi-use','connector','connector path','connector trail','trail connector','access','shared use path','sidewalk','sidewalks','link','name unknown','unnamed trail','not applicable','not applicable or unknown','x','private','road','bike lane','tbd','future trail','other','spur','park path','city trail','internal trail','bike path','future','proposed','proposed trail','new trail','0','1','future development','future trail connection','\"d\"') or len(s)<3 or s.isdigit() or s.upper().startswith('NONE-') or any(x in s.lower() for x in ('unnamed','unknown','water trail','private r','private d',' track','future unnamed','walking trail','walking path','nature walk','equestrian')) else (' '.join((w if (any(c.isdigit() for c in w) and '-' in w) or w.strip('()') in ('NE','NW','SE','SW','US','SR','FM','SH','CR','CTH','STH','CSAH','II','III','BNSF','UPRR','YMCA','CSU','CU','ROW') else w.lower() if w[:1].isdigit() else w.capitalize()) for w in s.split()) if s.isupper() else ' '.join(s.split())))(str(p.get('NAME_BKWAY') or '').strip())",
+"kind_expr": "'Shared-use path' if p.get('BIKERTE_DS')=='Shared-use Path' else 'Bike lane' if 'Striped' in str(p.get('BIKERTE_DS')) else 'Bike route'",
+"file": "pima_bike_routes_az",
+"source": "Pima County, AZ public map (link in a records reply), Dec 2026",
+"url": "https://gisdata.pima.gov/arcgis1/rest/services/GISOpenData/Transportation/MapServer/2"
+},
+{
+"h": "1c7a32f2662b",
+"kind": "Shared-use path",
+"where": "str(p.get('Status')).upper() in ('EXISTING','CURRENT') and str(p.get('CartoCode') or '')[:1] in ('2','3','5','8','9') and p.get('DesignatedUses')!='Pedestrian' and p.get('OtherRestrictions')!='Known Private Access' and p.get('MotorizedAllowed')!='Yes'",
+"name": "(lambda s: None if s.lower() in ('','none','null','<null>','n/a','na','unk','unknown','unnamed','untitled path','no name','trail','path','trails','paths','multiuse','multi-use','connector','connector path','connector trail','trail connector','access','shared use path','sidewalk','sidewalks','link','name unknown','unnamed trail','not applicable','not applicable or unknown','x','private','road','bike lane','tbd','future trail','other','spur','park path','city trail','internal trail','bike path','future','proposed','proposed trail','new trail','0','1','future development','future trail connection','\"d\"') or len(s)<3 or s.isdigit() or s.upper().startswith('NONE-') or any(x in s.lower() for x in ('unnamed','unknown','water trail','private r','private d',' track','future unnamed','walking trail','walking path','nature walk','equestrian')) else (' '.join((w if (any(c.isdigit() for c in w) and '-' in w) or w.strip('()') in ('NE','NW','SE','SW','US','SR','FM','SH','CR','CTH','STH','CSAH','II','III','BNSF','UPRR','YMCA','CSU','CU','ROW') else w.lower() if w[:1].isdigit() else w.capitalize()) for w in s.split()) if s.isupper() else ' '.join(s.split())))(str('Bonneville Shoreline Trail' if str(p.get('PrimaryName')).startswith(('BST','Boneville','Bonneville Shoreline')) else p.get('PrimaryName') or p.get('SystemName') or '').strip())",
+"kind_expr": "'Mountain bike trail' if str(p.get('CartoCode') or '')[:1] in ('2','5') and p.get('SurfaceType')!='Paved' else 'Shared-use path'",
+"file": "wasatch_trails_ut",
+"source": "Wasatch Front Regional Council, UT public map (link in a records reply), Dec 2026",
+"url": "https://services1.arcgis.com/taguadKoI1XFwivx/arcgis/rest/services/WCV2023Refresh_Parks_PublicSpaces/FeatureServer/12"
+},
+{
+"h": "2d9bb45db600",
+"kind": "Shared-use path",
+"where": "p.get('ProjectFun')=='Construction Ready'",
+"name": "(lambda s: None if s.lower() in ('','none','null','<null>','n/a','na','unk','unknown','unnamed','untitled path','no name','trail','path','trails','paths','multiuse','multi-use','connector','connector path','connector trail','trail connector','access','shared use path','sidewalk','sidewalks','link','name unknown','unnamed trail','not applicable','not applicable or unknown','x','private','road','bike lane','tbd','future trail','other','spur','park path','city trail','internal trail','bike path','future','proposed','proposed trail','new trail','0','1','future development','future trail connection','\"d\"') or len(s)<3 or s.isdigit() or s.upper().startswith('NONE-') or any(x in s.lower() for x in ('unnamed','unknown','water trail','private r','private d',' track','future unnamed','walking trail','walking path','nature walk','equestrian')) else (' '.join((w if (any(c.isdigit() for c in w) and '-' in w) or w.strip('()') in ('NE','NW','SE','SW','US','SR','FM','SH','CR','CTH','STH','CSAH','II','III','BNSF','UPRR','YMCA','CSU','CU','ROW') else w.lower() if w[:1].isdigit() else w.capitalize()) for w in s.split()) if s.isupper() else ' '.join(s.split())))(str(str(p.get('UTN_Name') or '').split(':')[0] or '').strip())",
+"planned": "True",
+"file": "utah_trail_network_funded_ut",
+"source": "Utah DOT (Utah Trail Network 2024 funded projects), UT public map (link in a records reply), Dec 2026",
+"url": "https://services.arcgis.com/pA2nEVnB6tquxgOW/arcgis/rest/services/UTN_Impact_Bike_WFL1/FeatureServer/0"
+},
+{
+"h": "3a4dbafe7f3c",
+"kind": "Shared-use path",
+"where": "str(p.get('phase')) in ('1','2','3') and p.get('improvement_type') not in ('Future Study Needed','Phased Implementation') and 'Conceptual' not in str(p.get('comment')) and 'End:' not in str(p.get('comment'))",
+"name": "(lambda s: None if s.lower() in ('','none','null','<null>','n/a','na','unk','unknown','unnamed','untitled path','no name','trail','path','trails','paths','multiuse','multi-use','connector','connector path','connector trail','trail connector','access','shared use path','sidewalk','sidewalks','link','name unknown','unnamed trail','not applicable','not applicable or unknown','x','private','road','bike lane','tbd','future trail','other','spur','park path','city trail','internal trail','bike path','future','proposed','proposed trail','new trail','0','1','future development','future trail connection','\"d\"') or len(s)<3 or s.isdigit() or s.upper().startswith('NONE-') or any(x in s.lower() for x in ('unnamed','unknown','water trail','private r','private d',' track','future unnamed','walking trail','walking path','nature walk','equestrian')) else (' '.join((w if (any(c.isdigit() for c in w) and '-' in w) or w.strip('()') in ('NE','NW','SE','SW','US','SR','FM','SH','CR','CTH','STH','CSAH','II','III','BNSF','UPRR','YMCA','CSU','CU','ROW') else w.lower() if w[:1].isdigit() else w.capitalize()) for w in s.split()) if s.isupper() else ' '.join(s.split())))(str(p.get('name') or '').strip())",
+"kind_expr": "'Shared-use path' if p.get('improvement_type') in ('Shared Use Path','Sidepath','Trail') else 'Bike lane' if 'Lane' in str(p.get('improvement_type')) and p.get('improvement_type')!='Shared Lane' else 'Bike route'",
+"planned": "True",
+"file": "wfrc_rtp2023_ut",
+"source": "Wasatch Front Regional Council, Regional Transportation Plan 2023-2050, UT public map (link in a records reply), Dec 2026",
+"url": "https://services1.arcgis.com/taguadKoI1XFwivx/arcgis/rest/services/2023_2050_RTP_Active_Transportation_Projects_lines/FeatureServer/0"
+},
+{
+"h": "73a552a36d97",
+"kind": "Shared-use path",
+"where": "True",
+"name": "(lambda s: None if s.lower() in ('','none','null','<null>','n/a','na','unk','unknown','unnamed','untitled path','no name','trail','path','trails','paths','multiuse','multi-use','connector','connector path','connector trail','trail connector','access','shared use path','sidewalk','sidewalks','link','name unknown','unnamed trail','not applicable','not applicable or unknown','x','private','road','bike lane','tbd','future trail','other','spur','park path','city trail','internal trail','bike path','future','proposed','proposed trail','new trail','0','1','future development','future trail connection','\"d\"') or len(s)<3 or s.isdigit() or s.upper().startswith('NONE-') or any(x in s.lower() for x in ('unnamed','unknown','water trail','private r','private d',' track','future unnamed','walking trail','walking path','nature walk','equestrian')) else (' '.join((w if (any(c.isdigit() for c in w) and '-' in w) or w.strip('()') in ('NE','NW','SE','SW','US','SR','FM','SH','CR','CTH','STH','CSAH','II','III','BNSF','UPRR','YMCA','CSU','CU','ROW') else w.lower() if w[:1].isdigit() else w.capitalize()) for w in s.split()) if s.isupper() else ' '.join(s.split())))(str(p.get('name') if 'Active Transportation' not in str(p.get('name')) else None or '').strip())",
+"kind_expr": "'Shared-use path' if 'Multi-Use' in str(p.get('Type')) else 'Bike lane' if 'Lane' in str(p.get('bike_type_text')) else 'Bike route'",
+"planned": "True",
+"file": "tooele_valley_rpo_ut",
+"source": "Tooele Valley RPO 2024 plan, UT public map (link in a records reply), Dec 2026",
+"url": "https://services1.arcgis.com/taguadKoI1XFwivx/arcgis/rest/services/TooeleValleyRPO2024_gdb/FeatureServer/2"
+},
+{
+"h": "9cf906aee916",
+"kind": "Shared-use path",
+"where": "p.get('ROADCYCLE')!='No' or p.get('MTBCYCLE')=='Yes'",
+"name": "(lambda s: None if s.lower() in ('','none','null','<null>','n/a','na','unk','unknown','unnamed','untitled path','no name','trail','path','trails','paths','multiuse','multi-use','connector','connector path','connector trail','trail connector','access','shared use path','sidewalk','sidewalks','link','name unknown','unnamed trail','not applicable','not applicable or unknown','x','private','road','bike lane','tbd','future trail','other','spur','park path','city trail','internal trail','bike path','future','proposed','proposed trail','new trail','0','1','future development','future trail connection','\"d\"') or len(s)<3 or s.isdigit() or s.upper().startswith('NONE-') or any(x in s.lower() for x in ('unnamed','unknown','water trail','private r','private d',' track','future unnamed','walking trail','walking path','nature walk','equestrian')) else (' '.join((w if (any(c.isdigit() for c in w) and '-' in w) or w.strip('()') in ('NE','NW','SE','SW','US','SR','FM','SH','CR','CTH','STH','CSAH','II','III','BNSF','UPRR','YMCA','CSU','CU','ROW') else w.lower() if w[:1].isdigit() else w.capitalize()) for w in s.split()) if s.isupper() else ' '.join(s.split())))(str(p.get('NAME') or '').strip())",
+"file": "washington_city_trails_ut",
+"source": "Washington City, UT public map (link in a records reply), Dec 2026",
+"url": "https://services2.arcgis.com/NdghJNs5zewWZRy3/ArcGIS/rest/services/Parks_and_Trails_View/FeatureServer/4"
+},
+{
+"h": "716df31eb2e8",
+"kind": "Shared-use path",
+"where": "p.get('HC_Status') in ('Existing','Programmed')",
+"name": "(lambda s: None if s.lower() in ('','none','null','<null>','n/a','na','unk','unknown','unnamed','untitled path','no name','trail','path','trails','paths','multiuse','multi-use','connector','connector path','connector trail','trail connector','access','shared use path','sidewalk','sidewalks','link','name unknown','unnamed trail','not applicable','not applicable or unknown','x','private','road','bike lane','tbd','future trail','other','spur','park path','city trail','internal trail','bike path','future','proposed','proposed trail','new trail','0','1','future development','future trail connection','\"d\"') or len(s)<3 or s.isdigit() or s.upper().startswith('NONE-') or any(x in s.lower() for x in ('unnamed','unknown','water trail','private r','private d',' track','future unnamed','walking trail','walking path','nature walk','equestrian')) else (' '.join((w if (any(c.isdigit() for c in w) and '-' in w) or w.strip('()') in ('NE','NW','SE','SW','US','SR','FM','SH','CR','CTH','STH','CSAH','II','III','BNSF','UPRR','YMCA','CSU','CU','ROW') else w.lower() if w[:1].isdigit() else w.capitalize()) for w in s.split()) if s.isupper() else ' '.join(s.split())))(str(p.get('Full_Name') or '').strip())",
+"kind_expr": "'Shared-use path' if p.get('HC_Class')=='Off-Street' else 'Bike lane' if 'Dedicated' in str(p.get('HC_Class')) else 'Bike route'",
+"planned": "p.get('HC_Status')=='Programmed'",
+"file": "houston_bikeways_tx",
+"source": "City of Houston, TX public map (link in a records reply), Dec 2026",
+"url": "https://mycity2.houstontx.gov/gisweb02/rest/services/HoustonMap/Transportation/MapServer/8"
+},
+{
+"h": "e787a22e6bf4",
+"kind": "Shared-use path",
+"where": "p.get('STATUS')=='Existing' and p.get('MP_SYMBLGY')!='Social Trail' and p.get('OWNER')!='None (Social)'",
+"name": "(lambda s: None if s.lower() in ('','none','null','<null>','n/a','na','unk','unknown','unnamed','untitled path','no name','trail','path','trails','paths','multiuse','multi-use','connector','connector path','connector trail','trail connector','access','shared use path','sidewalk','sidewalks','link','name unknown','unnamed trail','not applicable','not applicable or unknown','x','private','road','bike lane','tbd','future trail','other','spur','park path','city trail','internal trail','bike path','future','proposed','proposed trail','new trail','0','1','future development','future trail connection','\"d\"') or len(s)<3 or s.isdigit() or s.upper().startswith('NONE-') or any(x in s.lower() for x in ('unnamed','unknown','water trail','private r','private d',' track','future unnamed','walking trail','walking path','nature walk','equestrian')) else (' '.join((w if (any(c.isdigit() for c in w) and '-' in w) or w.strip('()') in ('NE','NW','SE','SW','US','SR','FM','SH','CR','CTH','STH','CSAH','II','III','BNSF','UPRR','YMCA','CSU','CU','ROW') else w.lower() if w[:1].isdigit() else w.capitalize()) for w in s.split()) if s.isupper() else ' '.join(s.split())))(str(p.get('NAME') or '').strip())",
+"kind_expr": "'Bike lane' if 'Bike Lane' in str(p.get('SURFACE'))+str(p.get('MP_SYMBLGY')) else 'Shared-use path'",
+"file": "parker_trails_co",
+"source": "Town of Parker, CO public map (link in a records reply), Dec 2026",
+"url": "https://services6.arcgis.com/gJ4Ua6egqE4IMu3C/arcgis/rest/services/POS_Trails_Overview_to_Web_Service/FeatureServer/1"
+},
+{
+"h": "75412ad42132",
+"kind": "Bike lane",
+"where": "True",
+"name": "(lambda s: None if s.lower() in ('','none','null','<null>','n/a','na','unk','unknown','unnamed','untitled path','no name','trail','path','trails','paths','multiuse','multi-use','connector','connector path','connector trail','trail connector','access','shared use path','sidewalk','sidewalks','link','name unknown','unnamed trail','not applicable','not applicable or unknown','x','private','road','bike lane','tbd','future trail','other','spur','park path','city trail','internal trail','bike path','future','proposed','proposed trail','new trail','0','1','future development','future trail connection','\"d\"') or len(s)<3 or s.isdigit() or s.upper().startswith('NONE-') or any(x in s.lower() for x in ('unnamed','unknown','water trail','private r','private d',' track','future unnamed','walking trail','walking path','nature walk','equestrian')) else (' '.join((w if (any(c.isdigit() for c in w) and '-' in w) or w.strip('()') in ('NE','NW','SE','SW','US','SR','FM','SH','CR','CTH','STH','CSAH','II','III','BNSF','UPRR','YMCA','CSU','CU','ROW') else w.lower() if w[:1].isdigit() else w.capitalize()) for w in s.split()) if s.isupper() else ' '.join(s.split())))(str(str(p.get('NAME') or '').replace(' Bike Lane','') or '').strip())",
+"file": "parker_bike_lanes_co",
+"source": "Town of Parker, CO public map (link in a records reply), Dec 2026",
+"url": "https://services6.arcgis.com/gJ4Ua6egqE4IMu3C/arcgis/rest/services/Parker_Trails_Map_Rebuild_WFL1/FeatureServer/18"
+},
+{
+"h": "d8c1d30de720",
+"kind": "bicycle_repair_station",
+"where": "p.get('SubType')=='Bike Fix Station'",
+"name": "(lambda s: None if s.lower() in ('','none','null','<null>','n/a','na','unk','unknown','unnamed','untitled path','no name','trail','path','trails','paths','multiuse','multi-use','connector','connector path','connector trail','trail connector','access','shared use path','sidewalk','sidewalks','link','name unknown','unnamed trail','not applicable','not applicable or unknown','x','private','road','bike lane','tbd','future trail','other','spur','park path','city trail','internal trail','bike path','future','proposed','proposed trail','new trail','0','1','future development','future trail connection','\"d\"') or len(s)<3 or s.isdigit() or s.upper().startswith('NONE-') or any(x in s.lower() for x in ('unnamed','unknown','water trail','private r','private d',' track','future unnamed','walking trail','walking path','nature walk','equestrian')) else (' '.join((w if (any(c.isdigit() for c in w) and '-' in w) or w.strip('()') in ('NE','NW','SE','SW','US','SR','FM','SH','CR','CTH','STH','CSAH','II','III','BNSF','UPRR','YMCA','CSU','CU','ROW') else w.lower() if w[:1].isdigit() else w.capitalize()) for w in s.split()) if s.isupper() else ' '.join(s.split())))(str((p.get('PropName') or 'Parker')+' bike repair station' or '').strip())",
+"file": "parker_bike_fix_co",
+"source": "Town of Parker, CO public map (link in a records reply), Dec 2026",
+"url": "https://services6.arcgis.com/gJ4Ua6egqE4IMu3C/arcgis/rest/services/Parker_Trails_Map_Rebuild_WFL1/FeatureServer/1"
+},
+{
+"h": "09b5e25f35ec",
+"kind": "Shared-use path",
+"where": "p.get('Status') in ('Open','Funded') and p.get('Trail_Type')!='Walking or Jogging Trail' and p.get('Owner')!='Private'",
+"name": "(lambda s: None if s.lower() in ('','none','null','<null>','n/a','na','unk','unknown','unnamed','untitled path','no name','trail','path','trails','paths','multiuse','multi-use','connector','connector path','connector trail','trail connector','access','shared use path','sidewalk','sidewalks','link','name unknown','unnamed trail','not applicable','not applicable or unknown','x','private','road','bike lane','tbd','future trail','other','spur','park path','city trail','internal trail','bike path','future','proposed','proposed trail','new trail','0','1','future development','future trail connection','\"d\"') or len(s)<3 or s.isdigit() or s.upper().startswith('NONE-') or any(x in s.lower() for x in ('unnamed','unknown','water trail','private r','private d',' track','future unnamed','walking trail','walking path','nature walk','equestrian')) else (' '.join((w if (any(c.isdigit() for c in w) and '-' in w) or w.strip('()') in ('NE','NW','SE','SW','US','SR','FM','SH','CR','CTH','STH','CSAH','II','III','BNSF','UPRR','YMCA','CSU','CU','ROW') else w.lower() if w[:1].isdigit() else w.capitalize()) for w in s.split()) if s.isupper() else ' '.join(s.split())))(str(p.get('Trail_Name') or '').strip())",
+"kind_expr": "'Mountain bike trail' if 'Mountain' in str(p.get('Trail_Type')) else 'Shared-use path' if any(x in str(p.get('Trail_Type')) for x in ('ath','Trail','Cycle Track')) else 'Bike lane' if 'Lane' in str(p.get('Trail_Type')) else 'Bike route'",
+"planned": "p.get('Status')=='Funded'",
+"file": "cedar_rapids_trails_ia",
+"source": "City of Cedar Rapids / Corridor MPO, IA public map (link in a records reply), Dec 2026",
+"url": "https://crgis.cedar-rapids.org/arcgis/rest/services/Maps/Public_Works/MapServer/77"
+},
+{
+"h": "4a820100f2c2",
+"kind": "Shared-use path",
+"where": "p.get('Status') in ('Planned','Funded') and str(p.get('Trail_Type'))!='Walking or Jogging Trail'",
+"name": "(lambda s: None if s.lower() in ('','none','null','<null>','n/a','na','unk','unknown','unnamed','untitled path','no name','trail','path','trails','paths','multiuse','multi-use','connector','connector path','connector trail','trail connector','access','shared use path','sidewalk','sidewalks','link','name unknown','unnamed trail','not applicable','not applicable or unknown','x','private','road','bike lane','tbd','future trail','other','spur','park path','city trail','internal trail','bike path','future','proposed','proposed trail','new trail','0','1','future development','future trail connection','\"d\"') or len(s)<3 or s.isdigit() or s.upper().startswith('NONE-') or any(x in s.lower() for x in ('unnamed','unknown','water trail','private r','private d',' track','future unnamed','walking trail','walking path','nature walk','equestrian')) else (' '.join((w if (any(c.isdigit() for c in w) and '-' in w) or w.strip('()') in ('NE','NW','SE','SW','US','SR','FM','SH','CR','CTH','STH','CSAH','II','III','BNSF','UPRR','YMCA','CSU','CU','ROW') else w.lower() if w[:1].isdigit() else w.capitalize()) for w in s.split()) if s.isupper() else ' '.join(s.split())))(str(p.get('Trail_Name') or '').strip())",
+"kind_expr": "'Mountain bike trail' if 'Mountain' in str(p.get('Trail_Type')) else 'Shared-use path' if any(x in str(p.get('Trail_Type')) for x in ('ath','Trail','Cycle Track')) else 'Bike lane' if 'Lane' in str(p.get('Trail_Type')) else 'Bike route'",
+"planned": "True",
+"file": "cedar_rapids_long_range_ia",
+"source": "City of Cedar Rapids Long Range Plan, IA public map (link in a records reply), Dec 2026",
+"url": "https://crgis.cedar-rapids.org/arcgis/rest/services/Maps/Public_Works/MapServer/101"
+},
+{
+"h": "3d1e1ddaeb5b",
+"kind": "bicycle_parking",
+"where": "p.get('Pub_Pri')=='Public'",
+"name": "(lambda s: None if s.lower() in ('','none','null','<null>','n/a','na','unk','unknown','unnamed','untitled path','no name','trail','path','trails','paths','multiuse','multi-use','connector','connector path','connector trail','trail connector','access','shared use path','sidewalk','sidewalks','link','name unknown','unnamed trail','not applicable','not applicable or unknown','x','private','road','bike lane','tbd','future trail','other','spur','park path','city trail','internal trail','bike path','future','proposed','proposed trail','new trail','0','1','future development','future trail connection','\"d\"') or len(s)<3 or s.isdigit() or s.upper().startswith('NONE-') or any(x in s.lower() for x in ('unnamed','unknown','water trail','private r','private d',' track','future unnamed','walking trail','walking path','nature walk','equestrian')) else (' '.join((w if (any(c.isdigit() for c in w) and '-' in w) or w.strip('()') in ('NE','NW','SE','SW','US','SR','FM','SH','CR','CTH','STH','CSAH','II','III','BNSF','UPRR','YMCA','CSU','CU','ROW') else w.lower() if w[:1].isdigit() else w.capitalize()) for w in s.split()) if s.isupper() else ' '.join(s.split())))(str(p.get('Name') or '').strip())",
+"cap": "int(float(p.get('Num_Spaces') or 0)) or None",
+"file": "corridor_mpo_bike_parking_ia",
+"source": "Corridor MPO (Cedar Rapids), IA public map (link in a records reply), Dec 2026",
+"url": "https://services1.arcgis.com/WvwdtVyp14hinaBs/arcgis/rest/services/MPOBike_Parking/FeatureServer/0"
+},
+{
+"h": "50c9c970d2f0",
+"kind": "Shared-use path",
+"where": "' RA' not in ' '+str(p.get('road_name')) or 'RAMONA' in str(p.get('road_name'))",
+"name": "(lambda s: None if s.lower() in ('','none','null','<null>','n/a','na','unk','unknown','unnamed','untitled path','no name','trail','path','trails','paths','multiuse','multi-use','connector','connector path','connector trail','trail connector','access','shared use path','sidewalk','sidewalks','link','name unknown','unnamed trail','not applicable','not applicable or unknown','x','private','road','bike lane','tbd','future trail','other','spur','park path','city trail','internal trail','bike path','future','proposed','proposed trail','new trail','0','1','future development','future trail connection','\"d\"') or len(s)<3 or s.isdigit() or s.upper().startswith('NONE-') or any(x in s.lower() for x in ('unnamed','unknown','water trail','private r','private d',' track','future unnamed','walking trail','walking path','nature walk','equestrian')) else (' '.join((w if (any(c.isdigit() for c in w) and '-' in w) or w.strip('()') in ('NE','NW','SE','SW','US','SR','FM','SH','CR','CTH','STH','CSAH','II','III','BNSF','UPRR','YMCA','CSU','CU','ROW') else w.lower() if w[:1].isdigit() else w.capitalize()) for w in s.split()) if s.isupper() else ' '.join(s.split())))(str(p.get('road_name') if p.get('road_name') not in ('PATH','MULTI-USE PATH') else None or '').strip())",
+"kind_expr": "{'1':'Shared-use path','2':'Bike lane','3':'Bike route','4':'Bike lane','5':'Bike route'}.get(str(p.get('bike_class')))",
+"file": "sandag_bikeways_ca",
+"source": "SANDAG (San Diego region), CA public map (link in a records reply), Dec 2026",
+"url": "https://services1.arcgis.com/SIYkiqjmENweC50g/arcgis/rest/services/Bikeways_(SANDAG)/FeatureServer/0"
+},
+{
+"h": "ea633f4725a9",
+"kind": "Mountain bike trail",
+"where": "p.get('Use_Type') in ('Multi-Use','Hike-Bike')",
+"name": "(lambda s: None if s.lower() in ('','none','null','<null>','n/a','na','unk','unknown','unnamed','untitled path','no name','trail','path','trails','paths','multiuse','multi-use','connector','connector path','connector trail','trail connector','access','shared use path','sidewalk','sidewalks','link','name unknown','unnamed trail','not applicable','not applicable or unknown','x','private','road','bike lane','tbd','future trail','other','spur','park path','city trail','internal trail','bike path','future','proposed','proposed trail','new trail','0','1','future development','future trail connection','\"d\"') or len(s)<3 or s.isdigit() or s.upper().startswith('NONE-') or any(x in s.lower() for x in ('unnamed','unknown','water trail','private r','private d',' track','future unnamed','walking trail','walking path','nature walk','equestrian')) else (' '.join((w if (any(c.isdigit() for c in w) and '-' in w) or w.strip('()') in ('NE','NW','SE','SW','US','SR','FM','SH','CR','CTH','STH','CSAH','II','III','BNSF','UPRR','YMCA','CSU','CU','ROW') else w.lower() if w[:1].isdigit() else w.capitalize()) for w in s.split()) if s.isupper() else ' '.join(s.split())))(str(p.get('Trail_Name') or p.get('OS_Area') or '').strip())",
+"file": "san_diego_open_space_trails_ca",
+"source": "City of San Diego Parks & Recreation (open space trails), CA public map (link in a records reply), Dec 2026",
+"url": "https://services1.arcgis.com/SIYkiqjmENweC50g/arcgis/rest/services/TRAILS_OPEN_SPACE_SD/FeatureServer/0"
+},
+{
+"h": "07b885673796",
+"kind": "Mountain bike trail",
+"where": "p.get('TYPE')=='Multi-use Trail' and p.get('PUBLIC_ACC')=='Yes'",
+"name": "(lambda s: None if s.lower() in ('','none','null','<null>','n/a','na','unk','unknown','unnamed','untitled path','no name','trail','path','trails','paths','multiuse','multi-use','connector','connector path','connector trail','trail connector','access','shared use path','sidewalk','sidewalks','link','name unknown','unnamed trail','not applicable','not applicable or unknown','x','private','road','bike lane','tbd','future trail','other','spur','park path','city trail','internal trail','bike path','future','proposed','proposed trail','new trail','0','1','future development','future trail connection','\"d\"') or len(s)<3 or s.isdigit() or s.upper().startswith('NONE-') or any(x in s.lower() for x in ('unnamed','unknown','water trail','private r','private d',' track','future unnamed','walking trail','walking path','nature walk','equestrian')) else (' '.join((w if (any(c.isdigit() for c in w) and '-' in w) or w.strip('()') in ('NE','NW','SE','SW','US','SR','FM','SH','CR','CTH','STH','CSAH','II','III','BNSF','UPRR','YMCA','CSU','CU','ROW') else w.lower() if w[:1].isdigit() else w.capitalize()) for w in s.split()) if s.isupper() else ' '.join(s.split())))(str(p.get('TRAIL_NAME') or p.get('PARK_NAME') or p.get('PARK') or '').strip())",
+"file": "san_diego_county_parks_ca",
+"source": "San Diego County Parks & Recreation, CA public map (link in a records reply), Dec 2026",
+"url": "https://services1.arcgis.com/SIYkiqjmENweC50g/arcgis/rest/services/DPR_TRAIL/FeatureServer/0"
+},
+{
+"h": "9a33a93d4783",
+"kind": "Shared-use path",
+"where": "p.get('Use_')=='Shared' and 'Marsh View' not in str(p.get('ALTNAME'))",
+"name": "(lambda s: None if s.lower() in ('','none','null','<null>','n/a','na','unk','unknown','unnamed','untitled path','no name','trail','path','trails','paths','multiuse','multi-use','connector','connector path','connector trail','trail connector','access','shared use path','sidewalk','sidewalks','link','name unknown','unnamed trail','not applicable','not applicable or unknown','x','private','road','bike lane','tbd','future trail','other','spur','park path','city trail','internal trail','bike path','future','proposed','proposed trail','new trail','0','1','future development','future trail connection','\"d\"') or len(s)<3 or s.isdigit() or s.upper().startswith('NONE-') or any(x in s.lower() for x in ('unnamed','unknown','water trail','private r','private d',' track','future unnamed','walking trail','walking path','nature walk','equestrian')) else (' '.join((w if (any(c.isdigit() for c in w) and '-' in w) or w.strip('()') in ('NE','NW','SE','SW','US','SR','FM','SH','CR','CTH','STH','CSAH','II','III','BNSF','UPRR','YMCA','CSU','CU','ROW') else w.lower() if w[:1].isdigit() else w.capitalize()) for w in s.split()) if s.isupper() else ' '.join(s.split())))(str(p.get('ALTNAME') or '').strip())",
+"kind_expr": "'Shared-use path'",
+"planned": "p.get('Status')=='Programmed'",
+"file": "la_crosse_trails_wi",
+"source": "La Crosse Area Planning Committee, WI public map (link in a records reply), Dec 2026",
+"url": "https://services.arcgis.com/YTojcvpJ9GpgYxjF/arcgis/rest/services/MPA_Trails_August_2022/FeatureServer/0"
+},
+{
+"h": "d680d26b090b",
+"kind": "Bike lane",
+"where": "True",
+"name": "(lambda s: None if s.lower() in ('','none','null','<null>','n/a','na','unk','unknown','unnamed','untitled path','no name','trail','path','trails','paths','multiuse','multi-use','connector','connector path','connector trail','trail connector','access','shared use path','sidewalk','sidewalks','link','name unknown','unnamed trail','not applicable','not applicable or unknown','x','private','road','bike lane','tbd','future trail','other','spur','park path','city trail','internal trail','bike path','future','proposed','proposed trail','new trail','0','1','future development','future trail connection','\"d\"') or len(s)<3 or s.isdigit() or s.upper().startswith('NONE-') or any(x in s.lower() for x in ('unnamed','unknown','water trail','private r','private d',' track','future unnamed','walking trail','walking path','nature walk','equestrian')) else (' '.join((w if (any(c.isdigit() for c in w) and '-' in w) or w.strip('()') in ('NE','NW','SE','SW','US','SR','FM','SH','CR','CTH','STH','CSAH','II','III','BNSF','UPRR','YMCA','CSU','CU','ROW') else w.lower() if w[:1].isdigit() else w.capitalize()) for w in s.split()) if s.isupper() else ' '.join(s.split())))(str(p.get('Local') or '').strip())",
+"file": "la_crosse_bike_lanes_wi",
+"source": "La Crosse Area Planning Committee, WI public map (link in a records reply), Dec 2026",
+"url": "https://services.arcgis.com/YTojcvpJ9GpgYxjF/arcgis/rest/services/Bike_Facilities/FeatureServer/0"
+},
+{
+"h": "13cc36c41f17",
+"kind": "Mountain bike trail",
+"where": "str(p.get('MTBCYCLE')).lower()=='yes'",
+"name": "(lambda s: None if s.lower() in ('','none','null','<null>','n/a','na','unk','unknown','unnamed','untitled path','no name','trail','path','trails','paths','multiuse','multi-use','connector','connector path','connector trail','trail connector','access','shared use path','sidewalk','sidewalks','link','name unknown','unnamed trail','not applicable','not applicable or unknown','x','private','road','bike lane','tbd','future trail','other','spur','park path','city trail','internal trail','bike path','future','proposed','proposed trail','new trail','0','1','future development','future trail connection','\"d\"') or len(s)<3 or s.isdigit() or s.upper().startswith('NONE-') or any(x in s.lower() for x in ('unnamed','unknown','water trail','private r','private d',' track','future unnamed','walking trail','walking path','nature walk','equestrian')) else (' '.join((w if (any(c.isdigit() for c in w) and '-' in w) or w.strip('()') in ('NE','NW','SE','SW','US','SR','FM','SH','CR','CTH','STH','CSAH','II','III','BNSF','UPRR','YMCA','CSU','CU','ROW') else w.lower() if w[:1].isdigit() else w.capitalize()) for w in s.split()) if s.isupper() else ' '.join(s.split())))(str(p.get('NAME') or '').strip())",
+"file": "la_crosse_county_trails_wi",
+"source": "La Crosse County, WI public map (link in a records reply), Dec 2026",
+"url": "https://services.arcgis.com/YTojcvpJ9GpgYxjF/arcgis/rest/services/Sidewalk_Inventory_WFL1/FeatureServer/10"
+},
+{
+"h": "f24a04dc03af",
+"kind": "Shared-use path",
+"where": "True",
+"name": "(lambda s: None if s.lower() in ('','none','null','<null>','n/a','na','unk','unknown','unnamed','untitled path','no name','trail','path','trails','paths','multiuse','multi-use','connector','connector path','connector trail','trail connector','access','shared use path','sidewalk','sidewalks','link','name unknown','unnamed trail','not applicable','not applicable or unknown','x','private','road','bike lane','tbd','future trail','other','spur','park path','city trail','internal trail','bike path','future','proposed','proposed trail','new trail','0','1','future development','future trail connection','\"d\"') or len(s)<3 or s.isdigit() or s.upper().startswith('NONE-') or any(x in s.lower() for x in ('unnamed','unknown','water trail','private r','private d',' track','future unnamed','walking trail','walking path','nature walk','equestrian')) else (' '.join((w if (any(c.isdigit() for c in w) and '-' in w) or w.strip('()') in ('NE','NW','SE','SW','US','SR','FM','SH','CR','CTH','STH','CSAH','II','III','BNSF','UPRR','YMCA','CSU','CU','ROW') else w.lower() if w[:1].isdigit() else w.capitalize()) for w in s.split()) if s.isupper() else ' '.join(s.split())))(str(str(p.get('ProjDesc') or '').replace('City of La Crosse, ','').split(',')[0] or '').strip())",
+"planned": "True",
+"file": "la_crosse_planned_wi",
+"source": "La Crosse Area Planning Committee, WI public map (link in a records reply), Dec 2026",
+"url": "https://services.arcgis.com/YTojcvpJ9GpgYxjF/arcgis/rest/services/Planned_Bike_Facilities_WFL1/FeatureServer/1"
+},
+{
+"h": "648b89551371",
+"kind": "bicycle_rental",
+"where": "p.get('Amen_Type')=='Bike Share'",
+"name": "(lambda s: None if s.lower() in ('','none','null','<null>','n/a','na','unk','unknown','unnamed','untitled path','no name','trail','path','trails','paths','multiuse','multi-use','connector','connector path','connector trail','trail connector','access','shared use path','sidewalk','sidewalks','link','name unknown','unnamed trail','not applicable','not applicable or unknown','x','private','road','bike lane','tbd','future trail','other','spur','park path','city trail','internal trail','bike path','future','proposed','proposed trail','new trail','0','1','future development','future trail connection','\"d\"') or len(s)<3 or s.isdigit() or s.upper().startswith('NONE-') or any(x in s.lower() for x in ('unnamed','unknown','water trail','private r','private d',' track','future unnamed','walking trail','walking path','nature walk','equestrian')) else (' '.join((w if (any(c.isdigit() for c in w) and '-' in w) or w.strip('()') in ('NE','NW','SE','SW','US','SR','FM','SH','CR','CTH','STH','CSAH','II','III','BNSF','UPRR','YMCA','CSU','CU','ROW') else w.lower() if w[:1].isdigit() else w.capitalize()) for w in s.split()) if s.isupper() else ' '.join(s.split())))(str('Drift Cycle bike share' or '').strip())",
+"file": "la_crosse_bike_share_wi",
+"source": "La Crosse Area Planning Committee, WI public map (link in a records reply), Dec 2026",
+"url": "https://services.arcgis.com/YTojcvpJ9GpgYxjF/arcgis/rest/services/Regional_Bike_Amenities/FeatureServer/42"
+},
+{
+"h": "2497def28d14",
+"kind": "Shared-use path",
+"where": "p.get('Bikes_Allowed')=='Yes' and p.get('Owner')!='Private'",
+"name": "(lambda s: None if s.lower() in ('','none','null','<null>','n/a','na','unk','unknown','unnamed','untitled path','no name','trail','path','trails','paths','multiuse','multi-use','connector','connector path','connector trail','trail connector','access','shared use path','sidewalk','sidewalks','link','name unknown','unnamed trail','not applicable','not applicable or unknown','x','private','road','bike lane','tbd','future trail','other','spur','park path','city trail','internal trail','bike path','future','proposed','proposed trail','new trail','0','1','future development','future trail connection','\"d\"') or len(s)<3 or s.isdigit() or s.upper().startswith('NONE-') or any(x in s.lower() for x in ('unnamed','unknown','water trail','private r','private d',' track','future unnamed','walking trail','walking path','nature walk','equestrian')) else (' '.join((w if (any(c.isdigit() for c in w) and '-' in w) or w.strip('()') in ('NE','NW','SE','SW','US','SR','FM','SH','CR','CTH','STH','CSAH','II','III','BNSF','UPRR','YMCA','CSU','CU','ROW') else w.lower() if w[:1].isdigit() else w.capitalize()) for w in s.split()) if s.isupper() else ' '.join(s.split())))(str(p.get('Name') or '').strip())",
+"kind_expr": "'Shared-use path' if 'Paved' in str(p.get('Classification')) else 'Mountain bike trail'",
+"file": "draper_trails_ut",
+"source": "Draper City, UT public map (link in a records reply), Dec 2026",
+"url": "https://services2.arcgis.com/nAPVXppTJAHM40Se/arcgis/rest/services/DC_Trails/FeatureServer/14"
+},
+{
+"h": "2980fcf8644d",
+"kind": "Shared-use path",
+"where": "p.get('SURF_TYPE')!='Future Trail'",
+"name": "(lambda s: None if s.lower() in ('','none','null','<null>','n/a','na','unk','unknown','unnamed','untitled path','no name','trail','path','trails','paths','multiuse','multi-use','connector','connector path','connector trail','trail connector','access','shared use path','sidewalk','sidewalks','link','name unknown','unnamed trail','not applicable','not applicable or unknown','x','private','road','bike lane','tbd','future trail','other','spur','park path','city trail','internal trail','bike path','future','proposed','proposed trail','new trail','0','1','future development','future trail connection','\"d\"') or len(s)<3 or s.isdigit() or s.upper().startswith('NONE-') or any(x in s.lower() for x in ('unnamed','unknown','water trail','private r','private d',' track','future unnamed','walking trail','walking path','nature walk','equestrian')) else (' '.join((w if (any(c.isdigit() for c in w) and '-' in w) or w.strip('()') in ('NE','NW','SE','SW','US','SR','FM','SH','CR','CTH','STH','CSAH','II','III','BNSF','UPRR','YMCA','CSU','CU','ROW') else w.lower() if w[:1].isdigit() else w.capitalize()) for w in s.split()) if s.isupper() else ' '.join(s.split())))(str(p.get('NAME') or p.get('ROAD_NAME') or '').strip())",
+"file": "siouxland_trails_ia",
+"source": "SIMPCO MPO (Sioux City area), IA-NE-SD public map (link in a records reply), Dec 2026",
+"url": "https://services2.arcgis.com/bkn2Iggl17h4nJww/arcgis/rest/services/Existing_Future_Trail/FeatureServer/2"
+},
+{
+"h": "dde1e2d3b38a",
+"kind": "Mountain bike trail",
+"where": "p.get('TYPE')=='Mountain Bike Trail'",
+"name": "(lambda s: None if s.lower() in ('','none','null','<null>','n/a','na','unk','unknown','unnamed','untitled path','no name','trail','path','trails','paths','multiuse','multi-use','connector','connector path','connector trail','trail connector','access','shared use path','sidewalk','sidewalks','link','name unknown','unnamed trail','not applicable','not applicable or unknown','x','private','road','bike lane','tbd','future trail','other','spur','park path','city trail','internal trail','bike path','future','proposed','proposed trail','new trail','0','1','future development','future trail connection','\"d\"') or len(s)<3 or s.isdigit() or s.upper().startswith('NONE-') or any(x in s.lower() for x in ('unnamed','unknown','water trail','private r','private d',' track','future unnamed','walking trail','walking path','nature walk','equestrian')) else (' '.join((w if (any(c.isdigit() for c in w) and '-' in w) or w.strip('()') in ('NE','NW','SE','SW','US','SR','FM','SH','CR','CTH','STH','CSAH','II','III','BNSF','UPRR','YMCA','CSU','CU','ROW') else w.lower() if w[:1].isdigit() else w.capitalize()) for w in s.split()) if s.isupper() else ' '.join(s.split())))(str(p.get('NAME') or p.get('LAB') or '').strip())",
+"file": "siouxland_mtb_ia",
+"source": "SIMPCO MPO (Sioux City area), IA-NE-SD public map (link in a records reply), Dec 2026",
+"url": "https://services2.arcgis.com/bkn2Iggl17h4nJww/arcgis/rest/services/Mountain_Bike_Hiking_Trail/FeatureServer/2"
+},
+{
+"h": "8480f11ea0d0",
+"kind": "Shared-use path",
+"where": "'rogrammed' in str(p.get('FT_PROJ_YR')) or '20' in str(p.get('FT_PROJ_YR'))",
+"name": "(lambda s: None if s.lower() in ('','none','null','<null>','n/a','na','unk','unknown','unnamed','untitled path','no name','trail','path','trails','paths','multiuse','multi-use','connector','connector path','connector trail','trail connector','access','shared use path','sidewalk','sidewalks','link','name unknown','unnamed trail','not applicable','not applicable or unknown','x','private','road','bike lane','tbd','future trail','other','spur','park path','city trail','internal trail','bike path','future','proposed','proposed trail','new trail','0','1','future development','future trail connection','\"d\"') or len(s)<3 or s.isdigit() or s.upper().startswith('NONE-') or any(x in s.lower() for x in ('unnamed','unknown','water trail','private r','private d',' track','future unnamed','walking trail','walking path','nature walk','equestrian')) else (' '.join((w if (any(c.isdigit() for c in w) and '-' in w) or w.strip('()') in ('NE','NW','SE','SW','US','SR','FM','SH','CR','CTH','STH','CSAH','II','III','BNSF','UPRR','YMCA','CSU','CU','ROW') else w.lower() if w[:1].isdigit() else w.capitalize()) for w in s.split()) if s.isupper() else ' '.join(s.split())))(str(p.get('NAME') or '').strip())",
+"planned": "True",
+"file": "siouxland_planned_ia",
+"source": "SIMPCO MPO (Sioux City area), IA-NE-SD public map (link in a records reply), Dec 2026",
+"url": "https://services2.arcgis.com/bkn2Iggl17h4nJww/arcgis/rest/services/Existing_Future_Trail/FeatureServer/1"
+},
+{
+"h": "a96974a7fcb1",
+"kind": "Bike route",
+"where": "p.get('TYPE') in ('Existing Shared','Existing Bike Lane','Proposed Bike Lane') or str(p.get('TYPE')).startswith('Programmed')",
+"name": "((lambda s: None if s.lower() in ('','none','null','<null>','n/a','na','unk','unknown','unnamed','untitled path','no name','trail','path','trails','paths','multiuse','multi-use','connector','connector path','connector trail','trail connector','access','shared use path','sidewalk','sidewalks','link','name unknown','unnamed trail','not applicable','not applicable or unknown','x','private','road','bike lane','tbd','future trail','other','spur','park path','city trail','internal trail','bike path','future','proposed','proposed trail','new trail','0','1','future development','future trail connection','\"d\"') or len(s)<3 or s.isdigit() or s.upper().startswith('NONE-') or any(x in s.lower() for x in ('unnamed','unknown','water trail','private r','private d',' track','future unnamed','walking trail','walking path','nature walk','equestrian')) else (' '.join((w if (any(c.isdigit() for c in w) and '-' in w) or w.strip('()') in ('NE','NW','SE','SW','US','SR','FM','SH','CR','CTH','STH','CSAH','II','III','BNSF','UPRR','YMCA','CSU','CU','ROW') else w.lower() if w[:1].isdigit() else w.capitalize()) for w in s.split()) if s.isupper() else ' '.join(s.split())))(str(p.get('NAME') if p.get('Roadname')=='Off-Street Trail' else None or '').strip())) or (lambda n: n and n+' bike route')((lambda s: None if s.lower() in ('','none','null','<null>','n/a','na','unk','unknown','unnamed','untitled path','no name','trail','path','trails','paths','multiuse','multi-use','connector','connector path','connector trail','trail connector','access','shared use path','sidewalk','sidewalks','link','name unknown','unnamed trail','not applicable','not applicable or unknown','x','private','road','bike lane','tbd','future trail','other','spur','park path','city trail','internal trail','bike path','future','proposed','proposed trail','new trail','0','1','future development','future trail connection','\"d\"') or len(s)<3 or s.isdigit() or s.upper().startswith('NONE-') or any(x in s.lower() for x in ('unnamed','unknown','water trail','private r','private d',' track','future unnamed','walking trail','walking path','nature walk','equestrian')) else (' '.join((w if (any(c.isdigit() for c in w) and '-' in w) or w.strip('()') in ('NE','NW','SE','SW','US','SR','FM','SH','CR','CTH','STH','CSAH','II','III','BNSF','UPRR','YMCA','CSU','CU','ROW') else w.lower() if w[:1].isdigit() else w.capitalize()) for w in s.split()) if s.isupper() else ' '.join(s.split())))(str(p.get('Roadname') if p.get('Roadname')!='Off-Street Trail' else None or '').strip()))",
+"kind_expr": "'Shared-use path' if 'Trail' in str(p.get('TYPE')) else 'Bike lane' if 'Lane' in str(p.get('TYPE')) else 'Bike route'",
+"planned": "'Existing' not in str(p.get('TYPE'))",
+"file": "siouxland_onstreet_ia",
+"source": "SIMPCO MPO (Sioux City area), IA-NE-SD public map (link in a records reply), Dec 2026",
+"url": "https://services2.arcgis.com/bkn2Iggl17h4nJww/arcgis/rest/services/Sioux_City_Metro_Trail_System_2024/FeatureServer/0"
+},
+{
+"h": "f852a5e745e0",
+"kind": "bicycle_repair_station",
+"where": "True",
+"name": "'Bike air station'",
+"file": "siouxland_bike_air_ia",
+"source": "SIMPCO MPO (Sioux City area), IA-NE-SD public map (link in a records reply), Dec 2026",
+"url": "https://services2.arcgis.com/bkn2Iggl17h4nJww/arcgis/rest/services/Siouxland_Trails_WFL1/FeatureServer/6"
+},
+{
+"h": "77bbe2f7d4cd",
+"kind": "Shared-use path",
+"where": "True",
+"name": "(lambda s: None if s.lower() in ('','none','null','<null>','n/a','na','unk','unknown','unnamed','untitled path','no name','trail','path','trails','paths','multiuse','multi-use','connector','connector path','connector trail','trail connector','access','shared use path','sidewalk','sidewalks','link','name unknown','unnamed trail','not applicable','not applicable or unknown','x','private','road','bike lane','tbd','future trail','other','spur','park path','city trail','internal trail','bike path','future','proposed','proposed trail','new trail','0','1','future development','future trail connection','\"d\"') or len(s)<3 or s.isdigit() or s.upper().startswith('NONE-') or any(x in s.lower() for x in ('unnamed','unknown','water trail','private r','private d',' track','future unnamed','walking trail','walking path','nature walk','equestrian')) else (' '.join((w if (any(c.isdigit() for c in w) and '-' in w) or w.strip('()') in ('NE','NW','SE','SW','US','SR','FM','SH','CR','CTH','STH','CSAH','II','III','BNSF','UPRR','YMCA','CSU','CU','ROW') else w.lower() if w[:1].isdigit() else w.capitalize()) for w in s.split()) if s.isupper() else ' '.join(s.split())))(str(str(p.get('Name') or '').replace(' BIKE LANE','') or '').strip())",
+"kind_expr": "'Bike route' if 'SHARED LANE' in str(p.get('Fac_Ty')) else 'Bike lane' if 'LANE' in str(p.get('Fac_Ty')) else 'Shared-use path'",
+"file": "sugar_land_bikeways_tx",
+"source": "City of Sugar Land, TX public map (link in a records reply), Dec 2026",
+"url": "https://services3.arcgis.com/5y1dsBktpYbLnFYi/arcgis/rest/services/Existing_Bikeways/FeatureServer/0"
+},
+{
+"h": "031bcd1eb4bc",
+"kind": "Shared-use path",
+"where": "True",
+"name": "(lambda s: None if s.lower() in ('','none','null','<null>','n/a','na','unk','unknown','unnamed','untitled path','no name','trail','path','trails','paths','multiuse','multi-use','connector','connector path','connector trail','trail connector','access','shared use path','sidewalk','sidewalks','link','name unknown','unnamed trail','not applicable','not applicable or unknown','x','private','road','bike lane','tbd','future trail','other','spur','park path','city trail','internal trail','bike path','future','proposed','proposed trail','new trail','0','1','future development','future trail connection','\"d\"') or len(s)<3 or s.isdigit() or s.upper().startswith('NONE-') or any(x in s.lower() for x in ('unnamed','unknown','water trail','private r','private d',' track','future unnamed','walking trail','walking path','nature walk','equestrian')) else (' '.join((w if (any(c.isdigit() for c in w) and '-' in w) or w.strip('()') in ('NE','NW','SE','SW','US','SR','FM','SH','CR','CTH','STH','CSAH','II','III','BNSF','UPRR','YMCA','CSU','CU','ROW') else w.lower() if w[:1].isdigit() else w.capitalize()) for w in s.split()) if s.isupper() else ' '.join(s.split())))(str(p.get('Name') or '').strip())",
+"kind_expr": "'Shared-use path' if 'TRAIL' in str(p.get('Fac_Rec1')) else 'Bike lane'",
+"planned": "True",
+"file": "sugar_land_planned_tx",
+"source": "City of Sugar Land Hike & Bike / Town Center plan, TX public map (link in a records reply), Dec 2026",
+"url": "https://services3.arcgis.com/5y1dsBktpYbLnFYi/arcgis/rest/services/Proposed_Bikeways_and_Trails/FeatureServer/0"
+},
+{
+"h": "3fbe1e521668",
+"kind": "Mountain bike trail",
+"where": "p.get('MTBCYCLE')=='Yes' or p.get('ROADCYCLE')=='Yes'",
+"name": "(lambda s: None if s.lower() in ('','none','null','<null>','n/a','na','unk','unknown','unnamed','untitled path','no name','trail','path','trails','paths','multiuse','multi-use','connector','connector path','connector trail','trail connector','access','shared use path','sidewalk','sidewalks','link','name unknown','unnamed trail','not applicable','not applicable or unknown','x','private','road','bike lane','tbd','future trail','other','spur','park path','city trail','internal trail','bike path','future','proposed','proposed trail','new trail','0','1','future development','future trail connection','\"d\"') or len(s)<3 or s.isdigit() or s.upper().startswith('NONE-') or any(x in s.lower() for x in ('unnamed','unknown','water trail','private r','private d',' track','future unnamed','walking trail','walking path','nature walk','equestrian')) else (' '.join((w if (any(c.isdigit() for c in w) and '-' in w) or w.strip('()') in ('NE','NW','SE','SW','US','SR','FM','SH','CR','CTH','STH','CSAH','II','III','BNSF','UPRR','YMCA','CSU','CU','ROW') else w.lower() if w[:1].isdigit() else w.capitalize()) for w in s.split()) if s.isupper() else ' '.join(s.split())))(str(p.get('NAME') or '').strip())",
+"kind_expr": "'Shared-use path' if 'Paved' in str(p.get('MAIN_TYPE')) else 'Mountain bike trail'",
+"file": "loveland_natural_areas_co",
+"source": "City of Loveland, CO public map (link in a records reply), Dec 2026",
+"url": "https://mapserv.cityofloveland.org/arcgis/rest/services/layers/NaturalAreaParkTrails/MapServer/0"
+},
+{
+"h": "ab434ce94df5",
+"kind": "Bike route",
+"where": "True",
+"name": "(lambda s: None if s.lower() in ('','none','null','<null>','n/a','na','unk','unknown','unnamed','untitled path','no name','trail','path','trails','paths','multiuse','multi-use','connector','connector path','connector trail','trail connector','access','shared use path','sidewalk','sidewalks','link','name unknown','unnamed trail','not applicable','not applicable or unknown','x','private','road','bike lane','tbd','future trail','other','spur','park path','city trail','internal trail','bike path','future','proposed','proposed trail','new trail','0','1','future development','future trail connection','\"d\"') or len(s)<3 or s.isdigit() or s.upper().startswith('NONE-') or any(x in s.lower() for x in ('unnamed','unknown','water trail','private r','private d',' track','future unnamed','walking trail','walking path','nature walk','equestrian')) else (' '.join((w if (any(c.isdigit() for c in w) and '-' in w) or w.strip('()') in ('NE','NW','SE','SW','US','SR','FM','SH','CR','CTH','STH','CSAH','II','III','BNSF','UPRR','YMCA','CSU','CU','ROW') else w.lower() if w[:1].isdigit() else w.capitalize()) for w in s.split()) if s.isupper() else ' '.join(s.split())))(str(p.get('FULLSTNAME') or '').strip())",
+"file": "loveland_bike_routes_co",
+"source": "City of Loveland, CO public map (link in a records reply), Dec 2026",
+"url": "https://pwmaps.cityofloveland.org/arcgis/rest/services/BicycleTransportation/Bikeways/MapServer/2"
+},
+{
+"h": "fdfa1c6b881b",
+"kind": "Bike lane",
+"where": "str(p.get('Status_') or '').strip() in ('Existing','Completed','In Design or Construction','100% Design','60% Design','Programmed for Construction')",
+"name": "(lambda s: None if s.lower() in ('','none','null','<null>','n/a','na','unk','unknown','unnamed','untitled path','no name','trail','path','trails','paths','multiuse','multi-use','connector','connector path','connector trail','trail connector','access','shared use path','sidewalk','sidewalks','link','name unknown','unnamed trail','not applicable','not applicable or unknown','x','private','road','bike lane','tbd','future trail','other','spur','park path','city trail','internal trail','bike path','future','proposed','proposed trail','new trail','0','1','future development','future trail connection','\"d\"') or len(s)<3 or s.isdigit() or s.upper().startswith('NONE-') or any(x in s.lower() for x in ('unnamed','unknown','water trail','private r','private d',' track','future unnamed','walking trail','walking path','nature walk','equestrian')) else (' '.join((w if (any(c.isdigit() for c in w) and '-' in w) or w.strip('()') in ('NE','NW','SE','SW','US','SR','FM','SH','CR','CTH','STH','CSAH','II','III','BNSF','UPRR','YMCA','CSU','CU','ROW') else w.lower() if w[:1].isdigit() else w.capitalize()) for w in s.split()) if s.isupper() else ' '.join(s.split())))(str(p.get('Street_name') or '').strip())",
+"kind_expr": "'Shared-use path' if 'Trail' in str(p.get('Street_name')) or 'Path' in str(p.get('Street_name')) else 'Bike lane'",
+"planned": "str(p.get('Status_') or '').strip() not in ('Existing','Completed')",
+"file": "denver_bikeways_co",
+"source": "City and County of Denver, CO public map (link in a records reply), Dec 2026",
+"url": "https://services5.arcgis.com/eZ3AleDZdwnqtB9E/arcgis/rest/services/DM_Bikes_Updates/FeatureServer/1"
+},
+{
+"h": "e5150a050b1c",
+"kind": "Bike lane",
+"where": "p.get('FACILITYTYPE') in ('Designated Bike Route','On-Street Bike Lane','Bikeable Shoulder','Protected Bike Lane','Separated Bike Lane')",
+"name": "(lambda s: None if s.lower() in ('','none','null','<null>','n/a','na','unk','unknown','unnamed','untitled path','no name','trail','path','trails','paths','multiuse','multi-use','connector','connector path','connector trail','trail connector','access','shared use path','sidewalk','sidewalks','link','name unknown','unnamed trail','not applicable','not applicable or unknown','x','private','road','bike lane','tbd','future trail','other','spur','park path','city trail','internal trail','bike path','future','proposed','proposed trail','new trail','0','1','future development','future trail connection','\"d\"') or len(s)<3 or s.isdigit() or s.upper().startswith('NONE-') or any(x in s.lower() for x in ('unnamed','unknown','water trail','private r','private d',' track','future unnamed','walking trail','walking path','nature walk','equestrian')) else (' '.join((w if (any(c.isdigit() for c in w) and '-' in w) or w.strip('()') in ('NE','NW','SE','SW','US','SR','FM','SH','CR','CTH','STH','CSAH','II','III','BNSF','UPRR','YMCA','CSU','CU','ROW') else w.lower() if w[:1].isdigit() else w.capitalize()) for w in s.split()) if s.isupper() else ' '.join(s.split())))(str(p.get('STREETNAME') or '').strip())",
+"kind_expr": "'Bike route' if p.get('FACILITYTYPE') in ('Designated Bike Route','Bikeable Shoulder') else 'Bike lane'",
+"file": "boulder_onstreet_co",
+"source": "City of Boulder, CO public map (link in a records reply), Dec 2026",
+"url": "https://gis.bouldercolorado.gov/ags_svr3/rest/services/trans/BikePedOnStreetOpenData/MapServer/0"
+},
+{
+"h": "3d8e4dc29fd0",
+"kind": "Shared-use path",
+"where": "p.get('FACILITYTYPE') in ('Multi-Use Path','Bike Park Path') and p.get('BICYCLES')=='Yes'",
+"name": "(lambda s: None if s.lower() in ('','none','null','<null>','n/a','na','unk','unknown','unnamed','untitled path','no name','trail','path','trails','paths','multiuse','multi-use','connector','connector path','connector trail','trail connector','access','shared use path','sidewalk','sidewalks','link','name unknown','unnamed trail','not applicable','not applicable or unknown','x','private','road','bike lane','tbd','future trail','other','spur','park path','city trail','internal trail','bike path','future','proposed','proposed trail','new trail','0','1','future development','future trail connection','\"d\"') or len(s)<3 or s.isdigit() or s.upper().startswith('NONE-') or any(x in s.lower() for x in ('unnamed','unknown','water trail','private r','private d',' track','future unnamed','walking trail','walking path','nature walk','equestrian')) else (' '.join((w if (any(c.isdigit() for c in w) and '-' in w) or w.strip('()') in ('NE','NW','SE','SW','US','SR','FM','SH','CR','CTH','STH','CSAH','II','III','BNSF','UPRR','YMCA','CSU','CU','ROW') else w.lower() if w[:1].isdigit() else w.capitalize()) for w in s.split()) if s.isupper() else ' '.join(s.split())))(str(p.get('NAME') or '').strip())",
+"file": "boulder_paths_co",
+"source": "City of Boulder, CO public map (link in a records reply), Dec 2026",
+"url": "https://gis.bouldercolorado.gov/ags_svr3/rest/services/trans/BikePedOffStreetOpenData/MapServer/0"
+},
+{
+"h": "880e43ee10da",
+"kind": "Shared-use path",
+"where": "p.get('BIKEUSE')=='Yes' and p.get('MANAGER')!='HOA'",
+"name": "(lambda s: None if s.lower() in ('','none','null','<null>','n/a','na','unk','unknown','unnamed','untitled path','no name','trail','path','trails','paths','multiuse','multi-use','connector','connector path','connector trail','trail connector','access','shared use path','sidewalk','sidewalks','link','name unknown','unnamed trail','not applicable','not applicable or unknown','x','private','road','bike lane','tbd','future trail','other','spur','park path','city trail','internal trail','bike path','future','proposed','proposed trail','new trail','0','1','future development','future trail connection','\"d\"') or len(s)<3 or s.isdigit() or s.upper().startswith('NONE-') or any(x in s.lower() for x in ('unnamed','unknown','water trail','private r','private d',' track','future unnamed','walking trail','walking path','nature walk','equestrian')) else (' '.join((w if (any(c.isdigit() for c in w) and '-' in w) or w.strip('()') in ('NE','NW','SE','SW','US','SR','FM','SH','CR','CTH','STH','CSAH','II','III','BNSF','UPRR','YMCA','CSU','CU','ROW') else w.lower() if w[:1].isdigit() else w.capitalize()) for w in s.split()) if s.isupper() else ' '.join(s.split())))(str(p.get('TRAILLABEL') or p.get('NAME') or '').strip())",
+"kind_expr": "'Shared-use path' if p.get('SURFACE')=='Hard' else 'Mountain bike trail'",
+"file": "larimer_area_trails_co",
+"source": "Fort Collins area partner trails, CO public map (link in a records reply), Dec 2026",
+"url": "https://gis.fortcollins.gov/arcgis/rest/services/Trails_NotCity/MapServer/0"
+},
+{
+"h": "315e9915aa94",
+"kind": "Shared-use path",
+"where": "True",
+"name": "(lambda s: None if s.lower() in ('','none','null','<null>','n/a','na','unk','unknown','unnamed','untitled path','no name','trail','path','trails','paths','multiuse','multi-use','connector','connector path','connector trail','trail connector','access','shared use path','sidewalk','sidewalks','link','name unknown','unnamed trail','not applicable','not applicable or unknown','x','private','road','bike lane','tbd','future trail','other','spur','park path','city trail','internal trail','bike path','future','proposed','proposed trail','new trail','0','1','future development','future trail connection','\"d\"') or len(s)<3 or s.isdigit() or s.upper().startswith('NONE-') or any(x in s.lower() for x in ('unnamed','unknown','water trail','private r','private d',' track','future unnamed','walking trail','walking path','nature walk','equestrian')) else (' '.join((w if (any(c.isdigit() for c in w) and '-' in w) or w.strip('()') in ('NE','NW','SE','SW','US','SR','FM','SH','CR','CTH','STH','CSAH','II','III','BNSF','UPRR','YMCA','CSU','CU','ROW') else w.lower() if w[:1].isdigit() else w.capitalize()) for w in s.split()) if s.isupper() else ' '.join(s.split())))(str(str(p.get('Name') or '').replace('Carpenter Road Trail Long View','Carpenter Road Trail') or '').strip())",
+"planned": "True",
+"file": "fort_collins_planned_co",
+"source": "City of Fort Collins Strategic Trails Plan, CO public map (link in a records reply), Dec 2026",
+"url": "https://services1.arcgis.com/dLpFH5mwVvxSN4OE/arcgis/rest/services/250331_GSCs_Existing_and_Proposed_Trails/FeatureServer/2"
+},
+{
+"h": "260f46ee76d4",
+"kind": "Bike lane",
+"where": "p.get('EXISTINGFACILITY') not in (None,'NONE','None') and p.get('BUILTSTATUS')=='BUILT'",
+"name": "(lambda s: None if s.lower() in ('','none','null','<null>','n/a','na','unk','unknown','unnamed','untitled path','no name','trail','path','trails','paths','multiuse','multi-use','connector','connector path','connector trail','trail connector','access','shared use path','sidewalk','sidewalks','link','name unknown','unnamed trail','not applicable','not applicable or unknown','x','private','road','bike lane','tbd','future trail','other','spur','park path','city trail','internal trail','bike path','future','proposed','proposed trail','new trail','0','1','future development','future trail connection','\"d\"') or len(s)<3 or s.isdigit() or s.upper().startswith('NONE-') or any(x in s.lower() for x in ('unnamed','unknown','water trail','private r','private d',' track','future unnamed','walking trail','walking path','nature walk','equestrian')) else (' '.join((w if (any(c.isdigit() for c in w) and '-' in w) or w.strip('()') in ('NE','NW','SE','SW','US','SR','FM','SH','CR','CTH','STH','CSAH','II','III','BNSF','UPRR','YMCA','CSU','CU','ROW') else w.lower() if w[:1].isdigit() else w.capitalize()) for w in s.split()) if s.isupper() else ' '.join(s.split())))(str(p.get('STRNAME') or '').strip())",
+"kind_expr": "'Bike lane' if p.get('EXISTINGFACILITY') in ('BL','BBL','PBL') else 'Bike route'",
+"file": "fort_collins_bikeways_co",
+"source": "City of Fort Collins, CO public map (link in a records reply), Dec 2026",
+"url": "https://services1.arcgis.com/dLpFH5mwVvxSN4OE/arcgis/rest/services/BikeFacilities/FeatureServer/0"
+},
+{
+"h": "149e43670ebc",
+"kind": "Bike lane",
+"where": "'Lane' in str(p.get('BikeType')) or 'LANE' in str(p.get('BikeType')) or 'ulti' in str(p.get('MapType'))",
+"name": "(lambda s: None if s.lower() in ('','none','null','<null>','n/a','na','unk','unknown','unnamed','untitled path','no name','trail','path','trails','paths','multiuse','multi-use','connector','connector path','connector trail','trail connector','access','shared use path','sidewalk','sidewalks','link','name unknown','unnamed trail','not applicable','not applicable or unknown','x','private','road','bike lane','tbd','future trail','other','spur','park path','city trail','internal trail','bike path','future','proposed','proposed trail','new trail','0','1','future development','future trail connection','\"d\"') or len(s)<3 or s.isdigit() or s.upper().startswith('NONE-') or any(x in s.lower() for x in ('unnamed','unknown','water trail','private r','private d',' track','future unnamed','walking trail','walking path','nature walk','equestrian')) else (' '.join((w if (any(c.isdigit() for c in w) and '-' in w) or w.strip('()') in ('NE','NW','SE','SW','US','SR','FM','SH','CR','CTH','STH','CSAH','II','III','BNSF','UPRR','YMCA','CSU','CU','ROW') else w.lower() if w[:1].isdigit() else w.capitalize()) for w in s.split()) if s.isupper() else ' '.join(s.split())))(str(p.get('ST_ADDR') or ((p.get('FENAME') or '')+' '+(p.get('FETYPE') or '')) or '').strip())",
+"file": "salem_keizer_bike_lanes_or",
+"source": "City of Salem / Mid-Willamette Valley COG, OR public map (link in a records reply), Dec 2026",
+"url": "https://services2.arcgis.com/89BLPQl3PdPQE7iy/arcgis/rest/services/ROCR_online/FeatureServer/3"
+},
+{
+"h": "9be4624328ae",
+"kind": "Bike route",
+"where": "True",
+"name": "'Willamette Valley Scenic Bikeway'",
+"file": "willamette_scenic_bikeway_or",
+"source": "City of Salem / Mid-Willamette Valley COG, OR public map (link in a records reply), Dec 2026",
+"url": "https://services2.arcgis.com/89BLPQl3PdPQE7iy/arcgis/rest/services/Bike_2016_online/FeatureServer/1"
+},
+{
+"h": "2fd8d8ba9f4b",
+"kind": "Bike lane",
+"where": "p.get('TSP_STATUS') in ('Existing/Funded','Proposed') and p.get('NAME') not in ('\"d\"','Future Unnamed Street')",
+"name": "(lambda s: None if s.lower() in ('','none','null','<null>','n/a','na','unk','unknown','unnamed','untitled path','no name','trail','path','trails','paths','multiuse','multi-use','connector','connector path','connector trail','trail connector','access','shared use path','sidewalk','sidewalks','link','name unknown','unnamed trail','not applicable','not applicable or unknown','x','private','road','bike lane','tbd','future trail','other','spur','park path','city trail','internal trail','bike path','future','proposed','proposed trail','new trail','0','1','future development','future trail connection','\"d\"') or len(s)<3 or s.isdigit() or s.upper().startswith('NONE-') or any(x in s.lower() for x in ('unnamed','unknown','water trail','private r','private d',' track','future unnamed','walking trail','walking path','nature walk','equestrian')) else (' '.join((w if (any(c.isdigit() for c in w) and '-' in w) or w.strip('()') in ('NE','NW','SE','SW','US','SR','FM','SH','CR','CTH','STH','CSAH','II','III','BNSF','UPRR','YMCA','CSU','CU','ROW') else w.lower() if w[:1].isdigit() else w.capitalize()) for w in s.split()) if s.isupper() else ' '.join(s.split())))(str(p.get('NAME') or '').strip())",
+"kind_expr": "'Shared-use path' if p.get('FACILITYTYPE')=='SharedUsePath' else 'Bike lane' if p.get('FACILITYTYPE') in ('BikeLanes','Buffered Bike Lane','CycleTrack') else 'Bike route'",
+"planned": "p.get('TSP_STATUS')=='Proposed' or p.get('FIELD_STATUS')=='Proposed'",
+"file": "salem_tsp_or",
+"source": "City of Salem Transportation System Plan, OR public map (link in a records reply), Dec 2026",
+"url": "https://services.arcgis.com/kIA6yS9KDGqZL7U3/arcgis/rest/services/Transportation_System_Plan/FeatureServer/0"
+},
+{
+"h": "ddfd4cfe5b28",
+"kind": "Mountain bike trail",
+"where": "True",
+"name": "'Grand Loop Trail'",
+"file": "port_townsend_grand_loop_wa",
+"source": "City of Port Townsend, WA public map (link in a records reply), Dec 2026",
+"url": "https://services2.arcgis.com/myRUAsa84ahaMBXL/arcgis/rest/services/ActiveTransportationOnline_gdb/FeatureServer/5"
+},
+{
+"h": "819a4b1c46a9",
+"kind": "Shared-use path",
+"where": "True",
+"name": "'Olympic Discovery Trail'",
+"file": "port_townsend_odt_wa",
+"source": "City of Port Townsend, WA public map (link in a records reply), Dec 2026",
+"url": "https://services2.arcgis.com/myRUAsa84ahaMBXL/arcgis/rest/services/ActiveTransportationOnline_gdb/FeatureServer/8"
+},
+{
+"h": "41782d9cb357",
+"kind": "Bike route",
+"where": "True",
+"name": "'Chetzemoka Trail (bike route)'",
+"file": "port_townsend_chetzemoka_wa",
+"source": "City of Port Townsend, WA public map (link in a records reply), Dec 2026",
+"url": "https://services2.arcgis.com/myRUAsa84ahaMBXL/arcgis/rest/services/ActiveTransportationOnline_gdb/FeatureServer/1"
+},
+{
+"h": "53710f33538d",
+"kind": "Shared-use path",
+"where": "p.get('Status')=='Existing' and p.get('SurfaceType') not in ('Mowed','water') and p.get('FacilityContext')!='Waterway' and p.get('FacilityDescription')!='Hiking Trail' and p.get('FacilitySubtype')!='Nature Trail'",
+"name": "(lambda s: None if s.lower() in ('','none','null','<null>','n/a','na','unk','unknown','unnamed','untitled path','no name','trail','path','trails','paths','multiuse','multi-use','connector','connector path','connector trail','trail connector','access','shared use path','sidewalk','sidewalks','link','name unknown','unnamed trail','not applicable','not applicable or unknown','x','private','road','bike lane','tbd','future trail','other','spur','park path','city trail','internal trail','bike path','future','proposed','proposed trail','new trail','0','1','future development','future trail connection','\"d\"') or len(s)<3 or s.isdigit() or s.upper().startswith('NONE-') or any(x in s.lower() for x in ('unnamed','unknown','water trail','private r','private d',' track','future unnamed','walking trail','walking path','nature walk','equestrian')) else (' '.join((w if (any(c.isdigit() for c in w) and '-' in w) or w.strip('()') in ('NE','NW','SE','SW','US','SR','FM','SH','CR','CTH','STH','CSAH','II','III','BNSF','UPRR','YMCA','CSU','CU','ROW') else w.lower() if w[:1].isdigit() else w.capitalize()) for w in s.split()) if s.isupper() else ' '.join(s.split())))(str(p.get('Name') or (p.get('RegionalName') if p.get('RegionalName')!='Existing Shared Use Path' else None) or '').strip())",
+"kind_expr": "'Mountain bike trail' if p.get('FacilityDescription')=='Single Track' else 'Bike lane' if 'Lane' in str(p.get('FacilityDescription')) and 'Shared' not in str(p.get('FacilityDescription')) else 'Bike route' if p.get('FacilityType')=='On-Street' else 'Shared-use path'",
+"file": "des_moines_trails_ia",
+"source": "Des Moines Area MPO, IA public map (link in a records reply), Dec 2026",
+"url": "https://services1.arcgis.com/6oz1ALkDiRZ7VlIc/arcgis/rest/services/Trails__2026_/FeatureServer/0"
+},
+{
+"h": "0f4f4a8ff5b6",
+"kind": "bicycle_rental",
+"where": "True",
+"name": "(lambda s: None if s.lower() in ('','none','null','<null>','n/a','na','unk','unknown','unnamed','untitled path','no name','trail','path','trails','paths','multiuse','multi-use','connector','connector path','connector trail','trail connector','access','shared use path','sidewalk','sidewalks','link','name unknown','unnamed trail','not applicable','not applicable or unknown','x','private','road','bike lane','tbd','future trail','other','spur','park path','city trail','internal trail','bike path','future','proposed','proposed trail','new trail','0','1','future development','future trail connection','\"d\"') or len(s)<3 or s.isdigit() or s.upper().startswith('NONE-') or any(x in s.lower() for x in ('unnamed','unknown','water trail','private r','private d',' track','future unnamed','walking trail','walking path','nature walk','equestrian')) else (' '.join((w if (any(c.isdigit() for c in w) and '-' in w) or w.strip('()') in ('NE','NW','SE','SW','US','SR','FM','SH','CR','CTH','STH','CSAH','II','III','BNSF','UPRR','YMCA','CSU','CU','ROW') else w.lower() if w[:1].isdigit() else w.capitalize()) for w in s.split()) if s.isupper() else ' '.join(s.split())))(str('BCycle station '+str(p.get('Location') or p.get('Name') or '') or '').strip())",
+"file": "des_moines_bcycle_ia",
+"source": "Des Moines BCycle stations, IA public map (link in a records reply), Dec 2026",
+"url": "https://services1.arcgis.com/6oz1ALkDiRZ7VlIc/arcgis/rest/services/B_Cycle_Stations/FeatureServer/17"
+},
+{
+"h": "ac91a0f5c877",
+"kind": "Shared-use path",
+"where": "True",
+"name": "(lambda s: None if s.lower() in ('','none','null','<null>','n/a','na','unk','unknown','unnamed','untitled path','no name','trail','path','trails','paths','multiuse','multi-use','connector','connector path','connector trail','trail connector','access','shared use path','sidewalk','sidewalks','link','name unknown','unnamed trail','not applicable','not applicable or unknown','x','private','road','bike lane','tbd','future trail','other','spur','park path','city trail','internal trail','bike path','future','proposed','proposed trail','new trail','0','1','future development','future trail connection','\"d\"') or len(s)<3 or s.isdigit() or s.upper().startswith('NONE-') or any(x in s.lower() for x in ('unnamed','unknown','water trail','private r','private d',' track','future unnamed','walking trail','walking path','nature walk','equestrian')) else (' '.join((w if (any(c.isdigit() for c in w) and '-' in w) or w.strip('()') in ('NE','NW','SE','SW','US','SR','FM','SH','CR','CTH','STH','CSAH','II','III','BNSF','UPRR','YMCA','CSU','CU','ROW') else w.lower() if w[:1].isdigit() else w.capitalize()) for w in s.split()) if s.isupper() else ' '.join(s.split())))(str(p.get('NAME') or '').strip())",
+"kind_expr": "'Bike lane' if 'Bike Lane'==p.get('Use_') else 'Shared-use path'",
+"file": "centennial_trails_co",
+"source": "City of Centennial, CO public map (link in a records reply), Dec 2026",
+"url": "https://services2.arcgis.com/qzGaVFGfQxn25AYB/arcgis/rest/services/Trails_and_Bike_Paths_WFL1/FeatureServer/8"
+},
+{
+"h": "6fda23978689",
+"kind": "Bike lane",
+"where": "p.get('Fac_Type') in ('Shared Lanes','Bike Lanes','Trail','Sidepath')",
+"name": "(lambda s: None if s.lower() in ('','none','null','<null>','n/a','na','unk','unknown','unnamed','untitled path','no name','trail','path','trails','paths','multiuse','multi-use','connector','connector path','connector trail','trail connector','access','shared use path','sidewalk','sidewalks','link','name unknown','unnamed trail','not applicable','not applicable or unknown','x','private','road','bike lane','tbd','future trail','other','spur','park path','city trail','internal trail','bike path','future','proposed','proposed trail','new trail','0','1','future development','future trail connection','\"d\"') or len(s)<3 or s.isdigit() or s.upper().startswith('NONE-') or any(x in s.lower() for x in ('unnamed','unknown','water trail','private r','private d',' track','future unnamed','walking trail','walking path','nature walk','equestrian')) else (' '.join((w if (any(c.isdigit() for c in w) and '-' in w) or w.strip('()') in ('NE','NW','SE','SW','US','SR','FM','SH','CR','CTH','STH','CSAH','II','III','BNSF','UPRR','YMCA','CSU','CU','ROW') else w.lower() if w[:1].isdigit() else w.capitalize()) for w in s.split()) if s.isupper() else ' '.join(s.split())))(str(p.get('Name_1') or '').strip())",
+"kind_expr": "'Bike lane' if p.get('Fac_Type')=='Bike Lanes' else 'Bike route' if p.get('Fac_Type')=='Shared Lanes' else 'Shared-use path'",
+"planned": "True",
+"file": "centennial_planned_co",
+"source": "City of Centennial / Arapahoe County Bicycle & Pedestrian Master Plan, CO public map (link in a records reply), Dec 2026",
+"url": "https://services2.arcgis.com/qzGaVFGfQxn25AYB/arcgis/rest/services/Trails_and_Bike_Paths_WFL1/FeatureServer/0"
+},
+{
+"h": "648b24c25770",
+"kind": "Shared-use path",
+"where": "p.get('STATUS')=='Existing' and p.get('TYPE') not in ('EQUESTRIAN','SPILLWAY EXISTING','ACCESS') and str(p.get('USAGE')) not in ('Walking','Horse')",
+"name": "(lambda s: None if s.lower() in ('','none','null','<null>','n/a','na','unk','unknown','unnamed','untitled path','no name','trail','path','trails','paths','multiuse','multi-use','connector','connector path','connector trail','trail connector','access','shared use path','sidewalk','sidewalks','link','name unknown','unnamed trail','not applicable','not applicable or unknown','x','private','road','bike lane','tbd','future trail','other','spur','park path','city trail','internal trail','bike path','future','proposed','proposed trail','new trail','0','1','future development','future trail connection','\"d\"') or len(s)<3 or s.isdigit() or s.upper().startswith('NONE-') or any(x in s.lower() for x in ('unnamed','unknown','water trail','private r','private d',' track','future unnamed','walking trail','walking path','nature walk','equestrian')) else (' '.join((w if (any(c.isdigit() for c in w) and '-' in w) or w.strip('()') in ('NE','NW','SE','SW','US','SR','FM','SH','CR','CTH','STH','CSAH','II','III','BNSF','UPRR','YMCA','CSU','CU','ROW') else w.lower() if w[:1].isdigit() else w.capitalize()) for w in s.split()) if s.isupper() else ' '.join(s.split())))(str(p.get('TRAIL_NAME') or '').strip())",
+"kind_expr": "'Bike lane' if p.get('TYPE')=='STREETLANE' else 'Bike route' if p.get('TYPE')=='BIKEROUTE' else 'Shared-use path'",
+"file": "south_metro_denver_trails_co",
+"source": "City of Centennial (metro trails), CO public map (link in a records reply), Dec 2026",
+"url": "https://services2.arcgis.com/qzGaVFGfQxn25AYB/arcgis/rest/services/Trails_Metro_Line/FeatureServer/0"
+},
+{
+"h": "aaf283a69515",
+"kind": "Shared-use path",
+"where": "p.get('PHASE')=='Completed' and p.get('TRAILTYPE') in ('Primary Regional Trail','Secondary Regional Trail')",
+"name": "(lambda s: None if s.lower() in ('','none','null','<null>','n/a','na','unk','unknown','unnamed','untitled path','no name','trail','path','trails','paths','multiuse','multi-use','connector','connector path','connector trail','trail connector','access','shared use path','sidewalk','sidewalks','link','name unknown','unnamed trail','not applicable','not applicable or unknown','x','private','road','bike lane','tbd','future trail','other','spur','park path','city trail','internal trail','bike path','future','proposed','proposed trail','new trail','0','1','future development','future trail connection','\"d\"') or len(s)<3 or s.isdigit() or s.upper().startswith('NONE-') or any(x in s.lower() for x in ('unnamed','unknown','water trail','private r','private d',' track','future unnamed','walking trail','walking path','nature walk','equestrian')) else (' '.join((w if (any(c.isdigit() for c in w) and '-' in w) or w.strip('()') in ('NE','NW','SE','SW','US','SR','FM','SH','CR','CTH','STH','CSAH','II','III','BNSF','UPRR','YMCA','CSU','CU','ROW') else w.lower() if w[:1].isdigit() else w.capitalize()) for w in s.split()) if s.isupper() else ' '.join(s.split())))(str(p.get('TRAILNAME') or p.get('PARKNAME') or '').strip())",
+"kind_expr": "'Bike route' if 'Bicycle Routes' in str(p.get('TRAILTYPE')) else 'Shared-use path'",
+"planned": "p.get('PHASE')=='Proposed'",
+"file": "el_paso_county_trails_co",
+"source": "El Paso County Parks (Pikes Peak region), CO public map (link in a records reply), Dec 2026",
+"url": "https://services5.arcgis.com/74bZbbuf05Ctvbzv/arcgis/rest/services/Multimodal_Improvements_WFL1/FeatureServer/0"
+},
+{
+"h": "4e35c6936ca4",
+"kind": "Shared-use path",
+"where": "p.get('SUMMER_USE') in ('Multi-Use Trail','Mulit-Use Trail','Standard Bike Lane','Mountain Bike','Bike Boulevard') and p.get('TRLSTATUS') in ('Open','Planned','Programmed')",
+"name": "(lambda s: None if s.lower() in ('','none','null','<null>','n/a','na','unk','unknown','unnamed','untitled path','no name','trail','path','trails','paths','multiuse','multi-use','connector','connector path','connector trail','trail connector','access','shared use path','sidewalk','sidewalks','link','name unknown','unnamed trail','not applicable','not applicable or unknown','x','private','road','bike lane','tbd','future trail','other','spur','park path','city trail','internal trail','bike path','future','proposed','proposed trail','new trail','0','1','future development','future trail connection','\"d\"') or len(s)<3 or s.isdigit() or s.upper().startswith('NONE-') or any(x in s.lower() for x in ('unnamed','unknown','water trail','private r','private d',' track','future unnamed','walking trail','walking path','nature walk','equestrian')) else (' '.join((w if (any(c.isdigit() for c in w) and '-' in w) or w.strip('()') in ('NE','NW','SE','SW','US','SR','FM','SH','CR','CTH','STH','CSAH','II','III','BNSF','UPRR','YMCA','CSU','CU','ROW') else w.lower() if w[:1].isdigit() else w.capitalize()) for w in s.split()) if s.isupper() else ' '.join(s.split())))(str(p.get('TRAILNAME') or '').strip())",
+"kind_expr": "'Mountain bike trail' if p.get('SUMMER_USE')=='Mountain Bike' else 'Bike lane' if p.get('SUMMER_USE')=='Standard Bike Lane' else 'Bike route' if p.get('SUMMER_USE')=='Bike Boulevard' else 'Shared-use path'",
+"planned": "p.get('TRLSTATUS')!='Open'",
+"file": "dakota_county_trails_mn",
+"source": "Dakota County, MN public map (link in a records reply), Dec 2026",
+"url": "https://gis2.co.dakota.mn.us/arcgis/rest/services/DCGIS_OL_ParksRecreation/MapServer/8"
+},
+{
+"h": "4f6ffd0442a2",
+"kind": "Bike route",
+"where": "True",
+"name": "(lambda s: None if s.lower() in ('','none','null','<null>','n/a','na','unk','unknown','unnamed','untitled path','no name','trail','path','trails','paths','multiuse','multi-use','connector','connector path','connector trail','trail connector','access','shared use path','sidewalk','sidewalks','link','name unknown','unnamed trail','not applicable','not applicable or unknown','x','private','road','bike lane','tbd','future trail','other','spur','park path','city trail','internal trail','bike path','future','proposed','proposed trail','new trail','0','1','future development','future trail connection','\"d\"') or len(s)<3 or s.isdigit() or s.upper().startswith('NONE-') or any(x in s.lower() for x in ('unnamed','unknown','water trail','private r','private d',' track','future unnamed','walking trail','walking path','nature walk','equestrian')) else (' '.join((w if (any(c.isdigit() for c in w) and '-' in w) or w.strip('()') in ('NE','NW','SE','SW','US','SR','FM','SH','CR','CTH','STH','CSAH','II','III','BNSF','UPRR','YMCA','CSU','CU','ROW') else w.lower() if w[:1].isdigit() else w.capitalize()) for w in s.split()) if s.isupper() else ' '.join(s.split())))(str(p.get('STREET_NAME') or '').strip())",
+"file": "dakota_county_shoulders_mn",
+"source": "Dakota County (bikeable shoulders), MN public map (link in a records reply), Dec 2026",
+"url": "https://services2.arcgis.com/CfhoRi2v351nuUH7/arcgis/rest/services/BikewaysApp_gdb/FeatureServer/0"
+},
+{
+"h": "a2844e0c9fb8",
+"kind": "Mountain bike trail",
+"where": "p.get('MOUNTAIN_BIKE')=='Y' and p.get('PUBLIC_VIEW')=='Y' and p.get('OPEN_STATUS')!='Closed'",
+"name": "(lambda s: None if s.lower() in ('','none','null','<null>','n/a','na','unk','unknown','unnamed','untitled path','no name','trail','path','trails','paths','multiuse','multi-use','connector','connector path','connector trail','trail connector','access','shared use path','sidewalk','sidewalks','link','name unknown','unnamed trail','not applicable','not applicable or unknown','x','private','road','bike lane','tbd','future trail','other','spur','park path','city trail','internal trail','bike path','future','proposed','proposed trail','new trail','0','1','future development','future trail connection','\"d\"') or len(s)<3 or s.isdigit() or s.upper().startswith('NONE-') or any(x in s.lower() for x in ('unnamed','unknown','water trail','private r','private d',' track','future unnamed','walking trail','walking path','nature walk','equestrian')) else (' '.join((w if (any(c.isdigit() for c in w) and '-' in w) or w.strip('()') in ('NE','NW','SE','SW','US','SR','FM','SH','CR','CTH','STH','CSAH','II','III','BNSF','UPRR','YMCA','CSU','CU','ROW') else w.lower() if w[:1].isdigit() else w.capitalize()) for w in s.split()) if s.isupper() else ' '.join(s.split())))(str(p.get('TRAIL_NAME') or '').strip())",
+"file": "los_alamos_trails_nm",
+"source": "Los Alamos County, NM public map (link in a records reply), Dec 2026",
+"url": "https://services5.arcgis.com/G7JJY7x42xl4WdX6/arcgis/rest/services/Trails_Data_for_External_Trails_App/FeatureServer/2"
+},
+{
+"h": "1821678e04e9",
+"kind": "Mountain bike trail",
+"where": "p.get('Cycling')=='Yes' and not any(x in str(p.get('Name')) for x in ('Continental Divide','CDT')) and not any(x in str(p.get('Activities')) for x in ('Off-Highway','Snow','Motor','ATV')) and str(p.get('Owner')).upper()!='PRIVATE'",
+"name": "(lambda s: None if s.lower() in ('','none','null','<null>','n/a','na','unk','unknown','unnamed','untitled path','no name','trail','path','trails','paths','multiuse','multi-use','connector','connector path','connector trail','trail connector','access','shared use path','sidewalk','sidewalks','link','name unknown','unnamed trail','not applicable','not applicable or unknown','x','private','road','bike lane','tbd','future trail','other','spur','park path','city trail','internal trail','bike path','future','proposed','proposed trail','new trail','0','1','future development','future trail connection','\"d\"') or len(s)<3 or s.isdigit() or s.upper().startswith('NONE-') or any(x in s.lower() for x in ('unnamed','unknown','water trail','private r','private d',' track','future unnamed','walking trail','walking path','nature walk','equestrian')) else (' '.join((w if (any(c.isdigit() for c in w) and '-' in w) or w.strip('()') in ('NE','NW','SE','SW','US','SR','FM','SH','CR','CTH','STH','CSAH','II','III','BNSF','UPRR','YMCA','CSU','CU','ROW') else w.lower() if w[:1].isdigit() else w.capitalize()) for w in s.split()) if s.isupper() else ' '.join(s.split())))(str(p.get('Name') or '').strip())",
+"file": "butte_trails_mt",
+"source": "Butte-Silver Bow, MT public map (link in a records reply), Dec 2026",
+"url": "https://services.arcgis.com/fx7Bgf8S8sf5BcNs/arcgis/rest/services/Butte_Area_Outdoor_Recreation/FeatureServer/1"
+},
+{
+"h": "5cdca1137727",
+"kind": "Shared-use path",
+"where": "p.get('STATUS')!='PROPOSED 2020' and p.get('NAME')!='I-25'",
+"name": "(lambda s: None if s.lower() in ('','none','null','<null>','n/a','na','unk','unknown','unnamed','untitled path','no name','trail','path','trails','paths','multiuse','multi-use','connector','connector path','connector trail','trail connector','access','shared use path','sidewalk','sidewalks','link','name unknown','unnamed trail','not applicable','not applicable or unknown','x','private','road','bike lane','tbd','future trail','other','spur','park path','city trail','internal trail','bike path','future','proposed','proposed trail','new trail','0','1','future development','future trail connection','\"d\"') or len(s)<3 or s.isdigit() or s.upper().startswith('NONE-') or any(x in s.lower() for x in ('unnamed','unknown','water trail','private r','private d',' track','future unnamed','walking trail','walking path','nature walk','equestrian')) else (' '.join((w if (any(c.isdigit() for c in w) and '-' in w) or w.strip('()') in ('NE','NW','SE','SW','US','SR','FM','SH','CR','CTH','STH','CSAH','II','III','BNSF','UPRR','YMCA','CSU','CU','ROW') else w.lower() if w[:1].isdigit() else w.capitalize()) for w in s.split()) if s.isupper() else ' '.join(s.split())))(str(p.get('NAME') or '').strip())",
+"kind_expr": "'Shared-use path' if p.get('TYPE')=='MULTI-USE TRAIL' else 'Bike lane' if p.get('TYPE') in ('BIKE LANE','CYCLE TRACK') else 'Bike route'",
+"planned": "str(p.get('STATUS')).startswith('PROPOSED')",
+"file": "douglas_county_bike_co",
+"source": "Douglas County, CO public map (link in a records reply), Dec 2026",
+"url": "https://services.arcgis.com/seTexOicoRXDvRsJ/arcgis/rest/services/Bike/FeatureServer/0"
+},
+{
+"h": "029e0bf5ae97",
+"kind": "Bike lane",
+"where": "True",
+"name": "(lambda s: None if s.lower() in ('','none','null','<null>','n/a','na','unk','unknown','unnamed','untitled path','no name','trail','path','trails','paths','multiuse','multi-use','connector','connector path','connector trail','trail connector','access','shared use path','sidewalk','sidewalks','link','name unknown','unnamed trail','not applicable','not applicable or unknown','x','private','road','bike lane','tbd','future trail','other','spur','park path','city trail','internal trail','bike path','future','proposed','proposed trail','new trail','0','1','future development','future trail connection','\"d\"') or len(s)<3 or s.isdigit() or s.upper().startswith('NONE-') or any(x in s.lower() for x in ('unnamed','unknown','water trail','private r','private d',' track','future unnamed','walking trail','walking path','nature walk','equestrian')) else (' '.join((w if (any(c.isdigit() for c in w) and '-' in w) or w.strip('()') in ('NE','NW','SE','SW','US','SR','FM','SH','CR','CTH','STH','CSAH','II','III','BNSF','UPRR','YMCA','CSU','CU','ROW') else w.lower() if w[:1].isdigit() else w.capitalize()) for w in s.split()) if s.isupper() else ' '.join(s.split())))(str(p.get('Name') or '').strip())",
+"file": "west_jordan_bike_lanes_ut",
+"source": "City of West Jordan, UT public map (link in a records reply), Dec 2026",
+"url": "https://services1.arcgis.com/yznraL2FyB2Sm732/arcgis/rest/services/Bike_Infrastructure/FeatureServer/5"
+},
+{
+"h": "7aec1c99c398",
+"kind": "Shared-use path",
+"where": "p.get('Use_')=='Pedestrian and Bike' and p.get('Type') in ('Multi-Use','Multi-Use Connector','Internal')",
+"name": "(lambda s: None if s.lower() in ('','none','null','<null>','n/a','na','unk','unknown','unnamed','untitled path','no name','trail','path','trails','paths','multiuse','multi-use','connector','connector path','connector trail','trail connector','access','shared use path','sidewalk','sidewalks','link','name unknown','unnamed trail','not applicable','not applicable or unknown','x','private','road','bike lane','tbd','future trail','other','spur','park path','city trail','internal trail','bike path','future','proposed','proposed trail','new trail','0','1','future development','future trail connection','\"d\"') or len(s)<3 or s.isdigit() or s.upper().startswith('NONE-') or any(x in s.lower() for x in ('unnamed','unknown','water trail','private r','private d',' track','future unnamed','walking trail','walking path','nature walk','equestrian')) else (' '.join((w if (any(c.isdigit() for c in w) and '-' in w) or w.strip('()') in ('NE','NW','SE','SW','US','SR','FM','SH','CR','CTH','STH','CSAH','II','III','BNSF','UPRR','YMCA','CSU','CU','ROW') else w.lower() if w[:1].isdigit() else w.capitalize()) for w in s.split()) if s.isupper() else ' '.join(s.split())))(str(p.get('Trail_Name') if str(p.get('Trail_Name') or '').strip() else (str(p.get('Park_Name') or '')+' trail' if p.get('Park_Name') else None) or '').strip())",
+"kind_expr": "'Mountain bike trail' if p.get('Trail_Surface')=='Natural' else 'Shared-use path'",
+"file": "columbia_trails_mo",
+"source": "City of Columbia, MO public map (link in a records reply), Dec 2026",
+"url": "https://gis.gocolumbiamo.com/arcgis/rest/services/Open_Data/Park_Trails/MapServer/0"
+},
+{
+"h": "bdb7917ba90b",
+"kind": "bicycle_repair_station",
+"where": "str(p.get('AmmenityType'))=='4'",
+"name": "'Bike repair station'",
+"file": "cedar_rapids_fixit_ia",
+"source": "City of Cedar Rapids, IA public map (link in a records reply), Dec 2026",
+"url": "https://services1.arcgis.com/WvwdtVyp14hinaBs/arcgis/rest/services/Trail_Ammenities_view/FeatureServer/0"
+},
+{
+"h": "04125d2ff7e9",
+"kind": "Mountain bike trail",
+"where": "p.get('TRAIL_TYPE')=='TERRA' and p.get('TERRA_MOTO')=='N' and p.get('BICYCLE_MA') and not p.get('BICYCLE_RE')",
+"name": "(lambda s: None if s.lower() in ('','none','null','<null>','n/a','na','unk','unknown','unnamed','untitled path','no name','trail','path','trails','paths','multiuse','multi-use','connector','connector path','connector trail','trail connector','access','shared use path','sidewalk','sidewalks','link','name unknown','unnamed trail','not applicable','not applicable or unknown','x','private','road','bike lane','tbd','future trail','other','spur','park path','city trail','internal trail','bike path','future','proposed','proposed trail','new trail','0','1','future development','future trail connection','\"d\"') or len(s)<3 or s.isdigit() or s.upper().startswith('NONE-') or any(x in s.lower() for x in ('unnamed','unknown','water trail','private r','private d',' track','future unnamed','walking trail','walking path','nature walk','equestrian')) else (' '.join((w if (any(c.isdigit() for c in w) and '-' in w) or w.strip('()') in ('NE','NW','SE','SW','US','SR','FM','SH','CR','CTH','STH','CSAH','II','III','BNSF','UPRR','YMCA','CSU','CU','ROW') else w.lower() if w[:1].isdigit() else w.capitalize()) for w in s.split()) if s.isupper() else ' '.join(s.split())))(str(p.get('TRAIL_NAME') or '').strip())",
+"file": "usfs_bike_trails_mt",
+"source": "US Forest Service trails in Montana (managed for bicycles) public map (link in a records reply), Dec 2026",
+"url": "https://services.arcgis.com/fx7Bgf8S8sf5BcNs/arcgis/rest/services/US_Forest_Service_Trails_in_Montana/FeatureServer/0"
+},
+{
+"h": "e13d8d868c73",
+"kind": "Bike lane",
+"where": "p.get('Fac_Type')!='Sidepath'",
+"name": "(lambda s: None if s.lower() in ('','none','null','<null>','n/a','na','unk','unknown','unnamed','untitled path','no name','trail','path','trails','paths','multiuse','multi-use','connector','connector path','connector trail','trail connector','access','shared use path','sidewalk','sidewalks','link','name unknown','unnamed trail','not applicable','not applicable or unknown','x','private','road','bike lane','tbd','future trail','other','spur','park path','city trail','internal trail','bike path','future','proposed','proposed trail','new trail','0','1','future development','future trail connection','\"d\"') or len(s)<3 or s.isdigit() or s.upper().startswith('NONE-') or any(x in s.lower() for x in ('unnamed','unknown','water trail','private r','private d',' track','future unnamed','walking trail','walking path','nature walk','equestrian')) else (' '.join((w if (any(c.isdigit() for c in w) and '-' in w) or w.strip('()') in ('NE','NW','SE','SW','US','SR','FM','SH','CR','CTH','STH','CSAH','II','III','BNSF','UPRR','YMCA','CSU','CU','ROW') else w.lower() if w[:1].isdigit() else w.capitalize()) for w in s.split()) if s.isupper() else ' '.join(s.split())))(str(p.get('Street_Nam') or '').strip())",
+"kind_expr": "'Bike lane' if 'Bike Lane' in str(p.get('Fac_Type')) else 'Bike route'",
+"planned": "True",
+"file": "lincoln_onstreet_planned_ne",
+"source": "City of Lincoln On-Street Bike Plan, NE public map (link in a records reply), Dec 2026",
+"url": "https://gis.lincoln.ne.gov/public/rest/services/Planning/BikeLayers/MapServer/4"
+},
+{
+"h": "36fdd1f6ce55",
+"kind": "Shared-use path",
+"where": "True",
+"name": "(lambda s: None if s.lower() in ('','none','null','<null>','n/a','na','unk','unknown','unnamed','untitled path','no name','trail','path','trails','paths','multiuse','multi-use','connector','connector path','connector trail','trail connector','access','shared use path','sidewalk','sidewalks','link','name unknown','unnamed trail','not applicable','not applicable or unknown','x','private','road','bike lane','tbd','future trail','other','spur','park path','city trail','internal trail','bike path','future','proposed','proposed trail','new trail','0','1','future development','future trail connection','\"d\"') or len(s)<3 or s.isdigit() or s.upper().startswith('NONE-') or any(x in s.lower() for x in ('unnamed','unknown','water trail','private r','private d',' track','future unnamed','walking trail','walking path','nature walk','equestrian')) else (' '.join((w if (any(c.isdigit() for c in w) and '-' in w) or w.strip('()') in ('NE','NW','SE','SW','US','SR','FM','SH','CR','CTH','STH','CSAH','II','III','BNSF','UPRR','YMCA','CSU','CU','ROW') else w.lower() if w[:1].isdigit() else w.capitalize()) for w in s.split()) if s.isupper() else ' '.join(s.split())))(str(str(p.get('TrailUnit') or '')+' Trail' if p.get('TrailUnit') else None or '').strip())",
+"planned": "True",
+"file": "lincoln_trails_coming_ne",
+"source": "City of Lincoln, NE public map (link in a records reply), Dec 2026",
+"url": "https://gis.lincoln.ne.gov/public/rest/services/Parks/TrailUnitsAndParkWalkways/MapServer/4"
+},
+{
+"h": "44f3f899a9fe",
+"kind": "Shared-use path",
+"where": "True",
+"name": "(lambda s: None if s.lower() in ('','none','null','<null>','n/a','na','unk','unknown','unnamed','untitled path','no name','trail','path','trails','paths','multiuse','multi-use','connector','connector path','connector trail','trail connector','access','shared use path','sidewalk','sidewalks','link','name unknown','unnamed trail','not applicable','not applicable or unknown','x','private','road','bike lane','tbd','future trail','other','spur','park path','city trail','internal trail','bike path','future','proposed','proposed trail','new trail','0','1','future development','future trail connection','\"d\"') or len(s)<3 or s.isdigit() or s.upper().startswith('NONE-') or any(x in s.lower() for x in ('unnamed','unknown','water trail','private r','private d',' track','future unnamed','walking trail','walking path','nature walk','equestrian')) else (' '.join((w if (any(c.isdigit() for c in w) and '-' in w) or w.strip('()') in ('NE','NW','SE','SW','US','SR','FM','SH','CR','CTH','STH','CSAH','II','III','BNSF','UPRR','YMCA','CSU','CU','ROW') else w.lower() if w[:1].isdigit() else w.capitalize()) for w in s.split()) if s.isupper() else ' '.join(s.split())))(str(p.get('StreetName') or '').strip())",
+"planned": "True",
+"file": "lincoln_mobility_plan_ne",
+"source": "City of Lincoln Long Range Transportation Plan, NE public map (link in a records reply), Dec 2026",
+"url": "https://services1.arcgis.com/wpJGOi6N4Rq5cqFv/arcgis/rest/services/LincMobilityPlan1/FeatureServer/10"
+},
+{
+"h": "7b3f84b7f5d6",
+"kind": "Bike lane",
+"where": "(p.get('existing') or p.get('rec')) and p.get('rec')!='Feasibility Study'",
+"name": "(lambda s: None if s.lower() in ('','none','null','<null>','n/a','na','unk','unknown','unnamed','untitled path','no name','trail','path','trails','paths','multiuse','multi-use','connector','connector path','connector trail','trail connector','access','shared use path','sidewalk','sidewalks','link','name unknown','unnamed trail','not applicable','not applicable or unknown','x','private','road','bike lane','tbd','future trail','other','spur','park path','city trail','internal trail','bike path','future','proposed','proposed trail','new trail','0','1','future development','future trail connection','\"d\"') or len(s)<3 or s.isdigit() or s.upper().startswith('NONE-') or any(x in s.lower() for x in ('unnamed','unknown','water trail','private r','private d',' track','future unnamed','walking trail','walking path','nature walk','equestrian')) else (' '.join((w if (any(c.isdigit() for c in w) and '-' in w) or w.strip('()') in ('NE','NW','SE','SW','US','SR','FM','SH','CR','CTH','STH','CSAH','II','III','BNSF','UPRR','YMCA','CSU','CU','ROW') else w.lower() if w[:1].isdigit() else w.capitalize()) for w in s.split()) if s.isupper() else ' '.join(s.split())))(str(p.get('fullname') or '').strip())",
+"kind_expr": "(lambda s: 'Shared-use path' if 'Class I ' in s else 'Bike route' if 'III' in s else 'Bike lane')(str(p.get('existing') or p.get('rec')))",
+"planned": "not p.get('existing')",
+"file": "fairfield_bikeways_ca",
+"source": "City of Fairfield / Solano County Active Transportation Plan, CA public map (link in a records reply), Dec 2026",
+"url": "https://services1.arcgis.com/A14KNJpxNyBTu19J/arcgis/rest/services/BikeFacilities/FeatureServer/0"
+},
+{
+"h": "2c4fb4a8a309",
+"kind": "Bike route",
+"where": "p.get('STAGE')=='Complete' and 'Interstate' not in str(p.get('STREETNAME'))",
+"name": "(lambda s: None if s.lower() in ('','none','null','<null>','n/a','na','unk','unknown','unnamed','untitled path','no name','trail','path','trails','paths','multiuse','multi-use','connector','connector path','connector trail','trail connector','access','shared use path','sidewalk','sidewalks','link','name unknown','unnamed trail','not applicable','not applicable or unknown','x','private','road','bike lane','tbd','future trail','other','spur','park path','city trail','internal trail','bike path','future','proposed','proposed trail','new trail','0','1','future development','future trail connection','\"d\"') or len(s)<3 or s.isdigit() or s.upper().startswith('NONE-') or any(x in s.lower() for x in ('unnamed','unknown','water trail','private r','private d',' track','future unnamed','walking trail','walking path','nature walk','equestrian')) else (' '.join((w if (any(c.isdigit() for c in w) and '-' in w) or w.strip('()') in ('NE','NW','SE','SW','US','SR','FM','SH','CR','CTH','STH','CSAH','II','III','BNSF','UPRR','YMCA','CSU','CU','ROW') else w.lower() if w[:1].isdigit() else w.capitalize()) for w in s.split()) if s.isupper() else ' '.join(s.split())))(str(p.get('STREETNAME') or '').strip())",
+"kind_expr": "{'Bike Lanes':'Bike lane','Multi Use Path':'Shared-use path','Mountain Bike':'Mountain bike trail'}.get(p.get('LANE_TYPE'),'Bike route')",
+"planned": "p.get('STAGE')=='Planned'",
+"file": "jackson_county_bike_or",
+"source": "Jackson County, OR public map (link in a records reply), Dec 2026",
+"url": "https://spatial.jacksoncountyor.gov/arcgis/rest/services/OpenData/Transportation/MapServer/5"
+},
+{
+"h": "4bbca78d1f0e",
+"kind": "Shared-use path",
+"where": "True",
+"name": "'Rogue River Greenway'",
+"planned": "p.get('STAGE')=='Planned'",
+"file": "rogue_river_greenway_or",
+"source": "Jackson County, OR public map (link in a records reply), Dec 2026",
+"url": "https://spatial.jacksoncountyor.gov/arcgis/rest/services/OpenData/Transportation/MapServer/7"
+},
+{
+"h": "8ca6c09d62ce",
+"kind": "Mountain bike trail",
+"where": "(str(p.get('TrailType')).upper() in ('MULTI USE','MULTI-USE','MULTI-USER','BIKE ONLY','BIKE AND PED','HIKE/UPHILL BIKE') or p.get('ROADCYCLE')=='Yes') and p.get('ROADCYCLE')!='No'",
+"name": "(lambda s: None if s.lower() in ('','none','null','<null>','n/a','na','unk','unknown','unnamed','untitled path','no name','trail','path','trails','paths','multiuse','multi-use','connector','connector path','connector trail','trail connector','access','shared use path','sidewalk','sidewalks','link','name unknown','unnamed trail','not applicable','not applicable or unknown','x','private','road','bike lane','tbd','future trail','other','spur','park path','city trail','internal trail','bike path','future','proposed','proposed trail','new trail','0','1','future development','future trail connection','\"d\"') or len(s)<3 or s.isdigit() or s.upper().startswith('NONE-') or any(x in s.lower() for x in ('unnamed','unknown','water trail','private r','private d',' track','future unnamed','walking trail','walking path','nature walk','equestrian')) else (' '.join((w if (any(c.isdigit() for c in w) and '-' in w) or w.strip('()') in ('NE','NW','SE','SW','US','SR','FM','SH','CR','CTH','STH','CSAH','II','III','BNSF','UPRR','YMCA','CSU','CU','ROW') else w.lower() if w[:1].isdigit() else w.capitalize()) for w in s.split()) if s.isupper() else ' '.join(s.split())))(str(p.get('NAME') or '').strip())",
+"kind_expr": "'Shared-use path' if p.get('SURFTYPE') in ('Asphalt','Concrete') else 'Mountain bike trail'",
+"file": "jackson_county_trails_or",
+"source": "Jackson County, OR public map (link in a records reply), Dec 2026",
+"url": "https://jcportal.jacksoncountyor.gov/server/rest/services/Recreation/Trails_and_Paths/FeatureServer/3"
+},
+{
+"h": "cde3c8be44bd",
+"kind": "Bike lane",
+"where": "True",
+"name": "(lambda s: None if s.lower() in ('','none','null','<null>','n/a','na','unk','unknown','unnamed','untitled path','no name','trail','path','trails','paths','multiuse','multi-use','connector','connector path','connector trail','trail connector','access','shared use path','sidewalk','sidewalks','link','name unknown','unnamed trail','not applicable','not applicable or unknown','x','private','road','bike lane','tbd','future trail','other','spur','park path','city trail','internal trail','bike path','future','proposed','proposed trail','new trail','0','1','future development','future trail connection','\"d\"') or len(s)<3 or s.isdigit() or s.upper().startswith('NONE-') or any(x in s.lower() for x in ('unnamed','unknown','water trail','private r','private d',' track','future unnamed','walking trail','walking path','nature walk','equestrian')) else (' '.join((w if (any(c.isdigit() for c in w) and '-' in w) or w.strip('()') in ('NE','NW','SE','SW','US','SR','FM','SH','CR','CTH','STH','CSAH','II','III','BNSF','UPRR','YMCA','CSU','CU','ROW') else w.lower() if w[:1].isdigit() else w.capitalize()) for w in s.split()) if s.isupper() else ' '.join(s.split())))(str(p.get('Street') if p.get('Street')!='PATH' else None or '').strip())",
+"kind_expr": "{'1':'Shared-use path','2':'Bike lane','3':'Bike route','4':'Bike lane'}.get(str(p.get('Class_Type')))",
+"file": "octa_bikeways_ca",
+"source": "Orange County Transportation Authority, CA public map (link in a records reply), Dec 2026",
+"url": "https://maps.octa.net/arcgis/rest/services/GISData/Open_GIS_Data/MapServer/1"
+},
+{
+"h": "d742a562192f",
+"kind": "Shared-use path",
+"where": "p.get('Status')=='Budgeted'",
+"name": "(lambda s: None if s.lower() in ('','none','null','<null>','n/a','na','unk','unknown','unnamed','untitled path','no name','trail','path','trails','paths','multiuse','multi-use','connector','connector path','connector trail','trail connector','access','shared use path','sidewalk','sidewalks','link','name unknown','unnamed trail','not applicable','not applicable or unknown','x','private','road','bike lane','tbd','future trail','other','spur','park path','city trail','internal trail','bike path','future','proposed','proposed trail','new trail','0','1','future development','future trail connection','\"d\"') or len(s)<3 or s.isdigit() or s.upper().startswith('NONE-') or any(x in s.lower() for x in ('unnamed','unknown','water trail','private r','private d',' track','future unnamed','walking trail','walking path','nature walk','equestrian')) else (' '.join((w if (any(c.isdigit() for c in w) and '-' in w) or w.strip('()') in ('NE','NW','SE','SW','US','SR','FM','SH','CR','CTH','STH','CSAH','II','III','BNSF','UPRR','YMCA','CSU','CU','ROW') else w.lower() if w[:1].isdigit() else w.capitalize()) for w in s.split()) if s.isupper() else ' '.join(s.split())))(str(p.get('Project_Name') or '').strip())",
+"planned": "True",
+"file": "orange_county_funded_ca",
+"source": "Orange County Public Works (budgeted bikeways), CA public map (link in a records reply), Dec 2026",
+"url": "https://services.arcgis.com/UXmFoWC7yDHcDN5Q/arcgis/rest/services/BikewayPublish/FeatureServer/0"
+},
+{
+"h": "8e7e6beb5ad2",
+"kind": "Mountain bike trail",
+"where": "(str(p.get('MtnBike'))=='1' or str(p.get('RoadBike'))=='1') and str(p.get('Status')) in ('1','2','Existing') and str(p.get('SystemType')) not in ('9','11')",
+"name": "(lambda s: None if s.lower() in ('','none','null','<null>','n/a','na','unk','unknown','unnamed','untitled path','no name','trail','path','trails','paths','multiuse','multi-use','connector','connector path','connector trail','trail connector','access','shared use path','sidewalk','sidewalks','link','name unknown','unnamed trail','not applicable','not applicable or unknown','x','private','road','bike lane','tbd','future trail','other','spur','park path','city trail','internal trail','bike path','future','proposed','proposed trail','new trail','0','1','future development','future trail connection','\"d\"') or len(s)<3 or s.isdigit() or s.upper().startswith('NONE-') or any(x in s.lower() for x in ('unnamed','unknown','water trail','private r','private d',' track','future unnamed','walking trail','walking path','nature walk','equestrian')) else (' '.join((w if (any(c.isdigit() for c in w) and '-' in w) or w.strip('()') in ('NE','NW','SE','SW','US','SR','FM','SH','CR','CTH','STH','CSAH','II','III','BNSF','UPRR','YMCA','CSU','CU','ROW') else w.lower() if w[:1].isdigit() else w.capitalize()) for w in s.split()) if s.isupper() else ' '.join(s.split())))(str(p.get('TrailName') or '').strip())",
+"kind_expr": "'Shared-use path' if str(p.get('RoadBike'))=='1' else 'Mountain bike trail'",
+"file": "oc_parks_trails_ca",
+"source": "OC Parks, CA public map (link in a records reply), Dec 2026",
+"url": "https://www.ocgis.com/arcpub/rest/services/OC_Infrastructure/Regional_Bikeways_Edit/MapServer/5"
+},
+{
+"h": "d955260b9762",
+"kind": "Bike lane",
+"where": "True",
+"name": "(lambda s: None if s.lower() in ('','none','null','<null>','n/a','na','unk','unknown','unnamed','untitled path','no name','trail','path','trails','paths','multiuse','multi-use','connector','connector path','connector trail','trail connector','access','shared use path','sidewalk','sidewalks','link','name unknown','unnamed trail','not applicable','not applicable or unknown','x','private','road','bike lane','tbd','future trail','other','spur','park path','city trail','internal trail','bike path','future','proposed','proposed trail','new trail','0','1','future development','future trail connection','\"d\"') or len(s)<3 or s.isdigit() or s.upper().startswith('NONE-') or any(x in s.lower() for x in ('unnamed','unknown','water trail','private r','private d',' track','future unnamed','walking trail','walking path','nature walk','equestrian')) else (' '.join((w if (any(c.isdigit() for c in w) and '-' in w) or w.strip('()') in ('NE','NW','SE','SW','US','SR','FM','SH','CR','CTH','STH','CSAH','II','III','BNSF','UPRR','YMCA','CSU','CU','ROW') else w.lower() if w[:1].isdigit() else w.capitalize()) for w in s.split()) if s.isupper() else ' '.join(s.split())))(str(p.get('STREETNAME') or '').strip())",
+"kind_expr": "(lambda s: 'Shared-use path' if s=='1:' else 'Bike route' if s=='3:' else 'Bike lane')(str(p.get('CLASSIFICATION')).split(' ')[1] if ' ' in str(p.get('CLASSIFICATION')) else '')",
+"file": "sacramento_bikeways_ca",
+"source": "City of Sacramento, CA public map (link in a records reply), Dec 2026",
+"url": "https://services5.arcgis.com/54falWtcpty3V47Z/arcgis/rest/services/StreetsforPeoplePublicLayers/FeatureServer/0"
+},
+{
+"h": "318b6ce34bb9",
+"kind": "Bike lane",
+"where": "str(p.get('CLASSIFICATION')).startswith('Class')",
+"name": "(lambda s: None if s.lower() in ('','none','null','<null>','n/a','na','unk','unknown','unnamed','untitled path','no name','trail','path','trails','paths','multiuse','multi-use','connector','connector path','connector trail','trail connector','access','shared use path','sidewalk','sidewalks','link','name unknown','unnamed trail','not applicable','not applicable or unknown','x','private','road','bike lane','tbd','future trail','other','spur','park path','city trail','internal trail','bike path','future','proposed','proposed trail','new trail','0','1','future development','future trail connection','\"d\"') or len(s)<3 or s.isdigit() or s.upper().startswith('NONE-') or any(x in s.lower() for x in ('unnamed','unknown','water trail','private r','private d',' track','future unnamed','walking trail','walking path','nature walk','equestrian')) else (' '.join((w if (any(c.isdigit() for c in w) and '-' in w) or w.strip('()') in ('NE','NW','SE','SW','US','SR','FM','SH','CR','CTH','STH','CSAH','II','III','BNSF','UPRR','YMCA','CSU','CU','ROW') else w.lower() if w[:1].isdigit() else w.capitalize()) for w in s.split()) if s.isupper() else ' '.join(s.split())))(str(p.get('STREETNAME') if p.get('STREETNAME') not in ('Planned Path','Planned Road','New Path','Dirt Path','New Road') else None or '').strip())",
+"kind_expr": "(lambda s: 'Shared-use path' if s=='1:' else 'Bike route' if s=='3:' else 'Bike lane')(str(p.get('CLASSIFICATION')).split(' ')[1])",
+"planned": "True",
+"file": "sacramento_planned_ca",
+"source": "City of Sacramento bikeway plan, CA public map (link in a records reply), Dec 2026",
+"url": "https://services5.arcgis.com/54falWtcpty3V47Z/arcgis/rest/services/StreetsforPeoplePublicLayers/FeatureServer/1"
+},
+{
+"h": "20f502ceb858",
+"kind": "Shared-use path",
+"where": "p.get('LIFECYCLE') in ('IN SERVICE','PROPOSED') and str(p.get('BIKE_USE'))=='1' and p.get('JURISDICTION')!='Private'",
+"name": "(lambda s: None if s.lower() in ('','none','null','<null>','n/a','na','unk','unknown','unnamed','untitled path','no name','trail','path','trails','paths','multiuse','multi-use','connector','connector path','connector trail','trail connector','access','shared use path','sidewalk','sidewalks','link','name unknown','unnamed trail','not applicable','not applicable or unknown','x','private','road','bike lane','tbd','future trail','other','spur','park path','city trail','internal trail','bike path','future','proposed','proposed trail','new trail','0','1','future development','future trail connection','\"d\"') or len(s)<3 or s.isdigit() or s.upper().startswith('NONE-') or any(x in s.lower() for x in ('unnamed','unknown','water trail','private r','private d',' track','future unnamed','walking trail','walking path','nature walk','equestrian')) else (' '.join((w if (any(c.isdigit() for c in w) and '-' in w) or w.strip('()') in ('NE','NW','SE','SW','US','SR','FM','SH','CR','CTH','STH','CSAH','II','III','BNSF','UPRR','YMCA','CSU','CU','ROW') else w.lower() if w[:1].isdigit() else w.capitalize()) for w in s.split()) if s.isupper() else ' '.join(s.split())))(str(p.get('TRL_NAME') or '').strip())",
+"kind_expr": "'Bike lane' if p.get('SUBTYPE')=='Bike Lane' else 'Bike route' if 'Share' in str(p.get('SUBTYPE')) else 'Shared-use path'",
+"planned": "p.get('LIFECYCLE')=='PROPOSED'",
+"file": "olathe_trails_ks",
+"source": "City of Olathe, KS public map (link in a records reply), Dec 2026",
+"url": "https://services6.arcgis.com/V5kJ9QPOiI1K62Ac/arcgis/rest/services/Olathe_Trail_Accessibility__WFL1/FeatureServer/3"
+},
+{
+"h": "30fd58153719",
+"kind": "Mountain bike trail",
+"where": "p.get('USE_')=='Non-motorized' and ('bikers' in str(p.get('Legend')) or 'mountain bikes' in str(p.get('Legend')))",
+"name": "(lambda s: None if s.lower() in ('','none','null','<null>','n/a','na','unk','unknown','unnamed','untitled path','no name','trail','path','trails','paths','multiuse','multi-use','connector','connector path','connector trail','trail connector','access','shared use path','sidewalk','sidewalks','link','name unknown','unnamed trail','not applicable','not applicable or unknown','x','private','road','bike lane','tbd','future trail','other','spur','park path','city trail','internal trail','bike path','future','proposed','proposed trail','new trail','0','1','future development','future trail connection','\"d\"') or len(s)<3 or s.isdigit() or s.upper().startswith('NONE-') or any(x in s.lower() for x in ('unnamed','unknown','water trail','private r','private d',' track','future unnamed','walking trail','walking path','nature walk','equestrian')) else (' '.join((w if (any(c.isdigit() for c in w) and '-' in w) or w.strip('()') in ('NE','NW','SE','SW','US','SR','FM','SH','CR','CTH','STH','CSAH','II','III','BNSF','UPRR','YMCA','CSU','CU','ROW') else w.lower() if w[:1].isdigit() else w.capitalize()) for w in s.split()) if s.isupper() else ' '.join(s.split())))(str(p.get('NAME') or '').strip())",
+"kind_expr": "'Shared-use path' if p.get('SURFACE')=='Paved' else 'Mountain bike trail'",
+"file": "summit_county_trails_co",
+"source": "Summit County Open Space & Trails, CO public map (link in a records reply), Dec 2026",
+"url": "https://services6.arcgis.com/dmNYNuTJZDtkcRJq/arcgis/rest/services/OST_Interactive_Map_for_Experience_Builder_WFL1/FeatureServer/6"
+},
+{
+"h": "a92ba9cd3b87",
+"kind": "Mountain bike trail",
+"where": "p.get('Bike')=='Y' and p.get('Status') in ('O','Open','OPEN') and 'OHV' not in str(p.get('TrailSystem')) and str(p.get('Width')) not in ('ATV','4X4')",
+"name": "(lambda s: None if s.lower() in ('','none','null','<null>','n/a','na','unk','unknown','unnamed','untitled path','no name','trail','path','trails','paths','multiuse','multi-use','connector','connector path','connector trail','trail connector','access','shared use path','sidewalk','sidewalks','link','name unknown','unnamed trail','not applicable','not applicable or unknown','x','private','road','bike lane','tbd','future trail','other','spur','park path','city trail','internal trail','bike path','future','proposed','proposed trail','new trail','0','1','future development','future trail connection','\"d\"') or len(s)<3 or s.isdigit() or s.upper().startswith('NONE-') or any(x in s.lower() for x in ('unnamed','unknown','water trail','private r','private d',' track','future unnamed','walking trail','walking path','nature walk','equestrian')) else (' '.join((w if (any(c.isdigit() for c in w) and '-' in w) or w.strip('()') in ('NE','NW','SE','SW','US','SR','FM','SH','CR','CTH','STH','CSAH','II','III','BNSF','UPRR','YMCA','CSU','CU','ROW') else w.lower() if w[:1].isdigit() else w.capitalize()) for w in s.split()) if s.isupper() else ' '.join(s.split())))(str(p.get('Name1') or '').strip())",
+"kind_expr": "'Shared-use path' if p.get('Surface') in ('Pav','Con') else 'Mountain bike trail'",
+"file": "shasta_regional_trails_ca",
+"source": "Shasta County regional trails network, CA public map (link in a records reply), Dec 2026",
+"url": "https://services9.arcgis.com/jlS3bBZGj44UAM9Z/arcgis/rest/services/Regional_Trails_Network_(Public_View)/FeatureServer/0"
+},
+{
+"h": "6648bb4882d9",
+"kind": "Bike route",
+"where": "True",
+"name": "(lambda s: None if s.lower() in ('','none','null','<null>','n/a','na','unk','unknown','unnamed','untitled path','no name','trail','path','trails','paths','multiuse','multi-use','connector','connector path','connector trail','trail connector','access','shared use path','sidewalk','sidewalks','link','name unknown','unnamed trail','not applicable','not applicable or unknown','x','private','road','bike lane','tbd','future trail','other','spur','park path','city trail','internal trail','bike path','future','proposed','proposed trail','new trail','0','1','future development','future trail connection','\"d\"') or len(s)<3 or s.isdigit() or s.upper().startswith('NONE-') or any(x in s.lower() for x in ('unnamed','unknown','water trail','private r','private d',' track','future unnamed','walking trail','walking path','nature walk','equestrian')) else (' '.join((w if (any(c.isdigit() for c in w) and '-' in w) or w.strip('()') in ('NE','NW','SE','SW','US','SR','FM','SH','CR','CTH','STH','CSAH','II','III','BNSF','UPRR','YMCA','CSU','CU','ROW') else w.lower() if w[:1].isdigit() else w.capitalize()) for w in s.split()) if s.isupper() else ' '.join(s.split())))(str(p.get('StreetName') or '').strip())",
+"kind_expr": "{'Standard bike lane':'Bike lane','Shared use path':'Shared-use path'}.get(p.get('BikewayType'),'Bike route')",
+"file": "shasta_lake_bikeways_ca",
+"source": "City of Shasta Lake, CA public map (link in a records reply), Dec 2026",
+"url": "https://services9.arcgis.com/jlS3bBZGj44UAM9Z/arcgis/rest/services/Bikeways/FeatureServer/0"
+},
+{
+"h": "5c5d6b1a8353",
+"kind": "Bike route",
+"where": "str(p.get('BikeRoute')).startswith(('USBR','South W','Central W','North W','Camano'))",
+"name": "(lambda s: None if s.lower() in ('','none','null','<null>','n/a','na','unk','unknown','unnamed','untitled path','no name','trail','path','trails','paths','multiuse','multi-use','connector','connector path','connector trail','trail connector','access','shared use path','sidewalk','sidewalks','link','name unknown','unnamed trail','not applicable','not applicable or unknown','x','private','road','bike lane','tbd','future trail','other','spur','park path','city trail','internal trail','bike path','future','proposed','proposed trail','new trail','0','1','future development','future trail connection','\"d\"') or len(s)<3 or s.isdigit() or s.upper().startswith('NONE-') or any(x in s.lower() for x in ('unnamed','unknown','water trail','private r','private d',' track','future unnamed','walking trail','walking path','nature walk','equestrian')) else (' '.join((w if (any(c.isdigit() for c in w) and '-' in w) or w.strip('()') in ('NE','NW','SE','SW','US','SR','FM','SH','CR','CTH','STH','CSAH','II','III','BNSF','UPRR','YMCA','CSU','CU','ROW') else w.lower() if w[:1].isdigit() else w.capitalize()) for w in s.split()) if s.isupper() else ' '.join(s.split())))(str(('US Bicycle Route 97' if 'USBR' in str(p.get('BikeRoute')) else p.get('BikeRoute')+' bike route') or '').strip())",
+"file": "island_county_bike_routes_wa",
+"source": "Island County, WA public map (link in a records reply), Dec 2026",
+"url": "https://maps.islandcountywa.gov/arcgis/rest/services/PublicWorksApps/Island_County_Bike_Map/MapServer/9"
+},
+{
+"h": "da0c2df57bb5",
+"kind": "Mountain bike trail",
+"where": "str(p.get('Usage_Type')).lower().startswith('multi') and str(p.get('closed')).upper()!='YES'",
+"name": "(lambda s: None if s.lower() in ('','none','null','<null>','n/a','na','unk','unknown','unnamed','untitled path','no name','trail','path','trails','paths','multiuse','multi-use','connector','connector path','connector trail','trail connector','access','shared use path','sidewalk','sidewalks','link','name unknown','unnamed trail','not applicable','not applicable or unknown','x','private','road','bike lane','tbd','future trail','other','spur','park path','city trail','internal trail','bike path','future','proposed','proposed trail','new trail','0','1','future development','future trail connection','\"d\"') or len(s)<3 or s.isdigit() or s.upper().startswith('NONE-') or any(x in s.lower() for x in ('unnamed','unknown','water trail','private r','private d',' track','future unnamed','walking trail','walking path','nature walk','equestrian')) else (' '.join((w if (any(c.isdigit() for c in w) and '-' in w) or w.strip('()') in ('NE','NW','SE','SW','US','SR','FM','SH','CR','CTH','STH','CSAH','II','III','BNSF','UPRR','YMCA','CSU','CU','ROW') else w.lower() if w[:1].isdigit() else w.capitalize()) for w in s.split()) if s.isupper() else ' '.join(s.split())))(str(p.get('Trail_Name') or '').strip())",
+"file": "riverside_county_parks_ca",
+"source": "Riverside County Regional Park & Open-Space District, CA public map (link in a records reply), Dec 2026",
+"url": "https://services1.arcgis.com/pWmBUdSlVpXStHU6/arcgis/rest/services/Parks_OuterSpatial_Trails_Viewing/FeatureServer/6"
+},
+{
+"h": "919054b1e192",
+"kind": "Bike lane",
+"where": "str(p.get('STATUS')).upper()=='EX'",
+"name": "(lambda s: None if s.lower() in ('','none','null','<null>','n/a','na','unk','unknown','unnamed','untitled path','no name','trail','path','trails','paths','multiuse','multi-use','connector','connector path','connector trail','trail connector','access','shared use path','sidewalk','sidewalks','link','name unknown','unnamed trail','not applicable','not applicable or unknown','x','private','road','bike lane','tbd','future trail','other','spur','park path','city trail','internal trail','bike path','future','proposed','proposed trail','new trail','0','1','future development','future trail connection','\"d\"') or len(s)<3 or s.isdigit() or s.upper().startswith('NONE-') or any(x in s.lower() for x in ('unnamed','unknown','water trail','private r','private d',' track','future unnamed','walking trail','walking path','nature walk','equestrian')) else (' '.join((w if (any(c.isdigit() for c in w) and '-' in w) or w.strip('()') in ('NE','NW','SE','SW','US','SR','FM','SH','CR','CTH','STH','CSAH','II','III','BNSF','UPRR','YMCA','CSU','CU','ROW') else w.lower() if w[:1].isdigit() else w.capitalize()) for w in s.split()) if s.isupper() else ' '.join(s.split())))(str(p.get('NAME') or '').strip())",
+"kind_expr": "'Bike lane' if p.get('TYPE')=='BIKE LANE' else 'Bike route'",
+"file": "rtc_onstreet_nv",
+"source": "RTC of Southern Nevada, NV public map (link in a records reply), Dec 2026",
+"url": "https://services2.arcgis.com/PpbvckyUgaYqseNQ/arcgis/rest/services/RTC_bike_facilities_on_street/FeatureServer/0"
+},
+{
+"h": "e989dea31a3a",
+"kind": "Bike route",
+"where": "str(p.get('Bikeway')).startswith('Existing')",
+"name": "(lambda s: None if s.lower() in ('','none','null','<null>','n/a','na','unk','unknown','unnamed','untitled path','no name','trail','path','trails','paths','multiuse','multi-use','connector','connector path','connector trail','trail connector','access','shared use path','sidewalk','sidewalks','link','name unknown','unnamed trail','not applicable','not applicable or unknown','x','private','road','bike lane','tbd','future trail','other','spur','park path','city trail','internal trail','bike path','future','proposed','proposed trail','new trail','0','1','future development','future trail connection','\"d\"') or len(s)<3 or s.isdigit() or s.upper().startswith('NONE-') or any(x in s.lower() for x in ('unnamed','unknown','water trail','private r','private d',' track','future unnamed','walking trail','walking path','nature walk','equestrian')) else (' '.join((w if (any(c.isdigit() for c in w) and '-' in w) or w.strip('()') in ('NE','NW','SE','SW','US','SR','FM','SH','CR','CTH','STH','CSAH','II','III','BNSF','UPRR','YMCA','CSU','CU','ROW') else w.lower() if w[:1].isdigit() else w.capitalize()) for w in s.split()) if s.isupper() else ' '.join(s.split())))(str(str(p.get('STREETNAME') or '')+' '+str(p.get('SUFFIX') or '') or '').strip())",
+"kind_expr": "{'Existing Class I':'Shared-use path','Existing Class II':'Bike lane'}.get(p.get('Bikeway'),'Bike route')",
+"file": "los_gatos_bikeways_ca",
+"source": "Town of Los Gatos, CA public map (link in a records reply), Dec 2026",
+"url": "https://services3.arcgis.com/JAU7IM34hqT9y9ew/arcgis/rest/services/Bikeways/FeatureServer/1"
+},
+{
+"h": "867fffbf73b2",
+"kind": "Mountain bike trail",
+"where": "str(p.get('bicycle')).lower()=='yes' and str(p.get('motorcycle')).lower()!='yes'",
+"name": "(lambda s: None if s.lower() in ('','none','null','<null>','n/a','na','unk','unknown','unnamed','untitled path','no name','trail','path','trails','paths','multiuse','multi-use','connector','connector path','connector trail','trail connector','access','shared use path','sidewalk','sidewalks','link','name unknown','unnamed trail','not applicable','not applicable or unknown','x','private','road','bike lane','tbd','future trail','other','spur','park path','city trail','internal trail','bike path','future','proposed','proposed trail','new trail','0','1','future development','future trail connection','\"d\"') or len(s)<3 or s.isdigit() or s.upper().startswith('NONE-') or any(x in s.lower() for x in ('unnamed','unknown','water trail','private r','private d',' track','future unnamed','walking trail','walking path','nature walk','equestrian')) else (' '.join((w if (any(c.isdigit() for c in w) and '-' in w) or w.strip('()') in ('NE','NW','SE','SW','US','SR','FM','SH','CR','CTH','STH','CSAH','II','III','BNSF','UPRR','YMCA','CSU','CU','ROW') else w.lower() if w[:1].isdigit() else w.capitalize()) for w in s.split()) if s.isupper() else ' '.join(s.split())))(str(p.get('trail_name') or '').strip())",
+"file": "jefferson_county_trails_wa",
+"source": "Jefferson County, WA public map (link in a records reply), Dec 2026",
+"url": "https://gisweb.jeffcowa.us/server/rest/services/ParksRec/MapServer/0"
+},
+{
+"h": "d8b7dd774e5d",
+"kind": "Shared-use path",
+"where": "p.get('Type1') in ('Hike/Bike','Mountain Bike')",
+"name": "(lambda s: None if s.lower() in ('','none','null','<null>','n/a','na','unk','unknown','unnamed','untitled path','no name','trail','path','trails','paths','multiuse','multi-use','connector','connector path','connector trail','trail connector','access','shared use path','sidewalk','sidewalks','link','name unknown','unnamed trail','not applicable','not applicable or unknown','x','private','road','bike lane','tbd','future trail','other','spur','park path','city trail','internal trail','bike path','future','proposed','proposed trail','new trail','0','1','future development','future trail connection','\"d\"') or len(s)<3 or s.isdigit() or s.upper().startswith('NONE-') or any(x in s.lower() for x in ('unnamed','unknown','water trail','private r','private d',' track','future unnamed','walking trail','walking path','nature walk','equestrian')) else (' '.join((w if (any(c.isdigit() for c in w) and '-' in w) or w.strip('()') in ('NE','NW','SE','SW','US','SR','FM','SH','CR','CTH','STH','CSAH','II','III','BNSF','UPRR','YMCA','CSU','CU','ROW') else w.lower() if w[:1].isdigit() else w.capitalize()) for w in s.split()) if s.isupper() else ' '.join(s.split())))(str(p.get('Name1') or '').strip())",
+"kind_expr": "'Mountain bike trail' if p.get('Type1')=='Mountain Bike' else 'Shared-use path'",
+"file": "arlington_trails_tx",
+"source": "City of Arlington, TX public map (link in a records reply), Dec 2026",
+"url": "https://gis2.arlingtontx.gov/agsext2/rest/services/Parks/ParksFacility/MapServer/14"
+},
+{
+"h": "cca4e5749cb3",
+"kind": "Shared-use path",
+"where": "p.get('Status') in ('Exs','Pln')",
+"name": "(lambda s: None if s.lower() in ('','none','null','<null>','n/a','na','unk','unknown','unnamed','untitled path','no name','trail','path','trails','paths','multiuse','multi-use','connector','connector path','connector trail','trail connector','access','shared use path','sidewalk','sidewalks','link','name unknown','unnamed trail','not applicable','not applicable or unknown','x','private','road','bike lane','tbd','future trail','other','spur','park path','city trail','internal trail','bike path','future','proposed','proposed trail','new trail','0','1','future development','future trail connection','\"d\"') or len(s)<3 or s.isdigit() or s.upper().startswith('NONE-') or any(x in s.lower() for x in ('unnamed','unknown','water trail','private r','private d',' track','future unnamed','walking trail','walking path','nature walk','equestrian')) else (' '.join((w if (any(c.isdigit() for c in w) and '-' in w) or w.strip('()') in ('NE','NW','SE','SW','US','SR','FM','SH','CR','CTH','STH','CSAH','II','III','BNSF','UPRR','YMCA','CSU','CU','ROW') else w.lower() if w[:1].isdigit() else w.capitalize()) for w in s.split()) if s.isupper() else ' '.join(s.split())))(str(p.get('TrailName') or '').strip())",
+"planned": "p.get('Status')=='Pln'",
+"file": "arlington_offstreet_tx",
+"source": "City of Arlington Hike and Bike System Master Plan, TX public map (link in a records reply), Dec 2026",
+"url": "https://gis2.arlingtontx.gov/agsext2/rest/services/OpenData/OD_Transportation/MapServer/3"
+},
+{
+"h": "ab8812b02777",
+"kind": "Bike lane",
+"where": "p.get('Status') in ('Exs','Dsg','Pln')",
+"name": "(lambda s: None if s.lower() in ('','none','null','<null>','n/a','na','unk','unknown','unnamed','untitled path','no name','trail','path','trails','paths','multiuse','multi-use','connector','connector path','connector trail','trail connector','access','shared use path','sidewalk','sidewalks','link','name unknown','unnamed trail','not applicable','not applicable or unknown','x','private','road','bike lane','tbd','future trail','other','spur','park path','city trail','internal trail','bike path','future','proposed','proposed trail','new trail','0','1','future development','future trail connection','\"d\"') or len(s)<3 or s.isdigit() or s.upper().startswith('NONE-') or any(x in s.lower() for x in ('unnamed','unknown','water trail','private r','private d',' track','future unnamed','walking trail','walking path','nature walk','equestrian')) else (' '.join((w if (any(c.isdigit() for c in w) and '-' in w) or w.strip('()') in ('NE','NW','SE','SW','US','SR','FM','SH','CR','CTH','STH','CSAH','II','III','BNSF','UPRR','YMCA','CSU','CU','ROW') else w.lower() if w[:1].isdigit() else w.capitalize()) for w in s.split()) if s.isupper() else ' '.join(s.split())))(str(p.get('StreetName') or '').strip())",
+"kind_expr": "'Bike lane' if p.get('FacilityType')=='BL' else 'Bike route'",
+"planned": "p.get('Status')!='Exs'",
+"file": "arlington_onstreet_tx",
+"source": "City of Arlington Hike and Bike System Master Plan, TX public map (link in a records reply), Dec 2026",
+"url": "https://gis2.arlingtontx.gov/agsext2/rest/services/OpenData/OD_Transportation/MapServer/4"
+},
+{
+"h": "6b74201b315a",
+"kind": "Shared-use path",
+"where": "p.get('Status')=='EXISTING' and p.get('Route_Type')!='Paddling Trail'",
+"name": "(lambda s: None if s.lower() in ('','none','null','<null>','n/a','na','unk','unknown','unnamed','untitled path','no name','trail','path','trails','paths','multiuse','multi-use','connector','connector path','connector trail','trail connector','access','shared use path','sidewalk','sidewalks','link','name unknown','unnamed trail','not applicable','not applicable or unknown','x','private','road','bike lane','tbd','future trail','other','spur','park path','city trail','internal trail','bike path','future','proposed','proposed trail','new trail','0','1','future development','future trail connection','\"d\"') or len(s)<3 or s.isdigit() or s.upper().startswith('NONE-') or any(x in s.lower() for x in ('unnamed','unknown','water trail','private r','private d',' track','future unnamed','walking trail','walking path','nature walk','equestrian')) else (' '.join((w if (any(c.isdigit() for c in w) and '-' in w) or w.strip('()') in ('NE','NW','SE','SW','US','SR','FM','SH','CR','CTH','STH','CSAH','II','III','BNSF','UPRR','YMCA','CSU','CU','ROW') else w.lower() if w[:1].isdigit() else w.capitalize()) for w in s.split()) if s.isupper() else ' '.join(s.split())))(str(p.get('TRAIL_NAME') or '').strip())",
+"kind_expr": "'Bike route' if 'Bicycle Route' in str(p.get('Route_Type')) else 'Shared-use path'",
+"file": "caracara_trails_tx",
+"source": "Caracara Trails (Lower Rio Grande Valley), TX public map (link in a records reply), Dec 2026",
+"url": "https://services.arcgis.com/9jVNibD2ashjVuH1/arcgis/rest/services/Caracara_Trails_Map/FeatureServer/0"
+},
+{
+"h": "1abb80023fe3",
+"kind": "Shared-use path",
+"where": "True",
+"name": "(lambda s: None if s.lower() in ('','none','null','<null>','n/a','na','unk','unknown','unnamed','untitled path','no name','trail','path','trails','paths','multiuse','multi-use','connector','connector path','connector trail','trail connector','access','shared use path','sidewalk','sidewalks','link','name unknown','unnamed trail','not applicable','not applicable or unknown','x','private','road','bike lane','tbd','future trail','other','spur','park path','city trail','internal trail','bike path','future','proposed','proposed trail','new trail','0','1','future development','future trail connection','\"d\"') or len(s)<3 or s.isdigit() or s.upper().startswith('NONE-') or any(x in s.lower() for x in ('unnamed','unknown','water trail','private r','private d',' track','future unnamed','walking trail','walking path','nature walk','equestrian')) else (' '.join((w if (any(c.isdigit() for c in w) and '-' in w) or w.strip('()') in ('NE','NW','SE','SW','US','SR','FM','SH','CR','CTH','STH','CSAH','II','III','BNSF','UPRR','YMCA','CSU','CU','ROW') else w.lower() if w[:1].isdigit() else w.capitalize()) for w in s.split()) if s.isupper() else ' '.join(s.split())))(str(p.get('Name_1') or '').strip())",
+"file": "rgv_trails_tx",
+"source": "Rio Grande Valley MPO, TX public map (link in a records reply), Dec 2026",
+"url": "https://services.arcgis.com/9jVNibD2ashjVuH1/arcgis/rest/services/ActiveTranspoFacWeb_gdb/FeatureServer/0"
+},
+{
+"h": "114c32af7075",
+"kind": "Shared-use path",
+"where": "p.get('Type') not in ('Nature Trail',)",
+"name": "(lambda s: None if s.lower() in ('','none','null','<null>','n/a','na','unk','unknown','unnamed','untitled path','no name','trail','path','trails','paths','multiuse','multi-use','connector','connector path','connector trail','trail connector','access','shared use path','sidewalk','sidewalks','link','name unknown','unnamed trail','not applicable','not applicable or unknown','x','private','road','bike lane','tbd','future trail','other','spur','park path','city trail','internal trail','bike path','future','proposed','proposed trail','new trail','0','1','future development','future trail connection','\"d\"') or len(s)<3 or s.isdigit() or s.upper().startswith('NONE-') or any(x in s.lower() for x in ('unnamed','unknown','water trail','private r','private d',' track','future unnamed','walking trail','walking path','nature walk','equestrian')) else (' '.join((w if (any(c.isdigit() for c in w) and '-' in w) or w.strip('()') in ('NE','NW','SE','SW','US','SR','FM','SH','CR','CTH','STH','CSAH','II','III','BNSF','UPRR','YMCA','CSU','CU','ROW') else w.lower() if w[:1].isdigit() else w.capitalize()) for w in s.split()) if s.isupper() else ' '.join(s.split())))(str(p.get('ROUTENAME') or p.get('Name') or '').strip())",
+"kind_expr": "'Bike route' if p.get('Type') in ('Sharrows','Other') else 'Bike lane' if 'Lane' in str(p.get('Type')) else 'Shared-use path'",
+"planned": "p.get('NEWPHASE') not in ('Complete','Trail')",
+"file": "topeka_bikeways_ks",
+"source": "City of Topeka Bikeways Master Plan, KS public map (link in a records reply), Dec 2026",
+"url": "https://maps.topeka.gov/arcgis/rest/services/OpenData/Open_Data_Base_Layers/FeatureServer/5"
+},
+{
+"h": "7b8b8058af4b",
+"kind": "Shared-use path",
+"where": "p.get('Department') in ('Parks','Planning') and 'Hiking' not in str(p.get('Type'))",
+"name": "'Veterans Parkway (Highway 100) bike trail' if 'Highway 100' in str(p.get('Type')) else ((lambda n,t: n and n+(' mountain bike trail' if t=='Mountain Bike' else ' bike route' if 'Route' in t else ' bike lane' if 'Lane' in t else ' bike trail'))((lambda s: None if s.lower() in ('','none','null','<null>','n/a','na','unk','unknown','unnamed','untitled path','no name','trail','path','trails','paths','multiuse','multi-use','connector','connector path','connector trail','trail connector','access','shared use path','sidewalk','sidewalks','link','name unknown','unnamed trail','not applicable','not applicable or unknown','x','private','road','bike lane','tbd','future trail','other','spur','park path','city trail','internal trail','bike path','future','proposed','proposed trail','new trail','0','1','future development','future trail connection','\"d\"') or len(s)<3 or s.isdigit() or s.upper().startswith('NONE-') or any(x in s.lower() for x in ('unnamed','unknown','water trail','private r','private d',' track','future unnamed','walking trail','walking path','nature walk','equestrian')) else (' '.join((w if (any(c.isdigit() for c in w) and '-' in w) or w.strip('()') in ('NE','NW','SE','SW','US','SR','FM','SH','CR','CTH','STH','CSAH','II','III','BNSF','UPRR','YMCA','CSU','CU','ROW') else w.lower() if w[:1].isdigit() else w.capitalize()) for w in s.split()) if s.isupper() else ' '.join(s.split())))(str(p.get('Park') or '').strip()),str(p.get('Type'))) or (lambda s: None if s.lower() in ('','none','null','<null>','n/a','na','unk','unknown','unnamed','untitled path','no name','trail','path','trails','paths','multiuse','multi-use','connector','connector path','connector trail','trail connector','access','shared use path','sidewalk','sidewalks','link','name unknown','unnamed trail','not applicable','not applicable or unknown','x','private','road','bike lane','tbd','future trail','other','spur','park path','city trail','internal trail','bike path','future','proposed','proposed trail','new trail','0','1','future development','future trail connection','\"d\"') or len(s)<3 or s.isdigit() or s.upper().startswith('NONE-') or any(x in s.lower() for x in ('unnamed','unknown','water trail','private r','private d',' track','future unnamed','walking trail','walking path','nature walk','equestrian')) else (' '.join((w if (any(c.isdigit() for c in w) and '-' in w) or w.strip('()') in ('NE','NW','SE','SW','US','SR','FM','SH','CR','CTH','STH','CSAH','II','III','BNSF','UPRR','YMCA','CSU','CU','ROW') else w.lower() if w[:1].isdigit() else w.capitalize()) for w in s.split()) if s.isupper() else ' '.join(s.split())))(str(p.get('Name') if p.get('Name') not in ('Street Route','Single Track Bike Trail') else None or '').strip()))",
+"kind_expr": "'Mountain bike trail' if p.get('Type')=='Mountain Bike' else 'Bike lane' if p.get('Type')=='Bike Lane' else 'Bike route' if 'Route' in str(p.get('Type')) else 'Shared-use path'",
+"file": "sioux_falls_trails_sd",
+"source": "City of Sioux Falls, SD public map (link in a records reply), Dec 2026",
+"url": "https://gis.siouxfalls.gov/arcgis/rest/services/Data/Park/MapServer/6"
+},
+{
+"h": "cfefd47e70e1",
+"kind": "Bike lane",
+"where": "p.get('Status') in ('Active','Complete','Programmed')",
+"name": "(lambda s: None if s.lower() in ('','none','null','<null>','n/a','na','unk','unknown','unnamed','untitled path','no name','trail','path','trails','paths','multiuse','multi-use','connector','connector path','connector trail','trail connector','access','shared use path','sidewalk','sidewalks','link','name unknown','unnamed trail','not applicable','not applicable or unknown','x','private','road','bike lane','tbd','future trail','other','spur','park path','city trail','internal trail','bike path','future','proposed','proposed trail','new trail','0','1','future development','future trail connection','\"d\"') or len(s)<3 or s.isdigit() or s.upper().startswith('NONE-') or any(x in s.lower() for x in ('unnamed','unknown','water trail','private r','private d',' track','future unnamed','walking trail','walking path','nature walk','equestrian')) else (' '.join((w if (any(c.isdigit() for c in w) and '-' in w) or w.strip('()') in ('NE','NW','SE','SW','US','SR','FM','SH','CR','CTH','STH','CSAH','II','III','BNSF','UPRR','YMCA','CSU','CU','ROW') else w.lower() if w[:1].isdigit() else w.capitalize()) for w in s.split()) if s.isupper() else ' '.join(s.split())))(str(str(p.get('ProjectName') or '').split(' (')[0] or '').strip())",
+"kind_expr": "'Shared-use path' if p.get('CLASS')=='I' else 'Bike route' if p.get('CLASS')=='III' else 'Bike lane'",
+"planned": "p.get('Status')=='Programmed'",
+"file": "cupertino_bikeways_ca",
+"source": "City of Cupertino, CA public map (link in a records reply), Dec 2026",
+"url": "https://gis.cupertino.org/cupgis/rest/services/Public/Traffic_Infrastructure/MapServer/8"
+},
+{
+"h": "56afb2678447",
+"kind": "Shared-use path",
+"where": "p.get('d_TrailStatus')=='EXD' and str(p.get('d_Bicycle')) in ('Y','Yes','1','YES') and p.get('d_Owner')!='PVT'",
+"name": "(lambda s: None if s.lower() in ('','none','null','<null>','n/a','na','unk','unknown','unnamed','untitled path','no name','trail','path','trails','paths','multiuse','multi-use','connector','connector path','connector trail','trail connector','access','shared use path','sidewalk','sidewalks','link','name unknown','unnamed trail','not applicable','not applicable or unknown','x','private','road','bike lane','tbd','future trail','other','spur','park path','city trail','internal trail','bike path','future','proposed','proposed trail','new trail','0','1','future development','future trail connection','\"d\"') or len(s)<3 or s.isdigit() or s.upper().startswith('NONE-') or any(x in s.lower() for x in ('unnamed','unknown','water trail','private r','private d',' track','future unnamed','walking trail','walking path','nature walk','equestrian')) else (' '.join((w if (any(c.isdigit() for c in w) and '-' in w) or w.strip('()') in ('NE','NW','SE','SW','US','SR','FM','SH','CR','CTH','STH','CSAH','II','III','BNSF','UPRR','YMCA','CSU','CU','ROW') else w.lower() if w[:1].isdigit() else w.capitalize()) for w in s.split()) if s.isupper() else ' '.join(s.split())))(str({'1': '148th Ave NE Interchange Improvements', '2': '148th Ave NE Multiuse Trail', '3': '150th Ave NE Nonmotorized Connection', '4': '156 Ct to PSE Trail', '5': '156th Ave NE Multiuse Trail', '6': '156th Trail South', '7': '159th Ave NE to NE 40th St', '8': '159th Ave NE to NE 44th Ct', '9': '159th Pl NE to Bridle Crest Trail', '10': '162nd Ave NE to 162nd Ave NE', '11': '166th Ct NE to NE 50th Way', '12': '172nd Connector to NE 124th', '13': '172nd Street Trail', '14': '185th Ave NE at 67/68th', '15': '185th Ave NE-to-ELSP Ped Trail', '16': '188th Ave Trail', '17': '27th Pl Trail', '18': '65th Street Trail', '19': '8400 Block Trail', '20': 'Abby Rd Trail', '21': 'Anderson Park Path', '22': 'Ardmore Village Stomwater Trail', '23': 'Ashford Trail', '24': 'Audobon Elementary Connector', '25': 'Avondale to NE 106th', '26': 'Avondale Trail PSE to NE 116th', '27': 'Bear & Evans Creek Trail', '28': 'Bear Creek Trail', '29': 'Bear Creek Trail to Marymor', '30': 'Bridle Crest Trail', '31': 'Cascade View Park Paths', '32': 'Centennial Trail', '33': \"Charlotte's Trail\", '34': 'Cobblestone Trail', '35': 'Collin Creek Trail', '36': 'Connector Trail from Old School House', '37': 'East Lake Sammamish Trail', '38': 'Edge Skate Park Path', '39': 'Faith Lutheran to RedWood Rd', '40': 'Farrel-McWhirter Park Trail', '41': 'FM Service Road', '42': 'Grass Lawn Path', '43': 'Grasslawn Nonmotorized Connection', '44': 'Hartman Park Trail', '45': 'Hidden Ridge Trail', '46': 'Idylwood Beach Trail', '47': 'Juel Park Trail', '48': 'Lakeside Trail', '49': 'Lowland Trail', '50': 'Luke McRedmond Landing', '51': 'M.D. Nicholls Memorial Trail', '52': 'Mackey Creek Trail', '53': 'Marymoor Connector Trail', '54': 'Marymoor to W LK Sammamish Trail', '55': 'Meadow Park Path', '56': 'Meadow Trail', '57': 'Microsoft Connector Trail  36th to 31st Street', '58': 'Municipal Campus Trail', '59': 'N Redmond Trail', '60': 'NE 100th Trail', '61': 'NE 103rd Way Connection', '62': 'NE 106th Street Connecton', '63': 'NE 116th Trail', '64': 'NE 124th St Trail', '65': 'NE 28th - Bel-Red PedBike', '66': 'NE 31st St Connector Trail', '67': 'NE 35th St Connection', '68': 'NE 80th St Trail', '69': 'NE 80th to Avondale', '71': 'NE 95th Trail', '72': 'NE Redmond Park Trail', '73': 'Nike Park Trail', '74': 'Nike to Hartman', '75': 'North Entrance', '76': 'Novelty Hill Connection', '77': 'Old Pond Trail', '78': 'Overlake Pedestrian and Bike Multi-Use Trail', '79': 'Overlake Transit Center Ped Bike Bridge', '80': 'Overlake Urban Pathway', '81': 'Overlake Village Ped Bike Bridge', '82': 'Par Course', '83': 'Perimeter Trail', '84': 'Perrigo Heights Connector', '119': 'Perrigo Heights Trail', '85': 'Perrigo Park Path', '86': 'Pipeline Regional Trail', '87': 'PSE Powerline Trail', '88': 'PSE Trail West (N/S)', '89': 'Redmond Central Connector', '90': 'Redmond Way 520 Trail', '92': 'Reservoir Park Access Rd', '91': 'Reservoir Park Connector', '93': 'Sammamish River Trail', '94': 'Scotts Pond Trail', '95': \"Siler's Mill Trail\", '96': 'Spiritbrook Park Path', '97': 'SR 520 Bike Path', '70': 'The Rise Trail', '98': 'Trail at Ardmore', '99': 'Trail at Old School', '100': 'Tree Frog Loop Trail', '101': 'Trillium Trail', '102': 'Trout Loop Trail', '118': 'Unknown', '103': 'Upland Loop Trail', '104': 'Valley View Trail', '105': 'Valley View Trail to Avondale', '106': 'Viewpoint Park Path', '107': 'Viewpoint Trail', '108': 'West of Sammamish River', '109': 'Westside Park Path', '110': 'Willows Creek to PSE connector', '111': 'Willows to 154 Ave NE', '112': 'Willows to PSE connector', '113': 'Willows to Redmond Way Connector Trail', '114': 'Woodbridge extension trail', '115': 'Woodbridge Neighborhood connector Trail', '116': 'Woodbridge-to-Evans Creek Trail', '117': 'Woodland Trail', '120': '85th Street to Nike Park Trail', '121': 'A-Line South - Advanced Jump Line', '122': \"Can't Stop Won't Stop - Pump Track\", '123': 'Easy-A - Beginner Jump Line', '124': 'Outer Space - Perimeter Loop', '125': 'Samm River Waterway Trail', '126': 'Shredmond - Intermediate Jump Line', '127': 'The Meadows Trail', '128': 'WalkIt Off - Skills Loop', '129': '10201 Willows Crossing to RCC', '130': '148th Ave to Willows Rd Trail', '131': '161st Ave to Rockwell Trail', '132': '90th St Bike Lane to RCC', '133': 'Audubon School Trail', '134': 'Ben Rush School to Bridal Crest Trail', '135': 'Charlston Place Trail', '136': 'Marymoor Subarea Path', '137': 'NE 100th St to Willows', '138': 'NE 111th Ct to NE 112th Way', '139': 'NE 40th St Trail', '140': 'NE 51st St Trail', '141': 'NE 73rd to Grass Lawn Connection', '142': 'NE 84th St and Willows Crossing to RCC', '143': 'NE 84th St to 139th Ave', '144': 'NE 85th St to 139th Ave', '145': 'NE 87th St and Willows Crossing to RCC', '146': 'PSE Trail_Willows Crossing', '147': 'RCC Connection 78th at 168th', '148': 'RCC to Red 160', '149': 'Tosh Creek Connection Trail 1', '150': 'Tosh Creek Connection Trail 2', '151': 'Tosh Creek Connection Trail NE 50th Way - 164th Pl', '152': 'Tosh Creek Main Trail', '153': 'Trail to Audubon School', '154': 'W Samm River Trail-Paving & Crossing @ 154th', '155': 'Marymoor Station Trail', '156': 'NE 70th St Shared Use Path'}.get(str(p.get('d_TrailName'))) or '').strip())",
+"kind_expr": "'Shared-use path' if p.get('d_SurfaceType')=='PVD' else 'Mountain bike trail'",
+"file": "redmond_trails_wa",
+"source": "City of Redmond, WA public map (link in a records reply), Dec 2026",
+"url": "https://maps.redmond.gov/server/rest/services/Web/RedmondDataForArcGISOnline/MapServer/2"
+},
+{
+"h": "85e8b7c04316",
+"kind": "Bike lane",
+"where": "True",
+"name": "(lambda s: None if s.lower() in ('','none','null','<null>','n/a','na','unk','unknown','unnamed','untitled path','no name','trail','path','trails','paths','multiuse','multi-use','connector','connector path','connector trail','trail connector','access','shared use path','sidewalk','sidewalks','link','name unknown','unnamed trail','not applicable','not applicable or unknown','x','private','road','bike lane','tbd','future trail','other','spur','park path','city trail','internal trail','bike path','future','proposed','proposed trail','new trail','0','1','future development','future trail connection','\"d\"') or len(s)<3 or s.isdigit() or s.upper().startswith('NONE-') or any(x in s.lower() for x in ('unnamed','unknown','water trail','private r','private d',' track','future unnamed','walking trail','walking path','nature walk','equestrian')) else (' '.join((w if (any(c.isdigit() for c in w) and '-' in w) or w.strip('()') in ('NE','NW','SE','SW','US','SR','FM','SH','CR','CTH','STH','CSAH','II','III','BNSF','UPRR','YMCA','CSU','CU','ROW') else w.lower() if w[:1].isdigit() else w.capitalize()) for w in s.split()) if s.isupper() else ' '.join(s.split())))(str(p.get('streetname') or '').strip())",
+"kind_expr": "(lambda s: 'Shared-use path' if 'Path' in s or 'Trail' in s else 'Bike lane' if 'Lane' in s else 'Bike route')(str(p.get('PlannedFac') or p.get('ExistingFa')))",
+"planned": "p.get('NetworkCompleteness')!='YES'",
+"file": "redmond_neighborhood_network_wa",
+"source": "City of Redmond Transportation Master Plan, WA public map (link in a records reply), Dec 2026",
+"url": "https://services7.arcgis.com/9u5SMK7jcrQbBJIC/arcgis/rest/services/Bicycle_Neighborhood_Network/FeatureServer/0"
+},
+{
+"h": "b38136cc8350",
+"kind": "Bike lane",
+"where": "True",
+"name": "(lambda s: None if s.lower() in ('','none','null','<null>','n/a','na','unk','unknown','unnamed','untitled path','no name','trail','path','trails','paths','multiuse','multi-use','connector','connector path','connector trail','trail connector','access','shared use path','sidewalk','sidewalks','link','name unknown','unnamed trail','not applicable','not applicable or unknown','x','private','road','bike lane','tbd','future trail','other','spur','park path','city trail','internal trail','bike path','future','proposed','proposed trail','new trail','0','1','future development','future trail connection','\"d\"') or len(s)<3 or s.isdigit() or s.upper().startswith('NONE-') or any(x in s.lower() for x in ('unnamed','unknown','water trail','private r','private d',' track','future unnamed','walking trail','walking path','nature walk','equestrian')) else (' '.join((w if (any(c.isdigit() for c in w) and '-' in w) or w.strip('()') in ('NE','NW','SE','SW','US','SR','FM','SH','CR','CTH','STH','CSAH','II','III','BNSF','UPRR','YMCA','CSU','CU','ROW') else w.lower() if w[:1].isdigit() else w.capitalize()) for w in s.split()) if s.isupper() else ' '.join(s.split())))(str(p.get('streetname') or '').strip())",
+"kind_expr": "'Shared-use path' if 'Path' in str(p.get('PlannedFac') or p.get('ExistingFa')) else 'Bike lane'",
+"planned": "p.get('Complete')!='YES'",
+"file": "redmond_spine_network_wa",
+"source": "City of Redmond Transportation Master Plan, WA public map (link in a records reply), Dec 2026",
+"url": "https://services7.arcgis.com/9u5SMK7jcrQbBJIC/arcgis/rest/services/Bicycle_Spine_Network/FeatureServer/0"
+},
+{
+"h": "3994fcd18df0",
+"kind": "Mountain bike trail",
+"where": "p.get('USE_BIKE')=='Yes'",
+"name": "(lambda s: None if s.lower() in ('','none','null','<null>','n/a','na','unk','unknown','unnamed','untitled path','no name','trail','path','trails','paths','multiuse','multi-use','connector','connector path','connector trail','trail connector','access','shared use path','sidewalk','sidewalks','link','name unknown','unnamed trail','not applicable','not applicable or unknown','x','private','road','bike lane','tbd','future trail','other','spur','park path','city trail','internal trail','bike path','future','proposed','proposed trail','new trail','0','1','future development','future trail connection','\"d\"') or len(s)<3 or s.isdigit() or s.upper().startswith('NONE-') or any(x in s.lower() for x in ('unnamed','unknown','water trail','private r','private d',' track','future unnamed','walking trail','walking path','nature walk','equestrian')) else (' '.join((w if (any(c.isdigit() for c in w) and '-' in w) or w.strip('()') in ('NE','NW','SE','SW','US','SR','FM','SH','CR','CTH','STH','CSAH','II','III','BNSF','UPRR','YMCA','CSU','CU','ROW') else w.lower() if w[:1].isdigit() else w.capitalize()) for w in s.split()) if s.isupper() else ' '.join(s.split())))(str(p.get('TRL_NAME') or '').strip())",
+"file": "santa_monica_mountains_ca",
+"source": "Santa Monica Mountains trails, CA public map (link in a records reply), Dec 2026",
+"url": "https://services5.arcgis.com/JfTJE9T2RFfUZzVx/arcgis/rest/services/trails/FeatureServer/0"
+},
+{
+"h": "57051b0abbf1",
+"kind": "Shared-use path",
+"where": "p.get('MTB_Rating') or 'Bike' in str(p.get('TYPE'))",
+"name": "(lambda s: None if s.lower() in ('','none','null','<null>','n/a','na','unk','unknown','unnamed','untitled path','no name','trail','path','trails','paths','multiuse','multi-use','connector','connector path','connector trail','trail connector','access','shared use path','sidewalk','sidewalks','link','name unknown','unnamed trail','not applicable','not applicable or unknown','x','private','road','bike lane','tbd','future trail','other','spur','park path','city trail','internal trail','bike path','future','proposed','proposed trail','new trail','0','1','future development','future trail connection','\"d\"') or len(s)<3 or s.isdigit() or s.upper().startswith('NONE-') or any(x in s.lower() for x in ('unnamed','unknown','water trail','private r','private d',' track','future unnamed','walking trail','walking path','nature walk','equestrian')) else (' '.join((w if (any(c.isdigit() for c in w) and '-' in w) or w.strip('()') in ('NE','NW','SE','SW','US','SR','FM','SH','CR','CTH','STH','CSAH','II','III','BNSF','UPRR','YMCA','CSU','CU','ROW') else w.lower() if w[:1].isdigit() else w.capitalize()) for w in s.split()) if s.isupper() else ' '.join(s.split())))(str(p.get('NAME') or '').strip())",
+"kind_expr": "{'Dirt':'Mountain bike trail','Class II Bike Lane':'Bike lane','Class III Bike Route':'Bike route'}.get(p.get('TYPE'),'Shared-use path')",
+"file": "redlands_trails_ca",
+"source": "City of Redlands, CA public map (link in a records reply), Dec 2026",
+"url": "https://services3.arcgis.com/dGkWQRTbdsLW3GnN/arcgis/rest/services/City_of_Redlands_Trails/FeatureServer/0"
+},
+{
+"h": "0fda6320dbac",
+"kind": "Mountain bike trail",
+"where": "str(p.get('bike')).lower()=='yes' and str(p.get('motorcycle')).lower()!='yes' and 'Snow' not in str(p.get('surface'))",
+"name": "(lambda s: None if s.lower() in ('','none','null','<null>','n/a','na','unk','unknown','unnamed','untitled path','no name','trail','path','trails','paths','multiuse','multi-use','connector','connector path','connector trail','trail connector','access','shared use path','sidewalk','sidewalks','link','name unknown','unnamed trail','not applicable','not applicable or unknown','x','private','road','bike lane','tbd','future trail','other','spur','park path','city trail','internal trail','bike path','future','proposed','proposed trail','new trail','0','1','future development','future trail connection','\"d\"') or len(s)<3 or s.isdigit() or s.upper().startswith('NONE-') or any(x in s.lower() for x in ('unnamed','unknown','water trail','private r','private d',' track','future unnamed','walking trail','walking path','nature walk','equestrian')) else (' '.join((w if (any(c.isdigit() for c in w) and '-' in w) or w.strip('()') in ('NE','NW','SE','SW','US','SR','FM','SH','CR','CTH','STH','CSAH','II','III','BNSF','UPRR','YMCA','CSU','CU','ROW') else w.lower() if w[:1].isdigit() else w.capitalize()) for w in s.split()) if s.isupper() else ' '.join(s.split())))(str(p.get('name') or p.get('PropName') or '').strip())",
+"kind_expr": "'Shared-use path' if p.get('surface')=='Paved' else 'Mountain bike trail'",
+"file": "cpw_trails_co",
+"source": "Colorado Parks and Wildlife public map (link in a records reply), Dec 2026",
+"url": "https://services5.arcgis.com/ttNGmDvKQA7oeDQ3/ArcGIS/rest/services/CPWAdminData/FeatureServer/2"
+},
+{
+"h": "ccbfd0592890",
+"kind": "Shared-use path",
+"where": "p.get('Trail_Type') in ('Recreation Trail','Sidepath','Bike Lane')",
+"name": "(lambda s: None if s.lower() in ('','none','null','<null>','n/a','na','unk','unknown','unnamed','untitled path','no name','trail','path','trails','paths','multiuse','multi-use','connector','connector path','connector trail','trail connector','access','shared use path','sidewalk','sidewalks','link','name unknown','unnamed trail','not applicable','not applicable or unknown','x','private','road','bike lane','tbd','future trail','other','spur','park path','city trail','internal trail','bike path','future','proposed','proposed trail','new trail','0','1','future development','future trail connection','\"d\"') or len(s)<3 or s.isdigit() or s.upper().startswith('NONE-') or any(x in s.lower() for x in ('unnamed','unknown','water trail','private r','private d',' track','future unnamed','walking trail','walking path','nature walk','equestrian')) else (' '.join((w if (any(c.isdigit() for c in w) and '-' in w) or w.strip('()') in ('NE','NW','SE','SW','US','SR','FM','SH','CR','CTH','STH','CSAH','II','III','BNSF','UPRR','YMCA','CSU','CU','ROW') else w.lower() if w[:1].isdigit() else w.capitalize()) for w in s.split()) if s.isupper() else ' '.join(s.split())))(str(p.get('Trail_Name') or '').strip())",
+"kind_expr": "'Bike lane' if p.get('Trail_Type')=='Bike Lane' else 'Shared-use path'",
+"file": "montrose_trails_co",
+"source": "City of Montrose, CO public map (link in a records reply), Dec 2026",
+"url": "https://services3.arcgis.com/arjIZiPnUOHQnhsl/arcgis/rest/services/Trails_view/FeatureServer/0"
+},
+{
+"h": "9b18dbeae09d",
+"kind": "Shared-use path",
+"where": "p.get('STATUS') in ('ACT','CNS') and p.get('TRAILTYPE') in ('PVD','GRV','NAT') and p.get('Ownership')!='PVT'",
+"name": "(lambda s: None if s.lower() in ('','none','null','<null>','n/a','na','unk','unknown','unnamed','untitled path','no name','trail','path','trails','paths','multiuse','multi-use','connector','connector path','connector trail','trail connector','access','shared use path','sidewalk','sidewalks','link','name unknown','unnamed trail','not applicable','not applicable or unknown','x','private','road','bike lane','tbd','future trail','other','spur','park path','city trail','internal trail','bike path','future','proposed','proposed trail','new trail','0','1','future development','future trail connection','\"d\"') or len(s)<3 or s.isdigit() or s.upper().startswith('NONE-') or any(x in s.lower() for x in ('unnamed','unknown','water trail','private r','private d',' track','future unnamed','walking trail','walking path','nature walk','equestrian')) else (' '.join((w if (any(c.isdigit() for c in w) and '-' in w) or w.strip('()') in ('NE','NW','SE','SW','US','SR','FM','SH','CR','CTH','STH','CSAH','II','III','BNSF','UPRR','YMCA','CSU','CU','ROW') else w.lower() if w[:1].isdigit() else w.capitalize()) for w in s.split()) if s.isupper() else ' '.join(s.split())))(str(p.get('NAME') or '').strip())",
+"kind_expr": "'Mountain bike trail' if p.get('TRAILTYPE')=='NAT' else 'Shared-use path'",
+"planned": "p.get('STATUS')=='CNS'",
+"file": "heber_trails_ut",
+"source": "Heber City, UT public map (link in a records reply), Dec 2026",
+"url": "https://services8.arcgis.com/OaQlLqKJW3ki0q5w/arcgis/rest/services/Trails/FeatureServer/2"
+},
+{
+"h": "fdc5492a2c51",
+"kind": "Shared-use path",
+"where": "p.get('STATUS')=='EXIST' and p.get('SUBTYPE') not in ('STEP','DOCK')",
+"name": "(lambda s: None if s.lower() in ('','none','null','<null>','n/a','na','unk','unknown','unnamed','untitled path','no name','trail','path','trails','paths','multiuse','multi-use','connector','connector path','connector trail','trail connector','access','shared use path','sidewalk','sidewalks','link','name unknown','unnamed trail','not applicable','not applicable or unknown','x','private','road','bike lane','tbd','future trail','other','spur','park path','city trail','internal trail','bike path','future','proposed','proposed trail','new trail','0','1','future development','future trail connection','\"d\"') or len(s)<3 or s.isdigit() or s.upper().startswith('NONE-') or any(x in s.lower() for x in ('unnamed','unknown','water trail','private r','private d',' track','future unnamed','walking trail','walking path','nature walk','equestrian')) else (' '.join((w if (any(c.isdigit() for c in w) and '-' in w) or w.strip('()') in ('NE','NW','SE','SW','US','SR','FM','SH','CR','CTH','STH','CSAH','II','III','BNSF','UPRR','YMCA','CSU','CU','ROW') else w.lower() if w[:1].isdigit() else w.capitalize()) for w in s.split()) if s.isupper() else ' '.join(s.split())))(str(str(p.get('NAME') or '').replace(' SUBDIV',' TRAIL') or '').strip())",
+"file": "thornton_trails_co",
+"source": "City of Thornton, CO public map (link in a records reply), Dec 2026",
+"url": "https://maps.thorntonco.gov/citydevweb/rest/services/Parks/MapServer/0"
+},
+{
+"h": "703d0ba7112d",
+"kind": "Shared-use path",
+"where": "p.get('status')=='existing' and p.get('Class')!='Walking Trail'",
+"name": "(lambda s: None if s.lower() in ('','none','null','<null>','n/a','na','unk','unknown','unnamed','untitled path','no name','trail','path','trails','paths','multiuse','multi-use','connector','connector path','connector trail','trail connector','access','shared use path','sidewalk','sidewalks','link','name unknown','unnamed trail','not applicable','not applicable or unknown','x','private','road','bike lane','tbd','future trail','other','spur','park path','city trail','internal trail','bike path','future','proposed','proposed trail','new trail','0','1','future development','future trail connection','\"d\"') or len(s)<3 or s.isdigit() or s.upper().startswith('NONE-') or any(x in s.lower() for x in ('unnamed','unknown','water trail','private r','private d',' track','future unnamed','walking trail','walking path','nature walk','equestrian')) else (' '.join((w if (any(c.isdigit() for c in w) and '-' in w) or w.strip('()') in ('NE','NW','SE','SW','US','SR','FM','SH','CR','CTH','STH','CSAH','II','III','BNSF','UPRR','YMCA','CSU','CU','ROW') else w.lower() if w[:1].isdigit() else w.capitalize()) for w in s.split()) if s.isupper() else ' '.join(s.split())))(str(p.get('TRAILNAME') or '').strip())",
+"kind_expr": "{'Class II':'Bike lane','Share-the-Road':'Bike route'}.get(p.get('Class'),'Shared-use path')",
+"file": "blair_trails_ne",
+"source": "City of Blair, NE public map (link in a records reply), Dec 2026",
+"url": "https://services9.arcgis.com/ksv1wRvySwOGRs8x/arcgis/rest/services/Transportation_(public)/FeatureServer/34"
+},
+{
+"h": "34e58949ce83",
+"kind": "Mountain bike trail",
+"where": "'Biking' in str(p.get('TrailUse'))",
+"name": "(lambda s: None if s.lower() in ('','none','null','<null>','n/a','na','unk','unknown','unnamed','untitled path','no name','trail','path','trails','paths','multiuse','multi-use','connector','connector path','connector trail','trail connector','access','shared use path','sidewalk','sidewalks','link','name unknown','unnamed trail','not applicable','not applicable or unknown','x','private','road','bike lane','tbd','future trail','other','spur','park path','city trail','internal trail','bike path','future','proposed','proposed trail','new trail','0','1','future development','future trail connection','\"d\"') or len(s)<3 or s.isdigit() or s.upper().startswith('NONE-') or any(x in s.lower() for x in ('unnamed','unknown','water trail','private r','private d',' track','future unnamed','walking trail','walking path','nature walk','equestrian')) else (' '.join((w if (any(c.isdigit() for c in w) and '-' in w) or w.strip('()') in ('NE','NW','SE','SW','US','SR','FM','SH','CR','CTH','STH','CSAH','II','III','BNSF','UPRR','YMCA','CSU','CU','ROW') else w.lower() if w[:1].isdigit() else w.capitalize()) for w in s.split()) if s.isupper() else ' '.join(s.split())))(str(p.get('Name1') if str(p.get('Name1') or '') not in ('Connector Trail','Trailhead Route','Sidewalk Path','Park Road','') else (str(p.get('ParkName'))+' State Park trail' if p.get('ParkName') else None) or '').strip())",
+"file": "texas_state_parks_tx",
+"source": "Texas Parks & Wildlife Department public map (link in a records reply), Dec 2026",
+"url": "https://tpwd.texas.gov/arcgis/rest/services/Parks/TexasStateParksTrails/MapServer/0"
+},
+{
+"h": "57e8f12fd7d3",
+"kind": "Bike lane",
+"where": "p.get('CURRENT_ST') in ('PLANNED','DONE')",
+"name": "(lambda s: None if s.lower() in ('','none','null','<null>','n/a','na','unk','unknown','unnamed','untitled path','no name','trail','path','trails','paths','multiuse','multi-use','connector','connector path','connector trail','trail connector','access','shared use path','sidewalk','sidewalks','link','name unknown','unnamed trail','not applicable','not applicable or unknown','x','private','road','bike lane','tbd','future trail','other','spur','park path','city trail','internal trail','bike path','future','proposed','proposed trail','new trail','0','1','future development','future trail connection','\"d\"') or len(s)<3 or s.isdigit() or s.upper().startswith('NONE-') or any(x in s.lower() for x in ('unnamed','unknown','water trail','private r','private d',' track','future unnamed','walking trail','walking path','nature walk','equestrian')) else (' '.join((w if (any(c.isdigit() for c in w) and '-' in w) or w.strip('()') in ('NE','NW','SE','SW','US','SR','FM','SH','CR','CTH','STH','CSAH','II','III','BNSF','UPRR','YMCA','CSU','CU','ROW') else w.lower() if w[:1].isdigit() else w.capitalize()) for w in s.split()) if s.isupper() else ' '.join(s.split())))(str(str(p.get('UNITDESC') or '').split(' BETWEEN ')[0] or '').strip())",
+"kind_expr": "'Bike route' if p.get('CATEGORY') in ('BKF-NGW','BKF-SHW') else 'Bike lane'",
+"planned": "p.get('CURRENT_ST')=='PLANNED'",
+"file": "seattle_bike_plan_wa",
+"source": "City of Seattle Bicycle Master Plan, WA public map (link in a records reply), Dec 2026",
+"url": "https://services.arcgis.com/P3ePLMYs2RVChkJx/arcgis/rest/services/Planned_Bike_Facilities_Seattle/FeatureServer/0"
+},
+{
+"h": "62a36caa2d0d",
+"kind": "Bike lane",
+"where": "p.get('ProposedFa') and 'Overpass' not in str(p.get('ProposedFa'))",
+"name": "(lambda s: None if s.lower() in ('','none','null','<null>','n/a','na','unk','unknown','unnamed','untitled path','no name','trail','path','trails','paths','multiuse','multi-use','connector','connector path','connector trail','trail connector','access','shared use path','sidewalk','sidewalks','link','name unknown','unnamed trail','not applicable','not applicable or unknown','x','private','road','bike lane','tbd','future trail','other','spur','park path','city trail','internal trail','bike path','future','proposed','proposed trail','new trail','0','1','future development','future trail connection','\"d\"') or len(s)<3 or s.isdigit() or s.upper().startswith('NONE-') or any(x in s.lower() for x in ('unnamed','unknown','water trail','private r','private d',' track','future unnamed','walking trail','walking path','nature walk','equestrian')) else (' '.join((w if (any(c.isdigit() for c in w) and '-' in w) or w.strip('()') in ('NE','NW','SE','SW','US','SR','FM','SH','CR','CTH','STH','CSAH','II','III','BNSF','UPRR','YMCA','CSU','CU','ROW') else w.lower() if w[:1].isdigit() else w.capitalize()) for w in s.split()) if s.isupper() else ' '.join(s.split())))(str(p.get('StreetName') or '').strip())",
+"kind_expr": "(lambda s: 'Shared-use path' if 'Path' in s or 'Trail' in s else 'Bike lane' if 'Lane' in s else 'Bike route')(str(p.get('ProposedFa')))",
+"planned": "p.get('Status')!='Completed'",
+"file": "lakewood_planned_co",
+"source": "City of Lakewood Bicycle Plan, CO public map (link in a records reply), Dec 2026",
+"url": "https://maps.lakewoodco.gov/server/rest/services/PW/Proposed_Bike_Facilities_accessible/FeatureServer/0"
+},
+{
+"h": "3a2eaa1dff9c",
+"kind": "Shared-use path",
+"where": "p.get('DISPLAY')=='Shared Use Path'",
+"name": "(lambda s: None if s.lower() in ('','none','null','<null>','n/a','na','unk','unknown','unnamed','untitled path','no name','trail','path','trails','paths','multiuse','multi-use','connector','connector path','connector trail','trail connector','access','shared use path','sidewalk','sidewalks','link','name unknown','unnamed trail','not applicable','not applicable or unknown','x','private','road','bike lane','tbd','future trail','other','spur','park path','city trail','internal trail','bike path','future','proposed','proposed trail','new trail','0','1','future development','future trail connection','\"d\"') or len(s)<3 or s.isdigit() or s.upper().startswith('NONE-') or any(x in s.lower() for x in ('unnamed','unknown','water trail','private r','private d',' track','future unnamed','walking trail','walking path','nature walk','equestrian')) else (' '.join((w if (any(c.isdigit() for c in w) and '-' in w) or w.strip('()') in ('NE','NW','SE','SW','US','SR','FM','SH','CR','CTH','STH','CSAH','II','III','BNSF','UPRR','YMCA','CSU','CU','ROW') else w.lower() if w[:1].isdigit() else w.capitalize()) for w in s.split()) if s.isupper() else ' '.join(s.split())))(str(p.get('TrailName') or '').strip())",
+"file": "gardner_trails_ks",
+"source": "City of Gardner, KS public map (link in a records reply), Dec 2026",
+"url": "https://services5.arcgis.com/Ox3HYmIeiVBmWWrQ/arcgis/rest/services/Trails_Map/FeatureServer/4"
+},
+{
+"h": "b479b3b3a11b",
+"kind": "Bike route",
+"where": "str(p.get('Class')) not in ('0','10')",
+"name": "(lambda s: None if s.lower() in ('','none','null','<null>','n/a','na','unk','unknown','unnamed','untitled path','no name','trail','path','trails','paths','multiuse','multi-use','connector','connector path','connector trail','trail connector','access','shared use path','sidewalk','sidewalks','link','name unknown','unnamed trail','not applicable','not applicable or unknown','x','private','road','bike lane','tbd','future trail','other','spur','park path','city trail','internal trail','bike path','future','proposed','proposed trail','new trail','0','1','future development','future trail connection','\"d\"') or len(s)<3 or s.isdigit() or s.upper().startswith('NONE-') or any(x in s.lower() for x in ('unnamed','unknown','water trail','private r','private d',' track','future unnamed','walking trail','walking path','nature walk','equestrian')) else (' '.join((w if (any(c.isdigit() for c in w) and '-' in w) or w.strip('()') in ('NE','NW','SE','SW','US','SR','FM','SH','CR','CTH','STH','CSAH','II','III','BNSF','UPRR','YMCA','CSU','CU','ROW') else w.lower() if w[:1].isdigit() else w.capitalize()) for w in s.split()) if s.isupper() else ' '.join(s.split())))(str(p.get('Road') or '').strip())",
+"kind_expr": "'Shared-use path' if str(p.get('Class')) in ('1','1.0') else 'Bike lane' if str(p.get('Class'))[:2] in ('2','2.') else 'Bike route'",
+"file": "lake_stevens_bike_wa",
+"source": "City of Lake Stevens, WA public map (link in a records reply), Dec 2026",
+"url": "https://services.arcgis.com/gr7sYYW0YAciUIIG/arcgis/rest/services/bicycle_Infrastructure/FeatureServer/0"
+},
+{
+"h": "c78a9ab40cac",
+"kind": "Bike lane",
+"where": "p.get('NM_Status')=='Existing'",
+"name": "(lambda s: None if s.lower() in ('','none','null','<null>','n/a','na','unk','unknown','unnamed','untitled path','no name','trail','path','trails','paths','multiuse','multi-use','connector','connector path','connector trail','trail connector','access','shared use path','sidewalk','sidewalks','link','name unknown','unnamed trail','not applicable','not applicable or unknown','x','private','road','bike lane','tbd','future trail','other','spur','park path','city trail','internal trail','bike path','future','proposed','proposed trail','new trail','0','1','future development','future trail connection','\"d\"') or len(s)<3 or s.isdigit() or s.upper().startswith('NONE-') or any(x in s.lower() for x in ('unnamed','unknown','water trail','private r','private d',' track','future unnamed','walking trail','walking path','nature walk','equestrian')) else (' '.join((w if (any(c.isdigit() for c in w) and '-' in w) or w.strip('()') in ('NE','NW','SE','SW','US','SR','FM','SH','CR','CTH','STH','CSAH','II','III','BNSF','UPRR','YMCA','CSU','CU','ROW') else w.lower() if w[:1].isdigit() else w.capitalize()) for w in s.split()) if s.isupper() else ' '.join(s.split())))(str(p.get('Path') or '').strip())",
+"kind_expr": "{'I':'Shared-use path','II':'Bike lane','IV':'Bike lane','III':'Bike route'}.get(str(p.get('Class')).upper())",
+"planned": "p.get('NM_Status')=='Planned'",
+"file": "sbcta_bikeways_ca",
+"source": "San Bernardino County Transportation Authority Non-Motorized Plan, CA public map (link in a records reply), Dec 2026",
+"url": "https://sbcta-gis.sanbag.ca.gov/arcgis/rest/services/ATP2020/MapServer/4"
+},
+{
+"h": "a45da2b6cb98",
+"kind": "bicycle_rental",
+"where": "True",
+"name": "(lambda s: None if s.lower() in ('','none','null','<null>','n/a','na','unk','unknown','unnamed','untitled path','no name','trail','path','trails','paths','multiuse','multi-use','connector','connector path','connector trail','trail connector','access','shared use path','sidewalk','sidewalks','link','name unknown','unnamed trail','not applicable','not applicable or unknown','x','private','road','bike lane','tbd','future trail','other','spur','park path','city trail','internal trail','bike path','future','proposed','proposed trail','new trail','0','1','future development','future trail connection','\"d\"') or len(s)<3 or s.isdigit() or s.upper().startswith('NONE-') or any(x in s.lower() for x in ('unnamed','unknown','water trail','private r','private d',' track','future unnamed','walking trail','walking path','nature walk','equestrian')) else (' '.join((w if (any(c.isdigit() for c in w) and '-' in w) or w.strip('()') in ('NE','NW','SE','SW','US','SR','FM','SH','CR','CTH','STH','CSAH','II','III','BNSF','UPRR','YMCA','CSU','CU','ROW') else w.lower() if w[:1].isdigit() else w.capitalize()) for w in s.split()) if s.isupper() else ' '.join(s.split())))(str('GREENbike '+str(p.get('Kiosk_Name') or 'station') or '').strip())",
+"file": "greenbike_ut",
+"source": "GREENbike stations, Wasatch Front Regional Council, UT public map (link in a records reply), Dec 2026",
+"url": "https://services1.arcgis.com/taguadKoI1XFwivx/arcgis/rest/services/Green_Bike_Stations/FeatureServer/0"
+},
+{
+"h": "3fcc3d5663e0",
+"kind": "bicycle_rental",
+"where": "True",
+"name": "(lambda s: None if s.lower() in ('','none','null','<null>','n/a','na','unk','unknown','unnamed','untitled path','no name','trail','path','trails','paths','multiuse','multi-use','connector','connector path','connector trail','trail connector','access','shared use path','sidewalk','sidewalks','link','name unknown','unnamed trail','not applicable','not applicable or unknown','x','private','road','bike lane','tbd','future trail','other','spur','park path','city trail','internal trail','bike path','future','proposed','proposed trail','new trail','0','1','future development','future trail connection','\"d\"') or len(s)<3 or s.isdigit() or s.upper().startswith('NONE-') or any(x in s.lower() for x in ('unnamed','unknown','water trail','private r','private d',' track','future unnamed','walking trail','walking path','nature walk','equestrian')) else (' '.join((w if (any(c.isdigit() for c in w) and '-' in w) or w.strip('()') in ('NE','NW','SE','SW','US','SR','FM','SH','CR','CTH','STH','CSAH','II','III','BNSF','UPRR','YMCA','CSU','CU','ROW') else w.lower() if w[:1].isdigit() else w.capitalize()) for w in s.split()) if s.isupper() else ' '.join(s.split())))(str('KANcycle bike share, '+str(p.get('Location') or 'Salina').split(' (')[0] or '').strip())",
+"file": "kancycle_salina_ks",
+"source": "City of Salina CityGo, KS public map (link in a records reply), Dec 2026",
+"url": "https://services.arcgis.com/a2nS8siweXHvPShD/arcgis/rest/services/CityGO_Routes/FeatureServer/0"
+},
+{
+"h": "2acc6f454fbd",
+"kind": "bicycle_parking",
+"where": "p.get('BikeRack')=='Yes'",
+"name": "'Bike rack at trail access'",
+"file": "westminster_trail_racks_co",
+"source": "City of Westminster, CO public map (link in a records reply), Dec 2026",
+"url": "https://maps.cityofwestminster.us/server/rest/services/OpenSpace/CityTrails/MapServer/0"
+},
+{
+"h": "bad5f54d65b1",
+"kind": "bicycle_parking",
+"where": "'ike lock' in str(p.get('Other_Resources')) or 'ike post' in str(p.get('Other_Resources'))",
+"name": "(lambda s: None if s.lower() in ('','none','null','<null>','n/a','na','unk','unknown','unnamed','untitled path','no name','trail','path','trails','paths','multiuse','multi-use','connector','connector path','connector trail','trail connector','access','shared use path','sidewalk','sidewalks','link','name unknown','unnamed trail','not applicable','not applicable or unknown','x','private','road','bike lane','tbd','future trail','other','spur','park path','city trail','internal trail','bike path','future','proposed','proposed trail','new trail','0','1','future development','future trail connection','\"d\"') or len(s)<3 or s.isdigit() or s.upper().startswith('NONE-') or any(x in s.lower() for x in ('unnamed','unknown','water trail','private r','private d',' track','future unnamed','walking trail','walking path','nature walk','equestrian')) else (' '.join((w if (any(c.isdigit() for c in w) and '-' in w) or w.strip('()') in ('NE','NW','SE','SW','US','SR','FM','SH','CR','CTH','STH','CSAH','II','III','BNSF','UPRR','YMCA','CSU','CU','ROW') else w.lower() if w[:1].isdigit() else w.capitalize()) for w in s.split()) if s.isupper() else ' '.join(s.split())))(str(str(p.get('TH_Name') or '').replace(' TH',' Trailhead') or '').strip())",
+"file": "summit_trailhead_racks_co",
+"source": "Summit County Open Space & Trails, CO public map (link in a records reply), Dec 2026",
+"url": "https://services6.arcgis.com/dmNYNuTJZDtkcRJq/arcgis/rest/services/OST_Interactive_Map_for_Experience_Builder_WFL1/FeatureServer/0"
+},
+{
+"h": "99dae95f327d",
+"kind": "bicycle_repair_station",
+"where": "p.get('Bike_Station')=='Y'",
+"name": "(lambda s: None if s.lower() in ('','none','null','<null>','n/a','na','unk','unknown','unnamed','untitled path','no name','trail','path','trails','paths','multiuse','multi-use','connector','connector path','connector trail','trail connector','access','shared use path','sidewalk','sidewalks','link','name unknown','unnamed trail','not applicable','not applicable or unknown','x','private','road','bike lane','tbd','future trail','other','spur','park path','city trail','internal trail','bike path','future','proposed','proposed trail','new trail','0','1','future development','future trail connection','\"d\"') or len(s)<3 or s.isdigit() or s.upper().startswith('NONE-') or any(x in s.lower() for x in ('unnamed','unknown','water trail','private r','private d',' track','future unnamed','walking trail','walking path','nature walk','equestrian')) else (' '.join((w if (any(c.isdigit() for c in w) and '-' in w) or w.strip('()') in ('NE','NW','SE','SW','US','SR','FM','SH','CR','CTH','STH','CSAH','II','III','BNSF','UPRR','YMCA','CSU','CU','ROW') else w.lower() if w[:1].isdigit() else w.capitalize()) for w in s.split()) if s.isupper() else ' '.join(s.split())))(str(str(p.get('Name') or '').replace('Trailheaad','Trailhead')+' bike repair station' or '').strip())",
+"file": "heber_bike_station_ut",
+"source": "Heber City, UT public map (link in a records reply), Dec 2026",
+"url": "https://services8.arcgis.com/OaQlLqKJW3ki0q5w/arcgis/rest/services/Trailhead/FeatureServer/0"
+}
+]

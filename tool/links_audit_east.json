@@ -1,0 +1,1239 @@
+[
+{
+"h": "f8619189076e",
+"kind": "Mountain bike trail",
+"where": "'Biking' in str(p.get('USE_')) and p.get('TYPE') not in('Steps','Decking','Ramp','Overlook')",
+"name": "str(p.get('NAME')).strip() if str(p.get('NAME')).startswith(str(p.get('SITE_NAME')).split(' State')[0]) else str(p.get('SITE_NAME')).strip()+(' - '+str(p.get('NAME')).strip() if str(p.get('NAME') or '').strip().lower() not in('','none','unknown','fence','connector','unnamed') else ' trail')",
+"kind_expr": "'Shared-use path' if p.get('SURFACE') in('Asphalt','Concrete') else 'Mountain bike trail'",
+"file": "state_parks_fl",
+"source": "Florida State Parks, FL public map (link in a records reply), Dec 2026",
+"url": "https://services1.arcgis.com/nRHtyn3uE1kyzoYc/arcgis/rest/services/Trails_and_Walkways_Statewide_Aug2026/FeatureServer/0"
+},
+{
+"h": "4e0af401efbc",
+"kind": "Shared-use path",
+"where": "(p.get('BIKING')=='Y' or (p.get('BIKING')!='N' and ('BIK' in str(p.get('TYPE')).upper() or str(p.get('TYPE')).upper()=='MULTI-USE'))) and 'MOTOR' not in str(p.get('TYPE')).upper() and str(p.get('SURFACE')).upper()!='WATER' and 'STATE PARK' not in str(p.get('NAME')).upper() and 'STATE RESERVE' not in str(p.get('NAME')).upper() and 'OHV' not in (str(p.get('NAME'))+str(p.get('NAME2'))).upper()",
+"name": "(' '.join(w.capitalize() for w in str(p.get('NAME') or '').split())+((' - '+' '.join(w.capitalize() for w in str(p.get('NAME2') or '').split())) if str(p.get('NAME2') or '').strip() and str(p.get('NAME2')).upper()!='UNNAMED RD' else '')) if str(p.get('NAME') or '').strip().lower() not in('','trail','unnamed trail') else (' '.join(w.capitalize() for w in str(p.get('MGMT_2') or '').split())+' trail' if str(p.get('MGMT_2') or '').strip() else None)",
+"kind_expr": "'Shared-use path' if str(p.get('SURFACE')).upper() in('PAVED','ASPHALT','CONCRETE') else 'Mountain bike trail'",
+"file": "greenways_trails_fl",
+"source": "Florida DEP Office of Greenways and Trails, FL public map (link in a records reply), Dec 2026",
+"url": "https://services1.arcgis.com/nRHtyn3uE1kyzoYc/arcgis/rest/services/Existing_Trails/FeatureServer/0"
+},
+{
+"h": "fa66107b17dc",
+"kind": "Shared-use path",
+"where": "p.get('STATUS')=='PROGRAMMED/FUNDED'",
+"name": "str(p.get('SEG_NAME')).split(' / ')[0].split(' (')[0].strip()",
+"planned": "True",
+"file": "coast_to_coast_fl",
+"source": "Florida DEP, Coast to Coast Trail 2023, FL public map (link in a records reply), Dec 2026",
+"url": "https://services1.arcgis.com/nRHtyn3uE1kyzoYc/arcgis/rest/services/2023_Coast_to_Coast_Trail_Map_WFL1/FeatureServer/3"
+},
+{
+"h": "548c0a186c4e",
+"kind": "Shared-use path",
+"where": "p.get('Type')!='HIKING'",
+"name": "(' '.join(w.capitalize() for w in str(p.get('TrailName') or '').split()) if str(p.get('TrailName') or '').strip().lower() not in ('', 'none', 'null', '<null>', 'n/a', '0', 'unknown', '-1', 'unnamed') else None)",
+"file": "volusia_paved_fl",
+"source": "Volusia County, FL public map (link in a records reply), Dec 2026",
+"url": "https://maps2.vcgov.org/arcgis/rest/services/Trails_Master_Plan/MapServer/4"
+},
+{
+"h": "0224057f36bd",
+"kind": "Mountain bike trail",
+"where": "p.get('Type')=='M BIKING' or 'B' in str(p.get('SubType'))",
+"name": "(' '.join(w.capitalize() for w in str(p.get('TrailName') or '').split()) if str(p.get('TrailName') or '').strip().lower() not in ('', 'none', 'null', '<null>', 'n/a', '0', 'unknown', '-1', 'unnamed') else None)",
+"file": "volusia_unpaved_fl",
+"source": "Volusia County, FL public map (link in a records reply), Dec 2026",
+"url": "https://maps2.vcgov.org/arcgis/rest/services/Trails_Master_Plan/MapServer/5"
+},
+{
+"h": "504a3ada7bd0",
+"kind": "Mountain bike trail",
+"where": "p.get('TrailType') in('Multi-Use','Biking') and p.get('TrailStatus')!='Design' and p.get('Name')!='Fire Lines' and p.get('SubName')!='Fire Lines'",
+"name": "str(p.get('Location') or '').strip()+(' - '+str(p.get('Name')).strip() if str(p.get('Name') or '').strip() not in('','None','Forest Road') else ' trail') if str(p.get('Location') or '').strip() else (str(p.get('Name')).strip() if str(p.get('Name') or '').strip().lower() not in ('', 'none', 'null', '<null>', 'n/a', '0', 'unknown', '-1', 'unnamed') else None)",
+"file": "seminole_fl",
+"source": "Seminole County, FL public map (link in a records reply), Dec 2026",
+"url": "https://utility.arcgis.com/usrsvcs/servers/a6687c18c05547f091cf19cfa95c8328/rest/services/Trails/MapServer/6"
+},
+{
+"h": "9b7c841c4db5",
+"kind": "Bike lane",
+"where": "p.get('FACSUBCATEGORY') not in('SHOULDER','PLANNEDTRAIL',None)",
+"name": "(str(p.get('NAME')).strip() if str(p.get('NAME') or '').strip().lower() not in ('', 'none', 'null', '<null>', 'n/a', '0', 'unknown', '-1', 'unnamed') else None)",
+"kind_expr": "{'TRAIL':'Shared-use path','SHARROW':'Bike route','BIKEROUTE':'Bike route','NEIGHBORHOODGREENWAY':'Bike route'}.get(p.get('FACSUBCATEGORY'),'Bike lane')",
+"file": "pinellas_fl",
+"source": "Forward Pinellas, FL public map (link in a records reply), Dec 2026",
+"url": "https://egis.pinellas.gov/gis/rest/services/BikesandTrails/TrailandPaths/MapServer/0"
+},
+{
+"h": "49f837c94a25",
+"kind": "Shared-use path",
+"where": "(p.get('MTBCYCLE')=='Yes' or p.get('ROADCYCLE')=='Yes') and p.get('LIFECYCLESTATUS')=='In Service' and p.get('OPERATIONALSTATUS')=='ACTIVE' and p.get('TRAILTYPE') not in('PADDLING','MOBILITY MAT')",
+"name": "(str(p.get('SITE_NAME')).strip()+' trail') if p.get('SITE_NAME') else None",
+"kind_expr": "'Shared-use path' if p.get('SURFTYPE') in('Asphalt','Concrete','Crushed Concrete','Composite Wood') else 'Mountain bike trail'",
+"file": "pinellas_parks_fl",
+"source": "Pinellas County Parks, FL public map (link in a records reply), Dec 2026",
+"url": "https://services.arcgis.com/f5HgUpxURgEzTccH/arcgis/rest/services/Pinellas_ParkTrail_view/FeatureServer/0"
+},
+{
+"h": "0b308c91af00",
+"kind": "Bike lane",
+"where": "p.get('type') in('Marked bike lane','Buffered Bike Lane','Multipurpose path')",
+"name": "(' '.join(w.capitalize() for w in str(p.get('ST_NAME') or '').split()) if str(p.get('ST_NAME') or '').strip().lower() not in ('', 'none', 'null', '<null>', 'n/a', '0', 'unknown', '-1', 'unnamed') else None)",
+"kind_expr": "'Shared-use path' if p.get('type')=='Multipurpose path' else 'Bike lane'",
+"file": "broward_fl",
+"source": "Broward MPO, FL public map (link in a records reply), Dec 2026",
+"url": "https://services1.arcgis.com/vEO7zMZKFkKFr1Do/arcgis/rest/services/Map3/FeatureServer/4"
+},
+{
+"h": "6a12c16609c4",
+"kind": "Shared-use path",
+"where": "p.get('TYPE')=='MULTIPURPOSE PATH'",
+"name": "' '.join(w.capitalize() for w in str(p.get('GreenwayNa') or '').split())+' Greenway ('+' '.join(w.capitalize() for w in str(p.get('MUNICIPALI') or '').split())+')'",
+"file": "broward_greenways_fl",
+"source": "Broward County / MPO, FL public map (link in a records reply), Dec 2026",
+"url": "https://services1.arcgis.com/vEO7zMZKFkKFr1Do/arcgis/rest/services/greenways/FeatureServer/0"
+},
+{
+"h": "2e34d3784a52",
+"kind": "Bike lane",
+"where": "p.get('TYPE') in('Bike Lanes','Sharrows','Shared-Use Path','Trails')",
+"name": "(str(p.get('NAME1_')).strip() if str(p.get('NAME1_') or '').strip().lower() not in ('', 'none', 'null', '<null>', 'n/a', '0', 'unknown', '-1', 'unnamed') else None)",
+"kind_expr": "{'Bike Lanes':'Bike lane','Sharrows':'Bike route'}.get(p.get('TYPE'),'Shared-use path')",
+"file": "miami_dade_fl",
+"source": "Miami-Dade TPO, FL public map (link in a records reply), Dec 2026",
+"url": "https://services5.arcgis.com/eZ3AleDZdwnqtB9E/arcgis/rest/services/Existing_Bicycle_Network/FeatureServer/0"
+},
+{
+"h": "37394bdcc385",
+"kind": "Shared-use path",
+"where": "p.get('TYPE')=='BIKE' and p.get('COMPLETE')!='NO'",
+"name": "'Charlotte County bike trail' if str(p.get('NAME')).strip() in('Bike Trail','None','') else str(p.get('NAME')).strip()",
+"file": "charlotte_fl",
+"source": "Charlotte County, FL public map (link in a records reply), Dec 2026",
+"url": "https://agis3.charlottecountyfl.gov/arcgis/rest/services/Essentials/CCGISLayers/MapServer/38"
+},
+{
+"h": "f1d84c54e879",
+"kind": "Shared-use path",
+"where": "str(p.get('Type')).startswith('Multi-purpose paved')",
+"name": "str(p.get('Property')).strip()+' paved trail'",
+"file": "charlotte_parks_fl",
+"source": "Charlotte County Parks, FL public map (link in a records reply), Dec 2026",
+"url": "https://agis3.charlottecountyfl.gov/arcgis/rest/services/Essentials/CCGISLayers/MapServer/140"
+},
+{
+"h": "e29292b5e9f5",
+"kind": "Shared-use path",
+"where": "p.get('accesstype')=='PUB' and p.get('lifecylestatus')=='INS' and p.get('surfacematerial')=='ASP' and p.get('facilitylinetype')!=6",
+"name": "(str(p.get('featurename')).strip() if str(p.get('featurename') or '').strip().lower() not in ('', 'none', 'null', '<null>', 'n/a', '0', 'unknown', '-1', 'unnamed') else None) or (str(p.get('sitename')).strip() if str(p.get('sitename') or '').strip().lower() not in ('', 'none', 'null', '<null>', 'n/a', '0', 'unknown', '-1', 'unnamed') else None)",
+"file": "sarasota_fl",
+"source": "Sarasota County, FL public map (link in a records reply), Dec 2026",
+"url": "https://ags3.scgov.net/server/rest/services/Hosted/Trail/FeatureServer/0"
+},
+{
+"h": "3fe05c0635b6",
+"kind": "Shared-use path",
+"where": "str(p.get('USE_')) in('1','3','MULTIPURPOSE','BICYCLE')",
+"name": "(' '.join(w.capitalize() for w in str(p.get('ADJACENT_ROAD') or '').split())+' path') if str(p.get('ADJACENT_ROAD') or '').strip() else None",
+"file": "glynn_ga",
+"source": "Glynn County, GA public map (link in a records reply), Dec 2026",
+"url": "https://services.arcgis.com/5iWzb1srkjPDXmpL/arcgis/rest/services/TRAILS/FeatureServer/0"
+},
+{
+"h": "634863014711",
+"kind": "Mountain bike trail",
+"where": "p.get('TrailStatus')=='Current' and p.get('TrailType') in('Bicycle','Multi-use')",
+"name": "str(p.get('Park') or '').strip()+(' - '+str(p.get('TrailName')).strip() if str(p.get('TrailName') or '').strip() else ' bike trail')",
+"file": "oconee_ga",
+"source": "Oconee County, GA public map (link in a records reply), Dec 2026",
+"url": "https://ocgis.oconee.ga.us/server/rest/services/Services_Public/OCGIS_Parks_and_Recreation_Public/FeatureServer/0"
+},
+{
+"h": "ae307bc00fb8",
+"kind": "Mountain bike trail",
+"where": "p.get('Status')=='Complete'",
+"name": "(str(p.get('Name')).strip() if str(p.get('Name') or '').strip().lower() not in ('', 'none', 'null', '<null>', 'n/a', '0', 'unknown', '-1', 'unnamed') else None)",
+"file": "rome_ge_trails_ga",
+"source": "City of Rome / Floyd County, GA public map (link in a records reply), Dec 2026",
+"url": "https://services2.arcgis.com/nV67H1IJR8GS6SAA/arcgis/rest/services/Trails/FeatureServer/7"
+},
+{
+"h": "6b6d1e82e626",
+"kind": "Mountain bike trail",
+"where": "p.get('Status')=='Complete'",
+"name": "(str(p.get('Name')).strip() if str(p.get('Name') or '').strip().lower() not in ('', 'none', 'null', '<null>', 'n/a', '0', 'unknown', '-1', 'unnamed') else None)",
+"file": "rome_jackson_hill_ga",
+"source": "City of Rome / Floyd County, GA public map (link in a records reply), Dec 2026",
+"url": "https://services2.arcgis.com/nV67H1IJR8GS6SAA/arcgis/rest/services/Trails/FeatureServer/5"
+},
+{
+"h": "3fc2385f2e65",
+"kind": "Shared-use path",
+"where": "p.get('Status')=='Complete'",
+"name": "(str(p.get('Name')).strip() if str(p.get('Name') or '').strip().lower() not in ('', 'none', 'null', '<null>', 'n/a', '0', 'unknown', '-1', 'unnamed') else None)",
+"file": "rome_mt_berry_ga",
+"source": "City of Rome / Floyd County, GA public map (link in a records reply), Dec 2026",
+"url": "https://services2.arcgis.com/nV67H1IJR8GS6SAA/arcgis/rest/services/Trails/FeatureServer/3"
+},
+{
+"h": "a3acc9eef917",
+"kind": "Mountain bike trail",
+"where": "p.get('Status')=='Complete'",
+"name": "(str(p.get('Name')).strip() if str(p.get('Name') or '').strip().lower() not in ('', 'none', 'null', '<null>', 'n/a', '0', 'unknown', '-1', 'unnamed') else None)",
+"file": "rome_blossom_hill_ga",
+"source": "City of Rome / Floyd County, GA public map (link in a records reply), Dec 2026",
+"url": "https://services2.arcgis.com/nV67H1IJR8GS6SAA/arcgis/rest/services/Trails/FeatureServer/8"
+},
+{
+"h": "d433e5df368a",
+"kind": "Shared-use path",
+"where": "p.get('Status')=='Funded'",
+"name": "str(p.get('Name')).replace(' Phase II','')",
+"planned": "True",
+"file": "rome_lindale_ga",
+"source": "City of Rome / Floyd County, GA public map (link in a records reply), Dec 2026",
+"url": "https://services2.arcgis.com/nV67H1IJR8GS6SAA/arcgis/rest/services/Trails/FeatureServer/4"
+},
+{
+"h": "b9652b754a30",
+"kind": "Shared-use path",
+"where": "p.get('Status')=='Funded'",
+"name": "str(p.get('Name')).replace(' Phase II','')",
+"planned": "True",
+"file": "rome_redmond_ga",
+"source": "City of Rome / Floyd County, GA public map (link in a records reply), Dec 2026",
+"url": "https://services2.arcgis.com/nV67H1IJR8GS6SAA/arcgis/rest/services/Trails/FeatureServer/1"
+},
+{
+"h": "5b8ce938c75d",
+"kind": "Bike route",
+"where": "True",
+"name": "'East Coast Greenway'",
+"file": "myrtle_beach_ecg_sc",
+"source": "City of Myrtle Beach, SC public map (link in a records reply), Dec 2026",
+"url": "https://services2.arcgis.com/650sW8BhgpAHhq6u/arcgis/rest/services/9_5_24_WFL1/FeatureServer/3"
+},
+{
+"h": "13eeefda6696",
+"kind": "Bike lane",
+"where": "(str(p.get('Status')).upper()=='EXISTING' or str(p.get('TRAIL_STAT')).upper()=='EXISTING') and str(p.get('BIKE')).upper()!='NO' and (p.get('Type') or str(p.get('BIKE')).upper()=='YES' or p.get('TRAIL_SURF') in('ASPHALT','CONCRETE')) and 'Sidewalk' not in str(p.get('TRAIL_NAME')) and 'Private' not in str(p.get('TRAIL_NAME'))",
+"name": "(str(p.get('TRAIL_NAME')).strip() if str(p.get('TRAIL_NAME') or '').strip().lower() not in ('', 'none', 'null', '<null>', 'n/a', '0', 'unknown', '-1', 'unnamed') else None) or (str(p.get('Street')).strip() if str(p.get('Street') or '').strip().lower() not in ('', 'none', 'null', '<null>', 'n/a', '0', 'unknown', '-1', 'unnamed') else None)",
+"kind_expr": "'Shared-use path' if p.get('TRAIL_NAME') or 'Path' in str(p.get('Type')) else ('Bike lane' if 'Bike Lane' in str(p.get('Type')) else 'Bike route')",
+"file": "wake_county_nc",
+"source": "City of Raleigh / Wake County towns, NC public map (link in a records reply), Dec 2026",
+"url": "https://services1.arcgis.com/GwaLJVJq0Y6voqEc/arcgis/rest/services/Raleigh___Parks_Access_WFL1/FeatureServer/3"
+},
+{
+"h": "32a4c6064f03",
+"kind": "Bike lane",
+"where": "p.get('FACTYPE') in('Multi-Use Path','Bike Lane','Sharrows')",
+"name": "(str(p.get('STREET')).strip() if str(p.get('STREET') or '').strip().lower() not in ('', 'none', 'null', '<null>', 'n/a', '0', 'unknown', '-1', 'unnamed') else None)",
+"kind_expr": "{'Multi-Use Path':'Shared-use path','Sharrows':'Bike route'}.get(p.get('FACTYPE'),'Bike lane')",
+"file": "wilmington_nc",
+"source": "Wilmington MPO, NC public map (link in a records reply), Dec 2026",
+"url": "https://services1.arcgis.com/GwaLJVJq0Y6voqEc/arcgis/rest/services/ParkAmenitySM_WFL1/FeatureServer/7"
+},
+{
+"h": "a66916a282c6",
+"kind": "Shared-use path",
+"where": "'Bicycle' in str(p.get('Type'))",
+"name": "(str(p.get('Trail')).strip() if str(p.get('Trail') or '').strip().lower() not in ('', 'none', 'null', '<null>', 'n/a', '0', 'unknown', '-1', 'unnamed') else None)",
+"file": "wilmington_trails_nc",
+"source": "Wilmington MPO, NC public map (link in a records reply), Dec 2026",
+"url": "https://services1.arcgis.com/GwaLJVJq0Y6voqEc/arcgis/rest/services/WMPO_Trails/FeatureServer/0"
+},
+{
+"h": "7bea08cb2fa0",
+"kind": "Shared-use path",
+"where": "p.get('GTS_Class')=='Shared Use Path' and p.get('Existing_F') in('Shared Use Path','Sidepath')",
+"name": "(str(p.get('Existing_1')).strip() if str(p.get('Existing_1') or '').strip().lower() not in ('', 'none', 'null', '<null>', 'n/a', '0', 'unknown', '-1', 'unnamed') else None)",
+"file": "great_trails_nc",
+"source": "NCDOT Great Trails State Plan, NC public map (link in a records reply), Dec 2026",
+"url": "https://services.arcgis.com/NuWFvHYDMVmmxMeM/arcgis/rest/services/NCDOT_Great_Trails_State_Plan_Network/FeatureServer/33"
+},
+{
+"h": "cbd8d621846a",
+"kind": "Bike lane",
+"where": "str(p.get('Existing_Facility')).lower() in('shared lane markings','bike lane','bike lanes','bike route','multi-use path')",
+"name": "str(p.get('Street_Name')).strip().replace('SR-','SR ').replace('NC-','NC ').replace('US-','US ') if (str(p.get('Street_Name')).strip() if str(p.get('Street_Name') or '').strip().lower() not in ('', 'none', 'null', '<null>', 'n/a', '0', 'unknown', '-1', 'unnamed') else None) else (str(p.get('Existing_Facility_Name')).strip() if str(p.get('Existing_Facility_Name') or '').strip().lower() not in ('', 'none', 'null', '<null>', 'n/a', '0', 'unknown', '-1', 'unnamed', 'paved shoulder') else None)",
+"kind_expr": "{'bike lane':'Bike lane','bike lanes':'Bike lane','multi-use path':'Shared-use path'}.get(str(p.get('Existing_Facility')).lower(),'Bike route')",
+"file": "bike_ped_network_nc",
+"source": "NCDOT bicycle and pedestrian network, NC public map (link in a records reply), Dec 2026",
+"url": "https://services.arcgis.com/NuWFvHYDMVmmxMeM/arcgis/rest/services/NCDOT_PBIN_gdb/FeatureServer/0"
+},
+{
+"h": "73f943f6fca9",
+"kind": "Bike route",
+"where": "True",
+"name": "(lambda n: n and n + ' (road ride)')(str(p.get('Name')).split(' (')[0].replace(' > ',' to ').strip())",
+"file": "cape_fear_cyclists_nc",
+"source": "Cape Fear Cyclists routes (NCDOT map), NC public map (link in a records reply), Dec 2026",
+"url": "https://services.arcgis.com/NuWFvHYDMVmmxMeM/arcgis/rest/services/CapeFearCyclists_BikeRoutes/FeatureServer/0"
+},
+{
+"h": "39f127508844",
+"kind": "Mountain bike trail",
+"where": "'MTB' in str(p.get('Use_'))",
+"name": "(str(p.get('Trail_Name')).strip() if str(p.get('Trail_Name') or '').strip().lower() not in ('', 'none', 'null', '<null>', 'n/a', '0', 'unknown', '-1', 'unnamed') else None)",
+"file": "high_country_wilkes_nc",
+"source": "High Country Council of Governments, NC public map (link in a records reply), Dec 2026",
+"url": "https://services1.arcgis.com/vj28eVZMB2OMIUh5/arcgis/rest/services/Wilkes_OutdoorEconomy_Trails/FeatureServer/0"
+},
+{
+"h": "f75b40fdcd32",
+"kind": "Mountain bike trail",
+"where": "'MTB' in str(p.get('Use_'))",
+"name": "(str(p.get('Trail_Name')).strip() if str(p.get('Trail_Name') or '').strip().lower() not in ('', 'none', 'null', '<null>', 'n/a', '0', 'unknown', '-1', 'unnamed') else None)",
+"file": "high_country_ashe_nc",
+"source": "High Country Council of Governments, NC public map (link in a records reply), Dec 2026",
+"url": "https://services1.arcgis.com/vj28eVZMB2OMIUh5/arcgis/rest/services/ArtCultRecApp/FeatureServer/8"
+},
+{
+"h": "6ecfd6a15c3c",
+"kind": "Shared-use path",
+"where": "'Mountain Biking' in str(p.get('Descript')) or 'Greenway' in str(p.get('Trail_Name'))",
+"name": "(str(p.get('Trail_Name')).strip() if str(p.get('Trail_Name') or '').strip().lower() not in ('', 'none', 'null', '<null>', 'n/a', '0', 'unknown', '-1', 'unnamed') else None)",
+"kind_expr": "'Shared-use path' if 'Greenway' in str(p.get('Trail_Name')) else 'Mountain bike trail'",
+"file": "high_country_watauga_nc",
+"source": "High Country Council of Governments, NC public map (link in a records reply), Dec 2026",
+"url": "https://services1.arcgis.com/vj28eVZMB2OMIUh5/arcgis/rest/services/BlowingRockGatewayCorridor_VectorData/FeatureServer/6"
+},
+{
+"h": "3869cb8bb233",
+"kind": "Mountain bike trail",
+"where": "True",
+"name": "(' '.join(w.capitalize() for w in str(p.get('Name') or '').split()) if str(p.get('Name') or '').strip().lower() not in ('', 'none', 'null', '<null>', 'n/a', '0', 'unknown', '-1', 'unnamed') else None)",
+"file": "southwest_mtb_nc",
+"source": "Southwestern NC trail data (Dogwood Trust map), NC public map (link in a records reply), Dec 2026",
+"url": "https://services1.arcgis.com/dUkMSguHjSnNcU9J/arcgis/rest/services/Dogwood_Trails/FeatureServer/5"
+},
+{
+"h": "ab4469e4a3c4",
+"kind": "Shared-use path",
+"where": "p.get('Status') in('Existing','Exiting') or p.get('Name') or p.get('Greenway')",
+"name": "(str(p.get('Name')).strip() if str(p.get('Name') or '').strip().lower() not in ('', 'none', 'null', '<null>', 'n/a', '0', 'unknown', '-1', 'unnamed') else None) or (str(p.get('Greenway')).strip()+('' if 'Greenway' in str(p.get('Greenway')) else ' Greenway') if str(p.get('Greenway') or '').strip() not in('','0') else None)",
+"file": "western_greenways_nc",
+"source": "Western NC greenways (Land of Sky / Dogwood map), NC public map (link in a records reply), Dec 2026",
+"url": "https://services1.arcgis.com/dUkMSguHjSnNcU9J/arcgis/rest/services/Dogwood_Trails/FeatureServer/1"
+},
+{
+"h": "de02b73ab6e0",
+"kind": "Shared-use path",
+"where": "p.get('segment')=='funded' and p.get('fundcat') in('Fully Funded','TIP (Standalone Bike/Ped)','TIP (NCDOT C.S./Incidental Project)','TIP (NCDOT C.S./Incidental Projects)') or p.get('segment')=='built'",
+"name": "(str(p.get('Route_Faci')).strip() if str(p.get('Route_Faci') or '').strip().lower() not in ('', 'none', 'null', '<null>', 'n/a', '0', 'unknown', '-1', 'unnamed') else None)",
+"planned": "p.get('segment')!='built'",
+"file": "hellbender_nc",
+"source": "Land of Sky Regional Council, Hellbender Trail, NC public map (link in a records reply), Dec 2026",
+"url": "https://services1.arcgis.com/dUkMSguHjSnNcU9J/arcgis/rest/services/ECD_Basemap/FeatureServer/2"
+},
+{
+"h": "0cd55bb3cc97",
+"kind": "Bike route",
+"where": "True",
+"name": "str(p.get('Name')).split(' #')[0]+' bike route'",
+"file": "franklin_county_va",
+"source": "Franklin County, VA public map (link in a records reply), Dec 2026",
+"url": "https://gis.franklincountyva.gov/arcgis/rest/services/PublicServices/ParksAndRecreation/MapServer/2"
+},
+{
+"h": "ea709eb36572",
+"kind": "Mountain bike trail",
+"where": "p.get('STATUS')=='Open' and ('Bike' in str(p.get('TrailUsage')) or p.get('TrailUsage')=='Multi-Use')",
+"name": "'Waid Park - '+str(p.get('TrailName')).strip()",
+"file": "waid_park_va",
+"source": "Franklin County Parks, VA public map (link in a records reply), Dec 2026",
+"url": "https://services9.arcgis.com/AzdpqVmJ5GjGWCoI/arcgis/rest/services/M_WaidParkTrails_ForWebMap_WFL1/FeatureServer/3"
+},
+{
+"h": "3af965a001d9",
+"kind": "Shared-use path",
+"where": "p.get('FUNCTION_') in('both','bike') and str(p.get('GCT_DESC')).upper().find('UNBUILT')<0 and 'PEDESTRIAN' not in str(p.get('GCT_DESC'))",
+"name": "'Green Circle Trail'",
+"kind_expr": "'Bike route' if 'ROUTE' in str(p.get('GCT_DESC')) or 'SHARE' in str(p.get('GCT_DESC')) else 'Shared-use path'",
+"file": "winchester_green_circle_va",
+"source": "City of Winchester / NSVRC, VA public map (link in a records reply), Dec 2026",
+"url": "https://services3.arcgis.com/Xc1WHX1cdzveRoFl/arcgis/rest/services/Green_Circle_Trail/FeatureServer/0"
+},
+{
+"h": "0a4e943ffd0d",
+"kind": "bicycle_parking",
+"where": "True",
+"name": "(str(p.get('Name')).strip() if str(p.get('Name') or '').strip().lower() not in ('', 'none', 'null', '<null>', 'n/a', '0', 'unknown', '-1', 'unnamed') else None)",
+"file": "winchester_racks_va",
+"source": "City of Winchester / NSVRC, VA public map (link in a records reply), Dec 2026",
+"url": "https://services3.arcgis.com/Xc1WHX1cdzveRoFl/arcgis/rest/services/Existing_Bike_Racks/FeatureServer/0"
+},
+{
+"h": "e43f9fa32f74",
+"kind": "Shared-use path",
+"where": "p.get('bike')=='Yes' and p.get('trailStatus')=='Open'",
+"name": "(str(p.get('trailName')).strip() if str(p.get('trailName') or '').strip().lower() not in ('', 'none', 'null', '<null>', 'n/a', '0', 'unknown', '-1', 'unnamed') else None)",
+"kind_expr": "'Shared-use path' if 'Allegheny' in str(p.get('trailName')) else 'Mountain bike trail'",
+"file": "elkins_wv",
+"source": "City of Elkins, WV public map (link in a records reply), Dec 2026",
+"url": "https://services5.arcgis.com/AaprnzpnpKneNjQE/arcgis/rest/services/Elkins_Trails_(View)/FeatureServer/0"
+},
+{
+"h": "ebb2efcc00ed",
+"kind": "Shared-use path",
+"where": "p.get('Public_Private')!='Private'",
+"name": "(str(p.get('NAME')).strip() if str(p.get('NAME') or '').strip().lower() not in ('', 'none', 'null', '<null>', 'n/a', '0', 'unknown', '-1', 'unnamed') else None)",
+"file": "road_separated_md",
+"source": "Maryland DOT, MD public map (link in a records reply), Dec 2026",
+"url": "https://services.arcgis.com/njFNhDsUCentVYJW/arcgis/rest/services/Maryland_Road_Separated_Bike_Routes_(View_Layer)/FeatureServer/52"
+},
+{
+"h": "7be9d61ee82e",
+"kind": "Shared-use path",
+"where": "p.get('Status')=='Existing' or (p.get('Status')=='Planned' and any(k in (str(p.get('Additional_Info_MDOT'))+str(p.get('Additional_Info_Public'))+str(p.get('Description'))).lower() for k in('construct','funded')) and not any(k in (str(p.get('Name'))+str(p.get('Additional_Info_Public'))+str(p.get('Description'))).lower() for k in('unfunded','alternative','tier','feasib')))",
+"name": "(str(p.get('Name')).strip() if str(p.get('Name') or '').strip().lower() not in ('', 'none', 'null', '<null>', 'n/a', '0', 'unknown', '-1', 'unnamed', 'inactive or railbanked rail corridor') else None)",
+"planned": "p.get('Status')=='Planned'",
+"file": "trails_plan_md",
+"source": "Maryland DOT State Trails Plan, MD public map (link in a records reply), Dec 2026",
+"url": "https://services.arcgis.com/njFNhDsUCentVYJW/arcgis/rest/services/Maryland_Transportation_Trails_(View_Layer)/FeatureServer/0"
+},
+{
+"h": "0f32b46918d7",
+"kind": "Mountain bike trail",
+"where": "'Bike' in str(p.get('MANAGED_USE')) and p.get('PUBLIC_DISPLAY')!='No' and p.get('PROJECT_TYPE')!='Motorized'",
+"name": "(str(p.get('PROJECT_NAME')).strip() if str(p.get('PROJECT_NAME') or '').strip().lower() not in ('', 'none', 'null', '<null>', 'n/a', '0', 'unknown', '-1', 'unnamed') else None)",
+"file": "recreational_trails_md",
+"source": "Maryland DOT Recreational Trails Program, MD public map (link in a records reply), Dec 2026",
+"url": "https://services.arcgis.com/njFNhDsUCentVYJW/arcgis/rest/services/Recreational_Trails_Program_(Hosted)_view/FeatureServer/1"
+},
+{
+"h": "e4b086002a37",
+"kind": "Bike route",
+"where": "p.get('STATUS')=='Complete' and p.get('CATEGORY') in('Construction','Minor Retrofit') and any(k in str(p.get('BikewaysPointsSlim_csv_Name')) for k in('Trail','Route','Greenway','Bikeway','Lane','Path','Bike lane')) and not any(k in str(p.get('BikewaysPointsSlim_csv_Name')) for k in('Kiosk','Bikeshare','Implementation','Enhancement','Feasib','Study','Scattered','Crossing'))",
+"name": "str(p.get('BikewaysPointsSlim_csv_Name')).replace(' Signs','').strip()",
+"file": "bikeways_program_md",
+"source": "Maryland Bikeways Program, MD public map (link in a records reply), Dec 2026",
+"url": "https://services.arcgis.com/njFNhDsUCentVYJW/arcgis/rest/services/Maryland_Bikeways/FeatureServer/1"
+},
+{
+"h": "dabecaa100f3",
+"kind": "Bike lane",
+"where": "p.get('Status1')=='Existing'",
+"name": "(str(p.get('TrailName')).strip() if str(p.get('TrailName') or '').strip().lower() not in ('', 'none', 'null', '<null>', 'n/a', '0', 'unknown', '-1', 'unnamed') else None) or (' '.join(w.capitalize() for w in str(p.get('RoadName') or '').split()) if str(p.get('RoadName') or '').strip().lower() not in ('', 'none', 'null', '<null>', 'n/a', '0', 'unknown', '-1', 'unnamed') else None)",
+"kind_expr": "'Shared-use path' if 'shared use' in str(p.get('FacType1')) else ('Bike lane' if 'lane' in str(p.get('FacType1')) and 'marked' not in str(p.get('FacType1')) else 'Bike route')",
+"file": "baltimore_region_md",
+"source": "Baltimore Metropolitan Council / Anne Arundel County, MD public map (link in a records reply), Dec 2026",
+"url": "https://services.arcgis.com/7ww0md22RA7aTw3W/arcgis/rest/services/Regional_Bicycle_Facilities/FeatureServer/0"
+},
+{
+"h": "9f9bcad25ed0",
+"kind": "Shared-use path",
+"where": "p.get('Status') in('Existing','Under Construction')",
+"name": "(str(p.get('Name')).strip() if str(p.get('Name') or '').strip().lower() not in ('', 'none', 'null', '<null>', 'n/a', '0', 'unknown', '-1', 'unnamed') else None)",
+"kind_expr": "{'Shared Lane Markings':'Bike route','Bike Lane':'Bike lane'}.get(p.get('Type'),'Shared-use path')",
+"planned": "p.get('Status')=='Under Construction'",
+"file": "annapolis_md",
+"source": "City of Annapolis, MD public map (link in a records reply), Dec 2026",
+"url": "https://services.arcgis.com/7ww0md22RA7aTw3W/arcgis/rest/services/Bicycle_Facilities/FeatureServer/17"
+},
+{
+"h": "479dd24d527a",
+"kind": "Shared-use path",
+"where": "'biking' in str(p.get('MANAGED_USE')) and p.get('STATUS')=='Completed' and p.get('MANAGEMENT')!='Private'",
+"name": "(str(p.get('TRAIL_NAME')).strip() if str(p.get('TRAIL_NAME') or '').strip().lower() not in ('', 'none', 'null', '<null>', 'n/a', '0', 'unknown', '-1', 'unnamed', 'unnamed trail', 'connector', 'sidewalk or pathway', 'pathway', 'sidewalk', 'unnamed') else None) or ((str(p.get('MANAGEMENT_UNIT')).strip().replace('Nat. ','National ')+' trail') if str(p.get('MANAGEMENT_UNIT') or '').strip() not in('','DOT','None','DelDOT','Other','New Castle','Kent','Sussex') else None)",
+"kind_expr": "'Shared-use path' if p.get('SURFACE_TYPE') in('asphalt','concrete','crushed stone with fines','crushed stone') else 'Mountain bike trail'",
+"file": "trails_pathways_de",
+"source": "Delaware FirstMap, DE public map (link in a records reply), Dec 2026",
+"url": "https://enterprise.firstmap.delaware.gov/arcgis/rest/services/Transportation/DE_Trails_and_Pathways/FeatureServer/0"
+},
+{
+"h": "98cb6dbe32a8",
+"kind": "Bike route",
+"where": "True",
+"name": "'Delaware Bicycle Route 1' if 'Route 1' in str(p.get('PRIMARY')) else str(p.get('PRIMARY')).replace('-',' to ')+' bike route'",
+"file": "statewide_routes_de",
+"source": "DelDOT, DE public map (link in a records reply), Dec 2026",
+"url": "https://enterprise.firstmap.delaware.gov/arcgis/rest/services/Transportation/DE_Multimodal/FeatureServer/8"
+},
+{
+"h": "6726c2b7772b",
+"kind": "Bike route",
+"where": "p.get('NAME')",
+"name": "(str(p.get('NAME')).split(' To ')[0].split('/')[-1].strip()+' to '+str(p.get('NAME')).split(' To ')[-1].split('/')[-1].strip()+' bike route').replace('Cnty','County') if ' To ' in str(p.get('NAME')) else 'Regional bike route '+str(p.get('NAME')).split('/')[0]",
+"file": "regional_routes_de",
+"source": "DelDOT, DE public map (link in a records reply), Dec 2026",
+"url": "https://enterprise.firstmap.delaware.gov/arcgis/rest/services/Transportation/DE_Multimodal/FeatureServer/7"
+},
+{
+"h": "ba717ae6de4d",
+"kind": "Shared-use path",
+"where": "'HOA' not in str(p.get('MAINTRESP'))",
+"name": "(str(p.get('STREETNAME')).strip() if str(p.get('STREETNAME') or '').strip().lower() not in ('', 'none', 'null', '<null>', 'n/a', '0', 'unknown', '-1', 'unnamed') else None)",
+"file": "millville_paths_de",
+"source": "Town of Millville / DelDOT, DE public map (link in a records reply), Dec 2026",
+"url": "https://services1.arcgis.com/oS5ru2iHb8I5vlTv/arcgis/rest/services/Pathways/FeatureServer/0"
+},
+{
+"h": "3590c8cb5626",
+"kind": "Bike route",
+"where": "p.get('US_BIKE_ROUTE')",
+"name": "(str(p.get('TRAIL_NAME')).strip() if str(p.get('TRAIL_NAME') or '').strip().lower() not in ('', 'none', 'null', '<null>', 'n/a', '0', 'unknown', '-1', 'unnamed') else None) or 'US Bike Route '+str(p.get('US_BIKE_ROUTE'))",
+"kind_expr": "'Shared-use path' if p.get('TRAIL_NAME') else 'Bike route'",
+"file": "us_bike_routes_pa",
+"source": "PennDOT, PA public map (link in a records reply), Dec 2026",
+"url": "https://gis.penndot.pa.gov/gis/rest/services/opendata/usbikeroutes/MapServer/0"
+},
+{
+"h": "d10c668da77a",
+"kind": "Bike lane",
+"where": "p.get('st_name')",
+"name": "(' '.join(w.capitalize() for w in str(p.get('streetlabe') or '').split()) if str(p.get('streetlabe') or '').strip().lower() not in ('', 'none', 'null', '<null>', 'n/a', '0', 'unknown', '-1', 'unnamed') else None)",
+"kind_expr": "'Bike route' if p.get('FacType')=='shared' else 'Bike lane'",
+"file": "philadelphia_bike_network_pa",
+"source": "City of Philadelphia, 2026 bike network, PA public map (link in a records reply), Dec 2026",
+"url": "https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/Bike_Network_2026SOTC/FeatureServer/0"
+},
+{
+"h": "f2dae1daf3e7",
+"kind": "Shared-use path",
+"where": "(p.get('Existing')=='Yes' or p.get('TSI_Status') in('Existing','Complete')) and p.get('Multi_Purp')!='No'",
+"name": "((str(p.get('name')).strip() if str(p.get('name') or '').strip().lower() not in ('', 'none', 'null', '<null>', 'n/a', '0', 'unknown', '-1', 'unnamed') else None) or '').split(' - ')[-1].strip() or None",
+"file": "philadelphia_trails_pa",
+"source": "City of Philadelphia, trails network, PA public map (link in a records reply), Dec 2026",
+"url": "https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/PHL_Trails_Network/FeatureServer/0"
+},
+{
+"h": "cb5ba9169bec",
+"kind": "Shared-use path",
+"where": "p.get('status') in('Construction','Design')",
+"name": "(str(p.get('name')).strip() if str(p.get('name') or '').strip().lower() not in ('', 'none', 'null', '<null>', 'n/a', '0', 'unknown', '-1', 'unnamed') else None)",
+"planned": "True",
+"file": "philadelphia_planned_trails_pa",
+"source": "City of Philadelphia, Trail Plan, PA public map (link in a records reply), Dec 2026",
+"url": "https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/Trail_Plan_ProposedTrails/FeatureServer/0"
+},
+{
+"h": "7a4b6930ed79",
+"kind": "Mountain bike trail",
+"where": "p.get('BIKE_ACCESS')=='YES' and p.get('TRAIL_STATUS') in('EXISTING',None)",
+"name": "(str(p.get('TRAIL_NAME')).strip() if str(p.get('TRAIL_NAME') or '').strip().lower() not in ('', 'none', 'null', '<null>', 'n/a', '0', 'unknown', '-1', 'unnamed') else None)",
+"file": "wissahickon_pa",
+"source": "Philadelphia Parks & Recreation, PA public map (link in a records reply), Dec 2026",
+"url": "https://services.arcgis.com/fLeGjb7u4uXqeF9q/arcgis/rest/services/Wissahickon_Web_Map/FeatureServer/4"
+},
+{
+"h": "241820b1c763",
+"kind": "Shared-use path",
+"where": "p.get('TYPE') in('Shared Use Path','Bike Lane','Bike Route','Single Track','State Bike Route','Greenway')",
+"name": "(str(p.get('MapNAME')).strip() if str(p.get('MapNAME') or '').strip().lower() not in ('', 'none', 'null', '<null>', 'n/a', '0', 'unknown', '-1', 'unnamed') else None) or (str(p.get('PATHNAME')).strip() if str(p.get('PATHNAME') or '').strip().lower() not in ('', 'none', 'null', '<null>', 'n/a', '0', 'unknown', '-1', 'unnamed') else None)",
+"kind_expr": "{'Bike Lane':'Bike lane','Bike Route':'Bike route','State Bike Route':'Bike route','Single Track':'Mountain bike trail'}.get(p.get('TYPE'),'Shared-use path')",
+"file": "centre_region_pa",
+"source": "Centre Region COG, PA public map (link in a records reply), Dec 2026",
+"url": "https://services7.arcgis.com/Kr1baS89p5maegub/arcgis/rest/services/Multi_Modal_Web_App_WFL1/FeatureServer/2"
+},
+{
+"h": "dcd0750916b6",
+"kind": "bicycle_parking",
+"where": "p.get('VERIFIED')!='NOT VERIFIED'",
+"name": "'Bike rack, Penn State University Park'",
+"file": "penn_state_racks_pa",
+"source": "Penn State University, PA public map (link in a records reply), Dec 2026",
+"url": "https://services1.arcgis.com/fmL63zawJNFGptQt/arcgis/rest/services/BikeRacks_View/FeatureServer/0"
+},
+{
+"h": "e74143ac1f07",
+"kind": "Mountain bike trail",
+"where": "True",
+"name": "'Stone Valley - '+str(p.get('NAME')).strip() if p.get('NAME') else None",
+"file": "stone_valley_pa",
+"source": "Penn State, Shaver's Creek / Stone Valley, PA public map (link in a records reply), Dec 2026",
+"url": "https://services1.arcgis.com/fmL63zawJNFGptQt/arcgis/rest/services/Stone_Valley_Trails/FeatureServer/0"
+},
+{
+"h": "fab443e03975",
+"kind": "Mountain bike trail",
+"where": "p.get('BIKES')=='Recmnd' and p.get('STANDING')=='Existing' and p.get('STATUS')!='Closed' and p.get('PRIMARY_USE')!='Motor' and 'Snowmobile' not in str(p.get('PRIMARY_NAME'))",
+"name": "(str(p.get('PRIMARY_NAME')).strip() if str(p.get('PRIMARY_NAME') or '').strip().lower() not in ('', 'none', 'null', '<null>', 'n/a', '0', 'unknown', '-1', 'unnamed') else None) and (str(p.get('PRIMARY_NAME')).strip()+(', '+str(p.get('MANAGED_AREA_NAME')).strip() if p.get('MANAGED_AREA_NAME') and str(p.get('MANAGED_AREA_NAME')) not in str(p.get('PRIMARY_NAME')) else ''))",
+"kind_expr": "'Shared-use path' if p.get('SURFACE') in('Paved','Aggregt') else 'Mountain bike trail'",
+"file": "state_park_trails_oh",
+"source": "Ohio Department of Natural Resources, OH public map (link in a records reply), Dec 2026",
+"url": "https://services5.arcgis.com/eZ3AleDZdwnqtB9E/arcgis/rest/services/Moundsville_Riverside_Constraints_WFL1/FeatureServer/39"
+},
+{
+"h": "2f47ff3523ac",
+"kind": "Shared-use path",
+"where": "('Bikers' in str(p.get('SharedUsers'))+str(p.get('Users'))) or p.get('Surface') in('Limestone','Asphalt','Chipseal')",
+"name": "(str(p.get('Trail')).strip() if str(p.get('Trail') or '').strip().lower() not in ('', 'none', 'null', '<null>', 'n/a', '0', 'unknown', '-1', 'unnamed') else None) or (str(p.get('Park')).strip() if str(p.get('Park') or '').strip().lower() not in ('', 'none', 'null', '<null>', 'n/a', '0', 'unknown', '-1', 'unnamed') else None)",
+"file": "stark_parks_oh",
+"source": "Stark Parks, OH public map (link in a records reply), Dec 2026",
+"url": "https://utility.arcgis.com/usrsvcs/servers/0646a4aa65cc4426b7d135a1148a840d/rest/services/StarkParks/StarkParksTrails/MapServer/0"
+},
+{
+"h": "4354e46c8cad",
+"kind": "Bike route",
+"where": "p.get('ROUTE_STAT') in('Active','Designated')",
+"name": "(str(p.get('NAME')).strip() if str(p.get('NAME') or '').strip().lower() not in ('', 'none', 'null', '<null>', 'n/a', '0', 'unknown', '-1', 'unnamed') else None) or ('US Bike Route ' if p.get('BIKE_ROU_1')=='USBR' else 'Ohio State Bike Route ')+str(p.get('BIKE_ROUTE'))",
+"kind_expr": "{'SUP':'Shared-use path','BL':'Bike lane','SBL':'Bike lane','BBL':'Bike lane'}.get(p.get('FACILITY_T'),'Bike route')",
+"file": "state_us_bike_routes_oh",
+"source": "Ohio DOT, OH public map (link in a records reply), Dec 2026",
+"url": "https://services3.arcgis.com/r00vmm8eIzAwdHlO/ArcGIS/rest/services/Bike_Infra_Inventory_WFL1/FeatureServer/5"
+},
+{
+"h": "47969f32892e",
+"kind": "Shared-use path",
+"where": "p.get('SUB_TYPE') in('APT','LANE','SHARROWS','SIGNED','MOUNTAIN','BUFFERED','SEPARATED')",
+"name": "((' '.join(w.capitalize() for w in str(p.get('NAME') or '').split()) if str(p.get('NAME') or '').strip().lower() not in ('', 'none', 'null', '<null>', 'n/a', '0', 'unknown', '-1', 'unnamed', 'all purpose trail', 'connector trail', 'trail', 'connector') else None)) or ((' '.join(w.capitalize() for w in str(p.get('LOCATION') or '').split())+' trail') if str(p.get('LOCATION') or '').strip() else None)",
+"kind_expr": "{'APT':'Shared-use path','MOUNTAIN':'Mountain bike trail','SHARROWS':'Bike route','SIGNED':'Bike route'}.get(p.get('SUB_TYPE'),'Bike lane')",
+"file": "noaca_oh",
+"source": "NOACA (Cleveland region), OH public map (link in a records reply), Dec 2026",
+"url": "https://services2.arcgis.com/PpbvckyUgaYqseNQ/arcgis/rest/services/NOACA_Regional_Bike_Network_Existing/FeatureServer/0"
+},
+{
+"h": "ffebc6b4625c",
+"kind": "Shared-use path",
+"where": "p.get('TYPE') in('TRAIL','ROUTE','LANE') and p.get('SUB_TYPE')!='UNDESIGNATED'",
+"name": "(' '.join(w.capitalize() for w in str(p.get('NAME') or '').split()) if str(p.get('NAME') or '').strip().lower() not in ('', 'none', 'null', '<null>', 'n/a', '0', 'unknown', '-1', 'unnamed') else None)",
+"kind_expr": "{'TRAIL':'Shared-use path','ROUTE':'Bike route'}.get(p.get('TYPE'),'Bike lane')",
+"file": "noaca_recent_oh",
+"source": "NOACA (Cleveland region), OH public map (link in a records reply), Dec 2026",
+"url": "https://services2.arcgis.com/PpbvckyUgaYqseNQ/arcgis/rest/services/NOACA_Regional_Bike_Network_Active/FeatureServer/0"
+},
+{
+"h": "ebfda7fdd0d3",
+"kind": "Shared-use path",
+"where": "p.get('Status') in('Completed','Under Construction/Design')",
+"name": "'Sandusky Bay Pathway'",
+"planned": "p.get('Status')!='Completed'",
+"file": "sandusky_bay_pathway_oh",
+"source": "Erie County / City of Sandusky, OH public map (link in a records reply), Dec 2026",
+"url": "https://services3.arcgis.com/r00vmm8eIzAwdHlO/arcgis/rest/services/Sandusky_Bay_Pathway_Updated_11122020/FeatureServer/0"
+},
+{
+"h": "27f6738a55ca",
+"kind": "Mountain bike trail",
+"where": "str(p.get('Biking')).startswith('Biking') and p.get('TrailUseCategory')!='Motorized' and p.get('TrailApprovalStatus') not in('Bandit Illegal Trail','Proposed RTP','Proposed') and not str(p.get('OpenClosedStatusNonmotor')).startswith('Closed') and not any(k in str(p.get('TrailNamePrimary')) for k in('Motorcycle','MCCCT','ORV'))",
+"name": "next((str(v).strip() for v in (p.get('TrailNamePrimary'),p.get('BikingName'),p.get('RailGradeName'),p.get('HikingName')) if str(v or '').strip() not in('','-1','-2','None','Unspecified') and str(v)[:3] not in('UP ','LP ')),None)",
+"kind_expr": "'Shared-use path' if p.get('SurfaceType') in('Asphalt','Concrete','Crushed Limestone') else 'Mountain bike trail'",
+"file": "dnr_biking_mi",
+"source": "Michigan DNR, MI public map (link in a records reply), Dec 2026",
+"url": "https://utility.arcgis.com/usrsvcs/servers/860ad7121ae043418c66abb32bb01e96/rest/services/DNR/DNRTrailsOPENDATA/FeatureServer/19"
+},
+{
+"h": "e47904df7343",
+"kind": "Shared-use path",
+"where": "p.get('DNRTrail')!='DNR Trail' and str(p.get('Biking')).startswith('Biking')",
+"name": "(str(p.get('RailGradeName')).strip() if str(p.get('RailGradeName') or '').strip().lower() not in ('', 'none', 'null', '<null>', 'n/a', '0', 'unknown', '-1', 'unnamed') else None) or (str(p.get('TrailNamePrimary')).strip() if str(p.get('TrailNamePrimary') or '').strip().lower() not in ('', 'none', 'null', '<null>', 'n/a', '0', 'unknown', '-1', 'unnamed') else None)",
+"file": "rail_trails_mi",
+"source": "Michigan DNR, MI public map (link in a records reply), Dec 2026",
+"url": "https://gisagodnr.state.mi.us/arcgis/rest/services/DNR/DNRTrailsOPENDATA/FeatureServer/16"
+},
+{
+"h": "5c4f256b88ef",
+"kind": "Mountain bike trail",
+"where": "str(p.get('Biking')).startswith('Biking')",
+"name": "(str(p.get('TrailNamePrimary')).strip() if str(p.get('TrailNamePrimary') or '').strip().lower() not in ('', 'none', 'null', '<null>', 'n/a', '0', 'unknown', '-1', 'unnamed') else None)",
+"file": "partner_trails_mi",
+"source": "Michigan DNR (trails under use permit), MI public map (link in a records reply), Dec 2026",
+"url": "https://gisagodnr.state.mi.us/arcgis/rest/services/DNR/DNRTrailsOPENDATA/FeatureServer/10"
+},
+{
+"h": "08602008c341",
+"kind": "Bike lane",
+"where": "'Shared-use Path' in str(p.get('path')) or p.get('onroad') in('Bike Lane','Shared Lane Marking','Protected Bike Lane','Buffered Bike Lane','Two Way Protected Bike Lane','Two-way Bike Lane') or p.get('local_bike')=='Local Signed Bike Route' or p.get('county_bik')=='County Signed Bike Route' or p.get('us_bike_ro')=='US Bike Route 20'",
+"name": "(str(p.get('trail_name')).strip() if str(p.get('trail_name') or '').strip().lower() not in ('', 'none', 'null', '<null>', 'n/a', '0', 'unknown', '-1', 'unnamed') else None) or (str(p.get('name')).strip() if str(p.get('name') or '').strip().lower() not in ('', 'none', 'null', '<null>', 'n/a', '0', 'unknown', '-1', 'unnamed') else None)",
+"kind_expr": "'Shared-use path' if 'Shared-use Path' in str(p.get('path')) else ('Bike lane' if 'Bike Lane' in str(p.get('onroad')) else 'Bike route')",
+"file": "southeast_michigan_mi",
+"source": "SEMCOG, MI public map (link in a records reply), Dec 2026",
+"url": "https://gis.semcog.org/server/rest/services/Hosted/Existing_Bikeway_Network_View/FeatureServer/6"
+},
+{
+"h": "1e35e37baabb",
+"kind": "Shared-use path",
+"where": "p.get('Bike')=='Yes' and p.get('Status')=='Existing' and p.get('Type') not in('Sidewalk','Water Trail') and not str(p.get('PublicPrivate')).startswith('Private') and p.get('Motorized') not in('Golf Cart Path','Service Vehicle Drive')",
+"name": "(str(p.get('Name')).strip() if str(p.get('Name') or '').strip().lower() not in ('', 'none', 'null', '<null>', 'n/a', '0', 'unknown', '-1', 'unnamed') else None)",
+"kind_expr": "{'Route':'Bike route','Bike Lane':'Bike lane'}.get(p.get('Type'),'Mountain bike trail' if 'Dirt' in str(p.get('Surface')) else 'Shared-use path')",
+"file": "oakland_county_mi",
+"source": "Oakland County, MI public map (link in a records reply), Dec 2026",
+"url": "https://gisservices.oakgov.com/arcgis/rest/services/Enterprise/EnterpriseRecreationDataMapService/MapServer/1"
+},
+{
+"h": "5d35d81d5b6b",
+"kind": "Mountain bike trail",
+"where": "p.get('BIKE')=='Yes' and p.get('STATUS')=='Existing'",
+"name": "str(p.get('NAME') or p.get('Park')).strip()+' path'",
+"kind_expr": "'Mountain bike trail' if p.get('SURFACE') in('Grass','Dirt') else 'Shared-use path'",
+"file": "oakland_township_mi",
+"source": "Oakland Township Parks, MI public map (link in a records reply), Dec 2026",
+"url": "https://services1.arcgis.com/GE4Idg9FL97XBa3P/arcgis/rest/services/OT_TrailPath_Parks_View/FeatureServer/0"
+},
+{
+"h": "9fd8b8f3d33f",
+"kind": "Shared-use path",
+"where": "(p.get('MTBCYCLE')=='Yes' or p.get('ROADCYCLE')=='Yes') and 'Sidewalk' not in str(p.get('NAME'))",
+"name": "(str(p.get('NAME')).strip() if str(p.get('NAME') or '').strip().lower() not in ('', 'none', 'null', '<null>', 'n/a', '0', 'unknown', '-1', 'unnamed', 'multi-use trail', 'outer path') else None) or str(p.get('PARKNAME')).strip()+' trail'",
+"kind_expr": "'Mountain bike trail' if p.get('SURFTYPE')=='Native' else 'Shared-use path'",
+"file": "novi_mi",
+"source": "City of Novi, MI public map (link in a records reply), Dec 2026",
+"url": "https://services1.arcgis.com/jwbgoAzqzCbiJmg4/arcgis/rest/services/Park_Amenities/FeatureServer/3"
+},
+{
+"h": "83dc0cc5704b",
+"kind": "Shared-use path",
+"where": "p.get('BIKE')=='Yes'",
+"name": "str(p.get('SHORTNAME')).strip()+' - '+str(p.get('trail_name')).strip()",
+"file": "washtenaw_parks_mi",
+"source": "Washtenaw County Parks, MI public map (link in a records reply), Dec 2026",
+"url": "https://services2.arcgis.com/xRI3cTw3hPVoEJP0/arcgis/rest/services/WCPARC_trails_experiences_12112024/FeatureServer/0"
+},
+{
+"h": "6c6e28f28e5e",
+"kind": "Shared-use path",
+"where": "p.get('NMF') in('Shared Use Path','Existing Bike Route')",
+"name": "(' '.join(w.capitalize() for w in str(p.get('FULLNAME') or '').split()) if str(p.get('FULLNAME') or '').strip().lower() not in ('', 'none', 'null', '<null>', 'n/a', '0', 'unknown', '-1', 'unnamed') else None)",
+"kind_expr": "'Shared-use path' if p.get('NMF')=='Shared Use Path' else 'Bike route'",
+"file": "lansing_mi",
+"source": "City of Lansing, MI public map (link in a records reply), Dec 2026",
+"url": "https://services1.arcgis.com/pNPbgWy7hpfFGWoZ/arcgis/rest/services/BicycleStreets2/FeatureServer/0"
+},
+{
+"h": "1f51d9950442",
+"kind": "bicycle_parking",
+"where": "p.get('Name')",
+"name": "(' '.join(w.capitalize() for w in str(p.get('Name') or '').split()) if str(p.get('Name') or '').strip().lower() not in ('', 'none', 'null', '<null>', 'n/a', '0', 'unknown', '-1', 'unnamed') else None)",
+"file": "lansing_racks_mi",
+"source": "City of Lansing bike rack locator, MI public map (link in a records reply), Dec 2026",
+"url": "https://services1.arcgis.com/pNPbgWy7hpfFGWoZ/arcgis/rest/services/lansingBikeRackLocator/FeatureServer/0"
+},
+{
+"h": "0f39fb8eec73",
+"kind": "Bike lane",
+"where": "p.get('STATUS')=='Existing' and p.get('Subtype2') in('Standard Bike Lane','Marked Shared Lane','Bike Route','Separated Bike Lane','Buffered Bike Lane','Advisory Bike Lane')",
+"name": "(str(p.get('NAME')).strip() if str(p.get('NAME') or '').strip().lower() not in ('', 'none', 'null', '<null>', 'n/a', '0', 'unknown', '-1', 'unnamed') else None)",
+"kind_expr": "'Bike route' if p.get('Subtype2') in('Marked Shared Lane','Bike Route') else 'Bike lane'",
+"file": "grand_rapids_onstreet_mi",
+"source": "Grand Valley Metro Council, MI public map (link in a records reply), Dec 2026",
+"url": "https://services5.arcgis.com/X42k956XlfnIoN3d/arcgis/rest/services/On_Street_Existing_Bike_Facility/FeatureServer/34"
+},
+{
+"h": "d0af7a9b6555",
+"kind": "Shared-use path",
+"where": "p.get('SUBTYPE') in(11,9) and p.get('STATUS')=='Existing' and p.get('MATERIAL') not in('Dirt','Natural Surface','Boardwalk')",
+"name": "(str(p.get('NAME')).strip() if str(p.get('NAME') or '').strip().lower() not in ('', 'none', 'null', '<null>', 'n/a', '0', 'unknown', '-1', 'unnamed') else None) or (str(p.get('Name2')).strip() if str(p.get('Name2') or '').strip().lower() not in ('', 'none', 'null', '<null>', 'n/a', '0', 'unknown', '-1', 'unnamed') else None) or ((' '.join(w.capitalize() for w in str(p.get('STREET_NAM') or '').split())+' path') if str(p.get('STREET_NAM') or '').strip() else None)",
+"file": "grand_rapids_paths_mi",
+"source": "Grand Valley Metro Council, MI public map (link in a records reply), Dec 2026",
+"url": "https://services5.arcgis.com/X42k956XlfnIoN3d/arcgis/rest/services/Asphalt_Pathways_WFL1/FeatureServer/2"
+},
+{
+"h": "25760d0bd5a1",
+"kind": "Shared-use path",
+"where": "p.get('STATUS') in('Existing','Programmed','Under Construction') and p.get('TRAILTYP') not in('Sidewalk','Sidewalks')",
+"name": "(str(p.get('NAMELOCAL')).strip() if str(p.get('NAMELOCAL') or '').strip().lower() not in ('', 'none', 'null', '<null>', 'n/a', '0', 'unknown', '-1', 'unnamed') else None) or (str(p.get('LegTrail')).strip() if str(p.get('LegTrail') or '').strip().lower() not in ('', 'none', 'null', '<null>', 'n/a', '0', 'unknown', '-1', 'unnamed') else None)",
+"kind_expr": "{'Mountain Bike':'Mountain bike trail','Bike Lane':'Bike lane'}.get(p.get('TRAILTYP'),'Shared-use path')",
+"planned": "p.get('STATUS')!='Existing'",
+"file": "genesee_mi",
+"source": "Genesee County, MI public map (link in a records reply), Dec 2026",
+"url": "https://services2.arcgis.com/5ckbIY7K9TUKoseK/arcgis/rest/services/Legacy_Trail_Map_WFL1/FeatureServer/0"
+},
+{
+"h": "7957c1e74afd",
+"kind": "Shared-use path",
+"where": "p.get('trail_type') in('mountain bike','multi use') and str(p.get('status')).lower() in('open','existing','established','partialy established')",
+"name": "(str(p.get('trail_name')).strip() if str(p.get('trail_name') or '').strip().lower() not in ('', 'none', 'null', '<null>', 'n/a', '0', 'unknown', '-1', 'unnamed') else None)",
+"kind_expr": "'Mountain bike trail' if p.get('trail_type')=='mountain bike' else 'Shared-use path'",
+"file": "wayne_county_parks_mi",
+"source": "Wayne County Parks, MI public map (link in a records reply), Dec 2026",
+"url": "https://services2.arcgis.com/PpbvckyUgaYqseNQ/arcgis/rest/services/WCP_Parks_Rec_Trail_System/FeatureServer/0"
+},
+{
+"h": "f9887452d0c0",
+"kind": "Shared-use path",
+"where": "p.get('PHASE_DESCRIPTION') in('Open','Under Construction','Funded')",
+"name": "'Joe Louis Greenway'",
+"planned": "p.get('PHASE_DESCRIPTION')!='Open'",
+"file": "joe_louis_greenway_mi",
+"source": "City of Detroit, MI public map (link in a records reply), Dec 2026",
+"url": "https://services2.arcgis.com/qvkbeam7Wirps6zC/arcgis/rest/services/Joe_Louis_Greenway_Routes/FeatureServer/0"
+},
+{
+"h": "55e2f3d77e2d",
+"kind": "Shared-use path",
+"where": "p.get('status')=='Open' and p.get('asset_type') in(5,6)",
+"name": "(str(p.get('maplabel')).strip() if str(p.get('maplabel') or '').strip().lower() not in ('', 'none', 'null', '<null>', 'n/a', '0', 'unknown', '-1', 'unnamed') else None)",
+"kind_expr": "'Mountain bike trail' if p.get('asset_type')==5 else 'Shared-use path'",
+"file": "bloomington_parks_in",
+"source": "Bloomington Parks and Recreation, IN public map (link in a records reply), Dec 2026",
+"url": "https://bloomington.in.gov/arcgis-server/rest/services/DataPortal/DataPortal_BikewaysAndTrails/MapServer/11"
+},
+{
+"h": "69d86f08c93b",
+"kind": "Shared-use path",
+"where": "p.get('status')=='Operational'",
+"name": "(str(p.get('name')).strip() if str(p.get('name') or '').strip().lower() not in ('', 'none', 'null', '<null>', 'n/a', '0', 'unknown', '-1', 'unnamed') else None)",
+"file": "bloomington_sidepaths_in",
+"source": "City of Bloomington, IN public map (link in a records reply), Dec 2026",
+"url": "https://services9.arcgis.com/47GwVXZ9a8thrviM/arcgis/rest/services/Sidepaths1/FeatureServer/0"
+},
+{
+"h": "19199c4b67a3",
+"kind": "Shared-use path",
+"where": "True",
+"name": "str(p.get('pname')).replace('Other Multiuse ','').strip() if p.get('pname') else None",
+"file": "bloomington_paths_in",
+"source": "City of Bloomington, IN public map (link in a records reply), Dec 2026",
+"url": "https://services9.arcgis.com/47GwVXZ9a8thrviM/arcgis/rest/services/OtherMultiuseTrails1/FeatureServer/0"
+},
+{
+"h": "bd1da454573a",
+"kind": "Bike lane",
+"where": "p.get('status')=='Open'",
+"name": "(' '.join(w.capitalize() for w in str(p.get('fullname') or '').split()) if str(p.get('fullname') or '').strip().lower() not in ('', 'none', 'null', '<null>', 'n/a', '0', 'unknown', '-1', 'unnamed') else None)",
+"kind_expr": "'Bike lane' if 'lane' in str(p.get('type')).lower() else 'Bike route'",
+"file": "bloomington_bikeways_in",
+"source": "City of Bloomington, IN public map (link in a records reply), Dec 2026",
+"url": "https://services9.arcgis.com/47GwVXZ9a8thrviM/arcgis/rest/services/Bikeways/FeatureServer/0"
+},
+{
+"h": "58e428330202",
+"kind": "Shared-use path",
+"where": "'BIC' in str(p.get('TRAIL_USE')).upper()",
+"name": "(str(p.get('TRAIL_NAME')).strip() if str(p.get('TRAIL_NAME') or '').strip().lower() not in ('', 'none', 'null', '<null>', 'n/a', '0', 'unknown', '-1', 'unnamed') else None)",
+"file": "fishers_in",
+"source": "City of Fishers, IN public map (link in a records reply), Dec 2026",
+"url": "https://map.fishers.in.us/arcgis/rest/services/Planning/Shared_Use_Paths/MapServer/1"
+},
+{
+"h": "0f4747cb58cd",
+"kind": "Shared-use path",
+"where": "p.get('asset_name')",
+"name": "(str(p.get('asset_name')).strip() if str(p.get('asset_name') or '').strip().lower() not in ('', 'none', 'null', '<null>', 'n/a', '0', 'unknown', '-1', 'unnamed') else None)",
+"file": "st_joseph_valley_in",
+"source": "MACOG (St. Joseph, Elkhart, Kosciusko counties), IN public map (link in a records reply), Dec 2026",
+"url": "https://services1.arcgis.com/fe2kKd3pQJKqve16/arcgis/rest/services/Crossway_Trails_Conditions_WFL1/FeatureServer/1"
+},
+{
+"h": "e9447340c7c0",
+"kind": "Shared-use path",
+"where": "str(p.get('STATUS')) in('Open','Open (Bike Lane)','Open + ADTrail')",
+"name": "(str(p.get('SEGNAME')).strip() if str(p.get('SEGNAME') or '').strip().lower() not in ('', 'none', 'null', '<null>', 'n/a', '0', 'unknown', '-1', 'unnamed') else None) or (str(p.get('TRAILNAME')).strip() if str(p.get('TRAILNAME') or '').strip().lower() not in ('', 'none', 'null', '<null>', 'n/a', '0', 'unknown', '-1', 'unnamed') else None)",
+"kind_expr": "'Bike lane' if 'Bike Lane' in str(p.get('STATUS')) else 'Shared-use path'",
+"file": "northwest_in",
+"source": "NIRPC (northwest Indiana), IN public map (link in a records reply), Dec 2026",
+"url": "https://services2.arcgis.com/PpbvckyUgaYqseNQ/arcgis/rest/services/Regional_Trails_12_22/FeatureServer/0"
+},
+{
+"h": "71891eb74176",
+"kind": "Shared-use path",
+"where": "p.get('Status_12') in('Completed','Funded','Construction')",
+"name": "'Marquette Greenway'",
+"planned": "p.get('Status_12')!='Completed'",
+"file": "marquette_greenway_in",
+"source": "NIRPC Marquette Greenway, IN public map (link in a records reply), Dec 2026",
+"url": "https://services2.arcgis.com/PpbvckyUgaYqseNQ/arcgis/rest/services/Marquette_Greenway_12/FeatureServer/0"
+},
+{
+"h": "67e6330b5212",
+"kind": "Bike route",
+"where": "str(p.get('CLASSIF')).startswith('Existing')",
+"name": "(str(p.get('ANNO_NAME')).strip() if str(p.get('ANNO_NAME') or '').strip().lower() not in ('', 'none', 'null', '<null>', 'n/a', '0', 'unknown', '-1', 'unnamed') else None)",
+"kind_expr": "'Shared-use path' if 'Off-Street' in str(p.get('CLASSIF')) else ('Bike lane' if 'bike lane' in str(p.get('BasicFacTy')).lower() else 'Bike route')",
+"file": "arlington_heights_il",
+"source": "Village of Arlington Heights, IL public map (link in a records reply), Dec 2026",
+"url": "https://ags.gisconsortium.org/arcgis/rest/services/VAH/AGOL_VAH_Project/MapServer/3"
+},
+{
+"h": "c9452530f56b",
+"kind": "Shared-use path",
+"where": "p.get('STATUS')=='Existing'",
+"name": "(str(p.get('FACNAME')).strip() if str(p.get('FACNAME') or '').strip().lower() not in ('', 'none', 'null', '<null>', 'n/a', '0', 'unknown', '-1', 'unnamed') else None) or (str(p.get('STNAME')).strip() if str(p.get('STNAME') or '').strip().lower() not in ('', 'none', 'null', '<null>', 'n/a', '0', 'unknown', '-1', 'unnamed', 'various') else None)",
+"kind_expr": "{'Bike Route':'Bike route','Bike Lane':'Bike lane'}.get(p.get('FACTYPE'),'Shared-use path')",
+"file": "northwest_cook_il",
+"source": "CMAP regional trails (Arlington Heights map), IL public map (link in a records reply), Dec 2026",
+"url": "https://ags.gisconsortium.org/arcgis/rest/services/VAH/AGOL_VAH_Project/MapServer/4"
+},
+{
+"h": "92fdc98842c0",
+"kind": "Shared-use path",
+"where": "str(p.get('status'))=='1'",
+"name": "'Constitution Trail'+(' - '+str(p.get('NAME')).strip()+' branch' if str(p.get('NAME') or '').strip() else '')",
+"kind_expr": "{'1':'Bike lane','4':'Bike route'}.get(str(p.get('facilitytype')),'Shared-use path')",
+"file": "constitution_trail_il",
+"source": "McLean County GIS (McGIS), IL public map (link in a records reply), Dec 2026",
+"url": "https://www.mcgisweb.org/mcgc/rest/services/Recreation/Trails/MapServer/54"
+},
+{
+"h": "23bfc271e3ea",
+"kind": "Mountain bike trail",
+"where": "'Biking' in str(p.get('USAGE'))",
+"name": "'COMLARA Park - '+' '.join(w.capitalize() for w in str(p.get('NAME') or '').split())",
+"file": "comlara_il",
+"source": "McLean County Parks, IL public map (link in a records reply), Dec 2026",
+"url": "https://gis.mcleancountyil.gov/arcgis/rest/services/PNR/COMLARA/MapServer/3"
+},
+{
+"h": "a2743850b13c",
+"kind": "bicycle_parking",
+"where": "p.get('FeatureType')=='Bike Rack'",
+"name": "'Bike rack, Constitution Trail'",
+"file": "constitution_trail_racks_il",
+"source": "McLean County GIS (McGIS), IL public map (link in a records reply), Dec 2026",
+"url": "https://www.mcgisweb.org/mcgc/rest/services/Recreation/Trails/MapServer/53"
+},
+{
+"h": "f77ec148fc16",
+"kind": "Shared-use path",
+"where": "p.get('STATUS') in('Existing','Programmed')",
+"name": "(str(p.get('FACNAME')).strip() if str(p.get('FACNAME') or '').strip().lower() not in ('', 'none', 'null', '<null>', 'n/a', '0', 'unknown', '-1', 'unnamed') else None) or (str(p.get('STNAME')).strip() if str(p.get('STNAME') or '').strip().lower() not in ('', 'none', 'null', '<null>', 'n/a', '0', 'unknown', '-1', 'unnamed') else None)",
+"kind_expr": "{'Bike Route':'Bike route','Sharrows':'Bike route','Neighborhood Greenway':'Bike route','Bike Lane':'Bike lane','Protected Bike Lane':'Bike lane','Buffered Bike Lane':'Bike lane'}.get(p.get('FACTYPE'),'Shared-use path')",
+"planned": "p.get('STATUS')=='Programmed'",
+"file": "kane_kendall_il",
+"source": "Kane/Kendall Council of Mayors, IL public map (link in a records reply), Dec 2026",
+"url": "https://services1.arcgis.com/oRKmdBXD6EbdmVgJ/arcgis/rest/services/KKCOM_Bike_App_Regional_Viewer/FeatureServer/0"
+},
+{
+"h": "0dc7e60f55bd",
+"kind": "Shared-use path",
+"where": "p.get('Class')!='Cart Path' and p.get('Surface') in('Asphalt','Limestone','Concrete','Decomposed Granite')",
+"name": "str(p.get('FP_Name')).strip() if str(p.get('Trail_Name')).strip() in('Connector Trail','None','','Internal Trail') else str(p.get('Trail_Name')).strip()",
+"file": "kane_forest_preserves_il",
+"source": "Forest Preserve District of Kane County, IL public map (link in a records reply), Dec 2026",
+"url": "https://services1.arcgis.com/oRKmdBXD6EbdmVgJ/arcgis/rest/services/Forest_Preserve_Trails_view/FeatureServer/0"
+},
+{
+"h": "c38cbeabf7cd",
+"kind": "Shared-use path",
+"where": "p.get('Status')=='Existing' and p.get('Surface') not in('Turf','Wood Chips')",
+"name": "('Illinois Prairie Path - '+str(p.get('FacName')).strip() if str(p.get('FacName')).strip() in('Main Stem','Aurora Branch','Elgin Branch','Geneva Spur','Batavia Spur') else next((str(v).strip() for v in(p.get('FacName'),p.get('SysDes')) if str(v or '').strip() not in('','None')),None) or (str(p.get('StName')).strip() if str(p.get('StName') or '').strip() not in('','Offstreet') else None))",
+"kind_expr": "{'Bike Route':'Bike route','Bike Lane':'Bike lane'}.get(p.get('FacType'),'Shared-use path')",
+"file": "dupage_il",
+"source": "DuPage County DOT, IL public map (link in a records reply), Dec 2026",
+"url": "https://services.arcgis.com/neJvtQ4PXvnQ86MJ/arcgis/rest/services/DPC_Highway_Bikeway/FeatureServer/0"
+},
+{
+"h": "701c823221f3",
+"kind": "Shared-use path",
+"where": "p.get('BIKEWAYTYPE')=='SHAREDUSEDPATH' and p.get('LIFECYCLESTATUS')=='ACTIVE' and p.get('MAINTAINED')!='PRIVATE'",
+"name": "(str(p.get('NAME')).strip() if str(p.get('NAME') or '').strip().lower() not in ('', 'none', 'null', '<null>', 'n/a', '0', 'unknown', '-1', 'unnamed') else None)",
+"file": "carol_stream_il",
+"source": "Village of Carol Stream, IL public map (link in a records reply), Dec 2026",
+"url": "https://gis.carolstream.org/server/rest/services/AGOLProject/AGOL_VCS_Project_StandardLayers/MapServer/50"
+},
+{
+"h": "322ad740b08a",
+"kind": "Bike route",
+"where": "p.get('LIFECYCLESTATUS')=='ACTIVE'",
+"name": "(str(p.get('ROUTENAME')).strip() if str(p.get('ROUTENAME') or '').strip().lower() not in ('', 'none', 'null', '<null>', 'n/a', '0', 'unknown', '-1', 'unnamed') else None) or (str(p.get('NAME')).strip() if str(p.get('NAME') or '').strip().lower() not in ('', 'none', 'null', '<null>', 'n/a', '0', 'unknown', '-1', 'unnamed') else None)",
+"kind_expr": "'Shared-use path' if p.get('BIKEWAYTYPE')=='SHAREDUSEDPATH' else 'Bike route'",
+"file": "highland_park_il",
+"source": "City of Highland Park, IL public map (link in a records reply), Dec 2026",
+"url": "https://services2.arcgis.com/uRp89l90TnovtJpf/arcgis/rest/services/XXX_GISC_Publish_CMV_FGDB_View_Template_202204/FeatureServer/4"
+},
+{
+"h": "1910b84bda55",
+"kind": "Shared-use path",
+"where": "p.get('LIFECYCLESTATUS')=='ACTIVE'",
+"name": "(str(p.get('NAME')).strip() if str(p.get('NAME') or '').strip().lower() not in ('', 'none', 'null', '<null>', 'n/a', '0', 'unknown', '-1', 'unnamed') else None) or (str(p.get('ROUTENAME')).strip() if str(p.get('ROUTENAME') or '').strip().lower() not in ('', 'none', 'null', '<null>', 'n/a', '0', 'unknown', '-1', 'unnamed') else None)",
+"kind_expr": "'Bike lane' if p.get('BIKEWAYTYPE')=='BIKELANE' else 'Shared-use path'",
+"file": "hanover_park_il",
+"source": "Villages of Hanover Park and South Barrington, IL public map (link in a records reply), Dec 2026",
+"url": "https://services2.arcgis.com/uRp89l90TnovtJpf/arcgis/rest/services/VHP_GISC_PUBLISH_CMV_FGDB_202204_View/FeatureServer/4"
+},
+{
+"h": "e6c56f7f6da9",
+"kind": "Shared-use path",
+"where": "p.get('FIRST_BIKE')=='Yes' and p.get('FIRST_AGOL')!='Not Public Trail'",
+"name": "(str(p.get('FIRST_NAME')).strip() if str(p.get('FIRST_NAME') or '').strip().lower() not in ('', 'none', 'null', '<null>', 'n/a', '0', 'unknown', '-1', 'unnamed') else None)",
+"file": "lake_forest_preserves_il",
+"source": "Lake County Forest Preserves, IL public map (link in a records reply), Dec 2026",
+"url": "https://services1.arcgis.com/OSvSLSpuEnbSu0lj/ArcGIS/rest/services/Trails_Public/FeatureServer/0"
+},
+{
+"h": "eee43dd92537",
+"kind": "Shared-use path",
+"where": "(p.get('ROADCYCLE')=='Yes' or p.get('MTBCYCLE')=='Yes') and p.get('ATV')!='Yes'",
+"name": "(str(p.get('NAME')).strip() if str(p.get('NAME') or '').strip().lower() not in ('', 'none', 'null', '<null>', 'n/a', '0', 'unknown', '-1', 'unnamed') else None)",
+"kind_expr": "'Mountain bike trail' if p.get('SURFTYPE') in('Grass','Native') else 'Shared-use path'",
+"file": "lake_county_il",
+"source": "Lake County, IL public map (link in a records reply), Dec 2026",
+"url": "https://services3.arcgis.com/HESxeTbDliKKvec2/arcgis/rest/services/LakeCounty_Transportation/FeatureServer/2"
+},
+{
+"h": "f0181e7c2998",
+"kind": "Bike route",
+"where": "p.get('LIFECYCLESTATUS')=='ACTIVE' and not str(p.get('NAME')).startswith('To be')",
+"name": "(str(p.get('ROUTENAME')).strip() if str(p.get('ROUTENAME') or '').strip().lower() not in ('', 'none', 'null', '<null>', 'n/a', '0', 'unknown', '-1', 'unnamed') else None)",
+"kind_expr": "{'SHAREDUSEDPATH':'Shared-use path','SEPARATEDBIKELANE':'Bike lane'}.get(p.get('BIKEWAYTYPE'),'Bike route')",
+"file": "skokie_il",
+"source": "Village of Skokie, IL public map (link in a records reply), Dec 2026",
+"url": "https://utility.arcgis.com/usrsvcs/servers/cd515ec309304f26ab1c9441c96c8828/rest/services/VSK/AGOL_VSK_Project/MapServer/376"
+},
+{
+"h": "edd62a5091da",
+"kind": "bicycle_parking",
+"where": "'ike rack' in str(p.get('Accommodat'))",
+"name": "str(p.get('Name')).strip()",
+"file": "bike_friendly_shops_il",
+"source": "City of Edwardsville area bike friendly businesses, IL public map (link in a records reply), Dec 2026",
+"url": "https://services7.arcgis.com/s8poYNjk231mfH3e/arcgis/rest/services/EatAndDrink/FeatureServer/0"
+},
+{
+"h": "638573762162",
+"kind": "Mountain bike trail",
+"where": "p.get('Bike') in('Y','ST','DT','PFT','Singletrack') and p.get('Status')=='Open' and p.get('Public_')!='N' and p.get('Trail_Sub_Asset') not in('Golf Cart Path','Camping Road')",
+"name": "str(p.get('Facility_Label') or p.get('Facility_Name')).strip()+(' - '+str(p.get('Trail_Name')).strip() if str(p.get('Trail_Name') or '').strip() not in('','None','<Null>','Connector','Unnamed') else ' trail')",
+"kind_expr": "'Shared-use path' if p.get('Surface') in('Asphalt','Concrete','Stone Dust') else 'Mountain bike trail'",
+"file": "state_parks_ny",
+"source": "New York State Parks, NY public map (link in a records reply), Dec 2026",
+"url": "https://services.arcgis.com/1xFZPtKn1wKC6POA/arcgis/rest/services/NY_State_Parks_Trails/FeatureServer/0"
+},
+{
+"h": "e1cc0aa6e67b",
+"kind": "Bike route",
+"where": "True",
+"name": "(str(p.get('TRAIL_NAME')).strip() if str(p.get('TRAIL_NAME') or '').strip().lower() not in ('', 'none', 'null', '<null>', 'n/a', '0', 'unknown', '-1', 'unnamed') else None)",
+"file": "state_bike_routes_ny",
+"source": "New York State, NY public map (link in a records reply), Dec 2026",
+"url": "https://services.arcgis.com/1xFZPtKn1wKC6POA/arcgis/rest/services/NYStateBikeRoutes/FeatureServer/0"
+},
+{
+"h": "8d0afe9685d6",
+"kind": "Shared-use path",
+"where": "p.get('Bike')=='Y' and ' APPR' not in str(p.get('Name'))",
+"name": "(str(p.get('Name')).strip() if str(p.get('Name') or '').strip().lower() not in ('', 'none', 'null', '<null>', 'n/a', '0', 'unknown', '-1', 'unnamed', '<null>') else None) and str(p.get('Name')).replace(' Unnamed Trail',' trail')",
+"file": "greenways_ny",
+"source": "New York State Greenways Plan, NY public map (link in a records reply), Dec 2026",
+"url": "https://services.arcgis.com/1xFZPtKn1wKC6POA/arcgis/rest/services/NYS_Greenways/FeatureServer/0"
+},
+{
+"h": "1fce762c4815",
+"kind": "Mountain bike trail",
+"where": "p.get('BIKE')=='Y' and p.get('ASSET') not in('SNOWMOBILE TRAIL','FOOT TRAIL') and p.get('ATV')!='Y'",
+"name": "' '.join(w.capitalize() for w in str(p.get('FACILITY') or '').split()).replace(' Wma',' Wildlife Management Area')+(' - '+' '.join(w.capitalize() for w in str(p.get('NAME') or '').split()) if str(p.get('NAME') or '').strip() not in('','-99','None') and not any(k in str(p.get('NAME')).upper() for k in('SNOWMOBILE','UNNAMED')) else ' trail') if str(p.get('FACILITY') or '').strip() not in('','-99') else None",
+"file": "dec_lands_ny",
+"source": "New York State DEC, NY public map (link in a records reply), Dec 2026",
+"url": "https://services1.arcgis.com/1bO0c7PxQdsGidPK/arcgis/rest/services/DEC_roadstrails/FeatureServer/0"
+},
+{
+"h": "33444e383753",
+"kind": "Shared-use path",
+"where": "str(p.get('STATUS')) in('PATHEXST','ROUTEXST','SLDREXST') and str(p.get('USES')) in('mixed','mixed incl equestrian','road biking')",
+"name": "(str(p.get('NAME')).strip() if str(p.get('NAME') or '').strip().lower() not in ('', 'none', 'null', '<null>', 'n/a', '0', 'unknown', '-1', 'unnamed') else None) or (str(p.get('NAME_2')).strip() if str(p.get('NAME_2') or '').strip().lower() not in ('', 'none', 'null', '<null>', 'n/a', '0', 'unknown', '-1', 'unnamed') else None)",
+"kind_expr": "'Bike route' if p.get('USES')=='road biking' or 'road' in str(p.get('TYPE')).replace('offroad','') else 'Shared-use path'",
+"file": "westchester_ny",
+"source": "Westchester County, NY public map (link in a records reply), Dec 2026",
+"url": "https://services.arcgis.com/XKEHpOulfycN9cGC/arcgis/rest/services/Existing_WC_Trail_System/FeatureServer/0"
+},
+{
+"h": "64c6ae77be22",
+"kind": "Mountain bike trail",
+"where": "p.get('Type')=='Bicycle Trail'",
+"name": "(str(p.get('Name')).strip() if str(p.get('Name') or '').strip().lower() not in ('', 'none', 'null', '<null>', 'n/a', '0', 'unknown', '-1', 'unnamed') else None) and (str(p.get('Name')).strip()+(' - '+str(p.get('TrailName')).strip() if p.get('TrailName') else ''))",
+"file": "westchester_parks_ny",
+"source": "Westchester County Parks, NY public map (link in a records reply), Dec 2026",
+"url": "https://services.arcgis.com/XKEHpOulfycN9cGC/arcgis/rest/services/WC_Trails/FeatureServer/0"
+},
+{
+"h": "237c141da384",
+"kind": "Mountain bike trail",
+"where": "p.get('mtnbiketrail')=='yes'",
+"name": "'Pack Forest trail'",
+"file": "pack_forest_ny",
+"source": "Warren County, NY public map (link in a records reply), Dec 2026",
+"url": "https://services6.arcgis.com/Fg3XpDIUTR3JZZES/arcgis/rest/services/PackForestTrails/FeatureServer/2"
+},
+{
+"h": "a82c9319fa60",
+"kind": "Shared-use path",
+"where": "'biking' in str(p.get('Type')).lower()",
+"name": "(str(p.get('name')).strip() if str(p.get('name') or '').strip().lower() not in ('', 'none', 'null', '<null>', 'n/a', '0', 'unknown', '-1', 'unnamed') else None)",
+"kind_expr": "'Shared-use path' if 'paved' in str(p.get('Type')).lower() else 'Mountain bike trail'",
+"file": "albany_airport_area_ny",
+"source": "Albany County airport area trails, NY public map (link in a records reply), Dec 2026",
+"url": "https://services1.arcgis.com/oS5ru2iHb8I5vlTv/arcgis/rest/services/Airport_Area_Trails/FeatureServer/7"
+},
+{
+"h": "5fec6245cfea",
+"kind": "Shared-use path",
+"where": "p.get('Bike')=='Yes' and p.get('Status')=='Formal'",
+"name": "(str(p.get('TrailName')).strip() if str(p.get('TrailName') or '').strip().lower() not in ('', 'none', 'null', '<null>', 'n/a', '0', 'unknown', '-1', 'unnamed', 'main trail') else None)",
+"kind_expr": "'Shared-use path' if p.get('Surface') in('Paved/Cement','Gravel/Crushed Stone/Cinder') else 'Mountain bike trail'",
+"file": "burlington_trails_vt",
+"source": "City of Burlington, VT public map (link in a records reply), Dec 2026",
+"url": "https://services1.arcgis.com/1bO0c7PxQdsGidPK/arcgis/rest/services/TrailsOfBurlington/FeatureServer/0"
+},
+{
+"h": "63222304e881",
+"kind": "Bike lane",
+"where": "p.get('TYPE')!='Sidewalk'",
+"name": "(str(p.get('ST')).strip() if str(p.get('ST') or '').strip().lower() not in ('', 'none', 'null', '<null>', 'n/a', '0', 'unknown', '-1', 'unnamed') else None)",
+"kind_expr": "{'Shared Lane':'Bike route','Shared Use Path':'Shared-use path'}.get(p.get('TYPE'),'Bike lane')",
+"file": "burlington_bikeways_vt",
+"source": "City of Burlington, VT public map (link in a records reply), Dec 2026",
+"url": "https://maps.burlingtonvt.gov/arcgis/rest/services/PublicWorks/Bike_Infrastructure/MapServer/0"
+},
+{
+"h": "877d68ba7faa",
+"kind": "Mountain bike trail",
+"where": "p.get('mtnbike')=='Y' and p.get('seasonal')!='WINTER_ONLY' and p.get('paddle')!='Y' and p.get('ohrv')!='Y'",
+"name": "(' '.join(w.capitalize() for w in str(p.get('trailname') or '').split()) or None) and (' '.join(w.capitalize() for w in str(p.get('trailname') or '').split()).replace('Trl','Trail')+((', '+' '.join(w.capitalize() for w in str(p.get('trailsyste')).split())) if str(p.get('trailsyste') or '').strip() and str(p.get('trailsyste')).upper()!=str(p.get('trailname')).upper() else '')) or (' '.join(w.capitalize() for w in str(p.get('trailsyste')).split()) if str(p.get('trailsyste') or '').strip() else None)",
+"kind_expr": "'Shared-use path' if p.get('surface') in('PAVED','CONCRETE') else 'Mountain bike trail'",
+"file": "trails_nh",
+"source": "New Hampshire GRANIT recreational trails, NH public map (link in a records reply), Dec 2026",
+"url": "https://nhgeodata.unh.edu/hosting/rest/services/Hosted/CSD_RecreationResources/FeatureServer/2"
+},
+{
+"h": "c3eb7cebe97b",
+"kind": "Bike lane",
+"where": "p.get('Fac_Type') in(1,2,5,7) or (p.get('Planned_Facility_Status') in(1,3,4) and p.get('Fac_Plan') in(1,2,5,7))",
+"name": "('Route '+str(p.get('Local_Name')).strip()[2:].strip() if str(p.get('Local_Name'))[:2] in('SR','US') and str(p.get('Local_Name'))[2:].strip().isdigit() else (str(p.get('Local_Name')).strip() if str(p.get('Local_Name') or '').strip().lower() not in ('', 'none', 'null', '<null>', 'n/a', '0', 'unknown', '-1', 'unnamed') else None)) or (' '.join(w.capitalize() for w in str(p.get('St_Name') or '').split()) if str(p.get('St_Name') or '').strip().lower() not in ('', 'none', 'null', '<null>', 'n/a', '0', 'unknown', '-1', 'unnamed') else None)",
+"kind_expr": "{1:'Bike lane',2:'Bike lane',5:'Shared-use path'}.get(p.get('Fac_Type') or p.get('Fac_Plan'),'Bike route')",
+"planned": "not p.get('Fac_Type')",
+"file": "bike_inventory_ma",
+"source": "MassDOT Bike Inventory 2023, MA public map (link in a records reply), Dec 2026",
+"url": "https://gis.massdot.state.ma.us/arcgis/rest/services/Multimodal/BikeInventoryYearEndFiles/FeatureServer/3"
+},
+{
+"h": "ba5df491b7a0",
+"kind": "Bike route",
+"where": "p.get('Fac_Type') or p.get('Signed_Route') in(1,2)",
+"name": "'Claire Saltonstall Bikeway'",
+"kind_expr": "{1:'Bike lane',2:'Bike lane',5:'Shared-use path'}.get(p.get('Fac_Type'),'Bike route')",
+"file": "saltonstall_bikeway_ma",
+"source": "MassDOT / SRPEDD, MA public map (link in a records reply), Dec 2026",
+"url": "https://services1.arcgis.com/ceiitspzDAHrdGO1/arcgis/rest/services/Claire_Salstonstall_Bikeway/FeatureServer/0"
+},
+{
+"h": "113d9c622f5b",
+"kind": "Shared-use path",
+"where": "p.get('Construction_Status')=='Completed'",
+"name": "(' '.join(w.capitalize() for w in str(p.get('Path_Name') or '').split()) if str(p.get('Path_Name') or '').strip().lower() not in ('', 'none', 'null', '<null>', 'n/a', '0', 'unknown', '-1', 'unnamed', 'scb_trt') else None) or str(p.get('Regional_Trail_Name') or '').split('/')[0].strip() or None",
+"kind_expr": "{'Bike Lane':'Bike lane','Shared Use Path':'Shared-use path'}.get(p.get('Class_Status_Description__Public_'),'Bike route')",
+"file": "southeastern_ma",
+"source": "SRPEDD regional bike network, MA public map (link in a records reply), Dec 2026",
+"url": "https://services1.arcgis.com/ceiitspzDAHrdGO1/arcgis/rest/services/RegionalBikeNetwork_Oct2026/FeatureServer/1"
+},
+{
+"h": "1b30fd5855c7",
+"kind": "Mountain bike trail",
+"where": "str(p.get('Mtn_Biking')).lower()=='yes' and p.get('Trail_Stat')=='Open' and p.get('publicpriv')!='private'",
+"name": "(str(p.get('Trail_Name')).strip() if str(p.get('Trail_Name') or '').strip().lower() not in ('', 'none', 'null', '<null>', 'n/a', '0', 'unknown', '-1', 'unnamed') else None) or (str(p.get('Prop_Name')).strip() if str(p.get('Prop_Name') or '').strip().lower() not in ('', 'none', 'null', '<null>', 'n/a', '0', 'unknown', '-1', 'unnamed') else None)",
+"file": "southeastern_trails_ma",
+"source": "SRPEDD trails map, MA public map (link in a records reply), Dec 2026",
+"url": "https://services1.arcgis.com/ceiitspzDAHrdGO1/arcgis/rest/services/TrailsMapping_May2024/FeatureServer/0"
+},
+{
+"h": "d423596141f2",
+"kind": "Shared-use path",
+"where": "str(p.get('CATEGORY')) in('Existing Bike Path','Existing Bike Lane','Funded Bike Path','Funded Bike Lane')",
+"name": "(str(p.get('TrailName')).strip() if str(p.get('TrailName') or '').strip().lower() not in ('', 'none', 'null', '<null>', 'n/a', '0', 'unknown', '-1', 'unnamed') else None)",
+"kind_expr": "'Bike lane' if 'Lane' in str(p.get('CATEGORY')) else 'Shared-use path'",
+"planned": "'Funded' in str(p.get('CATEGORY'))",
+"file": "cape_cod_bikeways_ma",
+"source": "Cape Cod Commission, MA public map (link in a records reply), Dec 2026",
+"url": "https://gis-services.capecodcommission.org/arcgis/rest/services/Reference/Infrastructure/MapServer/24"
+},
+{
+"h": "7f4678a22a59",
+"kind": "Mountain bike trail",
+"where": "(p.get('USE_BIKE') in('A','R') or p.get('USE_MTBIKE') in('A','R')) and p.get('STATUS')=='P' and p.get('MAP_SYMBOL')!='Discontinued Road'",
+"name": "(str(p.get('NAME')).strip() if str(p.get('NAME') or '').strip().lower() not in ('', 'none', 'null', '<null>', 'n/a', '0', 'unknown', '-1', 'unnamed') else None) or (str(p.get('LOOP1')).strip() if str(p.get('LOOP1') or '').strip().lower() not in ('', 'none', 'null', '<null>', 'n/a', '0', 'unknown', '-1', 'unnamed', 'midstate trail') else None)",
+"kind_expr": "'Shared-use path' if 'Rail Trail' in str(p.get('NAME')) or p.get('SURFACE')=='Asphalt' else 'Mountain bike trail'",
+"file": "quabbin_wachusett_ma",
+"source": "Massachusetts DCR water supply lands, MA public map (link in a records reply), Dec 2026",
+"url": "https://services1.arcgis.com/7iJyYTjCtKsZS1LR/arcgis/rest/services/DCR-DWSP_Trails_and_Roads_Public_View/FeatureServer/0"
+},
+{
+"h": "161a66f253d4",
+"kind": "Bike route",
+"where": "p.get('Local_Name')",
+"name": "'Andover bike route '+str(p.get('Local_Name')).title().replace('Bvale','Ballardvale')",
+"file": "andover_ma",
+"source": "Town of Andover, MA public map (link in a records reply), Dec 2026",
+"url": "https://services2.arcgis.com/lwCBy4rf304Mr16J/arcgis/rest/services/BicycleInventory/FeatureServer/0"
+},
+{
+"h": "d1e252f9c807",
+"kind": "Shared-use path",
+"where": "p.get('Status')=='E' and p.get('HIDE') not in('YES','yes') and p.get('LifeCycleStatus') not in('Removed','Retired','Proposed') and (p.get('OLT')=='Y' or p.get('Type')=='MB')",
+"name": "('Oak Leaf Trail - ' if p.get('OLT')=='Y' else '')+(str(p.get('TrailName')).strip() if str(p.get('TrailName') or '').strip().lower() not in ('', 'none', 'null', '<null>', 'n/a', '0', 'unknown', '-1', 'unnamed') else None) if (str(p.get('TrailName')).strip() if str(p.get('TrailName') or '').strip().lower() not in ('', 'none', 'null', '<null>', 'n/a', '0', 'unknown', '-1', 'unnamed') else None) else None",
+"kind_expr": "'Mountain bike trail' if p.get('Type')=='MB' else 'Shared-use path'",
+"file": "milwaukee_county_wi",
+"source": "Milwaukee County Parks, WI public map (link in a records reply), Dec 2026",
+"url": "https://services2.arcgis.com/PpbvckyUgaYqseNQ/arcgis/rest/services/MilwaukeeCountyTrails_20250626/FeatureServer/0"
+},
+{
+"h": "b1a38a214a67",
+"kind": "Bike lane",
+"where": "p.get('Y_2021_FAC')",
+"name": "(' '.join(w.capitalize() for w in str(p.get('LABEL') or '').split()) if str(p.get('LABEL') or '').strip().lower() not in ('', 'none', 'null', '<null>', 'n/a', '0', 'unknown', '-1', 'unnamed') else None)",
+"kind_expr": "'Bike route' if p.get('Y_2021_FAC')=='Bike Boulevard' else 'Bike lane'",
+"file": "milwaukee_bike_lanes_wi",
+"source": "City of Milwaukee, WI public map (link in a records reply), Dec 2026",
+"url": "https://services2.arcgis.com/PpbvckyUgaYqseNQ/arcgis/rest/services/Milwauke_BikeNetwork/FeatureServer/0"
+},
+{
+"h": "5b14f89f50a9",
+"kind": "Bike lane",
+"where": "p.get('Status')=='Planned' and p.get('Map_Status') in('Construction','Planning/Design','Funded, Pre-Design') and p.get('Fund_Statu')=='Funded'",
+"name": "(str(p.get('NAME_SIMPLE')).strip() if str(p.get('NAME_SIMPLE') or '').strip().lower() not in ('', 'none', 'null', '<null>', 'n/a', '0', 'unknown', '-1', 'unnamed') else None) or (str(p.get('Name')).strip() if str(p.get('Name') or '').strip().lower() not in ('', 'none', 'null', '<null>', 'n/a', '0', 'unknown', '-1', 'unnamed', 'trail') else None)",
+"kind_expr": "{'Trail':'Shared-use path','Bike Boulevard':'Bike route'}.get(p.get('Fac_Type'),'Bike lane')",
+"planned": "True",
+"file": "milwaukee_planned_wi",
+"source": "City of Milwaukee, WI public map (link in a records reply), Dec 2026",
+"url": "https://services2.arcgis.com/PpbvckyUgaYqseNQ/arcgis/rest/services/Existing_Conditions/FeatureServer/2"
+},
+{
+"h": "9b0b739a2a27",
+"kind": "Shared-use path",
+"where": "p.get('TrailCatagory')=='Exist' and p.get('PropOrExis')=='E' and p.get('PAPERTRAIL')!='YES'",
+"name": "(str(p.get('Text_')).strip()[:-5] if str(p.get('Text_')).strip().endswith(' Bike') else str(p.get('Text_')).strip()) if str(p.get('Text_') or '').strip() else None",
+"kind_expr": "'Shared-use path' if 'Trail' in str(p.get('Text_')) else ('Bike lane' if 'Lane' in str(p.get('Text_')) else 'Bike route')",
+"file": "appleton_wi",
+"source": "City of Appleton, WI public map (link in a records reply), Dec 2026",
+"url": "https://services2.arcgis.com/PpbvckyUgaYqseNQ/arcgis/rest/services/Appleton_Routes_Lanes_and_Trails/FeatureServer/0"
+},
+{
+"h": "4f454863fcc6",
+"kind": "Shared-use path",
+"where": "p.get('Status') in('EX','UC','PRG') and p.get('Off_Type') in('SP','ML','PP','CTT','CTO','CTC')",
+"name": "(str(p.get('Pri_Name')).strip() if str(p.get('Pri_Name') or '').strip().lower() not in ('', 'none', 'null', '<null>', 'n/a', '0', 'unknown', '-1', 'unnamed', 'unnamed') else None)",
+"planned": "p.get('Status')!='EX'",
+"file": "madison_area_wi",
+"source": "City of Madison / Greater Madison MPO, WI public map (link in a records reply), Dec 2026",
+"url": "https://maps.cityofmadison.com/arcgis/rest/services/Public/OPEN_DATA_TRANS/MapServer/11"
+},
+{
+"h": "e5503b29f0fd",
+"kind": "Shared-use path",
+"where": "p.get('Surface') in('Asphalt','Gravel','Concrete')",
+"name": "(str(p.get('Name')).strip() if str(p.get('Name') or '').strip().lower() not in ('', 'none', 'null', '<null>', 'n/a', '0', 'unknown', '-1', 'unnamed') else None)",
+"file": "watertown_wi",
+"source": "City of Watertown, WI public map (link in a records reply), Dec 2026",
+"url": "https://gis.watertownwi.gov/arcgis/rest/services/General/Places/MapServer/10"
+},
+{
+"h": "da7b1e0d2dab",
+"kind": "Shared-use path",
+"where": "True",
+"name": "(str(p.get('Name')).strip() if str(p.get('Name') or '').strip().lower() not in ('', 'none', 'null', '<null>', 'n/a', '0', 'unknown', '-1', 'unnamed') else None)",
+"file": "portage_offroad_wi",
+"source": "Portage County, WI public map (link in a records reply), Dec 2026",
+"url": "https://services6.arcgis.com/Zis1U6AMAVmy1F0N/arcgis/rest/services/Portage_County_Bike_and_Pedestrian_Plan_2025_Overall_Web_Map/FeatureServer/16"
+},
+{
+"h": "c75a8a12bc87",
+"kind": "Bike route",
+"where": "(p.get('Signed_Bike_Route')=='Y' or p.get('Bike_Facility_1') in('SUP','BL1','BL2','MSR','MBT')) and p.get('Status') not in('P','F')",
+"name": "(str(p.get('Name')).strip() if str(p.get('Name') or '').strip().lower() not in ('', 'none', 'null', '<null>', 'n/a', '0', 'unknown', '-1', 'unnamed') else None) or (str(p.get('Name_2')).strip() if str(p.get('Name_2') or '').strip().lower() not in ('', 'none', 'null', '<null>', 'n/a', '0', 'unknown', '-1', 'unnamed') else None)",
+"kind_expr": "{'SUP':'Shared-use path','BL1':'Bike lane','BL2':'Bike lane','MBT':'Mountain bike trail'}.get(p.get('Bike_Facility_1'),'Bike route')",
+"file": "wausau_wi",
+"source": "Wausau MPO, WI public map (link in a records reply), Dec 2026",
+"url": "https://services6.arcgis.com/PNbDaOzMYanwjPQC/arcgis/rest/services/MPO_BIKE_MAP_WFL1/FeatureServer/11"
+},
+{
+"h": "7ad029662c79",
+"kind": "Bike route",
+"where": "p.get('NAME') not in('Not Reported',None,'On Street Bike Route','Bike Lanes','','Signed Bicycle Route','Bicycle Lane','Bike Route','Unnamed','Unknown') and p.get('DATASOURCE') not in('Dane County',)",
+"name": "(lambda n: n and n + ' (road ride)')((' '.join(w.capitalize() for w in str(p.get('NAME') or '').split()) if str(p.get('NAME') or '').strip().lower() not in ('', 'none', 'null', '<null>', 'n/a', '0', 'unknown', '-1', 'unnamed') else None))",
+"kind_expr": "'Shared-use path' if 'Trail' in str(p.get('ROUTESRFC')) else 'Bike route'",
+"file": "orec_road_cycling_wi",
+"source": "Wisconsin Office of Outdoor Recreation, WI public map (link in a records reply), Dec 2026",
+"url": "https://services5.arcgis.com/83GPubpIPhmSrWRQ/arcgis/rest/services/WI_OREC_Recreation_Data/FeatureServer/0"
+}
+]
